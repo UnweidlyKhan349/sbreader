@@ -426,7 +426,7 @@
 {"i":24290,"m":13,"set":{"q":"Identify all of the following three anions that have a planar geometry: 1) Nitrate; 2) Triiodide; 3) Perchlorate."}},
 {"i":24291,"m":14,"set":{"q":"Supernovae serve as important phenomena for young galaxies because of which of the following phenomena?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24292,"m":15,"set":{"q":"What term describes the maximum sustainable luminosity a star can achieve?","a.ax":["Eddington luminosity","Eddington accretion limit","eddington luminosity limit"]}},
-{"i":24293,"m":16,"set":{"a.ax":["cnidarians"]}},
+{"i":24293,"m":16,"set":{"a.ax":["cnidarians","ctenophores","ctenophore"]}},
 {"i":24294,"m":17},
 {"i":24295,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":24296,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

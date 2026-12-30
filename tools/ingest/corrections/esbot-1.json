@@ -222,7 +222,7 @@
 {"i":51294,"m":10,"set":{"q":"What is the area of the lemniscate with equation r^2=sin(2θ)?"}},
 {"i":51295,"m":11,"set":{"q":"Evaluate the limit as x approaches 0 of csc(x) - 1/x."}},
 {"i":51296,"m":12},
-{"i":51297,"m":13},
+{"i":51297,"m":13,"set":{"a.ax":["δ to δ*","δ→δ*","δ-δ*","delta to delta*","delta and delta star","delta-delta star","delta bonding to delta antibonding"]}},
 {"i":51298,"m":14,"set":{"q":"Which of the following phases of corundum would you be most likely to find in the D’’ layer of the mantle?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51299,"m":15},
 {"i":51300,"m":16,"set":{"a.t":"40 pascals","a.rj":["20 Pa"]}},

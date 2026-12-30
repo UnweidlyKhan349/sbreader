@@ -512,7 +512,7 @@
 {"i":16773,"m":32,"set":{"q":"Which of the following single amino acid substitutions would be most detrimental to protein structure?","c.Y":"Serine to threonine","c.Z":"Tryptophan to asparagine","a.t":"Tryptophan to asparagine"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16774,"m":33},
 {"i":16775,"m":34,"set":{"a.ax":["one and a half"]}},
-{"i":16776,"m":35,"set":{"a.ax":["three halves"]}},
+{"i":16776,"m":35,"set":{"q":"Tavishi is riding a vehicle that exerts a constant power. Assuming that the vehicle starts from rest and that all of the exerted power goes toward its motion, to what power of time is the vehicle’s displacement proportional?","a.ax":["three halves"]}},
 {"i":16777,"m":36},
 {"i":16778,"m":37,"set":{"a.ax":["7 m/s","7 meters per second"]}},
 {"i":16779,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

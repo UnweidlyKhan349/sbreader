@@ -857,7 +857,7 @@
 {"i":90651,"m":120,"set":{"a.t":"ACTINIDES","a.ac":["ACTINIDE SERIES"],"a.ax":["actinoids"]}},
 {"i":90652,"m":121,"set":{"q":"The removal of two hydrogen atoms from an alcohol yields what type of chemical substance?","a.ax":["KETONE"]}},
 {"i":90653,"m":122,"set":{"q":"I will be describing a chemical element. Try to identify it with the fewest number of clues. This chemical element is a silver-white metal, with bluish tinge, capable of taking a high polish. The element occurs abundantly in all ordinary rocks, except limestone and sandstone; is third in abundance of the elements in the earth's crust and used to make drink cans. The atomic number of this element is 13. Name the element.","a.ax":["aluminium"]}},
-{"i":90654,"m":123,"set":{"q":"All alloys contain this element if they are amalgams The element is:"},"sub":{"a":["t","l"]}},
+{"i":90654,"m":123,"set":{"q":"All alloys contain this element if they are amalgams. The element is:"},"sub":{"a":["t","l"]}},
 {"i":90655,"m":124,"set":{"q":"Azo Compounds characteristically are compounds containing the group:","a.t":"N2"},"sub":{"a":["t","l"]}},
 {"i":90656,"m":125,"set":{"q":"I will be describing a chemical element. Try to identify it with the fewest number of clues. This element is a halogen which is a liquid at standard conditions. The element volatilizes readily at room temperature to form a reddish vapor which is very irritating to the eyes and flesh. The atomic number of this element is 35 and its chemical symbol is Br. Name this element."}},
 {"i":90657,"m":126,"set":{"q":"Name the 5 naturally occurring elements of the periodic classification which comprise the Carbon Group."}},

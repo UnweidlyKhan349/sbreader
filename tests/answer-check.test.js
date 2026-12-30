@@ -1970,3 +1970,32 @@ test('a fifth sample: units after a root, "between … and …", items without t
   // a unit of concentration on a question about time
   wrong('100 seconds', '100 M', 'The solution is 2 molar. How long will the reaction take?');
 });
+
+// December 30, 2026: a sixth sample of 300 questions, and labelled answers
+// with the values at the wrong labels
+test('a sixth sample: roots said in words, thousands with a k, matching and labelled answers', () => {
+  const check = (text, typed, question = '', accept = []) => checkAnswer({ id: 1, format: 'SA', question, answer: { text, accept, reject: [] } }, typed);
+  const right = (k, t, q, a) => assert.ok(check(k, t, q, a).correct, `${k} | ${t} | ${q}`);
+  const wrong = (k, t, q, a) => assert.ok(!check(k, t, q, a).correct, `${k} | ${t} | ${q}`);
+  for (const t of ['3root3', '3rad3', '3 rad 3', '3 root 3']) right('3√3', t, 'What is the area?');
+  for (const t of ['3root2', '2rad3', '3 rad']) wrong('3√3', t, 'What is the area?');
+  // the right number, not simplified, is Close
+  for (const [k, t] of [['√2/2', '1/√2'], ['10√17/17', '10/sqrt(17)'], ['4√2', '√32']]) assert.equal(check(k, t, 'What is the length?').close, true, `${k} | ${t}`);
+  assert.ok(!check('√2/2', '1/√3', 'What is the length?').close);
+  right('60,000', '60k', 'How many people live there?'); wrong('60,000', '6k', 'How many people live there?'); wrong('0', '0k', 'How many are left?');
+  right('ENDPOINT', 'the end point', 'What is it called when the indicator changes color?');
+  for (const t of ['reals', 'ℝ', 'all real numbers', '-inf < x < inf']) right('ALL REALS', t, 'What is the domain?');
+  for (const t of ['real', 'positive reals', '0 to infinity']) wrong('ALL REALS', t, 'What is the domain?');
+  right('2^3 × 3^2 × 5', '2*2*2*3*3*5', 'What is the prime factorization of 360?'); wrong('2^3 × 3^2 × 5', '2*2*3*3*5', 'What is the prime factorization of 360?');
+  const far = 'Rank the following three distances from largest to smallest: 1) 10 kiloparsecs; 2) 50 kiloparsecs; 3) 80 kiloparsecs.';
+  right('3, 2, 1', '80, 50, 10', far); wrong('3, 2, 1', '50, 80, 10', far);
+  // matching: by the pairs, whichever way round they are typed
+  const shapes = 'Match the shapes: 1. spherical 2. twisted 3. rod A. spirochete B. coccus C. bacillus';
+  for (const t of ['BAC', 'b a c', '1B 2A 3C', '1. b, 2. a, 3. c', 'A-2, B-1, C-3']) right('1. B 2. A 3. C', t, shapes);
+  for (const t of ['ABC', '1A 2B 3C', '1: B; 2: C; 3: A', 'A-1, B-2, C-3', 'A, B, C']) wrong('1. B 2. A 3. C', t, shapes);
+  // each value at its own label
+  const mean = 'What are the mean and median of the first 6 positive integers that are not prime?';
+  for (const t of ['mean 19/3, median 7', 'median = 7, mean = 19/3', 'the mean is 19/3 and the median is 7']) right('MEAN IS 19/3 AND MEDIAN IS 7', t, mean);
+  for (const t of ['mean 7, median 19/3', 'median is 19/3 and mean is 7']) wrong('MEAN IS 19/3 AND MEDIAN IS 7', t, mean);
+  right('FIRST: OLIVINE, LAST: QUARTZ', 'last quartz, first olivine'); wrong('FIRST: OLIVINE, LAST: QUARTZ', 'first quartz, last olivine');
+});

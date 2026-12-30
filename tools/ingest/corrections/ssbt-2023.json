@@ -247,7 +247,7 @@
 {"i":29146,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":21,"q":"Without stereo configuration, name the pictured compound using standard IUPAC nomenclature.","a":true,"a.t":"3-CHLORO-4-METHYL-2-PENTENE","a.ax":["3-CHLORO-4-METHYLPENT-2-ENE"],"pg":10,"im":[{"f":"ssbt-2023/29146.webp","w":560,"h":500}]},"order":["s","f","qt","n","q","a","pg","im"]},
 {"i":29148,"m":41},
 {"i":29149,"m":42},
-{"i":29150,"m":43}],
+{"i":29150,"m":43,"set":{"q":"A 2 coulomb charge, restricted to move along the axial direction, is located 20 meters from a dipole of comparatively small length. If the charge was moved to 60 meters from the dipole, by what factor does the electric field at the location of the charge get multiplied?"}}],
 [
 {"i":29151,"m":0},
 {"i":29152,"m":1},
@@ -347,7 +347,7 @@
 {"i":29255,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":7,"q":"The relationship between bees and flowering plants is an example of what type of mutualism?","c":true,"c.W":"Obligate Mutualism","c.X":"Facultative Mutualism","c.Y":"Trophic Mutualism","c.Z":"Defensive Mutualism","a":true,"a.t":"Facultative Mutualism","a.l":"X","pg":4},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":29256,"m":12},
 {"i":29257,"m":13,"set":{"a.t":"√1615/4"}},
-{"i":29258,"m":14,"set":{"q":"Two current carrying wires running antiparallel to each other are a perpendicular distance d from one another. If the current in one of the wires switches direction, and the distance between them triples, by what factor does the force due to one wire on an other get multiplied by?"}},
+{"i":29258,"m":14,"set":{"q":"Two current carrying wires running antiparallel to each other are a perpendicular distance d from one another. If the current in one of the wires switches direction, and the distance between them triples, by what factor does the force due to one wire on an other get multiplied?"}},
 {"i":29259,"m":15,"set":{"a.t":"√15/4"}},
 {"i":29260,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":10,"q":"Photoprotection is a natural process that enables plants to cope with damaging excess absorbed light energy in full sunlight. What mechanism best describes when plants in full sunlight dissipate potentially damaging excess absorbed light energy as heat?","a":true,"a.t":"Nonphotochemical Quenching","a.ac":["NPQ"],"pg":5},"order":["s","f","qt","n","q","a","pg"]},
 {"i":29261,"m":16,"set":{"s":"phys","q":"An international research team led by the University of Göttingen has, for the first time, observed the build-up of a physical phenomenon that plays a role in the conversion of sunlight into electrical energy in 2D materials. The scientists succeeded in making Dark Moiré interlayer excitons visible and also in explaining their formation using quantum mechanics. What two particles compose an exciton?","a.ax":["electron and hole","an electron and a hole"]},"del":["a.rj"]},

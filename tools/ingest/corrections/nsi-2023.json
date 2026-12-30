@@ -149,7 +149,7 @@
 {"i":42305,"m":33,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42306,"m":34,"set":{"q":"What is the most abundant protein on earth?","a.ac":["RUBP CARBOXYLASE","RIBULOSE BISPHOSPHATE CARBOXYLASE","ribulose bisphosphate carboxylase oxygenase"],"a.ax":["ribulose-1,5-bisphosphate carboxylase/oxygenase","RuBP carboxylase oxygenase"]}},
 {"i":42307,"m":35,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42308,"m":36,"set":{"q":"What is the term for the closest distance from the center of a planet that a satellite can approach without being pulled apart by the planet’s gravitational field?","a.ax":["Roche radius"]}},
+{"i":42308,"m":36,"set":{"q":"What is the term for the closest distance from the center of a planet that a satellite can approach without being pulled apart by the planet’s gravitational field?","a.ax":["Roche radius","roche"]}},
 {"i":42309,"m":37}],
 [
 {"i":42310,"m":0,"set":{"q":"A wire of length 2m has a cross sectional area of 0.05m^2 and a resistance of 30 ohms. In ohm-meters, what is the resistivity of the wire?","a.ax":["0.75 ohm-meters","0.75 Ω·m"]}},

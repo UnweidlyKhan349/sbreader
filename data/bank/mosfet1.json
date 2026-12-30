@@ -188,7 +188,7 @@
 {"i":33424,"s":"bio","f":"MC","qt":"bonus","n":8,"q":"Which of the following processes do NOT occur in fungi?","a":{"t":"Photosynthesis","l":"X"},"c":{"W":"Catabolism","X":"Photosynthesis","Y":"DNA replication","Z":"Mitosis"},"pg":4},
 {"i":33425,"s":"ess","f":"SA","qt":"tossup","n":9,"q":"In what layer of the atmosphere is the ozone layer found?","a":{"t":"STRATOSPHERE"},"pg":5},
 {"i":33426,"s":"ess","f":"SA","qt":"bonus","n":9,"q":"The collision of black holes releases energy in the form of what type of waves, which travel at the speed of light?","a":{"t":"GRAVITATIONAL WAVES","ax":["gravitational radiation"]},"pg":5},
-{"i":33427,"s":"math","f":"MC","qt":"tossup","n":10,"q":"The side length of a cube is doubled. By what factor is the volume of the cube multiplied by?","a":{"t":"8","l":"Z"},"c":{"W":"2","X":"4","Y":"6","Z":"8"},"pg":5},
+{"i":33427,"s":"math","f":"MC","qt":"tossup","n":10,"q":"The side length of a cube is doubled. By what factor is the volume of the cube multiplied?","a":{"t":"8","l":"Z"},"c":{"W":"2","X":"4","Y":"6","Z":"8"},"pg":5},
 {"i":33428,"s":"math","f":"SA","qt":"bonus","n":10,"q":"If f(x) = 2x^2 and g(x) = x + 3, what is f(g(2))?","a":{"t":"50"},"pg":5},
 {"i":33429,"s":"chem","f":"MC","qt":"tossup","n":11,"q":"Which of the following elements has the highest electronegativity?","a":{"t":"Oxygen","l":"X"},"c":{"W":"Carbon","X":"Oxygen","Y":"Silicon","Z":"Sodium"},"pg":6},
 {"i":33430,"s":"chem","f":"SA","qt":"bonus","n":11,"q":"How many electrons are in p orbitals for an oxygen atom in its ground state?","a":{"t":"4"},"pg":6},

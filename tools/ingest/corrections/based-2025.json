@@ -90,7 +90,7 @@
 {"i":51733,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51734,"m":34},
 {"i":51735,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":51736,"m":36,"set":{"a.ax":["8x","8 times","a factor of 8"]}},
+{"i":51736,"m":36,"set":{"q":"On Earth, tidal forces are created by the Moon’s difference in gravitational pull on opposite sides of the planet. If the distance between the Earth and Moon was halved, by what factor would the tidal force from the Moon be increased?","a.ax":["8x","8 times","a factor of 8"]}},
 {"i":51737,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51738,"m":38,"set":{"a.t":"Cepheid variables"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51739,"m":39,"set":{"a.t":"Anticyclone, fair weather and high pressure."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

@@ -64,7 +64,9 @@ const SLIPS = [[/\b(?:which|all) of following\b/i, 'of the following'], [/(?<!\b
   [/\bwhat (?:is|was) (?:magnitude|length|area|volume|velocity|probability|charge|chemical formula) of\b/i, 'what is the …'],
   [/[^\s=?] \.(?=\s+[A-Z][a-z]|$)/, 'a space before the full stop'], [/\ban (?:electrons|asteroids|enzymes|organisms|observers|animals|atoms) (?!are\b|were\b|have\b)[a-z]/i, 'an apostrophe or "an … s"'],
   // (the site closes up "a - b", so "the line - x" was shown as "the line-x")
-  [/\b(?:the line|equation|to|is|does|terms|the) - (?=[\da-z√])/i, 'a minus sign apart from its number']];
+  [/\b(?:the line|equation|to|is|does|terms|the) - (?=[\da-z√])/i, 'a minus sign apart from its number'],
+  [/\bby what factor [^?.;]*\b(?:multiplied|increased?|changed?|decreased?|reduced) by\?/i, '"by" said twice'], [/\b\d-times\b(?! (?:table|speed))/, '"3 times"'],
+  [/\b(?:H20|N20|C02|NACl|HCL)\b/, 'a zero for the letter O, or a wrong capital, in a formula'], [/\bnear it (?:south|north)\b|\bit speed\b/i, 'its']];
 
 function scan(questions) {
   const found = [];

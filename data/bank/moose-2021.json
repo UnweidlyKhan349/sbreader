@@ -412,7 +412,7 @@
 {"i":85407,"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is the name for the special type of primes that take the form 2^(2^n)+1?","a":{"t":"FERMAT PRIMES"}},
 {"i":85408,"s":"math","f":"SA","qt":"tossup","n":null,"q":"In how many ways can the word GEOMETRY be arranged?","a":{"t":"20160"}},
 {"i":85409,"s":"ess","f":"SA","qt":"tossup","n":null,"q":"Scientists usually attribute the accelerating expansion of the universe to what form of energy that is still actively being studied?","a":{"t":"DARK ENERGY"}},
-{"i":85410,"s":"math","f":"SA","qt":"tossup","n":null,"q":"If f(x) = x + 4 and g(x) = x^2 + 4x + 4, What is g(f(x))?","a":{"t":"x^2 + 12x + 36"}},
+{"i":85410,"s":"math","f":"SA","qt":"tossup","n":null,"q":"If f(x) = x + 4 and g(x) = x^2 + 4x + 4, what is g(f(x))?","a":{"t":"x^2 + 12x + 36"}},
 {"i":85411,"s":"math","f":"SA","qt":"bonus","n":null,"q":"How many different terms are there in the factorization of x^(130) - x^2?","a":{"t":"9"}}]},
 {"rl":"Round 8","r":8,"u":"https://speriphery.com/query","q":[
 {"i":85412,"s":"chem","f":"SA","qt":"tossup","n":null,"q":"In the hyposulfite ion, what is the charge on the sulfur atom?","a":{"t":"2"}},

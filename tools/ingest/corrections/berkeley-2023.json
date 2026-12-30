@@ -352,7 +352,7 @@
 {"i":50761,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50762,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50763,"m":22},
-{"i":50764,"m":23,"set":{"a.ax":["mon"]}},
+{"i":50764,"m":23,"set":{"q":"If in a particular non-leap year, February 4th lands on a Thursday, then on what day does November 29th land?","a.ax":["mon"]}},
 {"i":50765,"m":24,"set":{"s":"bio"}},
 {"i":50766,"m":25,"set":{"s":"chem"}},
 {"i":50767,"m":26,"set":{"a.ax":["planetary albedo"]}},

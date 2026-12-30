@@ -605,7 +605,7 @@
 "90617":{"cl":"wxyz","al":"D -- SALT AND WATER"},
 "90618":{"q":"Which of the following is a metallic salt of a fatty acid? Is it:","cl":"wxyz","al":"A -- SOAP"},
 "90619":{"q":"Which of the following choices are considered to be polymers of amino acids? Are they:","cl":"wxyz","al":"Z -- PROTEINS"},
-"90620":{"q":"Which of the following pairs of compounds could NOT be used to create a buffer solution? Would it be:","cl":"wxyz","c":{"W":"HCL and NaCl (read: H - C - L and N - A - C - L)","X":"HCN and NaCN (read: H - C - N and N - A - C - N)","Y":"NH3 and NH4Cl (read: N - H - 3 and N - H - 4 - C - L)","Z":"HNO2 and NaNO2 (read: H - N - O -2 and N - A - N - O - 2)"},"al":"W -- HCL AND NaCl (read: H - C - L and N - A - C - L)"},
+"90620":{"q":"Which of the following pairs of compounds could NOT be used to create a buffer solution? Would it be:","cl":"wxyz","c":{"W":"HCl and NaCl (read: H - C - L and N - A - C - L)","X":"HCN and NaCN (read: H - C - N and N - A - C - N)","Y":"NH3 and NH4Cl (read: N - H - 3 and N - H - 4 - C - L)","Z":"HNO2 and NaNO2 (read: H - N - O -2 and N - A - N - O - 2)"},"al":"W -- HCl AND NaCl (read: H - C - L and N - A - C - L)"},
 "90626":{"al":"CARBONYL GROUP pr C DOUBLE BOND O"},
 "90628":{"q":"Which of the following scientists first stated the law of conservation of mass? Was it:","cl":"wxyz","al":"W -- LAVOISIER"},
 "90629":{"q":"Which of the following scientists explained the photoelectric effect? Was it:","cl":"wxyz","al":"W -- EINSTEIN"},

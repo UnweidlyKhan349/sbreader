@@ -188,7 +188,7 @@
 {"i":33424,"m":15,"set":{"q":"Which of the following processes do NOT occur in fungi?","a.t":"Photosynthesis"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":33425,"m":16,"set":{"q":"In what layer of the atmosphere is the ozone layer found?","a.t":"STRATOSPHERE"}},
 {"i":33426,"m":17,"set":{"q":"The collision of black holes releases energy in the form of what type of waves, which travel at the speed of light?","a.t":"GRAVITATIONAL WAVES","a.ax":["gravitational radiation"]}},
-{"i":33427,"m":18,"set":{"q":"The side length of a cube is doubled. By what factor is the volume of the cube multiplied by?","a.t":"8"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":33427,"m":18,"set":{"q":"The side length of a cube is doubled. By what factor is the volume of the cube multiplied?","a.t":"8"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":33428,"m":19,"set":{"q":"If f(x) = 2x^2 and g(x) = x + 3, what is f(g(2))?","a.t":"50"}},
 {"i":33429,"m":20,"set":{"q":"Which of the following elements has the highest electronegativity?","a.t":"Oxygen"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":33430,"m":21,"set":{"q":"How many electrons are in p orbitals for an oxygen atom in its ground state?","a.t":"4"}},

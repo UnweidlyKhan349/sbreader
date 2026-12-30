@@ -5961,7 +5961,9 @@ YEAST YIELD YOLK YORK YOUR YTTERBIUM YTTRIUM ZAMS ZENO ZERO ZETA ZETTA ZIPPER ZO
     // "10√3 m/s" on "in meters per second", "10rt3"
     const rootUnit = t.match(/^(.*(?:√\s*\(?\d+\)?|√\s*[a-z]|π|\bpi|sqrt\s*\(?\d+\)?|\d\))(?:\s*\/\s*\d+)?)\s*([a-zμΩ][^\d]*\^?[23]?)$/i);
     if (rootUnit && unitCanon(rootUnit[2]) && unitsAskedIn(q).includes(unitCanon(rootUnit[2]))) out.push([rootUnit[1]]);
-    if (/(^|[\d\s(*/+-])rt\s*(?=[\d(])/i.test(t) && keys.some((k) => /√/.test(k))) out.push([t.replace(/(^|[\d\s(*/+-])rt\s*(?=[\d(])/gi, '$1√')]);
+    // ("3root3", "3rad3" and "3 rad 3" too, since the sixth sample)
+    const ROOT_RE = /(^|[\d\s(*/+\-−–π]|pi)(?:rt|root|rad(?:ical)?)\s*(?=[\d(])/gi;
+    if (t.search(ROOT_RE) >= 0 && keys.some((k) => /√/.test(k)) && !/\b(?:cube|cubed|fourth|third)\s+root/i.test(t)) out.push([t.replace(ROOT_RE, '$1√').replace(/\s+√/g, '√')]);
     // "pfk1" for PFK-1, "3c2e bond" for 3c-2e bond
     const noHyphen = (x) => x.toLowerCase().replace(/(\w)-(?=\w)/g, '$1');
     if (/^[a-z]{2,}\d{1,3}$/i.test(t)) for (const k of keys) if (/^[A-Za-z]{2,}-\d{1,3}$/.test(k.trim()) && noHyphen(k.trim()) === t.toLowerCase()) out.push([k]);
@@ -6030,6 +6032,42 @@ YEAST YIELD YOLK YORK YOUR YTTERBIUM YTTRIUM ZAMS ZENO ZERO ZETA ZETTA ZIPPER ZO
           return fit.length === 1 ? fit[0] : -1;
         });
         if (which.every((i) => i >= 0) && new Set(which).size === which.length) out.push([which.map((i) => (count2 ? i + 1 : listed[i].replace(/[.?\s]+$/, ''))).join(', ')]);
+      }
+    }
+    // The rest is from a sixth sample of 300 (also December 30, 2026).
+    // "60k" for 60,000 (not on a question about kelvins)
+    const thousands = t.match(/^([-−–]?\d{1,3}(?:\.\d{1,2})?)\s?k$/);
+    if (thousands && +thousands[1].replace(/[−–]/, '-') && !/kelvin|\bK\b/.test(q) && keys.some((k) => /^[-−–]?[\d,]+(?:\s|$)/.test(k.trim()))) out.push([String(Math.round(+thousands[1].replace(/[−–]/, '-') * 1000))]);
+    // "x is 26, y is 15" for x = 26, y = 15
+    if (/\bis\s+[-−–]?[\d.]/i.test(t) && keys.some((k) => /=/.test(k))) out.push([t.replace(/\s+is\s+(?=[-−–]?[\d.(√])/gi, ' = ')]);
+    // "(x - 8)" for x − 8
+    const whole = t.match(/^\(([^()]+)\)$/);
+    if (whole && /[a-z]/i.test(whole[1]) && /[+\-−–]/.test(whole[1]) && !/,/.test(whole[1])) out.push([whole[1]]);
+    // "the end point" for ENDPOINT, "hot spots" for HOTSPOT
+    if (/^(?:the\s+)?[a-z]{2,}\s+[a-z]{3,}$/i.test(t)) {
+      const run = t.replace(/^the\s+/i, '').replace(/\s+/g, '').toUpperCase();
+      for (const k of keys) { const w = k.trim().toUpperCase(); if (/^[A-Z]{6,}$/.test(w) && (run === w || run === w + 'S' || run + 'S' === w)) { out.push([k]); break; } }
+    }
+    // "reals", "ℝ", "-inf < x < inf" for ALL REAL NUMBERS
+    if (/^(?:ℝ|R|(?:the\s+)?(?:set\s+of\s+)?(?:all\s+)?(?:the\s+)?(?:reals|real\s+numbers?)|(?:negative\s+|[-−–]\s*)(?:inf|infinity|∞)\s*(?:to|<\s*[xy]\s*<)\s*(?:positive\s+|\+\s*)?(?:inf|infinity|∞))$/i.test(t)) {
+      const all = keys.find((k) => /^(?:x\s+(?:is|can be)\s+)?all\s+reals?(?:\s+numbers?)?$/i.test(k.trim()));
+      if (all) out.push([all]);
+    }
+    // "2*2*2*3*3*5" for the prime factorization 2^3 × 3^2 × 5
+    if (/\bprime\s+factori[sz]/i.test(q) && /^\d+(?:\s*[x×*·,]\s*\d+)+$/i.test(t)) {
+      const count = {};
+      t.split(/\s*[x×*·,]\s*/i).forEach((n) => { count[n] = (count[n] || 0) + 1; });
+      out.push([Object.keys(count).sort((a, b) => a - b).map((n) => (count[n] > 1 ? `${n}^${count[n]}` : n)).join(' × ')]);
+    }
+    // the items of a ranking by the number each starts with: "80, 50, 10" for
+    // 10, 50 and 80 kiloparsecs
+    const startsWith = t.split(/\s*(?:,|<|>|;|\bthen\b)\s*(?:then\s+)?/i).map((x) => x.match(/^([\d.]+)\s*([a-zμ/]*)$/i));
+    if (startsWith.length > 2 && startsWith.every(Boolean) && isRankingQuestion(q)) {
+      const n = detectItemCount(q), texts = n ? extractItemTexts(q, n) || [] : [];
+      const own = texts.map((x) => (x.trim().match(/^([\d.]+)\s*[a-z%°]/i) || [])[1]);
+      if (own.length === startsWith.length && own.every(Boolean) && new Set(own).size === own.length && !own.every((x) => +x <= n)) {
+        const order = startsWith.map((m) => own.indexOf(m[1]));
+        if (order.every((x) => x >= 0) && new Set(order).size === order.length) out.push([order.map((x) => x + 1).join(', ')]);
       }
     }
     // "al, na, p" for the symbols Al, Na, P of a key that lists elements
@@ -6369,7 +6407,63 @@ YEAST YIELD YOLK YORK YOUR YTTERBIUM YTTRIUM ZAMS ZENO ZERO ZETA ZETTA ZIPPER ZO
     const used = new Set();
     return table.every((row) => { const i = row.findIndex((ok, j) => ok && !used.has(j)); used.add(i); return i >= 0; });
   }
+  // The square of "3√2/4", "10/√17", "√32" or "5/(2√3)", with its sign, or null
+  function surdSquare(text) {
+    const m = String(text).trim().replace(/[−–]/g, '-').replace(/(?:sqrt|root|rad)\s*/gi, '√').replace(/√\(\s*(\d+)\s*\)/g, '√$1').replace(/\s+/g, '')
+      .match(/^(-?)(\d*)(?:√(\d+))?(?:\/\(?(\d*)(?:√(\d+))?\)?)?$/);
+    if (!m || (!m[3] && !m[5]) || !(m[2] || m[3])) return null;
+    if (m[4] === '' && !m[5]) return null;
+    const up = (+(m[2] || 1)) ** 2 * +(m[3] || 1), down = (+(m[4] || 1)) ** 2 * +(m[5] || 1);
+    return down ? (m[1] ? -1 : 1) * (up / down) : null;
+  }
+  const sameSurd = (key, typed) => { const a = surdSquare(key), b = surdSquare(typed); return a !== null && b !== null && Math.abs(a - b) < 1e-9 * Math.max(1, Math.abs(a)); };
+  // The letters of a matching answer in the order of the numbers: "B A C" for
+  // "1. B 2. A 3. C", "1B 2A 3C", "B-1, A-2, C-3" or "BAC", or null
+  function matchedLetters(text, bare) {
+    const t = String(text).trim().toUpperCase();
+    if (bare && /^[A-H](?:[\s,;]*[A-H]){1,4}$/.test(t)) return t.replace(/[^A-H]/g, '');
+    const read = (whole, each, n, l) => {
+      if (!whole.test(t)) return null;
+      const pairs = [...t.matchAll(each)].map((m) => [+m[n], m[l]]).sort((a, b) => a[0] - b[0]);
+      return pairs.length > 1 && pairs.every((x, i) => x[0] === i + 1) ? pairs.map((x) => x[1]).join('') : null;
+    };
+    return read(/^(?:\(?\d\s*(?:[:.)=–-]|\bIS\b)*\s*(?:->|→)?\s*[A-H]\b[\s;,.]*(?:AND\s+)?)+$/, /(\d)\s*(?:[:.)=–-]|\bIS\b)*\s*(?:->|→)?\s*([A-H])/g, 1, 2)
+      || read(/^(?:\(?[A-H]\s*(?:[:.)=–-]|\bIS\b)*\s*(?:->|→)?\s*\d\b[\s;,.]*(?:AND\s+)?)+$/, /([A-H])\s*(?:[:.)=–-]|\bIS\b)*\s*(?:->|→)?\s*(\d)/g, 2, 1);
+  }
+  // A key that gives each value a label ("MEAN IS 19/3 AND MEDIAN IS 7",
+  // "FIRST: OLIVINE, LAST: QUARTZ"): true when the typed answer gives every
+  // label its own value, false when the same values sit at other labels
+  // ("mean 7, median 19/3" was right until December 30, 2026), or null when
+  // it can't be read that way
+  function labelsKept(key, typed) {
+    const flat = (x) => String(x).toLowerCase().replace(/[−–]/g, '-').replace(/^(?:\s|[=:]|->|→|- |is\b|are\b|was\b|the\b|a\b)+/, '').replace(/[\s;,.]+(?:and)?[\s;,.]*$|\band\s*$/, '').replace(/[\s"']+/g, '');
+    const parts = String(key).trim().split(/\s*[;,]\s*(?:and\s+)?|\s+and\s+/i).filter(Boolean)
+      .map((x) => x.match(/^([a-z][a-z0-9 +-]{0,30}?)\s*(?:=|:|\bis\b|\bare\b|\s[–-]\s|(?=\s-?[\d.]+$))\s*(\S.*)$/i));
+    if (parts.length < 2 || !parts.every(Boolean)) return null;
+    const labels = parts.map((m) => m[1].trim().toLowerCase().replace(/^the\s+/, '')), values = parts.map((m) => flat(m[2]));
+    if (new Set(labels).size < labels.length || new Set(values).size < values.length) return null;
+    const t = String(typed).toLowerCase().trim(), at = [];
+    for (const l of labels) {
+      const found = [...t.matchAll(new RegExp(`(^|[^a-z0-9])(${l.replace(/[+-]/g, '\\$&')})(?![a-z0-9])`, 'g'))];
+      if (found.length !== 1) return null;
+      at.push(found[0].index + found[0][1].length);
+    }
+    if (t.slice(0, Math.min(...at)).replace(/\bthe\b|[\s(]/g, '')) return null;
+    const got = labels.map((l, i) => flat(t.slice(at[i] + l.length, Math.min(t.length, ...at.filter((x) => x > at[i]))).replace(/[\s;,]+(?:and\s+)?(?:the\s+)?$/, '')));
+    if (got.every((g, i) => g === values[i])) return true;
+    return got.every((g) => values.includes(g)) && new Set(got).size === got.length ? false : null;
+  }
   function checkAnswer(question, userInput) {
+    // (each value at its own label)
+    const kept = question && question.answer && question.format !== 'MC' && !/\bor\b/i.test(String(question.answer.text)) ? labelsKept(question.answer.text, userInput) : null;
+    if (kept !== null) return { correct: kept, matched: kept ? 'lenient' : null, rejected: false };
+    // (a matching answer is right or wrong by its pairs: "1A 2B 3C" was right
+    // for "1. B 2. A 3. C" until December 30, 2026)
+    const matching = question && question.answer && question.format !== 'MC' && /^\s*\(?1/.test(String(question.answer.text)) && matchedLetters(question.answer.text);
+    if (matching) {
+      const typed = matchedLetters(userInput, true);
+      if (typed) return typed === matching ? { correct: true, matched: 'lenient', rejected: false } : { correct: false, matched: null, rejected: false };
+    }
     // (a question mark, as if asking the moderator)
     if (typeof userInput === 'string') userInput = userInput.replace(/(\S)\s*\?+\s*$/, '$1').replace(/^\s*\$\s*([-−–])\s*(?=[\d.])/, '$1$');
     if (question && question.answer && question.format !== 'MC' && (isWholeAccept(question, userInput) || askedUnitInSymbols(question, userInput))) return { correct: true, matched: 'lenient', rejected: false };
@@ -6435,6 +6529,8 @@ YEAST YIELD YOLK YORK YOUR YTTERBIUM YTTRIUM ZAMS ZENO ZERO ZETA ZETTA ZIPPER ZO
     const ionKey = question.format !== 'MC' && String(question.answer.text).trim().match(/^([A-Z][a-z]?)\^\(?\d?[+\-−–]\)?$/);
     const elementSaid = ionKey && ELEMENT_NAMES.byName[String(userInput).trim().toUpperCase().replace(/\s+(?:CAT|AN)?IONS?$/, '')];
     if (elementSaid && elementSaid === ionKey[1] && !best.close && !best.rejected) return { correct: false, matched: null, rejected: false, close: true };
+    // ("10/√17" for 10√17/17, "√32" for 4√2: the right number, not simplified)
+    if (!best.close && !signed && !best.rejected && question.format !== 'MC' && sameSurd(question.answer.text, String(userInput))) return { correct: false, matched: null, rejected: false, close: true };
     if (!best.close && !signed) {
       const mended = slipsMended(question, String(userInput));
       if (mended && checkAnswerOnce(question, mended).correct) return { correct: false, matched: null, rejected: false, close: true };

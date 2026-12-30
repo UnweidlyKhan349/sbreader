@@ -412,7 +412,7 @@
 {"i":85407,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"What is the name for the special type of primes that take the form 2^(2^n)+1?","a":true,"a.t":"FERMAT PRIMES"},"order":["s","f","qt","n","q","a"]},
 {"i":85408,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":null,"q":"In how many ways can the word GEOMETRY be arranged?","a":true,"a.t":"20160"},"order":["s","f","qt","n","q","a"]},
 {"i":85409,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":null,"q":"Scientists usually attribute the accelerating expansion of the universe to what form of energy that is still actively being studied?","a":true,"a.t":"DARK ENERGY"},"order":["s","f","qt","n","q","a"]},
-{"i":85410,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":null,"q":"If f(x) = x + 4 and g(x) = x^2 + 4x + 4, What is g(f(x))?","a":true,"a.t":"x^2 + 12x + 36"},"order":["s","f","qt","n","q","a"]},
+{"i":85410,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":null,"q":"If f(x) = x + 4 and g(x) = x^2 + 4x + 4, what is g(f(x))?","a":true,"a.t":"x^2 + 12x + 36"},"order":["s","f","qt","n","q","a"]},
 {"i":85411,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":null,"q":"How many different terms are there in the factorization of x^(130) - x^2?","a":true,"a.t":"9"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":85412,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":null,"q":"In the hyposulfite ion, what is the charge on the sulfur atom?","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]},

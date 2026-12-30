@@ -1290,7 +1290,7 @@
 {"i":50323,"m":304},
 {"i":50024,"m":5,"set":{"a.ax":["pauli principle","exclusion principle"]}},
 {"i":50074,"m":55,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":50124,"m":105,"set":{"a.t":"<DL> AND </DL>","a.ax":["in that order"]}},
+{"i":50124,"m":105,"set":{"q":"In HTML, what are the beginning and ending tags for a definition list?","a.t":"<DL> AND </DL>","a.ax":["in that order"]}},
 {"i":50174,"m":155,"set":{"a.ax":["haloalkane"]}},
 {"i":50224,"m":205,"set":{"c.X":"Charon","c.Y":"Triton","c.Z":"Nereid","a.t":"Charon"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50274,"m":255,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

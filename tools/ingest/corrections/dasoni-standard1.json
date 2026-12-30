@@ -52,7 +52,7 @@
 {"i":54730,"m":6},
 {"i":54731,"m":7,"set":{"q":"How many ways are there to arrange the letters in ALABAMAS?"}},
 {"i":54732,"m":8},
-{"i":54733,"m":9},
+{"i":54733,"m":9,"set":{"q":"If the mass of a disk is doubled, the radius halved, and a force still acts on the edge of the disk with the same magnitude, by what factor is the angular acceleration multiplied?"}},
 {"i":54734,"m":10,"set":{"s":"ess","a.ac":["IRON METEORITES, ACHONDRITES, CHONDRITES"]}},
 {"i":54736,"m":12,"set":{"c.W":"Marks proteins for destruction in proteasomes |","a.t":"Marks proteins for destruction in proteasomes |"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":54737,"m":13,"set":{"q":"Uncoupling agents, such as 2,4-dinitrophenol, allow hydrogen ions to flow freely down their concentration gradient across the inner mitochondrial membrane. This dissipates the potential energy used to power what enzyme in the electron transport chain?","a.ax":["F0F1 ATPase","complex V","atp synthetase","F1F0 ATP synthase","F0F1 ATP synthase","f1fo atpase"]}},

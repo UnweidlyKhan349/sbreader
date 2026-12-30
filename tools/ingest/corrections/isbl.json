@@ -243,7 +243,7 @@
 {"i":48772,"m":34,"set":{"n":null},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48773,"m":35,"set":{"n":null}},
 {"i":48774,"m":36,"set":{"n":null}},
-{"i":48775,"m":37,"set":{"n":null,"a.ax":["quadrupled","4x"]}},
+{"i":48775,"m":37,"set":{"n":null,"q":"If the number of turns in a solenoid is doubled and the current is doubled while keeping the overall length of the solenoid constant, by what factor is the strength of the magnetic field inside the solenoid multiplied?","a.ax":["quadrupled","4x"]}},
 {"i":48776,"m":38,"set":{"n":null},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":55351,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":1,"q":"Order the following 3 minerals in order of increasing hardness. I. Graphite; II. Orthoclase; III. Corundum;","a":true,"a.t":"I, II, III","pg":1},"order":["s","f","qt","n","q","a","pg"]},

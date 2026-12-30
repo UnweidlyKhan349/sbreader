@@ -657,3 +657,7 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - More ways to type a right answer count: "10rt3" for 10√3, "between 0 and 14" for 0 TO 14, "a neutron turns into a proton", "none" for 0 ONLY, and the items of a ranking without the word they share ("sulfuric, hydrochloric, acetic").
 - "I only" no longer passes for II ONLY or IV ONLY on a few questions that name scientists.
 - About 170 questions read better: missing apostrophes ("Archimedes principle"), a comma where a sentence ended, a space before a full stop, and a minus sign shown as a hyphen ("the line-x + y-1 = 0").
+- A matching answer is graded by its pairs: "1A 2B 3C" no longer passes for "1. B 2. A 3. C", and "BAC" or "A-2, B-1, C-3" does.
+- An answer with labels needs each value at its own label: "mean 7, median 19/3" no longer passes for mean 19/3, median 7.
+- More ways to type a right answer count: "3root3" and "3rad3" for 3√3, "60k" for 60,000, "reals" for all real numbers, "the end point" for ENDPOINT, a prime factorization written out. The right number with its root not simplified (1/√2 for √2/2) is Close instead of wrong.
+- About 110 questions read better: "by what factor … multiplied by?", "3-times", "H20" for H2O, "it speed" for "its speed".

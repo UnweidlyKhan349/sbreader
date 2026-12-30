@@ -122,7 +122,7 @@
 {"i":41207,"m":32,"set":{"a.t":"3 V"}},
 {"i":41208,"m":33,"set":{"s":"bio","a.t":"THERMOGENIN","a.ax":["ucp1","uncoupling protein 1"]}},
 {"i":41209,"m":34,"set":{"s":"bio","a.t":"The formation of roots"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":41210,"m":35,"set":{"a.t":"AUTOPHAGY"}},
+{"i":41210,"m":35,"set":{"a.t":"AUTOPHAGY","a.ax":["autophagocytosis"]}},
 {"i":41211,"m":36,"set":{"a.t":"2 ONLY"}},
 {"i":41212,"m":37,"set":{"a.t":"INERT PAIR EFFECT","a.ax":["Lazy pair effect","inert s pair effect","inert s-pair effect"]}},
 {"i":41213,"m":38,"set":{"a.t":"1 AND 3"}},

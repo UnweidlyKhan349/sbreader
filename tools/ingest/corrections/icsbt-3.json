@@ -64,7 +64,7 @@
 {"i":87064,"m":20},
 {"i":87065,"m":21,"order":["s","f","qt","n","q","a","c"]},
 {"i":87066,"m":22,"order":["s","f","qt","n","q","a","c"]},
-{"i":87067,"m":23,"set":{"q":"A reaction has rate law of rate =k[A]^3[B]^-1[C]^4. Assuming the initial rate is R, If the concentration of A is tripled, the concentration of B is quartered, and the concentration of C is doubled, what is the new rate of the reaction in terms of R?"}},
+{"i":87067,"m":23,"set":{"q":"A reaction has rate law of rate =k[A]^3[B]^-1[C]^4. Assuming the initial rate is R, if the concentration of A is tripled, the concentration of B is quartered, and the concentration of C is doubled, what is the new rate of the reaction in terms of R?"}},
 {"i":87068,"m":24},
 {"i":87069,"m":25,"set":{"a.t":"None","a.ac":["0"],"a.ax":["Neither","None of them"]}},
 {"i":87070,"m":26},

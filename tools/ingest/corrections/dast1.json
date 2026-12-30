@@ -182,7 +182,7 @@
 [
 {"i":5559,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5560,"m":1,"set":{"q":"Together, Rushil and Viraj can write a packet in 6 hours, Rushil and Rishab can write a packet in 4 hours, and Rishab and Viraj can write a packet in 6 hours. If x is the time it takes Viraj to write a packet and if y is the time it takes all 3 of them to write one, what is x/y?"}},
-{"i":5561,"m":2,"set":{"q":"Which two cations are primarily responsible for action potentials in a typical axon in conducting neurons due to their differing concentrations inside and outside the cell?","a.t":"NA+ AND K+"}},
+{"i":5561,"m":2,"set":{"q":"Which two cations are primarily responsible for action potentials in a typical axon in conducting neurons due to their differing concentrations inside and outside the cell?","a.t":"Na+ AND K+"}},
 {"i":5562,"m":3,"set":{"q":"In a population of 1440 animals in Hardy-Weinberg equilibrium, 250 are homozygous dominant for a particular trait. How many animals are heterozygous for this trait?"}},
 {"i":5563,"m":4,"set":{"a.t":"1,3,2"}},
 {"i":5564,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
