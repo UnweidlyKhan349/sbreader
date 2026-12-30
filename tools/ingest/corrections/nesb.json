@@ -909,7 +909,7 @@
 {"i":20311,"m":2,"set":{"a.t":"symbiosis."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":20312,"m":3,"set":{"c.Z":"amensalism.","a.t":"commensalism."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":20313,"m":4,"set":{"a.t":"a class file"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":20314,"m":5,"set":{"s":"math","c.Z":"Lanczos’ algorithm","a.t":"Lanczos’ algorithm"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":20314,"m":5,"set":{"s":"math","c.W":"Gram-Schmidt orthogonalization","c.Z":"Lanczos’ algorithm","a.t":"Lanczos’ algorithm"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":20315,"m":6,"set":{"a.t":"lowest possible pitch."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":20316,"m":7,"set":{"a.t":"intensity level."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":20317,"m":8},

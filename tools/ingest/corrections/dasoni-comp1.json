@@ -442,5 +442,5 @@
 {"i":69450,"m":42},
 {"i":69451,"m":43,"set":{"q":"Which of the following is the largest?","c":true,"c.W":"e","c.X":"√6","c.Y":"0.6π","c.Z":"32/11","a.t":"32/11","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":69452,"m":44,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69453,"m":45}]
+{"i":69453,"m":45,"set":{"q":"A non-rotating black hole with mass M has a Schwarzschild radius of R. This black hole then eats some gas from its binary partner, increasing its mass by 3M. What is the photon sphere radius of the new black hole in terms of the Schwarzschild radius of the original black hole R?"}}]
 ]

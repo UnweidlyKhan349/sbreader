@@ -294,7 +294,7 @@
 {"i":45477,"m":9,"set":{"q":"By name or number, rank the following 3 speeds from slowest to fastest for a gas obeying the Maxwell-Boltzmann distribution: 1. Most probable speed 2. Average speed 3. Root mean square speed","a.ax":["most probable, average, rms"]}},
 {"i":45478,"m":10,"set":{"a.ax":["knapsack problem","the knapsack problem"]}},
 {"i":45479,"m":11,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":45480,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":45480,"m":12,"set":{"q":"Lucas is an endoplasmic reticulum in prison cleaning his cell. He notices that many proteins in his cell are misfolded, and tags them so that they can be degraded by nearby proteasomes. Which of the following processes did Lucas just perform?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":45481,"m":13,"set":{"a.ax":["parsimony"]}},
 {"i":45482,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":45483,"m":15,"set":{"a.ax":["SiMe4","Si(CH3)4"]}},

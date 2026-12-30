@@ -69,7 +69,7 @@
 {"i":22821,"m":25,"set":{"q":"A spring is connected to a wall and experiences an 80 N force. It stretches 0.25 meters. Determine the spring constant in newtons per meter"}},
 {"i":22822,"m":26},
 {"i":22823,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":22824,"m":28,"set":{"s":"phys","a.ax":["ideal black body","blackbody radiator"]}},
+{"i":22824,"m":28,"set":{"s":"phys","q":"What term, first used by Gustav Kirchhoff, describes an ideal body that absorbs all incident radiation, regardless of frequency or angle of incidence?","a.ax":["ideal black body","blackbody radiator"]}},
 {"i":22825,"m":29,"set":{"s":"phys","c.W":"1/4","c.X":"1/2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22826,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22827,"m":31,"set":{"a.ax":["thermal metamorphism"]}},

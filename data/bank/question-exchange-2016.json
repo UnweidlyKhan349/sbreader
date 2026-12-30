@@ -1310,7 +1310,7 @@
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4946","q":[
 {"i":95619,"s":"bio","f":"SA","qt":"bonus","n":70,"q":"How many ATP molecules are used in the Calvin cycle to make one glucose molecule?","a":{"t":"18"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4947","q":[
-{"i":96178,"s":"bio","f":"MC","qt":"tossup","n":71,"q":"Who is considered the father of paleontology?","c":{"W":"Marquis de Condorcet","X":"George Cuvier","Y":"Marie Antoinette","Z":"Auguste Compte"},"a":{"t":"George Cuvier","l":"X"}}]},
+{"i":96178,"s":"bio","f":"MC","qt":"tossup","n":71,"q":"Who is considered the father of paleontology?","c":{"W":"Marquis de Condorcet","X":"George Cuvier","Y":"Marie Antoinette","Z":"Auguste Comte"},"a":{"t":"George Cuvier","l":"X"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4947","q":[
 {"i":95620,"s":"bio","f":"SA","qt":"bonus","n":72,"q":"List the taxonomic groups from least to most specific","a":{"t":"KINGDOM, PHYLUM, CLASS, ORDER, FAMILY, GENUS, SPECIES","ax":["DOMAIN, KINGDOM, PHYLUM, CLASS, ORDER, FAMILY, GENUS, SPECIES"]}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4948","q":[
@@ -1628,7 +1628,7 @@
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5039","q":[
 {"i":95746,"s":"chem","f":"MC","qt":"tossup","n":141,"q":"When the reaction of Silver Nitrate (aqueous) and Sodium Chloride (aqueous) goes to completion, what is formed?","c":{"W":"A Gas","X":"Water","Y":"An Acid","Z":"A Precipitate"},"a":{"t":"A Precipitate","l":"Z"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5039","q":[
-{"i":95747,"s":"chem","f":"MC","qt":"bonus","n":142,"q":"When does the value of pH equal the value of pKa?","c":{"W":"when [HA] = [A^-]","X":"at the end point of a titration","Y":"everywhere in the buffer region","Z":"in the Henderson-Hasselbach equation"},"a":{"t":"when [HA] = [A^-]","l":"W"}}]},
+{"i":95747,"s":"chem","f":"MC","qt":"bonus","n":142,"q":"When does the value of pH equal the value of pKa?","c":{"W":"when [HA] = [A^-]","X":"at the end point of a titration","Y":"everywhere in the buffer region","Z":"in the Henderson-Hasselbalch equation"},"a":{"t":"when [HA] = [A^-]","l":"W"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5040","q":[
 {"i":95748,"s":"chem","f":"MC","qt":"tossup","n":143,"q":"Which of the following is not a reason for the use of nitrogen in many explosives?","c":{"W":"these explosives form gases, which expand","X":"the bond between two nitrogen atoms is very strong","Y":"these explosives form toxic compounds such as cyanide","Z":"nitrogen is widely available"},"a":{"t":"these explosives form toxic compounds such as cyanide","l":"Y"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5040","q":[

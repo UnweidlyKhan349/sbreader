@@ -624,7 +624,7 @@
 {"i":51027,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51028,"m":11},
 {"i":51029,"m":12},
-{"i":51030,"m":13,"set":{"q":"What are the first three terms of the McLaurin series for x times e^(−x)?","a.t":"x – x^2 + x^3/2","a.ax":["x - x^2 + (1/2)x^3"]}},
+{"i":51030,"m":13,"set":{"q":"What are the first three terms of the Maclaurin series for x times e^(−x)?","a.t":"x – x^2 + x^3/2","a.ax":["x - x^2 + (1/2)x^3"]}},
 {"i":51031,"m":14,"set":{"q":"Identify all of the following three properties of the Maxwell-Boltzmann distribution of speeds that increase upon increasing temperature: 1) Average speed; 2) Width of distribution; 3) Area under curve."}},
 {"i":51032,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51033,"m":16,"set":{"a.ac":["ISOPROPYLBENZENE"],"a.rj":["PROPYLBENZENE"]}},

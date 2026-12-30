@@ -268,7 +268,7 @@
 {"i":53271,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":10,"q":"Select all of the following popular scenarios in which greedy algorithms fail. 1. The coin change problem on pre-decimal British pounds 2. Traveling Salesman Problem 3. The coin change problem on the Euro","a":true,"a.t":"1 and 2"},"order":["s","f","qt","n","q","a"]},
 {"i":53272,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53273,"m":17,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":53274,"m":18,"set":{"a.ac":["Henderson-Hasselbalch","Henderson Hasselbalch equation"]}},
+{"i":53274,"m":18,"set":{"a.t":"Henderson-Hasselbalch equation","a.ac":["Henderson-Hasselbalch","Henderson Hasselbalch equation"]}},
 {"i":53275,"m":19,"set":{"q":"By name or number, select all from the following four solutions that make effective buffers. 1. 0.1 moles NH3, 0.1 moles NH4^+ 2. 0.1 moles H2SO4, 0.1 moles SO4^(2-) 3. 0.1 moles NH3, 0.05 moles HCl 4. 0.1 moles HF, 0.1 moles F^-"}},
 {"i":53276,"m":20,"set":{"q":"An object is placed at 1.5f away from a diverging lens, where f is its focal length. By name or number, select the following statements that are true about the created image. 1. The image is virtual 2. The image is inverted 3. The image is enlarged"}},
 {"i":53277,"m":21,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

@@ -1310,7 +1310,7 @@
 [
 {"i":95619,"m":0,"set":{"n":70}}],
 [
-{"i":96178,"m":0,"set":{"n":71},"sub":{"a":["t","l"]}}],
+{"i":96178,"m":0,"set":{"n":71,"c.Z":"Auguste Comte"},"sub":{"a":["t","l"]}}],
 [
 {"i":95620,"m":0,"set":{"n":72,"a.ax":["DOMAIN, KINGDOM, PHYLUM, CLASS, ORDER, FAMILY, GENUS, SPECIES"]}}],
 [
@@ -1628,7 +1628,7 @@
 [
 {"i":95746,"m":0,"set":{"n":141},"sub":{"a":["t","l"]}}],
 [
-{"i":95747,"m":0,"set":{"n":142,"c.W":"when [HA] = [A^-]","a.t":"when [HA] = [A^-]"},"sub":{"a":["t","l"]}}],
+{"i":95747,"m":0,"set":{"n":142,"c.W":"when [HA] = [A^-]","c.Z":"in the Henderson-Hasselbalch equation","a.t":"when [HA] = [A^-]"},"sub":{"a":["t","l"]}}],
 [
 {"i":95748,"m":0,"set":{"n":143},"sub":{"a":["t","l"]}}],
 [

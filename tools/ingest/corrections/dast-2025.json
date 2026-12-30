@@ -250,7 +250,7 @@
 {"i":32856,"m":26,"set":{"a.ax":["a-synuclein"]}},
 {"i":32858,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32859,"m":28,"set":{"c.X":"Lipogenesis is occurring"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":32860,"m":29,"set":{"q":"Which of the following greenhouse gasses traps the greatest amount of heat per molecule?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":32860,"m":29,"set":{"q":"Which of the following greenhouse gases traps the greatest amount of heat per molecule?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32861,"m":30,"set":{"q":"Which of the following represents a gap in the rock records between parallel sedimentary layers caused by a period of nondeposition and erosion?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32862,"m":31},
 {"i":32863,"m":32},

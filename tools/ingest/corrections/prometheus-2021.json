@@ -344,7 +344,7 @@
 {"i":23358,"m":34,"set":{"q":"Which of the following processes is thought to play a role in the supernovae of stars with a mass greater that 250 solar masses, and occurs when an atomic nucleus absorbs a gamma ray, and rapidly emits another subatomic particle?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23359,"m":35,"set":{"a.ax":["10^4","10000"]}},
 {"i":23360,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":23361,"m":37},
+{"i":23361,"m":37,"set":{"q":"Identify all of the following three statements that are true of the unfolded protein response: 1) It is triggered by the accumulation of misfolded proteins in the Golgi apparatus; 2) Creutzfeldt-Jakob disease is thought to result in overactivation of the unfolded protein response; 3) It leads to an increase in the production of ribosomes."}},
 {"i":69344,"m":38,"set":{"q":"A ball is initially held on an incline at an angle θ to the horizontal with μk = μs = √3/3. Assuming the ball is dropped from the same height in all scenarios, at which of the following angles θ would the ball have the most total energy at the bottom?","a.t":"All angles would have the same energy","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23363,"m":39,"set":{"a.t":"8"},"del":["a.ac"]}],
 [

@@ -5649,6 +5649,82 @@ ZYGOTENE
     return t === key[1] || ELEMENT_NAMES.byName[t] === key[1];
   }
 
+  // The key's own quantity or list, said in a way the rest doesn't see (since
+  // December 30, 2026, from a fresh sample of 300 questions): pairs of what to
+  // read it as and, where the key has to be read another way too, the question.
+  function typedLikeTheKey(question, t, keys) {
+    const out = [], q = question.question || '';
+    // the key is one number, its unit after it: [number, value]
+    const NUMBER_KEY = /^[-−–]?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?=$|\s*(?:[°%]|(?!(?:and|or|to)\b)[A-Za-zμΩ][^\d,;]*)$)/i;
+    const values = keys.map((k) => (k.trim().match(NUMBER_KEY) || [])[0]).filter(Boolean).map((k) => k.replace(/,/g, '').replace(/^[−–]/, '-'));
+    // "1.7 x 10^2 N" for 170 on "to two significant figures", "2*10^4" for
+    // 20,000 HZ: the very same number. Where the question says how many
+    // significant figures, it has to show that many (not 1.70 x 10^2).
+    const figures = (q.match(/\b(one|two|three|four|five|six|[1-6])\s+(?:significant|sig\b)/i) || [])[1];
+    const asked = figures && (+figures || SPELLED_NUMBERS.indexOf(figures.toUpperCase()));
+    const sci = t.match(/^([-−–]?)(\d(?:\.\d+)?)\s*(?:(?:[x×*·]|times)\s*10\s*\^?\s*\(?\s*\+?(\d{1,2})\)?|e\+?(\d{1,2}))(?!\d)\s*(.*)$/i);
+    if (sci && !/^[\d.^*/+-]/.test(sci[5]) && (!asked || sci[2].replace('.', '').length === asked)) {
+      const [whole, part = ''] = sci[2].split('.'), power = +(sci[3] || sci[4]);
+      if (part.length <= power && power < 16) {
+        const plain = (sci[1] ? '-' : '') + whole + part.padEnd(power, '0');
+        if (values.some((v) => v.replace(/\.0+$/, '') === plain)) out.push([`${plain}${sci[5] ? ` ${sci[5]}` : ''}`]);
+      }
+    }
+    // "300 revolutions per minute" for a bare 300, the unit in the question's
+    // own words ("in revolutions per minute, how fast …"), whatever unit it is
+    const own = t.match(/^([-−–]?[\d,]*\.?\d+)\s+([a-z][a-z -]{2,60})$/i);
+    if (own && keys.some((k) => /^[-−–]?[\d,.]+$/.test(k.trim()) && k.trim().replace(/[−–]/, '-').replace(/,/g, '') === own[1].replace(/[−–]/, '-').replace(/,/g, ''))) {
+      const unit = own[2].trim().toLowerCase().replace(/\s+/g, ' ');
+      if (new RegExp(`\\bin (?:units of )?${unit}(?=\\s*[,.?;:]|\\s+(?:is|are|does|do|did|will|would|and to|to (?:the|an?|one|two|three|four|\\d)|of (?:the|an?)|what|how|at|if)\\b)`, 'i').test(q) && !/^(?:order|terms|total|all|general|fact|reality|nature|series|parallel)\b/.test(unit)) out.push([own[1]]);
+    }
+    // "9:1" and "√2 to 1" for a ratio keyed 9 or √2 (not "1:9")
+    const ONE = /^[-−–]?(?:\d+(?:\.\d+)?)?(?:√\(?\d+\)?)?$/;
+    const asksRatio = /\b(?:what|find|calculate|give|determine|compute)\b[^.?;]*\bratio\s+(?:of|between)\b/i.test(q) && !/\bratio\b[^?]*\b(?:sum|[a-z]\s*\+\s*[a-z])\b/i.test(q);
+    const toOne = t.match(/^(\S.*?)\s*(?::|\bto\b)\s*(?:1|one)$/i);
+    if (toOne && asksRatio && !/[:/]/.test(toOne[1]) && keys.some((k) => k.trim() && ONE.test(k.trim()))) out.push([toOne[1]]);
+    // "4 times", "a factor of 4" for 4, where the question asks for the factor
+    if (/\b(?:what|which)\s+(?:\w+\s+)?factor\b|\bhow\s+many\s+times\s+(?:as|more|less|\w+er)\b/i.test(q)) {
+      const by = t.match(/^(?:by\s+)?(?:an?\s+|the\s+)?factor\s+of\s+(\S+)$/i) || t.match(/^(\S+)\s+times$/i);
+      if (by) out.push([by[1]]);
+    }
+    // "288π cm^3/s" for 288π: the unit is judged as it is beside a plain number
+    const pi = t.match(/^(-?)(\d+(?:\.\d+)?)?\s*(?:π|pi)(?:\s*\/\s*(\d+))?\s+([A-Za-z(].*)$/i);
+    if (pi && !/\b(?:pi|and|or|over|times|squared)\b|π/i.test(pi[4].replace(/\b(?:(?:centi|milli|kilo)?met(?:er|re)s?|inch(?:es)?|feet|foot|seconds?)\s+squared\b/gi, ''))) {
+      const bare = (k) => { const m = k.trim().match(/^([-−–]?)(\d+(?:\.\d+)?)?\s*π(?:\s*\/\s*(\d+))?$/); return m && `${m[1] ? '-' : ''}${m[2] || 1}${m[3] ? `/${m[3]}` : ''}`; };
+      const want = keys.map(bare).find(Boolean);
+      const beside = `${pi[1]}${pi[2] || 1}${pi[3] ? `/${pi[3]}` : ''} ${pi[4]}`;
+      if (want && checkAnswer({ ...question, answer: { text: want, accept: [], reject: [] } }, beside).correct) out.push([question.answer.text]);
+    }
+    // "+x direction" for POSITIVE X-DIRECTION
+    const axis = t.match(/^([+\-−–])\s*([xyz])(?:[\s-]*(?:direction|axis))?$/i);
+    const pointed = axis && keys.find((k) => new RegExp(`^(?:the\\s+)?${axis[1] === '+' ? 'positive' : 'negative'}\\s+${axis[2]}(?:[\\s-]+(?:direction|axis))?$`, 'i').test(k.trim()));
+    if (pointed) out.push([pointed]);
+    // "free and bound" and "free and bound ribosomes" for FREE RIBOSOMES AND
+    // BOUND RIBOSOMES, where the question says ribosomes
+    for (const k of keys) {
+      const parts = k.trim().split(/\s*,\s*(?:and\s+)?|\s+and\s+/i);
+      if (parts.length < 2 || parts.length > 5 || /[;:()]|\d\)/.test(k)) continue;
+      const words = parts.map((p) => p.trim().split(/\s+/)), one = (w) => w.toLowerCase().replace(/s$/, '');
+      const noun = one(words[0][words[0].length - 1]);
+      if (noun.length < 4 || !words.every((w) => w.length > 1 && one(w[w.length - 1]) === noun) || !new RegExp(`\\b${noun}s?\\b`, 'i').test(q)) continue;
+      // every part told from the rest by the words before the noun
+      const short = words.map((w) => w.slice(0, -1).join(' '));
+      if (new Set(short.map((x) => x.toLowerCase())).size < short.length) continue;
+      const said = t.replace(new RegExp(`\\s+${noun}s?\\b`, 'gi'), '');
+      out.push([said, { ...question, answer: { ...question.answer, text: short.join(/,/.test(k) ? ', ' : ' and '), accept: [] } }]);
+    }
+    // "stratocumulus" for the STRATO-CUMULUS of a list
+    if (/[,;]|\band\b/i.test(t)) {
+      let joined = t;
+      for (const k of keys) for (const [word] of k.matchAll(/[A-Za-z]+(?:-[A-Za-z]+)+/g)) {
+        const flat = word.replace(/-/g, '');
+        if (flat.length > 4 && !new RegExp(`\\b${flat}\\b`, 'i').test(q)) joined = joined.replace(new RegExp(`\\b${flat}\\b`, 'gi'), word);
+      }
+      if (joined !== t) out.push([joined]);
+    }
+    return out;
+  }
+
   function otherReadings(question, typed) {
     const out = [];
     // ("3 plus 2i" for 3 + 2i, "3 minus root 10" for 3 − √10; December 30, 2026)
@@ -5807,6 +5883,7 @@ ZYGOTENE
       const full = parts.map((k) => { const hit = listed.filter((x) => x === k || x.startsWith(`${k} `)); return hit.length === 1 ? hit[0] : null; });
       if (typedParts.length === parts.length && full.every(Boolean) && full.some((x, i) => x !== parts[i]) && typedParts.every((x) => full.includes(x) || parts.includes(x))) add(typedParts.map((x) => (full.includes(x) ? parts[full.indexOf(x)] : x)).join('; '));
     }
+    for (const [x, asked] of typedLikeTheKey(question, t, keys)) add(x, asked);
     const us = american(t), keysUs = keys.map(american);
     if (us !== t.toLowerCase() || keysUs.some((k, i) => k !== keys[i].toLowerCase())) {
       const a = question.answer;

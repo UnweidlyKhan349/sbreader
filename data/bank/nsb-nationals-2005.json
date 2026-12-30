@@ -760,7 +760,7 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3744","q":[
 {"i":89405,"s":"phys","f":"SA","qt":"tossup","n":19,"q":"The lowest frequency that determines the pitch of a musical note is most commonly called the:","a":{"t":"FUNDAMENTAL","ac":["FUNDAMENTAL TONE"],"ax":["fundamental frequency","first harmonic"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3745","q":[
-{"i":89406,"s":"ess","f":"SA","qt":"tossup","n":20,"q":"The Magellan clouds are actually what type of celestial body?","a":{"t":"GALAXIES","ax":["dwarf galaxies"]}}]},
+{"i":89406,"s":"ess","f":"SA","qt":"tossup","n":20,"q":"The Magellanic clouds are actually what type of celestial body?","a":{"t":"GALAXIES","ax":["dwarf galaxies"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3745","q":[
 {"i":89407,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"If the temperature of a star increases from 10,000K to 30,000K, by what factor will the rate of energy radiated per second increase?","a":{"t":"81","ax":["3^4","81x"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3746","q":[
@@ -1522,7 +1522,7 @@
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3539","q":[
 {"i":89792,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"Four of the eras of geologic time are the Proterozoic, Paleozoic, Mesozoic, and the Cenozoic. What is the fifth?","a":{"t":"ARCHEAN","ax":["Archean eon","Archaean","Archeozoic"]}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3540","q":[
-{"i":89793,"s":"energy","f":"SA","qt":"tossup","n":15,"q":"What publication of Rachael Carson ushered in a new era of environmental awareness in the USA?","a":{"t":"SILENT SPRING"}}]},
+{"i":89793,"s":"energy","f":"SA","qt":"tossup","n":15,"q":"What publication of Rachel Carson ushered in a new era of environmental awareness in the USA?","a":{"t":"SILENT SPRING"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3540","q":[
 {"i":89794,"s":"energy","f":"SA","qt":"bonus","n":15,"q":"What are the names for the International Space Station’s first two segments?","a":{"t":"ZARYA AND UNITY","ax":["zarya and unity module"]}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3541","q":[

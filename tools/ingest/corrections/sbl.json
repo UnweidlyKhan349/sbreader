@@ -95,7 +95,7 @@
 {"i":25061,"m":19,"set":{"q":"Compute the last three digits of 2^2020."}},
 {"i":25062,"m":20,"set":{"s":"bio","a.t":"Both form acyl-enzyme intermediates."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":25063,"m":21,"set":{"s":"bio","q":"Researchers at Lawrence Berkeley National Lab discovered that the phosphorylation of CheY sets off a pathway that rotates flagella. Which of the following is the most likely identity and location of the specific amino acid that is phosphorylated?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":25064,"m":22,"set":{"q":"Which of the following statements is false regarding the Schwarzchild metric?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":25064,"m":22,"set":{"q":"Which of the following statements is false regarding the Schwarzschild metric?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":25065,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":12,"q":"Shown is a diagram of the four fundamental interactions as they split from a theorized unified force shortly after the Big Bang. Answer the following two questions: 1) What forces are labeled A and D, respectively? 2) What theory provides a unified description of the forces labeled B and C?","a":true,"a.t":"1) A. STRONG NUCLEAR, D. GRAVITY, 2) ELECTROWEAK","a.ac":["strong force, gravity, electroweak","strong, gravity, electroweak theory"],"pg":9,"im":[{"f":"sbl/25065.webp","w":974,"h":639}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":25066,"m":24,"set":{"a.t":"3 ONLY"}},
 {"i":25067,"m":26,"set":{"a.ax":["NA","sialidase"]}},
@@ -1174,7 +1174,7 @@
 {"i":70187,"m":34},
 {"i":70188,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":70189,"m":45}],
+{"i":70189,"m":45,"set":{"q":"In the Hering-Breuer reflex, pulmonary stretch receptors within the bronchioles send inputs inhibiting the apneustic center, which is present in which portion of the brainstem?"}}],
 [
 {"i":70190,"m":0,"del":["pg"],"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":70191,"m":2,"set":{"q":"Evaluate the expression sin 15° · cos 15°."}}],

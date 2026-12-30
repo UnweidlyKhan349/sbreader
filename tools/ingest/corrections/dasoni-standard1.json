@@ -62,7 +62,7 @@
 {"i":54741,"m":17},
 {"i":54742,"m":18,"set":{"a.t":"91"}},
 {"i":54743,"m":22,"set":{"s":"bio","q":"Davidson MS A team members are currently studying autosomal recessive diseases. In Tay-Sachs disease, a lack of hexosaminidase A causes the dysfunction of what organelle?"}},
-{"i":54744,"m":23,"set":{"s":"phys"}},
+{"i":54744,"m":23,"set":{"s":"phys","q":"Davidson MS A Team members are currently studying Kirchhoff's laws for circuits and spectroscopy. Identify all of the following statements that are true, according to Kirchhoff’s laws: 1) A heated, diffuse gas produces an emission spectrum 2) The amount of current flowing into a node equals the amount of current flowing out of the node 3) A dense gas will emit radiation at all wavelengths when heated"}},
 {"i":54745,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":54746,"m":25},
 {"i":54747,"m":26,"set":{"q":"What is the pH at the half-equivalence point in the titration of phenol, a weak acid with a K_a of 1 × 10^-10, and sodium hydroxide?"}},

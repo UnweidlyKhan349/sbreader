@@ -214,7 +214,7 @@
 {"i":48743,"m":6,"set":{"n":null}},
 {"i":48744,"m":7,"set":{"n":null}},
 {"i":48745,"m":8,"set":{"n":null,"a.ax":["cd"]}},
-{"i":48746,"m":9,"set":{"n":null,"a.ax":["potential differences","voltage changes"]}},
+{"i":48746,"m":9,"set":{"n":null,"q":"Kirchhoff’s Law of Loops states that as you move around any closed loop in a circuit the sum of what should always equal 0?","a.ax":["potential differences","voltage changes"]}},
 {"i":48747,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":null,"q":"Which of the following statements about stars in the halo of the Milky Way is false?","c":true,"c.W":"Population II stars have lower metallicity than Population I stars","c.X":"Population II stars are more common than Population I stars","c.Y":"Population II stars are less likely to have planets than Population I stars","c.Z":"Population II stars are more luminous than Population I stars","a":true,"a.t":"Population II stars are more luminous than Population I stars","a.l":"Z","pg":3},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":48748,"m":10,"set":{"n":null,"a.ax":["k, b, a"]}},
 {"i":48749,"m":11,"set":{"n":null},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

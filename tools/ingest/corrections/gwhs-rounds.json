@@ -218,7 +218,7 @@
 {"i":9298,"m":27,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9299,"m":28,"set":{"a.t":"Photons can interact gravitationally with any particle"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9300,"m":29,"set":{"q":"A wave passes through a polarizing filter with the direction of polarization of the wave at an angle of 30° with the axis of the filter. The final intensity of the wave will be what fraction of the initial intensity of the wave?"}},
-{"i":9301,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":9301,"m":30,"set":{"c.W":"Alfred Wegener"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9302,"m":31,"set":{"a.t":"4"}},
 {"i":9303,"m":32,"set":{"q":"Identify the oxidizing agent and the reducing agent, respectively, for the following reaction: CuSO4 + Zn → ZnSO4 + Cu","a.t":"OXIDIZING AGENT – Cu^(2+), REDUCING AGENT – Zn","a.ax":["Cu2+ and Zn","copper(II) and zinc"]}},
 {"i":9304,"m":33,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

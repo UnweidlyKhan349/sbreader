@@ -744,7 +744,7 @@
 [
 {"i":85989,"m":13}],
 [
-{"i":86745,"m":7,"set":{"a.t":"1) PROPER TIME; 2) KERR-NEWMAN","im":[{"f":"nsba1/86745.webp","w":1160,"h":134}]},"order":["s","f","qt","n","q","a","im","pg"]},
+{"i":86745,"m":7,"set":{"q":"The image shown is the Schwarzschild metric in Schwarzschild coordinates. Answer the following two questions about the Schwarzschild metric: 1) What Lorentz scalar quantity does the letter tau represent? 2) What is the analogous metric for a rotating and charged black hole?","a.t":"1) PROPER TIME; 2) KERR-NEWMAN","im":[{"f":"nsba1/86745.webp","w":1160,"h":134}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":86746,"m":15,"set":{"q":"Answer the following 2 questions regarding the image shown below: 1) What is the motif shown below? 2) How many beta sheets and alpha helices are in this motif?","a.t":"1) Greek key; 2) 4, 0","a.ax":["greek key; 4 beta strands, 0 alpha helices"],"a.rj":["Greek key; 0, 4"],"im":[{"f":"nsba1/86746.webp","w":648,"h":620}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":86747,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":10,"q":"Shown in the image are 3 vertical wind profiles A, B, and C plotted on the same hodograph. Use them to answer the following 2 questions: 1) Which profile of A, B, or C is the most likely to generate a supercell thunderstorm? 2) Identify the type of thermal advection, if present, for each wind profile","a":true,"a.t":"1) A; 2) WARM ADVECTION, NO ADVECTION, COLD ADVECTION FOR A, B, C","a.ac":["a, warm advection, no advection, cold advection"],"pg":6,"im":[{"f":"nsba1/86747.webp","w":1328,"h":1122}]},"order":["s","f","qt","n","q","a","im","pg"]}],
 [

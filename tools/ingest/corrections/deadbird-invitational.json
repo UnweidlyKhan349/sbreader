@@ -62,7 +62,7 @@
 {"i":7065,"m":14,"set":{"a.ax":["condensation","condensation reaction","dehydration reaction"]}},
 {"i":7066,"m":15,"set":{"a.ax":["suspension feeding"]}},
 {"i":7067,"m":16,"set":{"q":"Which of the following most accurately describes our Sun?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":7068,"m":17,"set":{"q":"Which of the following pairs of astronomers created a diagram that shows the relationship between a star’s absolute magnitude and its spectral type?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":7068,"m":17,"set":{"q":"Which of the following pairs of astronomers created a diagram that shows the relationship between a star’s absolute magnitude and its spectral type?","c.X":"Henderson and Hasselbalch"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":7069,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":7070,"m":19,"set":{"a.ax":["4 4/9","4 and 4/9"]}},
 {"i":7071,"m":20,"set":{"c.Y":"The object must be stationary","a.t":"The object must be stationary"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

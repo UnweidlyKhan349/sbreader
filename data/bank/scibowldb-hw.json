@@ -1182,7 +1182,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6913","q":[
 {"i":93629,"s":"phys","f":"SA","qt":"tossup","n":356,"q":"One theoretical form of dark matter is abbreviated WIMP. What type of dark matter is this a subcategory of?","a":{"t":"COLD DARK MATTER","ax":["cdm"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6913","q":[
-{"i":96330,"s":"phys","f":"SA","qt":"bonus","n":357,"q":"Give the second step of the proton proton chain.","a":{"t":"PROTON + DEUTERON → HELIUM-3 + GAMMA RAY","ax":["p + d → he-3 + gamma","deuteron + proton -> helium-3 + gamma","p + 2h -> 3he + gamma"]}}]},
+{"i":96330,"s":"phys","f":"SA","qt":"bonus","n":357,"q":"Give the second step of the proton proton chain.","a":{"t":"PROTON + DEUTERON → HELIUM-3 + GAMMA RAY","ax":["p + d → he-3 + gamma","deuteron + proton -> helium-3 + gamma","p + 2h -> 3he + gamma","proton + deuterium -> helium-3 + gamma ray","deuterium + proton -> helium-3 + gamma ray","proton + deuterium -> helium-3 + gamma","deuterium + proton -> helium-3 + gamma"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6914","q":[
 {"i":93630,"s":"phys","f":"SA","qt":"tossup","n":358,"q":"Name the concept that assumes that each point on a wave front of an electromagnetic wave can be considered to be the center of a secondary wave front.","a":{"t":"HUYGENS' PRINCIPLE","ac":["HUYGENS PRINCIPLE","HUYGEN'S PRINCIPLE"],"ax":["Huygens' wave principle","Huygens-Fresnel principle","HUYGENS-FRESNEL","Huygens Fresnel"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6915","q":[
@@ -1492,7 +1492,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6996","q":[
 {"i":93777,"s":"phys","f":"SA","qt":"bonus","n":513,"q":"Name the phenomenon of current flow across two superconductors separated by a very thin insulating barrier.","a":{"t":"JOSEPHSON EFFECT","ax":["josephson tunneling"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6997","q":[
-{"i":93778,"s":"phys","f":"MC","qt":"tossup","n":514,"q":"What type of object is a poor conductor in the dark but becomes a good electrical conductor when exposed to light?","c":{"W":"chromoconductor","X":"photoconductor","Y":"leviconductor","Z":"van de Graaf conductor"},"a":{"t":"photoconductor","l":"X"}}]},
+{"i":93778,"s":"phys","f":"MC","qt":"tossup","n":514,"q":"What type of object is a poor conductor in the dark but becomes a good electrical conductor when exposed to light?","c":{"W":"chromoconductor","X":"photoconductor","Y":"leviconductor","Z":"van de Graaff conductor"},"a":{"t":"photoconductor","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6997","q":[
 {"i":93779,"s":"phys","f":"SA","qt":"bonus","n":515,"q":"Name the technological process invented by Chester Carlson that makes use of photoconducting materials.","a":{"t":"XEROGRAPHY","ax":["electrophotography"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6998","q":[
@@ -2130,7 +2130,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7161","q":[
 {"i":94082,"s":"phys","f":"MC","qt":"tossup","n":834,"q":"The electric field of an infinite plane sheet of charge is proportional to charge per unit area and:","c":{"W":"distance","X":"inverse of the distance","Y":"inverse of the distance squared","Z":"nothing except for constants"},"a":{"t":"nothing except for constants","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7162","q":[
-{"i":94083,"s":"phys","f":"MC","qt":"bonus","n":835,"q":"If two iron hemispheres are joined and then air is pumped from the chamber inside, air pressure creates a seal that is nearly impossible to break. What is the name of this famous device?","c":{"W":"Magdeburg hemispheres","X":"van de Graaf sphere","Y":"Meissner ball","Z":"Torricelli chamber"},"a":{"t":"Magdeburg hemispheres","l":"W"}}]},
+{"i":94083,"s":"phys","f":"MC","qt":"bonus","n":835,"q":"If two iron hemispheres are joined and then air is pumped from the chamber inside, air pressure creates a seal that is nearly impossible to break. What is the name of this famous device?","c":{"W":"Magdeburg hemispheres","X":"van de Graaff sphere","Y":"Meissner ball","Z":"Torricelli chamber"},"a":{"t":"Magdeburg hemispheres","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7163","q":[
 {"i":94084,"s":"phys","f":"MC","qt":"tossup","n":836,"q":"Which of the following properties of a star can be determined from knowledge of the peak wavelength in its spectrum?","c":{"W":"size","X":"age","Y":"temperature","Z":"luminosity"},"a":{"t":"temperature","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7163","q":[
@@ -3546,7 +3546,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7545","q":[
 {"i":94754,"s":"phys","f":"MC","qt":"tossup","n":1549,"q":"A condensate under an intense magnetic field was observed to implode suddenly and then explode. This phenomenon is called","c":{"W":"Ferminova","X":"Bosenova","Y":"Cassanova","Z":"Quark nova"},"a":{"t":"Bosenova","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7546","q":[
-{"i":94755,"s":"phys","f":"MC","qt":"tossup","n":1550,"q":"Who is given credit for being first to detect the Neutrino?","c":{"W":"Wolgang Pauli","X":"Enrico Fermi","Y":"Clyde Cowan Jr. and Fredrick Reines","Z":"Jan Oort"},"a":{"t":"Clyde Cowan Jr. and Fredrick Reines","l":"Y"}}]},
+{"i":94755,"s":"phys","f":"MC","qt":"tossup","n":1550,"q":"Who is given credit for being first to detect the Neutrino?","c":{"W":"Wolfgang Pauli","X":"Enrico Fermi","Y":"Clyde Cowan Jr. and Frederick Reines","Z":"Jan Oort"},"a":{"t":"Clyde Cowan Jr. and Frederick Reines","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7546","q":[
 {"i":94756,"s":"phys","f":"SA","qt":"bonus","n":1551,"q":"The neutrino detector at the Homestake Gold Mine near Lead, South Dakota, functions on the basis that neutrinos interact with Chlorine-37 atoms to produce what?","a":{"t":"ARGON-37","ac":["RADIOACTIVE ARGON-37"],"ax":["ARGON","ar-37"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7547","q":[

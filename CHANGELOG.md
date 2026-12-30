@@ -641,3 +641,6 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - An answer in the wrong order no longer passes on seven more questions that ask for one ("from the lowest band gap to the highest", "from the outside to the inside").
 - An ion is right however you type its charge: "Ca(2+)", "Ca+2" or "Ca++" for Ca²⁺, "PO4-3" for PO₄³⁻. "Ferrous", "iron(II)" and "Fe(II)" all count for Fe²⁺. The wrong charge is still wrong.
 - Nine questions took none of their own answers ("Creutzfeldt-Jakob disease", "Golgi apparatus", "fovea"), because the key held two names with a semicolon and the grader wanted both. Each name is right now, and so are full answers on 18 more questions that were on the question's list but refused.
+- Misspelled names and technical words are put right in 172 questions ("Earnest Rutherford", "Bernard's star", "Michaelis-Menton", "Schwarzchild", "Kirchoff", "Jean's mass").
+- More ways to type a right answer count: "1.7 x 10^2" for 170 when significant figures are asked for, "9:1" for a ratio of 9, "a factor of 4", "288π cm^3/s", the unit in the question's own words, and "free and bound" for FREE RIBOSOMES AND BOUND RIBOSOMES.
+- "How many naturally occurring elements are there?" takes 92 and 94 beside 90, as its packet meant (it only took the words "92 or 94").

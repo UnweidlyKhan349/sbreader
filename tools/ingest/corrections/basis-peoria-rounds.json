@@ -652,7 +652,7 @@
 {"i":1720,"m":37,"set":{"a.ax":["mollusks","molluscs","mollusc","mollusk"]}},
 {"i":1721,"m":38},
 {"i":1722,"m":39,"set":{"a.ax":["3 atm"]}},
-{"i":1723,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":1723,"m":40,"set":{"c.W":"Kirchhoff’s Loop Law","c.Z":"Kirchhoff’s Junction Rule","a.t":"Kirchhoff’s Junction Rule"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1724,"m":41},
 {"i":1725,"m":42,"set":{"q":"What is the geometric mean of 8 and 10?","a.ax":["sqrt(80)"]}},
 {"i":1726,"m":43,"set":{"q":"Find the average of the arithmetic mean and geometric mean for the following three numbers 5, 8, 25."}},

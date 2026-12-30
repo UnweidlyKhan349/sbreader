@@ -760,7 +760,7 @@
 [
 {"i":89405,"m":0,"set":{"n":19,"a.ax":["fundamental frequency","first harmonic"]}}],
 [
-{"i":89406,"m":0,"set":{"n":20,"a.ax":["dwarf galaxies"]}}],
+{"i":89406,"m":0,"set":{"n":20,"q":"The Magellanic clouds are actually what type of celestial body?","a.ax":["dwarf galaxies"]}}],
 [
 {"i":89407,"m":0,"set":{"n":20,"a.ax":["3^4","81x"]},"del":["a.ac"]}],
 [
@@ -1522,7 +1522,7 @@
 [
 {"i":89792,"m":0,"set":{"n":14,"a.ax":["Archean eon","Archaean","Archeozoic"]}}],
 [
-{"i":89793,"m":0,"set":{"n":15}}],
+{"i":89793,"m":0,"set":{"n":15,"q":"What publication of Rachel Carson ushered in a new era of environmental awareness in the USA?"}}],
 [
 {"i":89794,"m":0,"set":{"n":15,"a.t":"ZARYA AND UNITY","a.ax":["zarya and unity module"]}}],
 [

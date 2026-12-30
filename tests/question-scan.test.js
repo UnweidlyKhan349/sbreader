@@ -19,6 +19,9 @@ test('the scan sees each kind of slip', () => {
   assert.strictEqual(n({ question: 'Multiple Choice Which?' }), 1);
   assert.strictEqual(n({ choices: { W: 'a', X: 'b', Y: 'a', Z: 'c' } }), 1);
   assert.strictEqual(n({ answer: { text: 'a', accept: [], reject: ['or b'] } }), 1);
+  // (since December 30, 2026)
+  for (const s of ["How far is Bernard's star?", 'a Michaelis-Menton plot', 'the Jean\'s mass of a cloud', 'Issac Newton', 'a Van de Graaf generator']) assert.strictEqual(n({ question: s }), 1, s);
+  for (const s of ['the Jeans mass', 'a Van de Graaff generator', "Barnard's star"]) assert.strictEqual(n({ question: s }), 0, s);
   // (since December 28, 2026)
   assert.strictEqual(n({ question: 'Which contains phosphorous?' }), 1);
   assert.strictEqual(n({ answer: { text: 'PHOSPHOROUS', accept: [], reject: [] } }), 1);

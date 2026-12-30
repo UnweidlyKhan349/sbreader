@@ -86,7 +86,7 @@
 {"i":12300,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12301,"m":37},
 {"i":12302,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":12303,"m":39},
+{"i":12303,"m":39,"set":{"q":"Suppose that x and y are nonzero real numbers such that 3x plus y divided by x minus 3y equal negative 2. What is the value of 4x plus 2y divided by 6x minus 2y?"}},
 {"i":12304,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12305,"m":41,"set":{"q":"The magnitude of a magnetic field 4 meters from a long, straight wire is 6 milliteslas. What is the subsequent current in the wire, assuming that vacuum permeability is 4π × 10^-7?","a.t":"120 KILOAMPERES","a.ax":["120000 amperes","1.2e5 A","120 kA"]}},
 {"i":12307,"m":43,"set":{"q":"In a solution of Phosphoric Acid in water, what is the name of the phosphorus-containing ion that will have the 2nd lowest concentration?","a.ax":["hydrogen phosphate","hydrogen phosphate ion","HPO4 2-"]}},

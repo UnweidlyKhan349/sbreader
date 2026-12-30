@@ -400,7 +400,7 @@
 {"i":72342,"m":0,"set":{"a.ax":["cranial nerve x","10th cranial nerve","CN X","CRANIAL NERVE TEN"]}},
 {"i":72343,"m":1,"set":{"a.ax":["L-alanine"]}},
 {"i":72344,"m":2,"set":{"a.ax":["Evans aldol","ALDOL ADDITION","EVANS ALDOL ADDITION"]},"sub":{"a":["t","ac","ax","rj"]}},
-{"i":72345,"m":3,"set":{"q":"In Hûckel molecular orbital theory, energy levels are found via taking the secular determinant of the difference between the Hamiltonian and overlap matrices. The final wavefunctions are then constructed by rearranging the orbitals using what general technique?"}},
+{"i":72345,"m":3,"set":{"q":"In Hückel molecular orbital theory, energy levels are found via taking the secular determinant of the difference between the Hamiltonian and overlap matrices. The final wavefunctions are then constructed by rearranging the orbitals using what general technique?"}},
 {"i":72346,"m":4,"set":{"a.ax":["x4","quadruples"]}},
 {"i":72347,"m":5},
 {"i":72348,"m":6,"order":["s","f","qt","n","q","a","c"]},

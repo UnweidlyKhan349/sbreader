@@ -14,6 +14,9 @@
       and punctuation doubled or left behind: "the sky?.", "is reached.; 2)",
       "brightness,, using" (both since December 28, 2026).
 
+   6. a name misspelled as another word ("Bernard's star", "Michaelis-Menton",
+      "Graham-Schmidt": NAMES below, since December 30, 2026).
+
    npm test runs it on the whole bank. A distractor misspelled on purpose
    (its right spelling is another choice) goes in ON_PURPOSE. */
 const path = require('path');
@@ -26,6 +29,15 @@ const ON_PURPOSE = new Set([121165, 97155, 95652, 119740]);   // 119740: Michael
 // Punctuation no sentence has: "?." "?;" "?," ".;" ",," ",." ",?" ":?" "..".
 // Not "...", "U.S.?", "20!?", "p.m.;" or a comma list's "5,.3".
 const STRAY = /\?[.;,](?!\.)|(?<=[a-z]{4})\.[?;,]|,\.(?![.\d])|,,|[,:]\?|(?<=\p{L})\.\.(?=\s|$)/u;
+
+// Names whose misspelling is a word of its own, so only the company tells.
+const NAMES = [[/\bbernard['’]s star/i, "Barnard's star"], [/michaelis[- –]menton\b/i, 'Michaelis-Menten'], [/\bgraham[- –]schmidt/i, 'Gram-Schmidt'],
+  [/\bjean['’]s (?:mass|criterion|length|instability)/i, 'Jeans'], [/rayleigh[- –]jean['’]s/i, 'Rayleigh-Jeans'], [/\bvan der walls\b/i, 'van der Waals'],
+  [/\bvan de gr(?:aaf|aff) /i, 'Van de Graaff'], [/\bjames clark maxwell/i, 'James Clerk Maxwell'], [/\b(?:earnest|ernst) rutherford/i, 'Ernest Rutherford'],
+  [/\bthompson scattering/i, 'Thomson scattering'], [/creutzfeldt[- –]jacob\b/i, 'Creutzfeldt-Jakob'], [/\bsterling (?:cycle|engine)/i, 'Stirling'],
+  [/\bferrell cell/i, 'Ferrel cell'], [/\bfisher (?:esterification|projection|indole|carbene)/i, 'Fischer'], [/\balfred wegner\b/i, 'Alfred Wegener'],
+  [/\bdaniel cells?\b/i, 'Daniell cell'], [/\bborn[- –]meyer\b/i, 'Born-Mayer'], [/\bhailey['’]s comet/i, "Halley's Comet"], [/\brachael carson/i, 'Rachel Carson'],
+  [/\bgreenhouse gasses/i, 'greenhouse gases'], [/\bhenry becquerel/i, 'Henri Becquerel'], [/\blehman discontinuity/i, 'Lehmann discontinuity']];
 
 function scan(questions) {
   const found = [];
@@ -42,6 +54,7 @@ function scan(questions) {
     }
     for (const text of [q.question, q.answer.text, ...choices]) {
       if (/\bphosphorous\b(?!\s+acid)/i.test(String(text || ''))) say('"phosphorous" → phosphorus');
+      for (const [re, name] of NAMES) if (re.test(String(text || ''))) say(`misspelled name → ${name}`);
       const m = String(text || '').match(STRAY);
       if (m) say(`stray punctuation: "${String(text).slice(Math.max(0, m.index - 20), m.index + 12)}"`);
     }

@@ -59,7 +59,7 @@
 {"i":122367,"m":5,"set":{"a.t":"ML^2/2","a.ax":["(1/2)ML^2"]}},
 {"i":122368,"m":6},
 {"i":122369,"m":7,"set":{"q":"Edwin is analyzing the kinetics of the reaction A + B → C. He holds B at a much higher concentration than A, then plots one over the concentration of A versus time to obtain a linear plot. When he doubles the concentration of B, he finds that the slope of the plot is halved. What are the orders of this reaction with respect to A and B, respectively?"}},
-{"i":122370,"m":8,"set":{"s":"bio","q":"Researchers in MIT’s Terrar Lab are studying the symbiotic interactions between plants and fungi. What term best describes the mutualistic association where fungi wrap around the roots of plants and serve to increase the effective surface area for nutrient absorption?","a.ac":["ECTOMYCORRHIZAE"],"a.ax":["ectomycorrhiza","mycorrhiza","mycorrhizal association"],"a.rj":["ENDOMYCORRHIZAE","ARBUSCULAR MYCORRHIZAE"]}},
+{"i":122370,"m":8,"set":{"s":"bio","q":"Researchers in MIT’s Terrer Lab are studying the symbiotic interactions between plants and fungi. What term best describes the mutualistic association where fungi wrap around the roots of plants and serve to increase the effective surface area for nutrient absorption?","a.ac":["ECTOMYCORRHIZAE"],"a.ax":["ectomycorrhiza","mycorrhiza","mycorrhizal association"],"a.rj":["ENDOMYCORRHIZAE","ARBUSCULAR MYCORRHIZAE"]}},
 {"i":122371,"m":9,"set":{"s":"bio"},"sub":{"a":["t","l"]}},
 {"i":122372,"m":10,"set":{"a.ax":["hydrostatic balance","GRAVITATIONAL EQUILIBRIUM"]}},
 {"i":122373,"m":11,"set":{"a.ax":["wind fetch"]}},

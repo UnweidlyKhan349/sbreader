@@ -236,7 +236,7 @@
 {"i":242,"m":3,"set":{"q":"Identify all of the following four statements regarding ion transport in the thick part of the ascending loop of Henle that are true: 1) K^+ is cotransported with Cl^- into the tubular lumen; 2) Na^+ is cotransported with Cl^- out of the tubular lumen; 3) Cl^- diffuses into the interstitial fluid; 4) K^+ is pumped out of the interstitial fluid."}},
 {"i":243,"m":4},
 {"i":244,"m":5},
-{"i":245,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":245,"m":6,"set":{"q":"According to the Jeans criterion, the minimum radius for star formation to occur is proportional to what power of temperature?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":246,"m":7,"set":{"a.ax":["mass density"]}},
 {"i":247,"m":8},
 {"i":248,"m":9},

@@ -1213,7 +1213,9 @@ test('second look: SI prefixes and scientific notation', () => {
   assert.ok(isCorrect('207 J', '2.07 x 10^2 J', { question: 'How much energy?' }));
   assert.ok(!isCorrect('25 GRAMS', '0.25 kg', { question: 'What mass?' }));
   assert.ok(!isCorrect('360 KJ', '360000 watts', { question: 'How much energy?' }));
-  assert.ok(!isCorrect('207 J', '2.07 x 10^2 J', { question: 'Give your answer to three significant figures.' }));
+  // (it shows as many figures as the question asks for; refused until December 30, 2026)
+  assert.ok(isCorrect('207 J', '2.07 x 10^2 J', { question: 'Give your answer to three significant figures.' }));
+  assert.ok(!isCorrect('207 J', '2.070 x 10^2 J', { question: 'Give your answer to three significant figures.' }));
   // A bare number in the unit the question asks in, for a key with another prefix.
   assert.ok(isCorrect('5 kJ', '5000', { question: 'How many joules of work are done?' }));
   assert.ok(isCorrect('38 km', '38000', { question: 'How far apart, to the nearest whole meter?' }));
@@ -1724,4 +1726,42 @@ test('an accept that gives every part of the key is a whole answer', () => {
   assert.equal(passes('CATHODE = COPPER; ANODE = CHLORINE', 'chlorine gas', ['CHLORINE GAS']), false);
   assert.equal(passes('COPPER; OXYGEN', 'copper', ['OXYGEN', 'COPPER']), false);
   assert.equal(passes('G-1; S; G-2', 'gap 2', ['GAP ONE', 'DNA SYNTHESIS', 'GAP 2']), false);
+});
+
+test('the key\'s own number or list, typed the ways a fresh sample missed', () => {
+  const grade = (key, typed, question = 'What is it?', accept = []) => checkAnswer({ format: 'SA', question, answer: { text: key, accept, reject: [] } }, typed);
+  const right = (...a) => assert.equal(grade(...a).correct, true, a.join(' | ')), wrong = (...a) => assert.equal(grade(...a).correct, false, a.join(' | '));
+  // scientific notation for a plain key, also where the precision is asked for
+  const tension = 'To two significant figures, what is the tension in newtons?';
+  for (const t of ['1.7*10^2', '1.7 x 10^2 N', '1.7e2']) right('170', t, tension);
+  for (const t of ['1.70 x 10^2', '1.7*10^3', '1.72*10^2', '1.7 x 10^2 J', '1.7*10^-2']) wrong('170', t, tension);
+  right('100', '1.0 x 10^2', tension);
+  wrong('100', '1 x 10^2', tension);
+  right('130 dB', '1.3*10^2');
+  wrong('2, 3, 1', '2.31*10^2', 'Order the following by mass: 1) A; 2) B; 3) C.');
+  // a ratio to one, not turned round
+  const ratio = 'What is the ratio of the area of the first circle to that of the second?';
+  for (const t of ['9:1', '9 to 1']) right('9', t, ratio);
+  right('√2', 'sqrt(2):1', ratio);
+  for (const t of ['1:9', '1 to 9', '9:2']) wrong('9', t, ratio);
+  wrong('9', '9:1', 'How many moons does it have?');
+  // "4 times", "a factor of 4"
+  for (const t of ['4 times', 'a factor of 4', 'by a factor of 4']) right('4', t, 'By what factor does the speed increase?');
+  for (const t of ['1/4 times', 'a factor of 2']) wrong('4', t, 'By what factor does the speed increase?');
+  // π with its unit
+  const volume = 'In terms of pi, how fast is the volume increasing in cubic centimeters per second?';
+  for (const t of ['288pi cm^3/s', '288π cubic centimeters per second']) right('288π', t, volume);
+  for (const t of ['288π m^3/s', '288 cm^3/s', '144π cm^3/s']) wrong('288π', t, volume);
+  // the question's own words for the unit
+  right('300', '300 revolutions per minute', 'What is the spin rate in revolutions per minute?');
+  wrong('300', '300 revolutions per hour', 'What is the spin rate in revolutions per minute?');
+  right('POSITIVE X-DIRECTION', '+x direction');
+  wrong('POSITIVE X-DIRECTION', '-x direction');
+  // the word a list shares, said once or not at all
+  const types = 'What are the two types of ribosomes?';
+  for (const t of ['free and bound', 'bound and free ribosomes']) right('Free Ribosomes and Bound Ribosomes', t, types);
+  for (const t of ['free', 'free ribosomes', 'free and free', 'ribosomes']) wrong('Free Ribosomes and Bound Ribosomes', t, types);
+  const clouds = 'List these clouds from lowest to highest: cirrus, fog, and strato-cumulus.';
+  right('FOG, STRATO-CUMULUS, CIRRUS', 'fog, stratocumulus, cirrus', clouds);
+  wrong('FOG, STRATO-CUMULUS, CIRRUS', 'stratocumulus, fog, cirrus', clouds);
 });

@@ -113,7 +113,7 @@
 {"i":42270,"m":34,"set":{"q":"Yelling at Aarush until he starts drinking more sparkling water is an example of what type of learning?","a.ax":["operant","instrumental learning"]}},
 {"i":42271,"m":35,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42272,"m":36,"set":{"q":"Which term refers to a proposed process to decrease ocean temperatures in which particles are injected into clouds to increase their albedo and ability to reflect sunlight?","a.ax":["MCB"]}},
-{"i":42273,"m":37}],
+{"i":42273,"m":37,"set":{"q":"By name or number, rank the following three greenhouse gases in terms of lowest to highest contribution to atmospheric energy flux. 1) methane, 2) carbon dioxide, 3) nitrous oxide."}}],
 [
 {"i":42274,"m":1,"set":{"q":"Which effect describes the deformation of a material when subjected to a force or stress and states that a material will experience a proportional contraction or expansion in the perpendicular direction?"}},
 {"i":42275,"m":2,"set":{"a.ac":["cooperative binding"]}},
@@ -188,7 +188,7 @@
 {"i":42343,"m":33,"set":{"s":"ess","a.ax":["gravitational slingshot","gravity assist maneuver","SWING-BY","gravity slingshot","gravitational assist"]}},
 {"i":42344,"m":34,"set":{"q":"How many generations of dichotomous branching are present in the respiratory tract?"}},
 {"i":42345,"m":36,"set":{"q":"NASA’s James Webb Space Telescope has been taking deep space images of the early universe. Recently, in a young star system, d203-506, within a protoplanetary disk, they detected a carbon based cation, which has long been speculated to have been an important factor in the creation of planets, as it helps form more complex carbon compounds. What is the name of this cation?","a.ac":["METHYL","METHENIUM","CH3^+"],"a.ax":["methylium"],"a.rj":["METHANIUM"]}},
-{"i":42346,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":42346,"m":37,"set":{"q":"Approximately how large is the Schwarzschild radius of the supermassive black hole at the center of the Milky Way galaxy?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":42347,"m":0,"set":{"a.t":"9.29 × 10^8 kg·m/s"}},
 {"i":42348,"m":1,"set":{"q":"A rocket is launched vertically upward from the ground with an initial velocity of 50 m/s. Assuming g = 10 m/s^2, calculate the maximum height (in meters) it will reach before falling back to the ground."}},

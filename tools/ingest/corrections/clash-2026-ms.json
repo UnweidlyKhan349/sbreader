@@ -424,7 +424,7 @@
 [
 {"i":71159,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":3,"q":"Which of the following elements is present in the highest mass in the human body?","c":true,"c.W":"Hydrogen","c.X":"Carbon","c.Y":"Oxygen","c.Z":"Nitrogen","a":true,"a.t":"Oxygen","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":71202,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":3,"q":"Which law relates the temperature of a black body and the wavelength of the radiation it emits?","c":true,"c.W":"Stefan-Boltzmann law","c.X":"Wien's law","c.Y":"Schrödinger Equation","c.Z":"Rayleigh-Jean's law","a":true,"a.t":"Wien's law","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
+{"i":71202,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":3,"q":"Which law relates the temperature of a black body and the wavelength of the radiation it emits?","c":true,"c.W":"Stefan-Boltzmann law","c.X":"Wien's law","c.Y":"Schrödinger Equation","c.Z":"Rayleigh-Jeans law","a":true,"a.t":"Wien's law","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":71208,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":3,"q":"Between what 2 geological periods did the extinction occurring about 60 million years ago, which wiped out over 75% of the species at the time, occur?","a":true,"a.t":"Cretaceous and Paleogene"},"order":["s","f","qt","n","q","a"]}],
 [

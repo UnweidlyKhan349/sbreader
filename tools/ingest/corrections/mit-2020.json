@@ -524,7 +524,7 @@
 {"i":14346,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14347,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14348,"m":36,"set":{"q":"By name or by number, identify all of the following four drainage patterns which are not dependent on the composition of the underlying bedrock in their formation: 1) Dendritic 2) Rectangular 3) Radial 4) Trellis"}},
-{"i":14349,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":14349,"m":37,"set":{"q":"Which of the following forces did Wegener propose as the driving force behind his theory of continental drift?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14350,"m":38,"set":{"a.ax":["coordinate bond","dative covalent bond"]}},
 {"i":14351,"m":39,"set":{"q":"By name or number, rank the following three isotopes in order of increasing binding energy per nucleon. 1) H-2 2) He-4 3) Li-7","a.t":"1,3,2"}},
 {"i":14352,"m":40,"set":{"q":"At what real values of x does the following function have a vertical asymptote: f(x) = (x^2 − 3x + 2)/(x^4 − 16)?","a.ax":["x=-2","x = -2"]}},

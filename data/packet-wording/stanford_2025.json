@@ -203,7 +203,7 @@
 "30054":{"c":{"W":"Bundle sheath cells","X":"Spongy mesophyll [MEH-soh-fill] cells","Y":"Guard cells","Z":"Palisade mesophyll cells"}},
 "30055":{"q":"Identify all of the following three actions that commonly contribute to DNA deactivation: 1) Acetylation [uh-SET-uh-lay-shun] of histone tails; 2) Loosening of chromatin strands; 3) CRP protein binding to cyclic AMP."},
 "30056":{"q":"Which of the following reactions must be performed to turn an alkene [al-KEEN] to an alkane?"},
-"70000":{"c":{"W":"Prevents tRNA anticodon binding to mRNA","X":"Blocks large and small ribosome subunit joining","Y":"Enables proteosome [PROH-tee-oh-sohm] recruitment to degrade emerging peptide sequences","Z":"Facilitates mRNA recognition in protein complexes that cleaves mRNA"}},
+"70000":{"c":{"W":"Prevents tRNA anticodon binding to mRNA","X":"Blocks large and small ribosome subunit joining","Y":"Enables proteasome [PROH-tee-oh-sohm] recruitment to degrade emerging peptide sequences","Z":"Facilitates mRNA recognition in protein complexes that cleaves mRNA"}},
 "70001":{"q":"Caspases [CAS-pay-siz] initiate apoptosis [ay- pop-TOH-sis] by acting via which of the following enzymatic mechanisms?","c":{"W":"Kinase [KY-nase]","X":"Protease [PROH-tee-ase]","Y":"Ubiquitinase [you-BIK-wuh-tin-ase]","Z":"Nuclease [NEW-klee-ase]"},"al":"X) Protease"},
 "70002":{"q":"Wadati-Benioff [wuh-DAW-tee BEN-ee-off] zones are located at which of the following types of plate boundaries?"},
 "70003":{"q":"Let p(x) be a degree m polynomial, q(x) be a degree n polynomial, and r(x) = p(q(x)) [r of x equals p of q of x]. In terms of m and n, what is the degree of r′ (x) [r prime of x]?"},

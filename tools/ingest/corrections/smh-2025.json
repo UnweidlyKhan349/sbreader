@@ -12,7 +12,7 @@
 {"i":28364,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28365,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28366,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":28367,"m":13,"set":{"q":"The maximum potential achievable by a Van de Graaf generator is in part determined by the characteristics of the air surrounding it. What process, where an insulator subjected to a high voltage becomes a conductor, prevents Van de Graaf generators fr om amassing indefinitely large amounts of charge?","a.ax":["ELECTRIC BREAKDOWN"]}},
+{"i":28367,"m":13,"set":{"q":"The maximum potential achievable by a Van de Graaff generator is in part determined by the characteristics of the air surrounding it. What process, where an insulator subjected to a high voltage becomes a conductor, prevents Van de Graaff generators fr om amassing indefinitely large amounts of charge?","a.ax":["ELECTRIC BREAKDOWN"]}},
 {"i":28368,"m":14,"set":{"a.ax":["refractive index"]}},
 {"i":28369,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28370,"m":16,"set":{"a.t":"3, 2, 1","a.ax":["C, B, A"]}},

@@ -83,7 +83,7 @@
 [
 {"i":28967,"m":0},
 {"i":28968,"m":1,"set":{"a.t":"1,2,3","a.ac":["BOX, HOLLOW SPHERE, HOOP"]}},
-{"i":28969,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":28969,"m":2,"set":{"c.Y":"Hall-Heroult process"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28970,"m":3},
 {"i":28971,"m":4,"set":{"s":"bio"}},
 {"i":28972,"m":5,"set":{"s":"ess","a.t":"1,2,3","a.ac":["T TAURI STAR, HAYASHI TRACK, HENYEY TRACK"]}},

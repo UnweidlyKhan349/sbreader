@@ -46,7 +46,7 @@
 {"i":15683,"m":44},
 {"i":15684,"m":45,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":15685,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":15685,"m":0,"set":{"c.Z":"Presence of a strong tropical wave"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15686,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15687,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15688,"m":3},
@@ -562,7 +562,7 @@
 {"i":16204,"m":14,"set":{"a.t":"3,1,2"}},
 {"i":16205,"m":15},
 {"i":16206,"m":16,"set":{"a.ax":["pisolitic texture"]}},
-{"i":16207,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":16207,"m":17,"set":{"c.W":"Presence of ice in the center of the pingo"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16208,"m":18,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16209,"m":19},
 {"i":16211,"m":21,"set":{"q":"The Sun’s radius and average distance from the Earth are each 400 times greater than that of the moon, while the moon’s mass is 40 nano-solar masses. To the nearest ten percent, the tidal force exerted by the Sun on the Earth is what percent of the tidal force exerted by the Moon on the Earth?"}},

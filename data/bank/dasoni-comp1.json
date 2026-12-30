@@ -442,5 +442,5 @@
 {"i":69450,"s":"math","f":"SA","qt":"tossup","n":22,"q":"How many integer values of x and y satisfy xy + 27x + 11y = 3?","a":{"t":"36"}},
 {"i":69451,"s":"math","f":"MC","qt":"bonus","n":22,"q":"Which of the following is the largest?","a":{"t":"32/11","l":"Z"},"c":{"W":"e","X":"√6","Y":"0.6π","Z":"32/11"}},
 {"i":69452,"s":"phys","f":"MC","qt":"tossup","n":23,"q":"Which of the following is the result when a particle state is superimposed on itself?","a":{"t":"No change","l":"Z"},"c":{"W":"It constructively interferes","X":"It destructively interferes","Y":"It doubles the uncertainty in measurement","Z":"No change"}},
-{"i":69453,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"A non-rotating black hole with mass M has a Schwarzchild radius of R. This black hole then eats some gas from its binary partner, increasing its mass by 3M. What is the photon sphere radius of the new black hole in terms of the Schwarzchild radius of the original black hole R?","a":{"t":"6R"}}]}
+{"i":69453,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"A non-rotating black hole with mass M has a Schwarzschild radius of R. This black hole then eats some gas from its binary partner, increasing its mass by 3M. What is the photon sphere radius of the new black hole in terms of the Schwarzschild radius of the original black hole R?","a":{"t":"6R"}}]}
 ]

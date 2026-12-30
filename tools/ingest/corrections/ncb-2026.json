@@ -183,7 +183,7 @@
 {"i":43965,"m":18,"set":{"a.t":"Linkage Isomerism","a.ax":["linkage isomer"]}},
 {"i":43966,"m":19,"set":{"q":"Though very rare, quadruple bonds can occur in compounds containing transition metals, with the first crystallographic study of a compound with a quadruple bond was provided by Frank Albert Cotton for salts of Re2Cl8^(2-). Which of the following options correctly identifies the bonds which compose a quadruple bond?","a.t":"1 σ bond, 2 π bonds, 1 δ bond"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43967,"m":20,"set":{"q":"Rank the following three ions by increasing entropy of hydration: 1) Li^+ 2) K^+ 3) Al^(3+)","a.t":"3, 1, 2"}},
-{"i":43968,"m":21,"set":{"a.t":"Density Of States","a.ax":["dos"]}},
+{"i":43968,"m":21,"set":{"q":"What quantity represents the number of available quantum states per unit volume per unit energy, and is the proportionality constant, rho, between the change in energy density and the change in wavelength in Rayleigh-Jeans Law?","a.t":"Density Of States","a.ax":["dos"]}},
 {"i":43969,"m":22,"set":{"a.t":"Hydrogen abstraction in bromination"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43970,"m":23,"set":{"a.t":"Benzophenone"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43971,"m":24,"set":{"a.t":"1"}},

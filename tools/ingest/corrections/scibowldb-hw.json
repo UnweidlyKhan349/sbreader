@@ -1182,7 +1182,7 @@
 [
 {"i":93629,"m":0,"set":{"n":356,"a.ax":["cdm"]}}],
 [
-{"i":96330,"m":0,"set":{"n":357,"a.t":"PROTON + DEUTERON → HELIUM-3 + GAMMA RAY","a.ax":["p + d → he-3 + gamma","deuteron + proton -> helium-3 + gamma","p + 2h -> 3he + gamma"]}}],
+{"i":96330,"m":0,"set":{"n":357,"a.t":"PROTON + DEUTERON → HELIUM-3 + GAMMA RAY","a.ax":["p + d → he-3 + gamma","deuteron + proton -> helium-3 + gamma","p + 2h -> 3he + gamma","proton + deuterium -> helium-3 + gamma ray","deuterium + proton -> helium-3 + gamma ray","proton + deuterium -> helium-3 + gamma","deuterium + proton -> helium-3 + gamma"]}}],
 [
 {"i":93630,"m":0,"set":{"n":358,"a.t":"HUYGENS' PRINCIPLE","a.ac":["HUYGENS PRINCIPLE","HUYGEN'S PRINCIPLE"],"a.ax":["Huygens' wave principle","Huygens-Fresnel principle","HUYGENS-FRESNEL","Huygens Fresnel"]}}],
 [
@@ -1492,7 +1492,7 @@
 [
 {"i":93777,"m":0,"set":{"n":513,"a.ax":["josephson tunneling"]}}],
 [
-{"i":93778,"m":0,"set":{"n":514,"a.t":"photoconductor","a.l":"X"},"sub":{"a":["t","l"]}}],
+{"i":93778,"m":0,"set":{"n":514,"c.Z":"van de Graaff conductor","a.t":"photoconductor","a.l":"X"},"sub":{"a":["t","l"]}}],
 [
 {"i":93779,"m":0,"set":{"n":515,"a.ax":["electrophotography"]}}],
 [
@@ -2130,7 +2130,7 @@
 [
 {"i":94082,"m":0,"set":{"n":834},"sub":{"a":["t","l"]}}],
 [
-{"i":94083,"m":0,"set":{"n":835},"sub":{"a":["t","l"]}}],
+{"i":94083,"m":0,"set":{"n":835,"c.X":"van de Graaff sphere"},"sub":{"a":["t","l"]}}],
 [
 {"i":94084,"m":0,"set":{"n":836},"sub":{"a":["t","l"]}}],
 [
@@ -3546,7 +3546,7 @@
 [
 {"i":94754,"m":0,"set":{"n":1549},"sub":{"a":["t","l"]}}],
 [
-{"i":94755,"m":0,"set":{"n":1550,"q":"Who is given credit for being first to detect the Neutrino?"},"sub":{"a":["t","l"]}}],
+{"i":94755,"m":0,"set":{"n":1550,"q":"Who is given credit for being first to detect the Neutrino?","c.W":"Wolfgang Pauli","c.Y":"Clyde Cowan Jr. and Frederick Reines","a.t":"Clyde Cowan Jr. and Frederick Reines"},"sub":{"a":["t","l"]}}],
 [
 {"i":94756,"m":0,"set":{"n":1551,"q":"The neutrino detector at the Homestake Gold Mine near Lead, South Dakota, functions on the basis that neutrinos interact with Chlorine-37 atoms to produce what?","a.t":"ARGON-37","a.ac":["RADIOACTIVE ARGON-37"],"a.ax":["ARGON","ar-37"]}}],
 [

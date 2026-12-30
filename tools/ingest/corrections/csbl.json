@@ -87,7 +87,7 @@
 {"i":3169,"m":36,"set":{"a.t":"PLASMA CELLS","a.ax":["plasmablasts","antibody-secreting effector B cells"]}},
 {"i":3170,"m":37},
 {"i":3171,"m":38,"set":{"c.Y":"4 HCl(g) + O2 (g) ⇔ 2 H2O(l) + 2 Cl2 (g)","c.Z":"2 C2H4 (g) + 2 H2O(g) ⇔ 2 C2H6 (g) + O2 (g)","a.t":"N2 (g) + O2 (g) ⇔ 2 NO(g)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":3172,"m":39},
+{"i":3172,"m":39,"set":{"q":"Identify all of the following quantities that Kirchhoff’s Laws address: I. Inductance II. Resistance III. Current IV. Voltage"}},
 {"i":86743,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":21,"q":"Shown below is a new circuit that Kyle formed based on his earlier parts. Given the resistance for each of the resistors shown above, what is the voltage passing through each of the resistors respectively?","a":true,"a.t":"V1 = 2V; V2 = 4V; V3 = 8V; V4 = 4V","a.ac":["2, 4, 8, 4","2 V, 4 V, 8 V, 4 V"],"pg":12,"im":[{"f":"csbl/86743.webp","w":1301,"h":845}]},"order":["s","f","qt","n","q","a","im","pg"]},
 {"i":3174,"m":41,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3175,"m":42},
