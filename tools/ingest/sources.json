@@ -2084,7 +2084,16 @@
     {"rl":"Replacements SE3","r":6,"u":"https://oly.mehvix.com/pdfs/scibowl/ISBL/ALL%20Replacements.pdf","n":8},
     {"rl":"Replacement","r":null,"u":"https://oly.mehvix.com/pdfs/scibowl/ISBL/ALL%20Replacements.pdf","n":3}]},
   {"slug":"isobowl-invitational-2026","name":"ISOBowl Invitational 2026","packets":[
-    {"rl":"Round Robin 1","r":1,"u":"https://isobowl.com/premier/tournaments/isobowl-invitational-tournament/packets/1/print","n":48}]},
+    {"rl":"Round Robin 1","r":1,"u":"https://isobowl.com/premier/tournaments/isobowl-invitational-tournament/packets/1/print","n":48},
+    {"rl":"Round Robin 2","r":2,"u":"https://isobowl.com/premier/tournaments/isobowl-invitational-tournament/packets/2/print","n":48},
+    {"rl":"Round Robin 3","r":3,"u":"https://isobowl.com/premier/tournaments/isobowl-invitational-tournament/packets/3/print","n":48},
+    {"rl":"Round Robin 4","r":4,"u":"https://isobowl.com/premier/tournaments/isobowl-invitational-tournament/packets/4/print","n":48},
+    {"rl":"Round Robin 5","r":5,"u":"https://isobowl.com/premier/tournaments/isobowl-invitational-tournament/packets/5/print","n":48}]},
+  {"slug":"isobowl-invitational-2026-ms","name":"ISOBowl Invitational 2026 MS","packets":[
+    {"rl":"Round Robin 1","r":1,"u":"https://isobowl.com/premier/tournaments/isobowl-invitational-tournament-ms-division/packets/1/print","n":48},
+    {"rl":"Round Robin 3","r":3,"u":"https://isobowl.com/premier/tournaments/isobowl-invitational-tournament-ms-division/packets/3/print","n":48},
+    {"rl":"Round Robin 4","r":4,"u":"https://isobowl.com/premier/tournaments/isobowl-invitational-tournament-ms-division/packets/4/print","n":48},
+    {"rl":"Round Robin 5","r":5,"u":"https://isobowl.com/premier/tournaments/isobowl-invitational-tournament-ms-division/packets/5/print","n":48}]},
   {"slug":"ladwp-2023","name":"LADWP 2023","packets":[
     {"rl":"Finals (reconstructed)","r":null,"u":"https://speriphery.com/query","n":37}]},
   {"slug":"lexington-biology-bowl-2026","name":"Lexington Biology Bowl 2026","packets":[

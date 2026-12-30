@@ -84,7 +84,7 @@ test('incomplete answers are wrong', () => {
 test('typos and the key plus extra words are close, not correct', () => {
   for (const [key, typed] of [
     ['DEUTEROSTOMES', 'deuterosomes'],
-    ['PROTON', 'photon'],
+    ['PROTON', 'prton'],
     ['SODIUM', 'sodium chloride'],
     ['NITROGEN', 'nitrogen dioxide'],
     ['SUPERNOVA', 'supernova remnant'],
@@ -1539,4 +1539,39 @@ test('a typo with a space, a possessive or more words is Close, and another term
   for (const [key, typed] of [['NONCOMPETITIVE INHIBITION', 'uncompetitive inhibition'], ['INCREASE', 'decrease'], ['IT WILL INCREASE', 'it will decrease'], ['NORTHEAST', 'southeast'], ['PHOTON', 'phonon'],
     ['MOLALITY', 'molarity'], ['LACTASE', 'lactose'], ['VITAMIN KA', 'vitamin'], ['REFRACTION', 'reflection of light'], ['CARBON', 'Rachel Carson'], ['II, III, IV', 'I, II, III, and IV']]) assert.equal(grade(key, typed), 'wrong', `${typed} for ${key}`);
   for (const [key, typed] of [['GAUSS’S LAW', 'gauss law'], ['NONCOMPETITIVE INHIBITION', 'non-competitive inhibition']]) assert.equal(grade(key, typed), 'right', `${typed} for ${key}`);
+});
+
+test('another word spelled right is not a typo, and another form of the word is Close', () => {
+  const grade = (key, typed, extra = {}) => { const r = checkAnswer(sa(key, extra), typed); return r.correct ? 'right' : r.close ? 'close' : 'wrong'; };
+  for (const [key, typed] of [['TRANSCRIPTION', 'transpiration'], ['PROTON', 'photon'], ['WAXING CRESCENT', 'waning crescent'], ['STALACTITE', 'stalagmite'], ['CONDUCTOR', 'conduction'], ['SILICA', 'silicate'],
+    ['CYTOKINESIS', 'cytokines'], ['REPLICATION FORK', 'replication form'], ['APATITE', 'appetite'], ['PHOSPHORUS PENTACHLORIDE', 'phosphorus pentafluoride']]) assert.equal(grade(key, typed), 'wrong', `${typed} for ${key}`);
+  for (const [key, typed] of [['TRANSCRIPTION', 'transcripton'], ['PROTON', 'prton'], ['STALACTITE', 'stalagtite'], ['POLYPLOID', 'polyploidy'], ['SPECTROSCOPY', 'spectroscope'], ['THOMSON', 'thompson'],
+    ['MALLEABILITY', 'malleable'], ['ESTIVATION', 'estivate'], ['TWENTY', 'twennty'], ['4.6 BILLION', '4.6 billlion'], ['RICHTER SCALE', 'richer scale']]) assert.equal(grade(key, typed), 'close', `${typed} for ${key}`);
+  // a slip in a short form that is right spelled well
+  const geo = { question: 'What type of energy comes from the heat of the Earth?' };
+  assert.equal(grade('GEOTHERMAL ENERGY', 'geothermal', geo), 'right');
+  assert.equal(grade('GEOTHERMAL ENERGY', 'geotehrmal', geo), 'close');
+});
+
+test('"none" is a set question keyed 0, and the A of an A site is a letter', () => {
+  const grade = (key, typed, question, accept = []) => { const r = checkAnswer({ question, format: 'SA', answer: { text: key, accept, reject: [] } }, typed); return r.correct ? 'right' : r.close ? 'close' : 'wrong'; };
+  const which = 'Identify all of the following three statements that are true: 1) Eskers are erosional; 2) Pingos are glacial; 3) Drumlins are volcanic.';
+  assert.equal(grade('0', 'none', which), 'right');
+  assert.equal(grade('0', 'none of them', which), 'right');
+  assert.notEqual(grade('1', 'none', which), 'right');
+  const site = 'What site of the ribosome does the tRNA enter first?';
+  for (const [typed, want] of [['A site', 'right'], ['A', 'right'], ['site', 'wrong'], ['the site', 'wrong'], ['P site', 'wrong']]) assert.equal(grade('A SITE', typed, site), want, typed);
+});
+
+test('a plus sign can be a word but not left out, and one value is not a ranking', () => {
+  const grade = (key, typed, question = 'What are the roots?', accept = []) => { const r = checkAnswer({ question, format: 'SA', answer: { text: key, accept, reject: [] } }, typed); return r.correct ? 'right' : r.close ? 'close' : 'wrong'; };
+  const roots = '3 + √10 AND 3 - √10';
+  for (const typed of ['3+sqrt10, 3-sqrt10', '3 plus root 10 and 3 minus root 10', '3 - √10 and 3 + √10']) assert.equal(grade(roots, typed), 'right', typed);
+  for (const typed of ['3√10 and 3-√10', '3 + √10 and 3√10']) assert.equal(grade(roots, typed), 'wrong', typed);
+  for (const typed of ['2, -2, 2i, -2i', '2 & -2 & 2i & -2i']) assert.equal(grade('2, -2, 2i AND -2i', typed, 'What are the fourth roots of 16?', ['±2, ±2i']), 'right', typed);
+  assert.equal(grade('1) 7; 2) √5; 3) −12πi', '1) 7; 2) sqrt(5); 3) -12pii'), 'right');
+  assert.equal(grade('3 + 2i', '3 plus 2i'), 'right');
+  assert.equal(grade('3 + 2i', '3 minus 2i'), 'wrong');
+  const rank = 'Order the following three latitudes by increasing sea-level pressure: 1) 30 degrees; 2) 60 degrees; 3) 90 degrees';
+  for (const [typed, want] of [['2, 3, 1', 'right'], ['60, 90, 30', 'right'], ['three', 'wrong'], ['3,', 'wrong']]) assert.equal(grade('2, 3, 1', typed, rank, ['60, 90, 30']), want, typed);
 });

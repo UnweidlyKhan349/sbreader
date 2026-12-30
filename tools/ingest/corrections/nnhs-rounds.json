@@ -738,7 +738,7 @@
 {"i":21124,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":21125,"m":31},
 {"i":21126,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":21127,"m":33,"set":{"a.ax":["levelling effect"]}},
+{"i":21127,"m":33,"set":{"a.ax":["levelling effect"],"a.ac":["leveling"]}},
 {"i":21128,"m":34,"set":{"s":"chem","a.ac":["HYDROGEN-2","HEAVY HYDROGEN"],"a.rj":["HYDROGEN"]}},
 {"i":21129,"m":35,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":21130,"m":36,"set":{"a.t":"0°","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

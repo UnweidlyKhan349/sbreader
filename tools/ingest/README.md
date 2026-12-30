@@ -39,6 +39,8 @@ As of November 25, 2026 (106,366 questions, every source fetched): **45.0%** com
 
 `node tools/isobowl-compare.js` lists every tournament there with the rounds it serves and how many of its questions the bank has, and in which set. Run it before ingesting: a new name can be a set the bank already has (the Hawaii Science Bowl Tournament, released there on December 28, 2026, is HSBT 2026). With a tournament's address name it shows each question worded or keyed differently, which is how an event's own later corrections are found.
 
+A tournament that comes out round by round is added with `node tools/ingest-isobowl-rounds.js` (`fetch`, then `prep <dir>`, ready the text as in `docs/audit/INGEST-INSTRUCTIONS.md`, then `add <dir>`). It adds only the rounds the bank doesn't have, so the same three steps are run again when more open.
+
 ## New questions need a full audit
 
 Questions added to the bank (a new tournament or more packets) are read twice, by a reviewer and a verifier, before the ingestion counts as finished, visual questions with their pictures. Each new set is also scanned for wrong answers graded right and right answers refused (`node tools/answer-scan.js <slug>`, then `read <slug>`; `npm test` checks). See [docs/audit/HANDOFF.md](../../docs/audit/HANDOFF.md#new-ingestions).

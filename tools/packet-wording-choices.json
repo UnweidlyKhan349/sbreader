@@ -180,6 +180,8 @@
   "126592": {"q":null},
   "126645": {"q":"A gaseous organic compound that is best known for its use in preservative solutions has the chemical formula HCHO","al":null},
   "126646": {"al":null},
-  "126647": {"al":null}
+  "126647": {"al":null},
+  "127469": {"q": "A regular n-gon is constructible if n = p · 2^q, where p is a Fermat prime and q is a nonnegative integer. No other regular n-gons are constructible. Which of the following n-gons is not constructible when using only a compass and straightedge?"},
+  "127478": {"q": "A massless rope is attached to the ceiling, with a block of mass 5 kilograms at the bottom. Another massless rope is attached to the bottom of the 5-kilogram block with a mass of 3 kilograms at the bottom of the second rope. Assuming g = 10 meters per second, if the system is not accelerating, in Newtons, what is the sum of the tensions in both ropes?"}
  }
 }

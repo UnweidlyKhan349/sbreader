@@ -49,7 +49,8 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | IGNIS 2022 | 720 |  | hs |
 | ISBI 2025 | 337 |  | hs |
 | ISBL 2024 | 292 |  | hs |
-| ISOBowl Invitational 2026 | 48 |  | hs |
+| ISOBowl Invitational 2026 | 240 |  | hs |
+| ISOBowl Invitational 2026 MS | 192 |  | ms |
 | LADWP 2023 | 37 |  | hs |
 | Lexington Biology Bowl 2026 | 445 |  | hs |
 | Lexington HS 2020-21 | 821 |  | hs |
@@ -121,4 +122,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 368 | 5 | hs |
 | WSBT | 459 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (117)** | **109,613** | **611** | |
+| **Total (118)** | **109,997** | **611** | |
