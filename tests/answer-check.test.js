@@ -1690,3 +1690,38 @@ test('"order the ... from the lowest to the highest" and "from the top to the bo
   assert.equal(passes('EPILIMNION; THERMOCLINE; HYPOLIMNION', 'hypolimnion, thermocline, epilimnion', lake), false);
   assert.equal(passes('EPILIMNION; THERMOCLINE; HYPOLIMNION', 'hypolimnion, thermocline, epilimnion', 'What are the 3 layers of a lake?'), true);
 });
+
+test('an ion however its charge is typed, and its other names', () => {
+  const grade = (key, typed, question = 'What ion is it?', accept = []) => checkAnswer({ format: 'SA', question, answer: { text: key, accept, reject: [] } }, typed);
+  const passes = (...a) => grade(...a).correct;
+  for (const t of ['Ca(2+)', 'Ca (2+)', 'Ca2+', 'Ca 2+', 'Ca+2', 'Ca^+2', 'Ca^{2+}', 'Ca++', 'ca(+2)']) assert.equal(passes('Ca^(2+)', t), true, t);
+  for (const t of ['Ca(3+)', 'Ca(2-)', 'Ca+', 'Ca(+)']) assert.equal(passes('Ca^(2+)', t, undefined, ['calcium']), false, t);
+  assert.equal(passes('Ca^(2+)', 'calcium', undefined, ['calcium']), true);
+  for (const t of ['PO4-3', 'PO4(3-)', 'PO4^-3', 'PO4---']) assert.equal(passes('PO4^(3-)', t), true, t);
+  assert.equal(passes('HSO4^-', 'HSO4(2-)'), false);
+  assert.equal(passes('Ba^(2+) + SO4^(2-) → BaSO4', 'Ba+2 + SO4-2 -> BaSO4'), true);
+  for (const t of ['ferrous', 'ferrous ion', 'iron(II)', 'iron 2+', 'Fe(II)', 'Fe II']) assert.equal(passes('Fe^(2+)', t), true, t);
+  for (const t of ['ferric', 'iron(III)', 'Fe3+']) { assert.equal(passes('Fe^(2+)', t), false, t); assert.ok(!grade('Fe^(2+)', t).close, t); }
+  assert.equal(passes('Fe^(2+)', 'iron'), false);
+  assert.equal(grade('Fe^(2+)', 'iron').close, true);
+  assert.equal(passes('HEMATITE', 'ferric oxide', 'What mineral is it?', ['iron(III) oxide']), true);
+  assert.equal(passes('IRON', 'Fe(I)'), false);
+  // the question wants the systematic name
+  assert.equal(passes('COPPER(I) BROMIDE', 'cuprous bromide', 'Give the IUPAC name for the compound CuBr.'), false);
+  // the I2 of I1 < I2 < I3 isn't iodine
+  const axes = 'A body has moments of inertia I1, I2, and I3, where I1 < I2 < I3; which is the moment of the unstable axis?';
+  assert.equal(passes('I2', 'I2', axes), true);
+  assert.equal(passes('I2', 'iodine', axes), false);
+});
+
+test('an accept that gives every part of the key is a whole answer', () => {
+  const passes = (key, typed, accept) => checkAnswer({ format: 'SA', question: 'What are they?', answer: { text: key, accept, reject: [] } }, typed).correct;
+  assert.equal(passes('2; 1/π', 'period 2 phase shift 1/pi', ['period 2 phase shift 1/pi']), true);
+  assert.equal(passes('TUESDAY; 12:47 AM', '12:47 am Tuesday', ['12:47 am tuesday']), true);
+  assert.equal(passes('CARBON = 8; HYDROGEN = 18', 'C8H18', ['C8H18']), true);
+  assert.equal(passes('CARBON; NITROGEN; OXYGEN', 'CNO', ['cno']), true);
+  // one part's other name is still only one part
+  assert.equal(passes('CATHODE = COPPER; ANODE = CHLORINE', 'chlorine gas', ['CHLORINE GAS']), false);
+  assert.equal(passes('COPPER; OXYGEN', 'copper', ['OXYGEN', 'COPPER']), false);
+  assert.equal(passes('G-1; S; G-2', 'gap 2', ['GAP ONE', 'DNA SYNTHESIS', 'GAP 2']), false);
+});

@@ -5548,6 +5548,107 @@ ZYGOTENE
     }
     return false;
   }
+  // An accept that gives every part of a key in parts, without its
+  // separators ("period 2 phase shift 1/pi" for "2; 1/π"), is a whole answer
+  // (since December 30, 2026). It used to be read as another name for one
+  // part and refused. Each part has to be there, by its number if it has one,
+  // or by a word; "chlorine gas" for "COPPER; CHLORINE" gives only one.
+  function isWholeAccept(question, userInput) {
+    const text = String(question.answer.text);
+    if (!/;|^\s*\(?(?:1|I|A)\s*[).:]\s/.test(text)) return false;
+    const flat = (x) => plainTyping(String(x).trim()).toLowerCase().replace(/[−–]/g, '-').replace(/[\s_^{}]/g, '');
+    const typed = flat(userInput);
+    const words = (x) => String(x).toLowerCase().replace(/π/g, 'pi').replace(/√/g, ' sqrt ').match(/[a-z]+|\d+(?:\.\d+)?/g) || [];
+    const parts = splitTopLevel(text).map((x) => x.replace(/^\s*\(?(?:\d|I{1,3}|IV|V|[A-E])\s*(?:[).:]|\s[–-])\s*/, '')).filter((x) => words(x).length);
+    if (parts.length < 2) return false;
+    return (question.answer.accept || []).some((acc) => {
+      if (/[;|]/.test(acc) || flat(acc) !== typed || /^\s*(?:in|any|accept)\b/i.test(acc)) return false;
+      const has = words(acc), used = new Set();
+      if (typed.length === parts.length && typed === parts.map((x) => words(x)[0][0]).join('')) return true;
+      return parts.every((x) => {
+        const own = words(x), numbers = own.filter((w) => /\d/.test(w));
+        const at = has.findIndex((w, j) => !used.has(j) && (numbers.length ? numbers.includes(w) : own.some((o) => o === w && w.length > 2)));
+        if (at < 0) return false;
+        used.add(at);
+        return true;
+      });
+    });
+  }
+  // An ion's charge however it's typed (since December 30, 2026; "Ca(2+)" was
+  // wrong for Ca^(2+), the key's own form without its caret). Only an ion the
+  // key or the question itself writes is read this way, so the letters, the
+  // number and the sign all have to be its own.
+  const OLD_ION_NAMES = { ferrous: 'iron(II)', ferric: 'iron(III)', cuprous: 'copper(I)', cupric: 'copper(II)', stannous: 'tin(II)', stannic: 'tin(IV)', plumbous: 'lead(II)', plumbic: 'lead(IV)', mercuric: 'mercury(II)' };
+  const ION_METALS = { iron: 'Fe', copper: 'Cu', tin: 'Sn', lead: 'Pb', mercury: 'Hg', cobalt: 'Co', chromium: 'Cr', manganese: 'Mn', nickel: 'Ni', titanium: 'Ti', vanadium: 'V', silver: 'Ag', gold: 'Au' };
+  const ROMAN_CHARGES = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
+  const CHARGED_RE = /(\[?[A-Z][A-Za-z0-9_()]*\]?|e)\^(?:\((\d?)([+\-−–])\)|(\d?)([+\-−–])(?!\d))/g;
+  function ionForms(question, typed, keys) {
+    const out = [];
+    const q = String(question.question || '');
+    const t = String(typed);
+    if (t.length > 300 || !/[+\-−–]|[iv]|ic\b|ous\b/i.test(t)) return out;
+    if (/[+\-−–]/.test(t)) {
+      const known = new Map();
+      for (const src of [...keys, q]) for (const m of src.matchAll(CHARGED_RE)) known.set(m[0], { base: m[1].replace(/_/g, ''), n: (m[2] || m[4] || '').replace(/^1$/, ''), minus: (m[3] || m[5]) !== '+', text: m[0] });
+      const ions = [...known.values()].sort((a, b) => b.base.length - a.base.length);
+      let x = t;
+      for (const ion of ions) {
+        // ("co(+)" could be CO^+ or Co^+ where both are there)
+        const twins = ions.some((o) => o.base !== ion.base && o.base.toLowerCase() === ion.base.toLowerCase());
+        const sign = ion.minus ? '[-−–]' : '\\+', n = ion.n || '1?';
+        const forms = [`\\^?\\s*[({\\[]\\s*(?:${n}\\s*${sign}|${sign}\\s*${n})\\s*[)}\\]]`, `\\^?\\s*${sign}${ion.n || '1'}`];
+        if (ion.n) forms.push(`\\^?\\s*(?:${sign}){${ion.n}}`, `\\s+${ion.n}${sign}`);
+        x = x.replace(new RegExp(`(^|[^A-Za-z0-9])(\\d*)${ion.base.replace(/[()[\]]/g, '\\$&')}\\s*(?:${forms.join('|')})(?![A-Za-z0-9+\\-−–])`, twins ? 'g' : 'gi'), (_, a, b) => `${a}${b}${ion.text}`);
+      }
+      if (x !== t) out.push(x);
+    }
+    // "ferrous" for iron(II), "Fe(II)" and "iron 2+" for Fe^(2+), unless the
+    // question wants one kind of name, or the formula
+    if (/\bIUPAC\b|\bsystematic|\bclassical\b|\banother name\b|\bcommon name\b/i.test(q)) return out;
+    // (only the charge a key itself gives that metal: "Fe(II)" for IRON, or
+    // "ferrous" for iron(III), isn't read this way)
+    const given = (name, n) => {
+      const roman = ROMAN_CHARGES[n], sign = `\\^?\\(?(?:${n === 1 ? '1?' : n}\\s*\\+|\\+\\s*${n})`;
+      const re = new RegExp(`(?:^|[^A-Za-z])(?:${name}|${ION_METALS[name]})\\s*(?:\\(\\s*${roman}\\s*\\)|${roman}(?![A-Za-z])|${sign})`, 'i');
+      return keys.some((k) => re.test(k));
+    };
+    const plain = t.replace(/\b(ferrous|ferric|cuprous|cupric|stannous|stannic|plumbous|plumbic|mercuric)\b/gi, (w) => {
+      const [, name, roman] = OLD_ION_NAMES[w.toLowerCase()].match(/^(\w+)\((\w+)\)$/);
+      return given(name, ROMAN_CHARGES.indexOf(roman)) ? `${name}(${roman})` : w;
+    });
+    if (plain !== t) out.push(plain);
+    const m = plain.match(/^([A-Za-z]+)\s*(?:\(\s*(VII|VI|IV|V|I{1,3})\s*\)|\s(VII|VI|IV|V|I{1,3})|\^?\s*[({]?\s*(?:([1-7])\s*\+|\+\s*([1-7]))\s*[)}]?|\s([1-7])\s+plus)(\s+(?:cat)?ions?)?$/i);
+    if (m) {
+      const word = m[1].toLowerCase();
+      const name = ION_METALS[word] ? word : Object.keys(ION_METALS).find((k) => ION_METALS[k].toLowerCase() === word);
+      const n = Number(m[4] || m[5] || m[6]) || ROMAN_CHARGES.indexOf(String(m[2] || m[3]).toUpperCase());
+      if (name && n > 0 && given(name, n)) {
+        out.push(`${name}(${ROMAN_CHARGES[n]})`);
+        if (!/\b(?:formula|symbol)/i.test(q)) out.push(`${ION_METALS[name]}^(${n === 1 ? '' : n}+)`);
+      }
+    }
+    return out;
+  }
+  // "Ca+" for Ca^(2+) is another charge, wrong as "Ca3+" is, also where
+  // "calcium" alone is taken (since December 30, 2026).
+  function wrongIonCharge(question, userInput) {
+    const key = String(question.answer.text).trim().match(/^(\[?[A-Z][A-Za-z0-9_()]*\]?)\^\(?(\d?)([+\-−–])\)?$/);
+    if (!key) return false;
+    const base = key[1].replace(/_/g, '').toLowerCase(), t = String(userInput).trim();
+    if (t.slice(0, base.length).toLowerCase() !== base) return false;
+    const rest = t.slice(base.length).replace(/\s/g, '').replace(/[−–]/g, '-');
+    const said = rest.match(/^\^?[({[]([1-9]?)([+-])([1-9]?)[)}\]]$/) || (/^[a-z]{1,2}$/.test(base) && rest.match(/^\^?()([+-])()$/));
+    return !!said && (Number(said[1] || said[3] || 1) !== Number(key[2] || 1) || (said[2] === '+') !== (key[3] === '+'));
+  }
+  // The I2 of I1 < I2 < I3 is a moment of inertia, not iodine: "I" and
+  // "iodine" aren't it (since December 30, 2026).
+  function letterOfASeries(question, userInput) {
+    const key = String(question.answer.text).trim().match(/^([A-Z])_?(\d)$/);
+    if (!key || !new RegExp(`\\b${key[1]}_?(?!${key[2]})\\d\\b[^.?]*\\b${key[1]}_?${key[2]}\\b[^.?]*\\b${key[1]}_?(?!${key[2]})\\d\\b`).test(question.question || '')) return false;
+    const t = String(userInput).trim().toUpperCase();
+    return t === key[1] || ELEMENT_NAMES.byName[t] === key[1];
+  }
+
   function otherReadings(question, typed) {
     const out = [];
     // ("3 plus 2i" for 3 + 2i, "3 minus root 10" for 3 − √10; December 30, 2026)
@@ -5630,6 +5731,7 @@ ZYGOTENE
       && keys.some((k) => /[,;]|\band\b/i.test(k))) add(t.replace(/\s*\/\s*/g, ', '));
     // "3/5/4/1/2" for a list of three or more item numbers
     if (/^\s*[1-9](?:\s*\/\s*[1-9]){2,}\s*$/.test(t) && detectItemCount(q)) add(t.replace(/\s*\/\s*/g, ', '));
+    for (const x of ionForms(question, t, keys)) add(x);
     // "Ca+2" and "Ca++" for Ca^(2+)
     const ion = t.match(/^([A-Za-z]{1,2})\s*(?:([+-])\s*(\d)|(\+\+|--))$/);
     if (ion && keys.some((k) => /[+\-−–]\)?\s*$|\^\(?\d*[+\-−–]/.test(k))) add(`${ion[1]}^(${ion[3] || 2}${(ion[2] || ion[4])[0]})`);
@@ -5851,6 +5953,8 @@ ZYGOTENE
   function checkAnswer(question, userInput) {
     // (a question mark, as if asking the moderator)
     if (typeof userInput === 'string') userInput = userInput.replace(/(\S)\s*\?+\s*$/, '$1').replace(/^\s*\$\s*([-−–])\s*(?=[\d.])/, '$1$');
+    if (question && question.answer && question.format !== 'MC' && isWholeAccept(question, userInput)) return { correct: true, matched: 'lenient', rejected: false };
+    if (question && question.answer && question.format !== 'MC' && (wrongIonCharge(question, userInput) || letterOfASeries(question, userInput))) return { correct: false, matched: null, rejected: false };
     if (question && question.answer && question.format !== 'MC' && (halfOfAPair(question, userInput) || numberOfAnotherForm(question, userInput))) {
       // ("4" for 0.04, also taken as 4%, may well mean 4 percent: Close)
       const percent = !/%|\bpercent/i.test(question.question || '') && (question.answer.accept || []).some((k) => new RegExp(`^${String(userInput).trim().replace(/[^\d]/g, '\\$&')}\\s*(?:%|percent$)`, 'i').test(String(k).trim()));
@@ -5907,6 +6011,10 @@ ZYGOTENE
       if (again.rejected) return again;
       if (again.close && !best.close && !signed) best = again;
     }
+    // ("iron" for Fe^(2+): the right element, its charge left out)
+    const ionKey = question.format !== 'MC' && String(question.answer.text).trim().match(/^([A-Z][a-z]?)\^\(?\d?[+\-−–]\)?$/);
+    const elementSaid = ionKey && ELEMENT_NAMES.byName[String(userInput).trim().toUpperCase().replace(/\s+(?:CAT|AN)?IONS?$/, '')];
+    if (elementSaid && elementSaid === ionKey[1] && !best.close && !best.rejected) return { correct: false, matched: null, rejected: false, close: true };
     if (!best.close && !signed) {
       const mended = slipsMended(question, String(userInput));
       if (mended && checkAnswerOnce(question, mended).correct) return { correct: false, matched: null, rejected: false, close: true };

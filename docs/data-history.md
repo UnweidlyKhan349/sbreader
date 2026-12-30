@@ -1044,6 +1044,22 @@ The owner asked for isobowl links to use its `/packets` address. isobowl.com had
   - Mira Loma, "A large metal rod 5 m long … What is Young's modulus for this metal?" (`4 × 10^5 Pa`): `400,000 Pa` had become `400` and `000 Pa`.
   - Stuyvesant, "State all the group numbers which consist of the representative elements." (`1,2,13,14,15,16,17, and 18`): `1-2, 13-18` had become `1-2` and `13-18`.
 
+### Two names joined by a semicolon, and a lithium ion (December 30, 2026)
+
+A key with a semicolon asks for every part, but nine keys (Stuyvesant, WSBT and Mira Loma) used it to give a second name for the same answer, so neither name was right by itself. The first name is now the key and the others are accepts. The packet pages keep the packet's line.
+
+- "What organelle does the cisternal maturation model describe?" was `Golgi apparatus; Golgi complex` (also `golgi`, `golgi body`, as the bank's other 13 Golgi questions take).
+- "What is the part on the retina where cones are tightly packed and creates a small depression?" was `Fovea; Fovea centralis`.
+- "... What disease, which has a 100% fatality rate, do the researchers most likely observe?" was `Creutzfeldt-Jakob disease; subacute spongiform encephalopathy; transmissible spongiform encephalopathy`.
+- The question on the balance that sets the height of the crust was `Isostasy; isostatic equilibrium`.
+- The question on natural currents under the Earth's surface was `Telluric current; Earth current`.
+- "What is a streak plate used to classify" was `DIFFERENT MINERALS; COMPARISON OF MINERALS` (also `minerals`).
+- "In the Hydrologic Cycle, what happens to the water after it precipitates from the cloud" was `RUNS OFF; RUNOFF`.
+- "When does the heart stop to rest" was `NEVER; DEATH`.
+- "... CH3CH2NH2 + HCl?" was `CH3CH2NH3^(+)Cl^(-); ETHYLAMMONIUM CHLORIDE`, the formula and the name of one product.
+
+They were found by grading every accept against its own question. "Lithium hydroxide, when dissolved in water, creates what conjugate acid?" (`Li^+`) also takes `lithium ion`.
+
 ## Project conventions and hard-won lessons
 
 - **Never trust file or folder names.** The FE!M 2025 Drive file "DE1.pdf" was internally "Round 6". The Moose folder held DAST files (its copies were later merged away in the duplicate audit). Lexington's "Round 8.pdf" carried a leftover "[ROUND 3]" header. Always confirm by content.

@@ -254,6 +254,8 @@
 "31160":{"q":"What is the arc length of the function y = (2/3)x^(3/2) from x = -1 to x = 3","t":"16/3"},
 "31161":{"al":"3 and 4 only (much easier than it looks, 50/50 for 2 ig) dannyridel#2256"},
 "31162":{"q":"What mathematical method is often used to solve initial value problems with differential equations that are not numerically solvable, a notable application being in the double pendulum?","al":"Runge-Kutta method dannyridel#2256"},
+"31165":{"t":"Isostasy; isostatic equilibrium","ac":[]},
+"31166":{"t":"Telluric current; Earth current","ac":[]},
 "31169":{"al":"TERRANE [3, GEO] Tony"},
 "31170":{"al":"W) GYPSUM [3, GEO] Tony"},
 "31171":{"q":"Define v2(n) as the largest integer k such that 2^k | n [2 to the k divides n]. If v2(a)=10 and v2(b)=20, what is v2(a+b)?"},
