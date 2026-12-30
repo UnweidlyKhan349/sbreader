@@ -3230,7 +3230,7 @@
 "124650":{"q":"A number of 8 on the Beaufort Scale indicates a wind speed of:","c":{"W":"7  10 knots","X":"17  21 knots","Y":"34  40 knots","Z":"40  64 knots"},"al":"34  40 knots"},
 "124651":{"al":"1995 - 2000"},
 "124652":{"al":"TFT"},
-"124653":{"q":"Wein's law expresses the relationship between the wavelength at the peak emission in black body radiation and:","c":{"W":"the change in pressure","X":"the black body's structure","Y":"the temperature in Kelvins","Z":"the interference patterns of associated electrons"},"al":"the temperature in Kelvins"},
+"124653":{"q":"Wien's law expresses the relationship between the wavelength at the peak emission in black body radiation and:","c":{"W":"the change in pressure","X":"the black body's structure","Y":"the temperature in Kelvins","Z":"the interference patterns of associated electrons"},"al":"the temperature in Kelvins"},
 "124654":{"al":"5 METERS (Solution: d = Vot + ½ at2 = 10 × 1- ½ 10 × 12 = 10  5 = 5 meters)"},
 "124655":{"al":"2 carbon atoms"},
 "124660":{"al":"sundogs"},

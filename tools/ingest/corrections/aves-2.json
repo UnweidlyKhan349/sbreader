@@ -190,7 +190,7 @@
 {"i":36298,"m":24},
 {"i":36299,"m":25},
 {"i":36300,"m":26},
-{"i":36301,"m":27},
+{"i":36301,"m":27,"set":{"q":"Identify all of the following three characteristics which strongly suggest that subsurface liquid water exists on Callisto: 1) Water ice and organic compounds are detected on its surface 2) Callisto is not in orbital resonance with Jupiter 3) Callisto possesses an induced magnetic field from Jupiter"}},
 {"i":36302,"m":28},
 {"i":36303,"m":29,"set":{"q":"Order the following three scenarios by increasing angles, given that the original light beam comes from a light source in air: 1) Brewster's angle on a dielectric with n = 2.4 2) Transmitted 30-degree light on glass with n = 1.5 3) Maximum transmission angle of light through a linear polarizer"}},
 {"i":36304,"m":30,"set":{"q":"Order the following three axes in a frog embryo from first to last to be established: 1) Dorsal-ventral 2) Left-right 3) Animal-vegetal polarity of the egg"}},
@@ -200,7 +200,7 @@
 {"i":36308,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":36309,"m":35},
 {"i":36310,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":36311,"m":37},
+{"i":36311,"m":37,"set":{"q":"A parcel of air at sea level is at 25 °C. Given that the dry adiabatic lapse rate is 10 °C/kilometer, the moist adiabatic lapse rate is 6 °C/kilometer, and the lifting condensation level is 2 kilometers, what temperature does the parcel reach if it is forced over a 3 kilometer tall mountain, precipitates all its moisture at the top, and descends to a 2 kilometer high plateau in Celsius?"}},
 {"i":36312,"m":38},
 {"i":36313,"m":39,"set":{"q":"A capacitor with original capacitance C, plate separation L, and plate area A is placed in a vacuum. A dielectric with dielectric constant 2, width L/2, and plate area A is placed within the original capacitor such that it is equidistant from both of the original plates of the capacitor. In terms of C, what is the new capacitance of this system of capacitors?"}}],
 [

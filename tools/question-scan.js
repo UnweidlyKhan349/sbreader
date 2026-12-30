@@ -44,15 +44,18 @@ const NAMES = [[/\bbernard['’]s star/i, "Barnard's star"], [/michaelis[- –]m
   [/\bj\.? ?j\.? thompson/i, 'J. J. Thomson'], [/\bjoule[- –]thompson/i, 'Joule-Thomson'], [/\bgibb['’]s\b/i, 'Gibbs'], [/\bplank['’]s\b/i, "Planck's"],
   [/\bfisher[- –]tropsch/i, 'Fischer-Tropsch'], [/\bhaber[- –]bosh\b/i, 'Haber-Bosch'], [/\bwoodward[- –]hoffman\b/i, 'Woodward-Hoffmann'],
   [/\bhoffman(?:['’]s)? (?:product|rearrangement|elimination|degradation|rule)/i, 'Hofmann'], [/\btyco brahe/i, 'Tycho Brahe'], [/\bnils bohr/i, 'Niels Bohr'],
-  [/\bpascals triangle/i, "Pascal's triangle"], [/\bvalance (?:electron|shell|bond|band)/i, 'valence'], [/\byolk sack\b/i, 'yolk sac']];
+  [/\bpascals triangle/i, "Pascal's triangle"], [/\bvalance (?:electron|shell|bond|band)/i, 'valence'], [/\byolk sack\b/i, 'yolk sac'],
+  [/\bmoh['’]s\b/i, 'Mohs'], [/\breynold['’]s\b/i, 'Reynolds'], [/\bstoke['’]s\b/i, "Stokes'"], [/\bhuygen['’]s\b/i, "Huygens'"], [/\barchimede['’]s\b/i, "Archimedes'"],
+  [/\bdescarte['’]s\b/i, "Descartes'"], [/\bwein['’]s (?:law|displacement|constant)/i, "Wien's"], [/\bgrave['’]s disease/i, "Graves' disease"], [/\bboyles law/i, "Boyle's law"], [/\bhesse['’]s law/i, "Hess's law"]];
 
 // Wrong or missing little words, each a word of its own (December 30, 2026).
 const SLIPS = [[/\b(?:which|all) of following\b/i, 'of the following'], [/(?<!\b(?:to|for|in|at|on|under|along|during|of|by) )\bwhich the following\b/i, 'which of the following'],
   [/\bwhat is (?:term|name|value) /i, 'what is the …'], [/\bby name of number\b/i, 'by name or number'], [/\bis know as\b/i, 'is known as'],
   [/\baccording the\b/i, 'according to the'], [/\bdue the\b/i, 'due to the'], [/\bbased of\b/i, 'based on'], [/\b(the|of|and|with|is|for|by|are|has|what) \1\b/i, 'the same word twice'],
-  [/\b(?:of|to|in|by|for|from|with) it['’]s\b/i, 'its'], [/\b(?:a|[a-z]+ing) lense\b/i, 'lens'], [/\bwho['’]s (?:law|name|work)\b/i, 'whose'],
+  [/\b(?:of|to|in|by|for|from|with) it['’]s\b/i, 'its'], [/\b(?:a|[a-z]+ing) lense\b/i, 'lens'], [/\bwho['’]s (?:law|name|work|experiment|research|book|equations?|theory|primary|discovery)\b/i, 'whose'],
   [/\ban (?:decrease|new|regular|positive|red|reducing|particle|photon|nucleus|dipole|variable)\b/i, '"an" before a consonant'],
-  [/\ba (?:electron|electric|enzyme|element|equilateral|organic|aqueous|ionic|ideal|object|earthquake|axis|animal|acid|atom|ion)\b/, '"a" before a vowel']];
+  [/\ba (?:electron|electric|enzyme|element|equilateral|organic|aqueous|ionic|ideal|object|earthquake|axis|animal|acid|atom|ion)\b/, '"a" before a vowel'],
+  [/(?<!\b(?:vitamin|type|hepatitis) )\ba (?:8\d*|11|18)(?:\.\d+)?(?: ?%|[ -]?[a-z]+)/i, '"an" before 8, 11, 18 (a "8 volt battery")'], [/\ban (?:[1-79]|1[02-79]|[2-79]\d)(?![\d,.])[ -]/, '"a" before the number']];
 
 function scan(questions) {
   const found = [];

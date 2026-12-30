@@ -34,7 +34,7 @@
 "45298":{"al":"Competitive exclusion principle (accept: Gause’s law)"},
 "45301":{"q":"Rishabh has a beaker of solution, but he forgot to label it. Rishabh does know however that the solution either contains Ag^(+), Cu^(2+), or Na^(+). To determine which of these cations is present in his solution, Rishabh decides to react 1 mL of his solution with 1 mL of 0.1 M (read as: 0.1 molar) hydrochloric acid. If his solution is colorless, and a precipitate is formed when the acid is added, which cation is present in his solution?"},
 "45304":{"q":"What is the ceiling of log_5(2024) (read as: log base 5 of 2024)?"},
-"45306":{"al":"Reynold’s number"},
+"45306":{"al":"Reynolds number"},
 "45307":{"q":"Eshaan observes two photons, where Photon A has twice the energy of photon B. Which of the following statements must be true of Photons A and B? 1) The momentum of photon A must be greater than that of photon B 2) The wavelength of photon A must be greater than that of photon B 3) The speed of photon A must be greater than that of photon B"},
 "45309":{"q":"Student’s at Thomas Jefferson’s Computer Systems Lab are studying graph theory algorithms. If a student wants to find the shortest path in an unweighted graph, which of the following algorithms would be most applicable?","c":{"W":"Depth-first search","X":"Breadth-first search","Y":"Dijkstra's algorithm (read as: Dike-struh)","Z":"Floyd-Warshall algorithm"}},
 "45315":{"q":"By name or number, order the following 4 stellar classifications in the evolution of the Sun from youngest to oldest: 1) Protostar 2) White dwarf 3) Red giant 4) Main-sequence"},

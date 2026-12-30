@@ -338,7 +338,7 @@
 [
 {"i":89193,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
-{"i":89194,"m":0,"set":{"n":12,"a.ax":["Nicolaus Copernicus"]}}],
+{"i":89194,"m":0,"set":{"n":12,"q":"Whose book, titled “Concerning the Revolutions of Celestial Spheres”, is considered to mark the birth of modern astronomy?","a.ax":["Nicolaus Copernicus"]}}],
 [
 {"i":89195,"m":0,"set":{"n":13,"c.W":"Pythagoras"},"sub":{"a":["t","l"]}}],
 [
@@ -810,7 +810,7 @@
 [
 {"i":89430,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
 [
-{"i":89431,"m":0,"set":{"s":"phys","n":7},"sub":{"a":["t","l"]}}],
+{"i":89431,"m":0,"set":{"s":"phys","n":7,"c.Z":"Reynolds Numbers"},"sub":{"a":["t","l"]}}],
 [
 {"i":89432,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
@@ -966,13 +966,13 @@
 [
 {"i":89510,"m":0,"set":{"n":22},"sub":{"a":["t","l"]}}],
 [
-{"i":89511,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
+{"i":89511,"m":0,"set":{"n":23,"c.X":"Reynolds number","a.t":"Reynolds number"},"sub":{"a":["t","l"]}}],
 [
 {"i":89512,"m":0,"set":{"n":23,"a.t":"0.33 MICROFARADS"}}],
 [
 {"i":89513,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
-{"i":89514,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
+{"i":89514,"m":0,"set":{"n":24,"q":"Tight junctions, adherens junctions, and desmosomes are:"},"sub":{"a":["t","l"]}}],
 [
 {"i":89515,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
@@ -1362,7 +1362,7 @@
 [
 {"i":89710,"m":0,"set":{"s":"chem","n":22,"c.Z":"an acid system with a hydrogen ion concentration of 10^14"},"sub":{"a":["t","l"]}}],
 [
-{"i":89711,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
+{"i":89711,"m":0,"set":{"n":23,"c.Z":"voltages many times greater than the average lightning bolt"},"sub":{"a":["t","l"]}}],
 [
 {"i":89712,"m":0,"set":{"n":23,"a.ax":["2nd law of thermodynamics"]}}],
 [

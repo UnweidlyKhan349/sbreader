@@ -338,7 +338,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3637","q":[
 {"i":89193,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"According to Kepler’s Third Law, plotting the squares of the periods of the planet against the cubes of the semi-major axes of their orbits will result in what sort of graph:","c":{"W":"a parabolic line","X":"a straight line","Y":"an irregular jagged line","Z":"a hyperbolic line"},"a":{"t":"a straight line","l":"X"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3637","q":[
-{"i":89194,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"Who’s book, titled “Concerning the Revolutions of Celestial Spheres”, is considered to mark the birth of modern astronomy?","a":{"t":"COPERNICUS","ax":["Nicolaus Copernicus"]}}]},
+{"i":89194,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"Whose book, titled “Concerning the Revolutions of Celestial Spheres”, is considered to mark the birth of modern astronomy?","a":{"t":"COPERNICUS","ax":["Nicolaus Copernicus"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3638","q":[
 {"i":89195,"s":"math","f":"MC","qt":"tossup","n":13,"q":"Which of the following mathematicians is responsible for the Cartesian plane that is also known as the rectangular coordinate system:","c":{"W":"Pythagoras","X":"Rene Descartes","Y":"Kirk Godel","Z":"Fredric Gauss"},"a":{"t":"Rene Descartes","l":"X"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3638","q":[
@@ -810,7 +810,7 @@
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3357","q":[
 {"i":89430,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"The “Skinner Box” has been most extensively used in the evaluation and study of which of the following:","c":{"W":"drugs and behavior","X":"emotions","Y":"social behavior","Z":"neurological assessment of behavior"},"a":{"t":"drugs and behavior","l":"W"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3357","q":[
-{"i":89431,"s":"phys","f":"MC","qt":"bonus","n":7,"q":"Which of the following explains why a sailboat can sail into the wind:","c":{"W":"Bernoulli's Principle","X":"Pascal's Law","Y":"Archimedes's Principle","Z":"Reynold's Numbers"},"a":{"t":"Bernoulli's Principle","l":"W"}}]},
+{"i":89431,"s":"phys","f":"MC","qt":"bonus","n":7,"q":"Which of the following explains why a sailboat can sail into the wind:","c":{"W":"Bernoulli's Principle","X":"Pascal's Law","Y":"Archimedes's Principle","Z":"Reynolds Numbers"},"a":{"t":"Bernoulli's Principle","l":"W"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3358","q":[
 {"i":89432,"s":"energy","f":"MC","qt":"tossup","n":8,"q":"The global address of documents and other resources on the World Wide Web is called the:","c":{"W":"USB","X":"UPS","Y":"URA","Z":"URL"},"a":{"t":"URL","l":"Z"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3358","q":[
@@ -966,13 +966,13 @@
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3397","q":[
 {"i":89510,"s":"energy","f":"MC","qt":"bonus","n":22,"q":"After thorough cleaning and repeated applications of ammonium polysulfide followed by drying, the steel is then rubbed briskly with a cloth and sealed with linseed oil. This process describes which of the following:","c":{"W":"bluing of steel","X":"preparation of steel for cheap jewelry","Y":"long term storage preparation of high grade steel","Z":"preparation of steel for use in nuclear reactors"},"a":{"t":"bluing of steel","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3398","q":[
-{"i":89511,"s":"phys","f":"MC","qt":"tossup","n":23,"q":"Which of the following enables the aviation designer to extrapolate from the model to the prototype:","c":{"W":"Goddard equivalence","X":"Reynold’s number","Y":"Mach’s equivalence","Z":"Bernoulli’s number"},"a":{"t":"Reynold’s number","l":"X"}}]},
+{"i":89511,"s":"phys","f":"MC","qt":"tossup","n":23,"q":"Which of the following enables the aviation designer to extrapolate from the model to the prototype:","c":{"W":"Goddard equivalence","X":"Reynolds number","Y":"Mach’s equivalence","Z":"Bernoulli’s number"},"a":{"t":"Reynolds number","l":"X"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3398","q":[
 {"i":89512,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"Three capacitors, each rated at 1 microfarad, are connected in series. What is the total capacitance, in microfarads, rounded to the second decimal place?","a":{"t":"0.33 MICROFARADS"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3399","q":[
 {"i":89513,"s":"bio","f":"MC","qt":"tossup","n":24,"q":"Which of the following is TRUE about inactivated X chromosomes in humans:","c":{"W":"they are the cause of Turner’s syndrome","X":"they are lethal","Y":"they are an expression of naked DNA","Z":"they result in the human female being a genetic mosaic"},"a":{"t":"they result in the human female being a genetic mosaic","l":"Z"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3399","q":[
-{"i":89514,"s":"bio","f":"MC","qt":"bonus","n":24,"q":"Tight junctions, adherans junctions, and desmosomes are:","c":{"W":"forms of intercellular attachment","X":"forms of communication between cells","Y":"all variations of gap junctions","Z":"methods of active transport"},"a":{"t":"forms of intercellular attachment","l":"W"}}]},
+{"i":89514,"s":"bio","f":"MC","qt":"bonus","n":24,"q":"Tight junctions, adherens junctions, and desmosomes are:","c":{"W":"forms of intercellular attachment","X":"forms of communication between cells","Y":"all variations of gap junctions","Z":"methods of active transport"},"a":{"t":"forms of intercellular attachment","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3400","q":[
 {"i":89515,"s":"chem","f":"MC","qt":"tossup","n":25,"q":"The characteristic bad odor emitted in skunk spray is caused by which of the following:","c":{"W":"thiols","X":"aldehydes","Y":"phenols","Z":"alkenes"},"a":{"t":"thiols","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3400","q":[
@@ -1362,7 +1362,7 @@
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3497","q":[
 {"i":89710,"s":"chem","f":"MC","qt":"bonus","n":22,"q":"Which of the following is the accepted definition of a superacid:","c":{"W":"an acid system stronger than 100% sulfuric acid","X":"an acid system stronger than 100% nitric acid","Y":"an acid system stronger than a pH of 1","Z":"an acid system with a hydrogen ion concentration of 10^14"},"a":{"t":"an acid system stronger than 100% sulfuric acid","l":"W"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3498","q":[
-{"i":89711,"s":"phys","f":"MC","qt":"tossup","n":23,"q":"Van de Graaff generators are capable of producing:","c":{"W":"only low voltages","X":"high enough voltages for x-ray equipment","Y":"only small sparks","Z":"voltages many times greater than the average lightening bolt"},"a":{"t":"high enough voltages for x-ray equipment","l":"X"}}]},
+{"i":89711,"s":"phys","f":"MC","qt":"tossup","n":23,"q":"Van de Graaff generators are capable of producing:","c":{"W":"only low voltages","X":"high enough voltages for x-ray equipment","Y":"only small sparks","Z":"voltages many times greater than the average lightning bolt"},"a":{"t":"high enough voltages for x-ray equipment","l":"X"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3498","q":[
 {"i":89712,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"What specific law most directly dictates that no heat engine can convert all its heat energy into mechanical energy:","a":{"t":"THE SECOND LAW OF THERMODYNAMICS","ax":["2nd law of thermodynamics"]}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3499","q":[

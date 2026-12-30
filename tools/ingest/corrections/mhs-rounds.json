@@ -579,7 +579,7 @@
 {"i":13533,"m":44,"set":{"s":"bio"}},
 {"i":13534,"m":45,"set":{"s":"bio","a.ax":["blue-green algae","blue-green bacteria"]}}],
 [
-{"i":69284,"m":0,"set":{"f":"SA"}},
+{"i":69284,"m":0,"set":{"f":"SA","q":"Identify all of the following quantities that are dimensionless. 1) Reynolds number; 2) Viscosity; 3) Friction coefficient"}},
 {"i":13535,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13536,"m":2},
 {"i":13537,"m":3,"set":{"a.t":"3,2,1,4","a.ax":["krakatoa, end of ice age, extinction of dinosaurs, breakup of pangea"]}},
@@ -686,7 +686,7 @@
 {"i":13636,"m":10},
 {"i":13637,"m":11},
 {"i":13638,"m":12,"set":{"a.ax":["organic horizon"]}},
-{"i":13639,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":13639,"m":13,"set":{"q":"If a mineral has a reading on Mohs Hardness Scale between Quartz and Corundum, what could its actual hardness be?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13640,"m":14,"set":{"s":"chem","a.ax":["Ti4+"]}},
 {"i":13641,"m":15,"set":{"s":"chem","q":"Researchers at Ames national lab are studying the cleaving of carbon-oxygen bonds via hydroboration. Which of the following molecules has the strongest carbon-oxygen bonds?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13642,"m":16},

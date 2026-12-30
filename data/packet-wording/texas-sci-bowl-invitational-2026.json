@@ -75,7 +75,7 @@
 "68176":{"q":"Which of the following wavelengths is closest to the wavenumber of the hydroxyl group in an infrared spectroscopy?","al":"Y"},
 "68180":{"c":{"W":"1 micrometer","X":"5 micrometers","Y":"1 millimeter","Z":"5 millimeters"},"q":"A beam of electrons with wavelength 5 picometers [pee-co-meters] is directed through a slit of width 1 micrometer. Which answer is the closest to the angular spread in radians of the central maximum?","al":"X"},
 "68182":{"al":"Y"},
-"68188":{"q":"If f(x) = x^6 − 3x^5 − 4x^4 − 3x^3 + 2x [f of x equals x to the sixth minus 3 x to the fifth minus 4 x to the fourth minus 3 x cubed plus 2 x], which of the following is a valid possible number of real negative zeroes by Descarte’s rule of signs?","al":"Y"},
+"68188":{"q":"If f(x) = x^6 − 3x^5 − 4x^4 − 3x^3 + 2x [f of x equals x to the sixth minus 3 x to the fifth minus 4 x to the fourth minus 3 x cubed plus 2 x], which of the following is a valid possible number of real negative zeroes by Descartes’ rule of signs?","al":"Y"},
 "68190":{"al":"Z"},
 "68191":{"al":"Z"},
 "68194":{"q":"Identify all of the following three loss-of-function mutations in the lac [lack] operon that would lead to constitutive catabolism of lactose: 1) LOF mutation in the CAP site 2) LOF mutation in LacI [lack-eye] 3) LOF mutation in LacO [lack-oh]"},

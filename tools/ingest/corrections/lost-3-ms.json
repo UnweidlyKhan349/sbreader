@@ -129,7 +129,7 @@
 {"i":118053,"m":40,"order":["s","qt","n","f","q","a"]},
 {"i":118054,"m":41,"order":["s","qt","n","f","q","a"]}],
 [
-{"i":97156,"m":0,"set":{"a.t":"440","a.ax":["440 HZ","440 HERTZ"]},"order":["s","qt","n","f","q","a"]},
+{"i":97156,"m":0,"set":{"q":"What is the beat frequency between a 440 Hz sound and an 880 Hz sound, in hertz?","a.t":"440","a.ax":["440 HZ","440 HERTZ"]},"order":["s","qt","n","f","q","a"]},
 {"i":97157,"m":1,"set":{"q":"A block of mass 2 kilograms is attached to a spring with a spring constant of 50 Newtons per meter. What is the maximum velocity achieved by the block when the spring is stretched 50 centimeters from its equilibrium position, and left to oscillate, in meters per second?"},"order":["s","qt","n","f","q","a"]},
 {"i":97158,"m":2,"set":{"q":"What theorem, which was originally proven in 1976 through the use of computers and given a more efficient proof in 1997, states that every planar graph can be colored using at most 4 colors, where no two adjacent regions are colored the same?"},"order":["s","qt","n","f","q","a"]},
 {"i":97159,"m":3,"set":{"c.W":"3^6","c.X":"4^5","c.Y":"5^4","c.Z":"6^3","a.t":"4^5"},"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},

@@ -202,7 +202,7 @@
 {"i":125701,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":8,"q":"Shown in the image is triangle ABC, with AB = 10 and BC = 17. The length of the altitude from B to AC is 8. Answer the following two questions about ABC: 1. What is the sum of all possible lengths of AC? 2. Assume that angle BAC is obtuse. A point P is in the same plane as ABC. What is the minimum sum of the lengths of the altitudes from P to AB, AC, and BC?","a":true,"a.t":"1 – 30; 2 – 72/17","pg":4},"order":["qt","n","s","f","q","a","pg"]},
 {"i":27442,"m":16,"set":{"a.t":"Increased secretion of luteinizing hormone and follicle-stimulating hormone"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":27443,"m":17},
-{"i":27444,"m":18,"set":{"q":"Identify all of the following three statements regarding the lunar KREEP that are true: 1) The distribution of KREEP is uniform throughout a layer beneath the lunar crust; 2) The deposition of KREEP is attributed to the presence of a lunar magma ocean shortly after the moon’s formation; 3) KREEP is heat -generating due to the presence of radioactive isotopes."}},
+{"i":27444,"m":18},
 {"i":27445,"m":19,"set":{"a.t":"2,1,4,3"}},
 {"i":27446,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":27447,"m":21,"set":{"q":"A particle moving in two dimensions has a potential energy equal to the expression x^(2)t + y^(2)t. Identify all of the following three quantities that will be conserved in this system: 1) Linear momentum; 2) Angular momentum; 3) Energy."}},

@@ -200,7 +200,7 @@
 {"i":12410,"m":10,"set":{"q":"Which of the following elements has an atom whose highest energy electrons can have an angular momentum quantum number of 3 and a magnetic quantum number of -3?","c.Z":"Europium","a.t":"Europium"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12412,"m":12},
 {"i":12411,"m":11,"set":{"q":"What is the product that forms as a result of the hydroboration-oxidation of 2-butyne?","a.t":"2-BUTANONE","a.ax":["BUTANONE","METHYL ETHYL KETONE","BUTAN-2-ONE"]}},
-{"i":12413,"m":13,"set":{"a.t":"Oberth effect","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":12413,"m":13,"set":{"q":"A satellite burning at the periapsis of its’ orbit will gain more speed than if it burned at the apoapsis of its’ orbit. This phenomena is best explained by which of the following?","a.t":"Oberth effect","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12414,"m":14},
 {"i":12415,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12416,"m":16,"set":{"a.ax":["PSC"]}},

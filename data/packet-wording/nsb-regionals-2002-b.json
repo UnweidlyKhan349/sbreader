@@ -430,7 +430,7 @@
 "88932":{"q":"The reaction of 2 chemical substances to make a product that has a standard enthalpy of reaction, or ΔH°, (read as: delta H naught) of -200 kilojoules. If the reaction is carried out at a constant pressure of 40 atmospheres and the volume change is -2.00 liters, what is the total energy change, ΔE, (read as: delta E) in kilojoules, of the system:","al":"-191.92 (ACCEPT: -191 to -192 KILOJOULES) (Solution: ∆E = ∆H - P∆V; P∆V = (40 atm)(-2L)(101J/L.atm) = -8.08kJ; ∆E = (-200) – (-8.08); = -191.92 kJ)"},
 "88934":{"al":"27.6 METERS (Solution: y = Vot + ½ at2 = (4 m/sec) (2 sec) + ½ (9.8 m/sec2 ) (2 sec) = 8 + 19.6 = 27.6 meters)"},
 "88935":{"al":"Z) THEY ARE ALL CONCENTRATED IN A SMALL REGION"},
-"88936":{"al":"20,000 (Solution: Wein’s Law T = 2.9 × 10-3 =20,000K)"},
+"88936":{"al":"20,000 (Solution: Wien’s Law T = 2.9 × 10-3 =20,000K)"},
 "88938":{"al":"X) B-HORIZON"},
 "88939":{"al":"30° (ACCEPT: 30° NORTH OR SOUTH LATITUDE)"},
 "88941":{"al":"W) THE LONGER THE FOCAL LENGTH, THE NARROWER ITS ANGLE OF VIEW WILL BE"},

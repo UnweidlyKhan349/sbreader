@@ -652,7 +652,7 @@
 {"rl":"Jun 16 · Blair","r":null,"u":"https://scibowldb.com/tossup/4760","q":[
 {"i":95324,"s":"ess","f":"MC","qt":"tossup","n":7,"q":"What was the observation device used to gather a decade’s worth of data to determine that the density parameter of the Universe is roughly 1, implying that the Universe is flat?","c":{"W":"Compton Gamma Ray Observatory","X":"Wilkinson Microwave Anisotropy Probe","Y":"Hubble Space Telescope","Z":"Cosmic Background Explorer"},"a":{"t":"Wilkinson Microwave Anisotropy Probe","l":"X"}}]},
 {"rl":"Jun 16 · Blair","r":null,"u":"https://scibowldb.com/bonus/4760","q":[
-{"i":95325,"s":"ess","f":"SA","qt":"bonus","n":8,"q":"Scientists observe planet abcd1234-F in an orbit on edge with respect to the Earth. During the transit, abcd1234-F blocks a whopping 19% of the light coming off of its parent star, whose radius is known to be 4 solar radii. What is the radius of the planet in solar radii?","a":{"t":"1.74","ax":["1.7"]}}]},
+{"i":95325,"s":"ess","f":"SA","qt":"bonus","n":8,"q":"Scientists observe planet abcd1234-F in an orbit on edge with respect to the Earth. During the transit, abcd1234-F blocks a whopping 19% of the light coming off of its parent star, whose radius is known to be 4 solar radii. What is the radius of the planet in solar radii?","a":{"t":"1.74","ax":["1.7","1.744"]}}]},
 {"rl":"Jun 16 · Blair","r":null,"u":"https://scibowldb.com/bonus/4761","q":[
 {"i":95326,"s":"math","f":"SA","qt":"bonus","n":9,"q":"Find the first three nonzero terms in the Maclaurin series for sin^2(x).","a":{"t":"x^2 - 1/3x^4 + 2/45x^6"}}]},
 {"rl":"Jun 16 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4762","q":[
@@ -2095,8 +2095,6 @@
 {"i":95957,"s":"math","f":"SA","qt":"tossup","n":89,"q":"What is the value of (sin^4 x + 2cos^2 x sin^2 x + cos^4 x)^2?","a":{"t":"1"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5177","q":[
 {"i":95959,"s":"math","f":"SA","qt":"bonus","n":91,"q":"In triangle ABC, AB=14, AC=13, and BC=15. Let the incenter be I. Compute CI in simplest radical form.","a":{"t":"√65"}}]},
-{"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5129","q":[
-{"i":124937,"qt":"tossup","n":93,"s":"math","f":"MC","q":"Simplify (sin 15 cos 75 - cos 15 sin 75)/(cos 15 cos 75 + sin 15 sin 75).","c":{"W":"-√3","X":"1/2","Y":"-1/2","Z":"(√6 - √2)/2"},"a":{"t":"-√3","l":"W"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5178","q":[
 {"i":95960,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Maxwell’s equations are to electric and magnetic fields as [ ] equation is to the wave function for a particle.","a":{"t":"SCHRÖDINGER EQUATION","ac":["SCHRODINGER'S"],"ax":["SCHRODINGER EQUATION"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5179","q":[

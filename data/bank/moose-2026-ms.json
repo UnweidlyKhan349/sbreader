@@ -146,7 +146,7 @@
 {"i":126818,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"Which of the following compounds can be considered organic?","a":{"t":"Methanol","l":"Z"},"c":{"W":"Carbon Dioxide","X":"Sodium Bicarbonate","Y":"Buckminsterfullerene","Z":"Methanol"}},
 {"i":126819,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"By name or number, identify all of the following three changes that can decrease the molarity of a solution: 1) Adding solute; 2) Adding solvent; 3) Removing some of the solution","a":{"t":"2"}},
 {"i":126820,"s":"phys","f":"SA","qt":"tossup","n":3,"q":"In joules, what is the kinetic energy of a 6-kilogram mass traveling at 5 meters per second?","a":{"t":"75"}},
-{"i":126821,"s":"phys","f":"MC","qt":"bonus","n":3,"q":"Which of the following effects concerns the change in apparent frequency of sound depending on the velocity of the source or the receiver?","a":{"t":"Doppler effect","l":"X"},"c":{"W":"Huygen's effect","X":"Doppler effect","Y":"Lorentz effect","Z":"Hertz effect"}},
+{"i":126821,"s":"phys","f":"MC","qt":"bonus","n":3,"q":"Which of the following effects concerns the change in apparent frequency of sound depending on the velocity of the source or the receiver?","a":{"t":"Doppler effect","l":"X"},"c":{"W":"Huygens' effect","X":"Doppler effect","Y":"Lorentz effect","Z":"Hertz effect"}},
 {"i":126822,"s":"ess","f":"SA","qt":"tossup","n":4,"q":"The Cassini division is a feature associated with which planet?","a":{"t":"Saturn"}},
 {"i":126823,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"How many neap tides occur in a lunar month?","a":{"t":"2"}},
 {"i":126824,"s":"math","f":"SA","qt":"tossup","n":5,"q":"What is the multiplicative inverse of -6?","a":{"t":"-1/6"}},

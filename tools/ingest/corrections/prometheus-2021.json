@@ -621,7 +621,7 @@
 {"i":23624,"m":16,"set":{"q":"Unlike transcription, DNA replication requires a primer. This is because DNA polymerase requires the presence of what functional group to initiate synthesis?","a.ax":["3' hydroxyl","OH group","-OH"]}},
 {"i":23625,"m":17,"set":{"q":"Which of the following best describes the symplastic route in a plant root?","c.Y":"Sugar moves into the phloem by traveling through the cytosol and plasmodesmata","a.t":"Water moves into the xylem by traveling through the cytosol and plasmodesmata"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23626,"m":18},
-{"i":23627,"m":19},
+{"i":23627,"m":19,"set":{"a.t":"Stokes’ law"}},
 {"i":23628,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":13,"q":"Which field within AI began with work on perceptron models and includes all computer algorithms that can improve through experience?","a":true,"a.t":"Machine learning","a.ac":["ml"],"pg":13},"order":["s","f","qt","n","q","a","pg"]},
 {"i":23629,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":13,"q":"Which type of machine learning algorithm involves simulating a circuit made up of numerical nodes, with connections between them determining their influence on each other?","a":true,"a.t":"Neural network","a.ac":["neural net","artificial neural network","ann"],"pg":13},"order":["s","f","qt","n","q","a","pg"]},
 {"i":69372,"m":20,"set":{"q":"If (x^2)! ends with at least eight zeroes, what is the lowest possible positive integer value that x can be?"}},

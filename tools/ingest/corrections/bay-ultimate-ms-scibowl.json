@@ -142,7 +142,7 @@
 {"i":53148,"m":14,"set":{"q":"Which of the following pairs of properties best describes mafic rocks?","c":true,"c.W":"High silica, High melting point","c.X":"Low silica, High melting point","c.Y":"High silica, low melting point","c.Z":"Low silica, Low melting point","a.t":"Low silica, High melting point","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":53149,"m":15,"set":{"q":"Identify all of the following three options that are atmospheric circulation cells. 1. Ferrel 2. Beaufort 3. Hadley"}},
 {"i":53150,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":10,"q":"Given that quantity x has a standard deviation of 1 and quantity y has a standard deviation of 2, if x and y are independent and z = x + y, what is the standard deviation of z?","c":true,"c.W":"√3","c.X":"2","c.Y":"√5","c.Z":"3","a":true,"a.t":"√5","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
-{"i":53151,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":10,"q":"Ayden and Austin are both mowing lawns. Ayden can mow a lawn in 25 minutes and Austin can mow a law in 15 minutes. If they work together, how many minutes will they take to mow 4 lawns?","a":true,"a.t":"37.5"},"order":["s","f","qt","n","q","a"]},
+{"i":53151,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":10,"q":"Ayden and Austin are both mowing lawns. Ayden can mow a lawn in 25 minutes and Austin can mow a lawn in 15 minutes. If they work together, how many minutes will they take to mow 4 lawns?","a":true,"a.t":"37.5"},"order":["s","f","qt","n","q","a"]},
 {"i":53152,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53153,"m":17,"set":{"c.W":"Ca^(2+)","c.X":"Cl^-"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53154,"m":18},

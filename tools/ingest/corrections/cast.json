@@ -326,7 +326,7 @@
 {"i":5334,"m":41},
 {"i":5338,"m":45}],
 [
-{"i":5340,"m":1,"set":{"a.ax":["dirac particles","dirac neutrinos"]}},
+{"i":5340,"m":1,"set":{"q":"Neutrino oscillations, the confirmation of which won the 2015 Nobel Prize in Physics, imply that neutrinos are either Majorana fermions, or what other type of fermion which has mass but is distinct from their antiparticles?","a.ax":["dirac particles","dirac neutrinos"]}},
 {"i":5339,"m":0,"set":{"q":"After working hard in your laboratory, you have successfully created the world's first decaquark, composed of 8 up quarks and 2 up antiquarks. What is the third component of the isospin of your new particle?"}},
 {"i":5341,"m":2},
 {"i":5342,"m":3},

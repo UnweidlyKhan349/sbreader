@@ -98,7 +98,7 @@
 {"i":20502,"m":1,"set":{"a.ax":["10 kg m/s","10 kg*m/s"]}},
 {"i":20503,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":20504,"m":3},
-{"i":20505,"m":4,"set":{"a.ax":["gravity slingshot","gravitational assist"]}},
+{"i":20505,"m":4,"set":{"a.ax":["gravity slingshot","gravitational assist","slingshot","slingshot effect","slingshot maneuver"]}},
 {"i":20506,"m":5,"set":{"a.ax":["gutenberg"]}},
 {"i":20507,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":20508,"m":7},

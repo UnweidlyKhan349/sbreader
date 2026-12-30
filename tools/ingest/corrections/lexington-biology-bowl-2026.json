@@ -1,6 +1,6 @@
 [
 [
-{"i":74092,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":1,"q":"ABC transporters are so named for their dependance on what nucleotide, which is mainly synthesized through chemiosmosis?","a":true,"a.t":"ATP"},"order":["s","f","qt","n","q","a"]},
+{"i":74092,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":1,"q":"ABC transporters are so named for their dependence on what nucleotide, which is mainly synthesized through chemiosmosis?","a":true,"a.t":"ATP"},"order":["s","f","qt","n","q","a"]},
 {"i":74093,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":2,"q":"Which of the following terms best describes the zygote, a cell that has the ability to differentiate into any other cell type?","c":true,"c.W":"Totipotent","c.X":"Pluripotent","c.Y":"Multipotent","c.Z":"Oligopotent","a":true,"a.t":"Totipotent","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":74094,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":3,"q":"Sister chromatids in mitosis are held together by cohesins located at what part of the chromatids consisting of repetitive sequences?","a":true,"a.t":"CENTROMERE"},"order":["s","f","qt","n","q","a"]},
 {"i":74095,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":4,"q":"Tumors often direct the production of new blood vessels to supply them with more nutrients. What is the name for this process?","a":true,"a.t":"ANGIOGENESIS"},"order":["s","f","qt","n","q","a"]},

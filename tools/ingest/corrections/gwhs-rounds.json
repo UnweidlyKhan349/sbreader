@@ -376,8 +376,8 @@
 {"i":9441,"m":44},
 {"i":9442,"m":45,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":9443,"m":0,"set":{"q":"What quantity, relevant to the calculation of Reynold’s Number, has units of pascal seconds and is defined as the ratio of the shear stress to the velocity gradient in a fluid?"}},
-{"i":9444,"m":1,"set":{"c.W":"5.0 × 10^2","c.X":"2.0 × 10^4","c.Y":"5.0 × 10^6","c.Z":"2.0 × 10^8","a.t":"2.0 × 10^8"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":9443,"m":0,"set":{"q":"What quantity, relevant to the calculation of Reynolds Number, has units of pascal seconds and is defined as the ratio of the shear stress to the velocity gradient in a fluid?"}},
+{"i":9444,"m":1,"set":{"q":"A pipe of radius 10.0 meters has a flow rate of 2.0 meters per second. The dynamic viscosity of the water is 2.0 × 10^-4 pascal seconds. What is Reynolds number in scientific notation of the flow, given that the density of water is 1000 kilograms per meter cubed.","c.W":"5.0 × 10^2","c.X":"2.0 × 10^4","c.Y":"5.0 × 10^6","c.Z":"2.0 × 10^8","a.t":"2.0 × 10^8"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9445,"m":2,"set":{"s":"phys","q":"Researchers are using an isotope of fluorine to track the movement of sugars in a corn plant. They used a PET to image the flow of sugars in the corn plant. What type of subatomic particle emitted by the isotope allows this imaging technique to map the movement of radioisotopes?","a.ax":["antielectron","e+"]}},
 {"i":118094,"m":3,"set":{"s":"chem","q":"Researchers are using an isotope of fluorine and PET imaging to track the movement of sugars in a corn plant. What isotope of fluorine was most likely used?","c.Z":"Fluorine-21","a.t":"Fluorine-18","a.l":"W"}},
 {"i":9446,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

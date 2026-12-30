@@ -646,3 +646,6 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - "How many naturally occurring elements are there?" takes 92 and 94 beside 90, as its packet meant (it only took the words "92 or 94").
 - About 580 questions with a wrong or missing word read properly now ("which of following", "valance electrons", "What it the term", "a electron", "it's" for "its"). Seven practice questions turned out to be copies of another once their words were mended, and are played once.
 - More ways to type a right answer count: "(xcosx-sinx)/x^2", "x = 19/11" or "(0, 7)" for an intercept, "20/3 rpm", "0.25 MeV and 1 MeV", "17 years old", "9.9e-5" for 99/1000000, and "Penzias and Wilson" when either is asked for.
+- Rare misspellings and wrong words are put right in 173 more questions ("pertibular capillary", "Moh's scale", "Who's experiment", "A 800 Watt motor"). 69 practice questions that were the same as another question apart from spacing or notation are played once.
+- More ways to type a right answer count: "stays the same" for NOTHING or UNCHANGED, "doubles" for a factor of 2, "granite, diorite, gabbro" for a key in numbered parts, "alpha helices and beta pleated sheets", "π:4" for π/4, and "0 J" when work is asked for.
+- Numbered parts in the wrong order ("1) diorite 2) granite" for 1. GRANITE 2. DIORITE) no longer count as right.

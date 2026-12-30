@@ -1977,7 +1977,7 @@
 "92470":{"cl":"wxyz","al":"X -- 1/4 WAVELENGTH"},
 "92471":{"cl":"wxyz","al":"Y -- QUANTIZED"},
 "92476":{"cl":"wxyz","c":{"W":"2 meters","X":"4 meters","Y":"6 meters","Z":"8 meters."},"al":"X -- 4 METERS"},
-"92477":{"q":"Whose principle or law states that each point on a wavefront may be considered a new wave source? Is it:","cl":"wxyz","c":{"W":"Snell's Law","X":"Huygen's Principle","Y":"Young's Law","Z":"Hertz's Law."},"al":"X -- HUYGEN'S PRINCIPLE"},
+"92477":{"q":"Whose principle or law states that each point on a wavefront may be considered a new wave source? Is it:","cl":"wxyz","c":{"W":"Snell's Law","X":"Huygens' Principle","Y":"Young's Law","Z":"Hertz's Law."},"al":"X -- HUYGEN'S PRINCIPLE"},
 "92478":{"al":"1250 METERS/SECOND"},
 "92479":{"cl":"wxyz","al":"Z -- DIFFRACTION"},
 "92480":{"cl":"wxyz","al":"Y -- COMPTON"},

@@ -478,7 +478,7 @@
 {"i":28844,"m":8},
 {"i":28845,"m":9},
 {"i":28846,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":28847,"m":11},
+{"i":28847,"m":11,"set":{"q":"Peter is pulling rocks up an 8-meter long inclined plane set at 30 degrees above the horizontal. In watts and to one significant figure, how much average power must Peter exert to move a 2 kilogram rock from the bottom to the top of the slope in 10 seconds?"}},
 {"i":28848,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":1,"q":"In which layer of the atmosphere is most gamma and x - ray radiation absorbed?","c":true,"c.W":"Troposphere","c.X":"Stratosphere","c.Y":"Mesosphere","c.Z":"Thermosphere","a":true,"a.t":"Thermosphere","a.l":"Z","pg":4},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
 {"i":70329,"m":3},

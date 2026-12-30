@@ -290,8 +290,6 @@
 [
 {"i":93202,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
-{"i":96298,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
-[
 {"i":93203,"m":0,"set":{"s":"chem","n":12},"sub":{"a":["t","l"]}}],
 [
 {"i":93204,"m":0,"set":{"n":13},"sub":{"a":["t","l"]}}],
@@ -418,11 +416,7 @@
 [
 {"i":96317,"m":0,"set":{"n":59,"q":"If the cos A = 1/2 and terminates in Quadrant I of the Cartesian coordinate system, in a unit circle find sin A:","c.W":"√3 / (2*√2)","c.X":"2 / √3","c.Y":"√3 / 2","c.Z":"2√3","a.t":"√3 / 2"},"sub":{"a":["t","l"]}}],
 [
-{"i":93258,"m":0,"set":{"n":60,"q":"Add the following rational expressions and give your answer in fully factored form: x/(x+2) + 4x/(x-6)","a.t":"x(5x + 2)/((x - 6)(x + 2))"}}],
-[
 {"i":93259,"m":0,"set":{"n":61,"q":"To the nearest integer, approximate the following radical expression: 5√3 - 7√5"}}],
-[
-{"i":93260,"m":0,"set":{"n":62,"q":"Solve the following inequality for x: |x+5| > -7","a.t":"ALL REAL NUMBERS","a.ax":["ALL x","(-∞, ∞)","any real number","all reals","x is any real number"]},"del":["a.ac"]}],
 [
 {"i":96318,"m":0,"set":{"n":63,"q":"Find the derivative of the function f(x)=x^2","c.W":"x^2","c.X":"2x","c.Y":"2","a.t":"2x"},"sub":{"a":["t","l"]}}],
 [
@@ -459,8 +453,6 @@
 {"i":93276,"m":0,"set":{"n":79},"sub":{"a":["t","l"]}}],
 [
 {"i":93277,"m":0,"set":{"n":80}}],
-[
-{"i":93278,"m":0,"set":{"n":81,"q":"Find the following indefinite integral: ∫ xe^x dx","a.t":"xe^x - e^x + C","a.ac":["e^x(x-1) + C"]}}],
 [
 {"i":93279,"m":0,"set":{"s":"bio","n":82},"sub":{"a":["t","l"]}}],
 [
@@ -2422,7 +2414,7 @@
 [
 {"i":94225,"m":0,"set":{"n":983,"a.t":"ARNO PENZIAS AND ROBERT WILSON, AT BELL LABS","a.ax":["PENZIAS AND WILSON AT BELL LABS","penzias and wilson at bell laboratories"]}}],
 [
-{"i":94226,"m":0,"set":{"n":984,"q":"A 875 kg car drives through a vertical frictionless loop with a radius of 32.4 meters. What minimum velocity must the car have at the top to round the loop without falling off? Take g to be 10 meters per second squared."},"sub":{"a":["t","l"]}}],
+{"i":94226,"m":0,"set":{"n":984,"q":"An 875 kg car drives through a vertical frictionless loop with a radius of 32.4 meters. What minimum velocity must the car have at the top to round the loop without falling off? Take g to be 10 meters per second squared."},"sub":{"a":["t","l"]}}],
 [
 {"i":94227,"m":0,"set":{"n":985},"sub":{"a":["t","l"]}}],
 [
@@ -2950,7 +2942,7 @@
 [
 {"i":94481,"m":0,"set":{"n":1249,"q":"A .02kg bullet is fired at 300m/s into a stationary 4kg chunk of ballistics gel, and exits at 100m/s, if the gel is on a frictionless horizontal surface, what is its speed?","a.t":"1 M/S","a.ax":["1"]}}],
 [
-{"i":94482,"m":0,"set":{"n":1250},"sub":{"a":["t","l"]}}],
+{"i":94482,"m":0,"set":{"n":1250,"q":"A 2kg object with velocity 10m/s collides with an 8kg, initially stationary object, and the 2kg object bounces back at -2m/s, how much energy has been dissipated in the collision?"},"sub":{"a":["t","l"]}}],
 [
 {"i":94483,"m":0,"set":{"n":1251},"sub":{"a":["t","l"]}}],
 [
@@ -3526,8 +3518,6 @@
 [
 {"i":94750,"m":0,"set":{"n":1540,"q":"The Leyden jar consisted of two conducting layers, usually metal foil, separated by glass or plastic. What is the glass or plastic insulator called?","a.ax":["dielectric material"]}}],
 [
-{"i":96393,"m":0,"set":{"n":1541,"a.t":"between the center and the focus"},"sub":{"a":["t","l"]}}],
-[
 {"i":94751,"m":0,"set":{"n":1542},"sub":{"a":["t","l"]}}],
 [
 {"i":94752,"m":0,"set":{"n":1543,"q":"What is the momentum of a ball thrown vertically upward when it reaches its highest point?","a.ax":["0","0 kg m/s","0 kg*m/s"]}}],
@@ -3537,8 +3527,6 @@
 {"i":96395,"m":0,"set":{"n":1545},"sub":{"a":["t","l"]}}],
 [
 {"i":96396,"m":0,"set":{"n":1546}}],
-[
-{"i":96397,"m":0,"set":{"n":1547},"sub":{"a":["t","l"]}}],
 [
 {"i":94753,"m":0,"set":{"n":1548,"q":"A car is traveling at 20 meters per second in a straight line. If the car stops in 4.0 seconds, what is its rate of deceleration?","a.t":"5.0 M/S^2","a.ax":["5","5 METERS PER SECOND SQUARED"]}}],
 [

@@ -310,7 +310,7 @@
 {"i":17222,"m":46,"set":{"a.ax":["phase rule"]}},
 {"i":17223,"m":47},
 {"i":17224,"m":48},
-{"i":17225,"m":49,"set":{"a.ax":["kg/(m s)","kg m^-1 s^-1","kg/m/s"]},"del":["a.ac"]}],
+{"i":17225,"m":49,"set":{"q":"According to Stokes’ law, the drag force on a small sphere in a viscous fluid is linearly proportional to the product of the fluid’s dynamic viscosity, the sphere’s radius, and the sphere’s velocity. What are the units of dynamic viscosity in SI base units?","a.ax":["kg/(m s)","kg m^-1 s^-1","kg/m/s"]},"del":["a.ac"]}],
 [
 {"i":17226,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":17228,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":2,"q":"Which of the following features is NOT depositional in origin?","c":true,"c.W":"Alluvial Fan","c.X":"Drumlin","c.Y":"Roche Moutonnee","c.Z":"Tombolo","a":true,"a.t":"Roche Moutonnee","a.l":"Y","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},

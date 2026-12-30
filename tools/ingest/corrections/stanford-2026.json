@@ -172,7 +172,7 @@
 {"i":68842,"m":28,"set":{"q":"Identify all of the following four types of expansion and compression steps that can be present in an ideal Carnot heat engine: 1) Adiabatic; 2) Isobaric; 3) Isochoric; 4) Isothermal."}},
 {"i":42583,"m":29,"set":{"a.t":"(√2/2)E","a.ax":["E/√2"]}},
 {"i":42584,"m":30,"set":{"q":"The primary electron acceptor in photosystem I transfers photoexcited electrons to what iron-sulfur protein that will reduce NADP+ to create NADPH?"},"del":["a.ac"]},
-{"i":42585,"m":31,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":42585,"m":31,"set":{"c.W":"Proximal peritubular capillaries"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42586,"m":32,"set":{"q":"A molecule has the formula C4H8 and contains a carbon-carbon double bond. Which of the following is capable of exhibiting cis-trans stereoisomerism?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":68844,"m":33,"set":{"q":"Which of the following factors most significantly promotes an E2 mechanism over an SN2 mechanism in an organic reaction?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42588,"m":34},

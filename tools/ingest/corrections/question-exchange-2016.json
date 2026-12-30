@@ -652,7 +652,7 @@
 [
 {"i":95324,"m":0,"set":{"n":7,"q":"What was the observation device used to gather a decade’s worth of data to determine that the density parameter of the Universe is roughly 1, implying that the Universe is flat?"},"sub":{"a":["t","l"]}}],
 [
-{"i":95325,"m":0,"set":{"n":8,"a.t":"1.74","a.ax":["1.7"]}}],
+{"i":95325,"m":0,"set":{"n":8,"a.t":"1.74","a.ax":["1.7","1.744"]}}],
 [
 {"i":95326,"m":0,"set":{"n":9,"q":"Find the first three nonzero terms in the Maclaurin series for sin^2(x).","a.t":"x^2 - 1/3x^4 + 2/45x^6"}}],
 [
@@ -2095,8 +2095,6 @@
 {"i":95957,"m":0,"set":{"n":89,"q":"What is the value of (sin^4 x + 2cos^2 x sin^2 x + cos^4 x)^2?"}}],
 [
 {"i":95959,"m":0,"set":{"n":91,"q":"In triangle ABC, AB=14, AC=13, and BC=15. Let the incenter be I. Compute CI in simplest radical form.","a.t":"√65"}}],
-[
-{"i":124937,"m":0,"set":{"n":93,"q":"Simplify (sin 15 cos 75 - cos 15 sin 75)/(cos 15 cos 75 + sin 15 sin 75).","c.W":"-√3","c.Z":"(√6 - √2)/2","a.t":"-√3"},"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}}],
 [
 {"i":95960,"m":0,"set":{"n":1,"a.t":"SCHRÖDINGER EQUATION","a.ac":["SCHRODINGER'S"],"a.ax":["SCHRODINGER EQUATION"]}}],
 [

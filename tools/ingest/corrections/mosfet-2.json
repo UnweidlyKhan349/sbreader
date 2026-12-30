@@ -479,7 +479,7 @@
 {"i":18935,"m":20,"set":{"a.ax":["colour charge","colour"]}},
 {"i":18936,"m":21},
 {"i":18937,"m":22,"set":{"s":"bio","a.ax":["goldberg-hogness box","tata element","tata"]}},
-{"i":18938,"m":23,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":18938,"m":23,"set":{"s":"bio","c.Z":"A mutation that reduces expression of GAPDH"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18939,"m":24},
 {"i":18940,"m":25,"set":{"a.t":"3,1,2"}},
 {"i":18941,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -488,7 +488,7 @@
 {"i":18944,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18945,"m":30,"set":{"a.ax":["shepherding moons","shepherd satellites"]}},
 {"i":18946,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":18947,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":18947,"m":32,"set":{"c.Z":"Reynolds number"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18948,"m":33,"set":{"q":"If the potential energy of a certain particle has formula U(x) = 3 sin x + 2 cos x, what is the force acting on the particle at x = π/2?","a.ax":["2 N","2 newtons"]}},
 {"i":18949,"m":34,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":18950,"m":35,"set":{"s":"chem"}},
@@ -509,7 +509,7 @@
 [
 {"i":44303,"m":3}],
 [
-{"i":44304,"m":27,"set":{"q":"Shripriya is playing a new version of Science Bowl. She has a 80% chance to get each tossup, which awards 6 points. If she gets the tossup, she receives a bonus that awards 18 points, which she has a 50% chance to answer correctly. If Shripriya plays one pair, what is the expected number of points she will receive?","a.t":"12"}}],
+{"i":44304,"m":27,"set":{"q":"Shripriya is playing a new version of Science Bowl. She has an 80% chance to get each tossup, which awards 6 points. If she gets the tossup, she receives a bonus that awards 18 points, which she has a 50% chance to answer correctly. If Shripriya plays one pair, what is the expected number of points she will receive?","a.t":"12"}}],
 [
 {"i":44305,"m":39,"set":{"q":"Circle A is translated 2 units to the right and 1 unit down, producing circle B with equation (x - 4)^2 + (y - 2)^2 = 12. What are the coordinates of the center of circle A?"}}],
 [

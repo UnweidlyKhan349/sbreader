@@ -160,7 +160,7 @@
 {"i":52800,"m":151,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":52801,"m":152},
 {"i":52802,"m":153,"set":{"a.ax":["ERA OF HEAVY BOMBARDMENT"]},"sub":{"a":["t","ac","ax","rj"]}},
-{"i":52803,"m":154,"set":{"q":"Star A has a temperature of 6700K, while Star B has a peak wavelength of 410 nm. Given that Wein's constant equals 2.9 × 10^-3 meters Kelvin, which of the two stars will be hotter?","a.ax":["B"]}},
+{"i":52803,"m":154,"set":{"q":"Star A has a temperature of 6700K, while Star B has a peak wavelength of 410 nm. Given that Wien's constant equals 2.9 × 10^-3 meters Kelvin, which of the two stars will be hotter?","a.ax":["B"]}},
 {"i":52804,"m":155,"set":{"a.ax":["haemolymph"]}},
 {"i":52805,"m":156,"set":{"q":"Which of the following structures found in insects performs the function most similar to that of the human pituitary gland?","c":true,"c.W":"Senilla","c.X":"Fat body","c.Y":"Corpora allata","c.Z":"Malpighian tubules","a.t":"Corpora allata","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":52806,"m":157,"set":{"a.rj":["5","d"]}},

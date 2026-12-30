@@ -380,9 +380,11 @@ test('a practice set holds no word-for-word copy of a tournament question or of 
   const { questions, meta } = loadCorpus();
   const practice = new Set(meta.tournaments.filter((t) => t.kind === 'practice').map((t) => t.slug));
   assert.ok(practice.size >= 10);
-  // Case, spacing and punctuation aside; never a math sign or a number; choices included.
+  // Case, spacing and punctuation aside ("4M" and "4M.", "20^(th)" and "20th": since December 30, 2026);
+  // never a math sign or a number; choices included.
   const key = (q) => (q.question + ' | ' + ['W', 'X', 'Y', 'Z'].map((L) => (q.choices || {})[L] || '').join(' | ')).toLowerCase()
-    .replace(/[\u2212\u2013]/g, '-').replace(/[^a-z0-9+\-=<>^/*.%\u221a\u03c0 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+    .replace(/[\u2212\u2013]/g, '-').replace(/\^\((st|nd|rd|th)\)/g, '$1').replace(/([a-z])-(?=[a-z])/g, '$1')
+    .replace(/\.(?!\d)/g, '').replace(/[^a-z0-9+\-=<>^/*.%\u221a\u221b\u03c0|]+/g, '');
   const seen = new Map();
   for (const q of questions) { const k = key(q); if (k.length < 20) continue; if (!seen.has(k)) seen.set(k, []); seen.get(k).push(q); }
   const copies = [];

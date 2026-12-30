@@ -65,7 +65,7 @@
 {"i":37728,"m":13,"set":{"q":"An evil company dumped PCBs into a chaparral environment. Which of the following species would most likely have the highest concentration of PCBs due to biomagnification?","c.Y":"Lizard"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":37729,"m":14},
 {"i":37730,"m":15},
-{"i":37731,"m":16,"set":{"a.ac":["Huygens-Fresnel principle","Huygens' wave principle"]}},
+{"i":37731,"m":16,"set":{"a.t":"Huygens’ principle","a.ac":["Huygens-Fresnel principle","Huygens' wave principle"]}},
 {"i":37732,"m":17},
 {"i":37733,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":37734,"m":19,"set":{"a.t":"1, 2, 4, 3"}},

@@ -106,7 +106,7 @@
 {"i":51748,"m":5,"set":{"a.t":"High frequency alternating currents cause the current to become unevenly distributed"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51749,"m":6,"set":{"a.ax":["circular"]}},
 {"i":51750,"m":7,"set":{"q":"Max has an upcoming AP Stats test, and he wants to optimize his grade to effort ratio. The effort he has to exert to study as a function of time can be modeled as t+1 and his score on the test as a function of time spent studying is 100-50e^-t, where t is non-negative and in hours. To the nearest hour, find the amount of time Max should spend studying in order to maximize his grade to effort ratio."}},
-{"i":51751,"m":8,"set":{"q":"By name or number, order the following three laws by increasing exponent degree for temperature in their most common forms: 1. Stefan-Boltzmann Law 2. Wein's Law 3. Rayleigh-Jeans Law"}},
+{"i":51751,"m":8,"set":{"q":"By name or number, order the following three laws by increasing exponent degree for temperature in their most common forms: 1. Stefan-Boltzmann Law 2. Wien's Law 3. Rayleigh-Jeans Law"}},
 {"i":51752,"m":9,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51753,"m":10},
 {"i":51754,"m":11,"set":{"q":"What type of ascomycetes, unlike Arjun, typically do not produce ascocarps, instead relying on mating based on the recognition of opposite mating types?","a.ac":["TRUE YEASTS"],"a.ax":["SACCHAROMYCETES"]}},

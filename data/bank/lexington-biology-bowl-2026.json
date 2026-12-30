@@ -1,6 +1,6 @@
 [
 {"rl":"Round 1","r":1,"u":"https://speriphery.com/query","q":[
-{"i":74092,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"ABC transporters are so named for their dependance on what nucleotide, which is mainly synthesized through chemiosmosis?","a":{"t":"ATP"}},
+{"i":74092,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"ABC transporters are so named for their dependence on what nucleotide, which is mainly synthesized through chemiosmosis?","a":{"t":"ATP"}},
 {"i":74093,"s":"bio","f":"MC","qt":"tossup","n":2,"q":"Which of the following terms best describes the zygote, a cell that has the ability to differentiate into any other cell type?","a":{"t":"Totipotent","l":"W"},"c":{"W":"Totipotent","X":"Pluripotent","Y":"Multipotent","Z":"Oligopotent"}},
 {"i":74094,"s":"bio","f":"SA","qt":"tossup","n":3,"q":"Sister chromatids in mitosis are held together by cohesins located at what part of the chromatids consisting of repetitive sequences?","a":{"t":"CENTROMERE"}},
 {"i":74095,"s":"bio","f":"SA","qt":"tossup","n":4,"q":"Tumors often direct the production of new blood vessels to supply them with more nutrients. What is the name for this process?","a":{"t":"ANGIOGENESIS"}},

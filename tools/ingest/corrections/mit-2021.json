@@ -96,7 +96,7 @@
 {"i":14495,"m":45,"set":{"a.t":"30π − 18√2 − 18√6"}}],
 [
 {"i":14496,"m":0},
-{"i":14497,"m":1},
+{"i":14497,"m":1,"set":{"q":"Alice wants to remove one square from an 8 by n square grid and tile the remaining squares with pieces that are made up of three squares in the shape of an L. For how many values of n less than 20 would there exist a square which she can remove from the grid such that such a tiling is possible?"}},
 {"i":14498,"m":2,"set":{"q":"In most non-primate organisms, the enzyme urate oxidase serves to catalyze the oxidation of uric acid. In cells, urate oxidase is mostly localised in the core of what organelle?"}},
 {"i":14499,"m":3},
 {"i":14500,"m":4},
@@ -215,7 +215,7 @@
 {"i":14610,"m":23,"set":{"s":"phys","a.ax":["9 space 1 time"]}},
 {"i":14611,"m":24},
 {"i":14612,"m":25},
-{"i":14613,"m":26,"set":{"c.X":"For one single transition, the peak measured at the lower magnetic field corresponds to a lower g-tensor component in the corresponding dimension","c.Y":"In the absence of hyperfine splitting, g-anisotropy accounts for different splitting patters in EPR spectroscopy","c.Z":"Different g values for the three different components of a g-tensor results in a rhombic splitting pattern","a.t":"For one single transition, the peak measured at the lower magnetic field corresponds to a lower g-tensor component in the corresponding dimension"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":14613,"m":26,"set":{"c.X":"For one single transition, the peak measured at the lower magnetic field corresponds to a lower g-tensor component in the corresponding dimension","c.Y":"In the absence of hyperfine splitting, g-anisotropy accounts for different splitting patterns in EPR spectroscopy","c.Z":"Different g values for the three different components of a g-tensor results in a rhombic splitting pattern","a.t":"For one single transition, the peak measured at the lower magnetic field corresponds to a lower g-tensor component in the corresponding dimension"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14614,"m":27,"set":{"q":"By name or number, identify all of the following 3 species which would result in one isotropic peak in EPR spectroscopy: 1) [Mn(H2O)6]^(2+) 2) [Cr(H2O)6]^(3+) 3) [Fe(H2O)6]^(2+)"}},
 {"i":14615,"m":28,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14616,"m":29,"set":{"s":"bio","q":"Researchers at MIT’s Bartel group are currently studying RNA regulation. What’s the name of the complex in bacterial cells that’s responsible for the degradation of RNA, typically mRNA?","a.ax":["RNA degradosome"]}},

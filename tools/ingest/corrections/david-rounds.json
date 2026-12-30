@@ -267,7 +267,7 @@
 {"i":6958,"m":37,"set":{"q":"What type of Diophantine Equation is x^2 - dy^2 = 1?"}},
 {"i":6959,"m":38},
 {"i":6960,"m":39,"set":{"a.t":"Both diseases are caused by the malfunction of the islets of langerhans."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":6961,"m":40,"set":{"f":"MC","q":"Given the data points of arterial blood, which of the following statements are true about the patient: pH=7.31, Pressure of CO2=35 milimeters of Mercury, and Bicarbonate concentration = 17 miliequivalent per liter:","c":true,"c.W":"Uncompensated respiratory alkalosis","c.X":"Uncompensated metabolic acidiosis;","c.Y":"Partially compensated respiratory alkalosis;","c.Z":"Partially compensated metabolic acidiosis","a.t":"Partially compensated metabolic acidiosis","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":6961,"m":40,"set":{"f":"MC","q":"Given the data points of arterial blood, which of the following statements are true about the patient: pH=7.31, Pressure of CO2=35 millimeters of Mercury, and Bicarbonate concentration = 17 miliequivalent per liter:","c":true,"c.W":"Uncompensated respiratory alkalosis","c.X":"Uncompensated metabolic acidiosis;","c.Y":"Partially compensated respiratory alkalosis;","c.Z":"Partially compensated metabolic acidiosis","a.t":"Partially compensated metabolic acidiosis","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":6962,"m":41},
 {"i":85840,"m":42,"set":{"f":"SA"}},
 {"i":6963,"m":43,"set":{"a.t":"3,2,1,4"}},

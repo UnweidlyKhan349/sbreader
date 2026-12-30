@@ -145,7 +145,7 @@
 {"i":52389,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":10,"q":"Evaluate lim_(h → 0) (e^(−1) − e^(−1−h))/h.","a":true,"a.t":"1/e","a.ax":["e^(−1)"],"pg":5},"order":["s","f","qt","n","q","a","pg"]},
 {"i":52391,"m":19},
 {"i":52392,"m":20,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":52393,"m":21,"set":{"s":"bio","q":"One of the many applications of technetium-99m is its usage in imaging conditions of the thyroid gland because uptake of technetium-99m is correlated with uptake of radioactive iodine. By name or number, identify all of the following three conditions in which uptake of radioactive iodine would increase: 1) Hashimoto’s thyroiditis, 2) Grave’s disease, 3) Jod-Basedow hyperthyroidism"}},
+{"i":52393,"m":21,"set":{"s":"bio","q":"One of the many applications of technetium-99m is its usage in imaging conditions of the thyroid gland because uptake of technetium-99m is correlated with uptake of radioactive iodine. By name or number, identify all of the following three conditions in which uptake of radioactive iodine would increase: 1) Hashimoto’s thyroiditis, 2) Graves’ disease, 3) Jod-Basedow hyperthyroidism"}},
 {"i":52394,"m":22},
 {"i":52395,"m":23,"set":{"a.t":"Wearing earplugs so as to not hear your Science Bowl team’s criticisms"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52396,"m":24},

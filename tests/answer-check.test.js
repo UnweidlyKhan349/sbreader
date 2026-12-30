@@ -1811,3 +1811,49 @@ test('the key said another way: run-together products, intercepts, units on a li
   for (const t of ['0.95 m', '1.05 meters', '95 cm']) right('100 CENTIMETERS', t, mark, ['BETWEEN 90-110 CENTIMETERS']);
   for (const t of ['2 m', '0.95 cm', '0.95 kg']) wrong('100 CENTIMETERS', t, mark, ['BETWEEN 90-110 CENTIMETERS']);
 });
+
+// A third sample of 300 (December 30, 2026).
+test('the key said another way: no change, doubles, numbered parts, plurals in a list, refused signs', () => {
+  const grade = (key, typed, question = 'What is it?', accept = [], reject = []) => checkAnswer({ format: 'SA', question, answer: { text: key, accept, reject } }, typed);
+  const right = (...a) => assert.equal(grade(...a).correct, true, a.join(' | ')), wrong = (...a) => assert.equal(grade(...a).correct, false, a.join(' | '));
+  const bob = 'What happens to the period of a simple pendulum when the mass of the pendulum bob is doubled?';
+  for (const t of ['stays the same', 'it remains the same', 'unchanged', 'remains constant', 'unaffected', 'no change']) right('NOTHING', t, bob);
+  for (const t of ['doubles', 'it increases', 'halves']) wrong('NOTHING', t, bob);
+  wrong('NOTHING', 'unchanged', 'What is found inside a perfect vacuum?');
+  const factor = 'By what factor does the magnetic field at that point increase?';
+  for (const t of ['doubles', 'it doubles', 'twice']) right('2', t, factor);
+  for (const t of ['triples', 'halves']) wrong('2', t, factor);
+  wrong('2', 'doubles', 'By what factor does the force decrease?');
+  const rocks = 'Name the intrusive equivalents of the following extrusive igneous rocks: 1. rhyolite 2. andesite 3. basalt';
+  for (const t of ['granite, diorite, gabbro', 'granite; diorite; gabbro', '1) granite 2) diorite 3) gabbro']) right('1. GRANITE 2. DIORITE 3. GABBRO', t, rocks);
+  for (const t of ['diorite, granite, gabbro', 'granite, diorite', '1) granite 2) gabbro 3) diorite']) wrong('1. GRANITE 2. DIORITE 3. GABBRO', t, rocks);
+  const scid = '1) VDJ Recombination; 2) T-Cell Receptor Excision Circles (TRECs); 3) Adenosine Deaminase (ADA)';
+  for (const t of ['1) VDJ recombination 2) TRECs 3) adenosine deaminase', 'VDJ recombination, TREC, ADA']) right(scid, t, 'Answer the following 3 questions.');
+  for (const t of ['VDJ recombination, plasmids, ADA', 'VDJ recombination, TRECs']) wrong(scid, t, 'Answer the following 3 questions.');
+  wrong('1) Trehalose; 2) Alpha-1,1; 3) Blue', 'Trehalose; Alpha-1,1', 'Answer the following 3 questions.');
+  wrong('1) Triclinic, 3) Orthorhombic, AND 4) Hexagonal', '1) Triclinic 2) Orthorhombic 3) Hexagonal', 'Which are Bravais lattices? 1) Triclinic 2) Uniclimic 3) Orthorhombic 4) Hexagonal');
+  const folds = 'What are the two most common protein secondary structures?';
+  right('Alpha helix and Beta pleated sheet', 'alpha helices and beta pleated sheets', folds);
+  wrong('Alpha helix and Beta pleated sheet', 'alpha helices and beta barrels', folds);
+  // a refused answer that differs only in its signs isn't the one typed
+  const parts = 'What is the indefinite integral of (x^2) * cos(x) with respect to x?', refused = ['x^2 sin x-2x cos x + 2 sin x + C'];
+  right('x^2*sin(x) + 2x*cos(x)-2sin(x) + C', 'x^2sinx+2xcosx-2sinx+C', parts, [], refused);
+  for (const t of ['x^2sinx-2xcosx+2sinx+C', 'x^2sinx-2xcosx-2sinx+C']) wrong('x^2*sin(x) + 2x*cos(x)-2sin(x) + C', t, parts, [], refused);
+  assert.equal(grade('9 + 4√5', '9 - 4√5', 'What is it?', [], ['9-4√5']).rejected, true);
+  for (const t of ['2 cosh pi', '2coshpi', '2 cosh(pi)']) right('2cosh(π)', t, 'What is the value of f(π)?');
+  for (const t of ['2 sinh pi', 'cosh pi']) wrong('2cosh(π)', t, 'What is the value of f(π)?');
+  const share = 'What is the ratio of the area of the circle to the area of the square?';
+  right('π/4', 'pi:4', share);
+  wrong('π/4', '4:pi', share);
+  const axle = 'What is the ideal mechanical advantage of a wheel and axle?';
+  right('100', '100:1', axle);
+  wrong('100', '1:100', axle);
+  wrong('4', '4:1', 'What force, in newtons, is needed to lift the load if the lever has a mechanical advantage of 5?');
+  const ramps = 'What is the difference in the work done, if a ball is rolled up both planes?';
+  for (const t of ['0 J', '0 joules']) right('0', t, ramps);
+  for (const t of ['0 newtons', '5 J']) wrong('0', t, ramps);
+  wrong('0', '0 meters', 'The solubility is proportional to the concentration of silver chloride raised to what power?');
+  const paper = 'What is the minimum total folds so the paper is at least 1 meter tall?';
+  right('21', '21 folds', paper);
+  for (const t of ['22 folds', '21 sheets']) wrong('21', t, paper);
+});
