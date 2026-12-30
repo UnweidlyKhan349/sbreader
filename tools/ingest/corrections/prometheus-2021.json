@@ -752,7 +752,7 @@
 {"i":23750,"m":0,"set":{"q":"What is the numerical coefficient of the third term in the binomial expansion of (2x + 3y)^5?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69381,"m":1,"set":{"q":"2^50 is closest to which of the following powers of 10?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23752,"m":2,"set":{"q":"How many distinct signals are present in the 1H NMR spectrum of neopentane?"}},
-{"i":23753,"m":3,"set":{"q":"In thin layer chromatography, what value is defined as the ratio between the distance traveled of the component to that of the solvent?","a.ac":["R f"],"a.ax":["retardation factor"]}},
+{"i":23753,"m":3,"set":{"q":"In thin layer chromatography, what value is defined as the ratio between the distance traveled of the component to that of the solvent?","a.ac":["R f","rf value"],"a.ax":["retardation factor"]}},
 {"i":23754,"m":4,"set":{"a.ax":["methane clathrates","methane hydrate","gas hydrates"]}},
 {"i":23755,"m":5,"set":{"q":"The difference between a laccolith and a sill is most directly caused by which of the following properties of a magma?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23756,"m":6,"set":{"q":"Which of the following neurotransmitters is considered a biogenic amine?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

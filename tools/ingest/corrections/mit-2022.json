@@ -51,7 +51,7 @@
 {"i":15056,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15057,"m":15,"set":{"q":"How many stereoisomers are possible for a molecule of 2,3,4-pentanetriol?"}},
 {"i":15058,"m":16,"set":{"q":"What term describes the crescent-shaped gouges made when boulders are dragged along the base of a glacier?"}},
-{"i":15059,"m":17,"set":{"a.t":"2,1,3"}},
+{"i":15059,"m":17,"set":{"a.t":"2,1,3","a.ac":["AAIW, NADW, AABW"]}},
 {"i":15060,"m":18,"set":{"s":"phys"}},
 {"i":15061,"m":19,"set":{"s":"phys"}},
 {"i":15062,"m":20,"set":{"q":"Solve the following equation over the complex numbers: z^2 = −8 i.","a.t":"z = 2 − 2 i, −2 + 2 i","a.ax":["2-2i, -2+2i","2-2i and -2+2i","+/-(2-2i)"]}},

@@ -558,7 +558,7 @@
 {"i":14944,"m":37,"set":{"a.ax":["Forbes bands"]}},
 {"i":14945,"m":38,"set":{"a.rj":["osteocytes or osteoclasts"]}},
 {"i":14946,"m":39,"set":{"c.X":"Progesterone","c.Z":"Androsterone"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":14947,"m":40,"set":{"a.ax":["kelvin-stokes theorem"]}},
+{"i":14947,"m":40,"set":{"a.ax":["kelvin-stokes theorem"],"a.ac":["curl theorem"]}},
 {"i":70913,"m":41,"set":{"q":"What is the integral of the flux of the vector field xî+y ĵ+z k̂ out of a sphere centered at the origin of radius 2?"}},
 {"i":14949,"m":42,"set":{"a.t":"The standard reduction potential at pH 7 is higher than the standard reduction potential at pH 14"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":14950,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

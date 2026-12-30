@@ -258,7 +258,7 @@
 {"rl":"Earth Science","r":null,"u":"https://scibowldb.com/tossup/6399","q":[
 {"i":96291,"s":"ess","f":"MC","qt":"tossup","n":10,"q":"Which of the following is a well known hanging trough waterfall?","c":{"W":"Yosemite Falls","X":"Niagara Falls","Y":"Victoria Falls","Z":"Yellowstone Falls"},"a":{"t":"Yosemite Falls","l":"W"}}]},
 {"rl":"Earth Science","r":null,"u":"https://scibowldb.com/bonus/6399","q":[
-{"i":96292,"s":"ess","f":"SA","qt":"bonus","n":11,"q":"What clay mineral is produced by the alteration of potash feldspar also used in ceramics?","a":{"t":"Kaolinite"}}]},
+{"i":96292,"s":"ess","f":"SA","qt":"bonus","n":11,"q":"What clay mineral is produced by the alteration of potash feldspar also used in ceramics?","a":{"t":"Kaolinite","ac":["kaolin","china clay"]}}]},
 {"rl":"Earth Science","r":null,"u":"https://scibowldb.com/tossup/6400","q":[
 {"i":96293,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"Which of the following describes the appearance of a mineral in transmitted light?","c":{"W":"Porosity","X":"Translucence","Y":"Opaqueness","Z":"Diaphaneity"},"a":{"t":"Diaphaneity","l":"Z"}}]},
 {"rl":"Earth Science","r":null,"u":"https://scibowldb.com/bonus/6400","q":[
@@ -460,7 +460,7 @@
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6679","q":[
 {"i":93277,"s":"math","f":"SA","qt":"bonus","n":80,"q":"In linear algebra, an operation is defined on two vector spaces over the same field to construct a vector space whose dimension is the product of the dimensions of the original spaces. What is this product called?","a":{"t":"Tensor product"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6702","q":[
-{"i":93278,"s":"math","f":"SA","qt":"bonus","n":81,"q":"Find the following indefinite integral: ∫ xe^x dx","a":{"t":"xe^x - e^x + C"}}]},
+{"i":93278,"s":"math","f":"SA","qt":"bonus","n":81,"q":"Find the following indefinite integral: ∫ xe^x dx","a":{"t":"xe^x - e^x + C","ac":["e^x(x-1) + C"]}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6718","q":[
 {"i":93279,"s":"bio","f":"MC","qt":"tossup","n":82,"q":"The molecule Acetyl Coenzyme A is most likely used in which of the following cycles:","c":{"W":"Calvin Cycle","X":"Water Cycle","Y":"Citric Acid Cycle","Z":"Nitrogen Cycle"},"a":{"t":"Citric Acid Cycle","l":"Y"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6718","q":[
@@ -564,7 +564,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6753","q":[
 {"i":93328,"s":"phys","f":"SA","qt":"bonus","n":46,"q":"A particle with charge +1 mC is moving at 100 m/s through a field of 10 T that is angled 30° away. What is the force on the particle?","a":{"t":"0.5 NEWTONS","ax":["0.5 N","0.5"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6754","q":[
-{"i":93329,"s":"phys","f":"SA","qt":"tossup","n":47,"q":"Velocity is considered to be the derivative of position. What is the third derivative of position?","a":{"t":"JERK"}}]},
+{"i":93329,"s":"phys","f":"SA","qt":"tossup","n":47,"q":"Velocity is considered to be the derivative of position. What is the third derivative of position?","a":{"t":"JERK","ac":["jolt"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6754","q":[
 {"i":93330,"s":"phys","f":"MC","qt":"bonus","n":48,"q":"An object at rest experiences a jerk of 2 m/s^3. What distance does the object travel in the first 9 seconds?","c":{"W":"81 meters","X":"243 meters","Y":"729 meters","Z":"27 meters"},"a":{"t":"243 meters","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6755","q":[
@@ -1382,7 +1382,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6966","q":[
 {"i":93721,"s":"phys","f":"SA","qt":"tossup","n":456,"q":"\"A hot solid object produces light with a continuous spectrum,\" is one of what physicist’s three laws of spectroscopy?","a":{"t":"GUSTAV KIRCHHOFF","ax":["KIRCHHOFF","gustav robert kirchhoff"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6966","q":[
-{"i":93722,"s":"phys","f":"SA","qt":"bonus","n":457,"q":"Kirchhoff's Junction Rule is equivalent to a statement of what conservation law?","a":{"t":"THE LAW OF CONSERVATION OF ELECTRICAL CHARGE","ac":["CONSERVATION OF CHARGE"],"ax":["THE LAW OF CONSERVATION OF ELECTRIC CHARGE","CHARGE CONSERVATION"]}}]},
+{"i":93722,"s":"phys","f":"SA","qt":"bonus","n":457,"q":"Kirchhoff's Junction Rule is equivalent to a statement of what conservation law?","a":{"t":"THE LAW OF CONSERVATION OF ELECTRICAL CHARGE","ac":["CONSERVATION OF CHARGE","electric charge"],"ax":["THE LAW OF CONSERVATION OF ELECTRIC CHARGE","CHARGE CONSERVATION"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6967","q":[
 {"i":93723,"s":"phys","f":"SA","qt":"tossup","n":458,"q":"The Sun is a white star. Why does it appear yellow when seen from the Earth?","a":{"t":"RAYLEIGH SCATTERING REMOVES THE SHORTER (BLUE) WAVELENGTHS FROM ITS DIRECT LIGHT","ac":["RAYLEIGH SCATTERING","BLUE LIGHT IS SCATTERED"],"ax":["BLUE LIGHT IS SCATTERED AWAY","SCATTERING OF BLUE LIGHT","THE ATMOSPHERE SCATTERS BLUE LIGHT"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6968","q":[

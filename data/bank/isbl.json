@@ -248,7 +248,7 @@
 {"rl":"Replacements RR1","r":1,"u":"https://oly.mehvix.com/pdfs/scibowl/ISBL/ALL%20Replacements.pdf","q":[
 {"i":55351,"s":"ess","f":"SA","qt":"tossup","n":1,"q":"Order the following 3 minerals in order of increasing hardness. I. Graphite; II. Orthoclase; III. Corundum;","a":{"t":"I, II, III"},"pg":1},
 {"i":55352,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"Order the following four moons in terms of increasing mass. I. Ganymede; II. Deimos; III. Earth’s Moon; IV. Enceladus","a":{"t":"II, IV, III, I"},"pg":1},
-{"i":55353,"s":"bio","f":"SA","qt":"tossup","n":3,"q":"During which phase of meiosis does crossing-over occur?","a":{"t":"PROPHASE I","rj":["PROPHASE"],"ax":["meiosis I prophase","prophase of meiosis I"]},"pg":1},
+{"i":55353,"s":"bio","f":"SA","qt":"tossup","n":3,"q":"During which phase of meiosis does crossing-over occur?","a":{"t":"PROPHASE I","rj":["PROPHASE"],"ax":["meiosis I prophase","prophase of meiosis I"],"ac":["pachytene"]},"pg":1},
 {"i":55354,"s":"bio","f":"SA","qt":"bonus","n":4,"q":"Male stickleback fish will not attack fish without red stripes, but will attack unrealistic fish models with red stripes. This is an example of what type of behavior?","a":{"t":"FIXED ACTION PATTERN","ac":["FAP"]},"pg":1},
 {"i":55355,"s":"chem","f":"MC","qt":"tossup","n":5,"q":"A certain reaction has a rate constant with units 1 over molar seconds. The order of the reaction is","a":{"t":"Second","l":"X"},"c":{"W":"First","X":"Second","Y":"Third","Z":"Zeroth"},"pg":1},
 {"i":55356,"s":"chem","f":"SA","qt":"bonus","n":6,"q":"Free rotation about single bonds is characteristic of what VSEPR hybridization?","a":{"t":"sp^3"},"pg":1},

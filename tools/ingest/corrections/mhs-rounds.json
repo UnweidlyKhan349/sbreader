@@ -769,7 +769,7 @@
 [
 {"i":13717,"m":0,"set":{"a.ax":["change in momentum","momentum change","change of momentum"]}},
 {"i":13718,"m":1,"set":{"a.t":"318 Hz"}},
-{"i":13719,"m":2,"set":{"a.ax":["A and B"]}},
+{"i":13719,"m":2,"set":{"a.ax":["A and B"],"a.ac":["a ring and b ring"]}},
 {"i":13720,"m":3,"set":{"q":"The presence of Uranus’ rings was discovered because of which of the following phenomena, where the rings block the light of a background star?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13722,"m":5,"set":{"c.W":"2000 - 2400","c.X":"2400 - 2800","c.Y":"2800 - 3200","c.Z":"3200 - 3600","a.t":"3200 - 3600"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":13721,"m":4,"set":{"q":"According to VSEPR theory, what two molecular geometries are shared between the trigonal bipyramidal and octahedral electron pair geometries?"}},

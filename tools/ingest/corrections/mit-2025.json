@@ -886,7 +886,7 @@
 {"i":17821,"m":46,"set":{"a.ax":["principle of least time","fermat's principle of least time"]}},
 {"i":17822,"m":47,"set":{"a.ax":["half a second"]}},
 {"i":17823,"m":48},
-{"i":17824,"m":49,"set":{"a.ax":["trigonal pyramid"]}}],
+{"i":17824,"m":49,"set":{"a.ax":["trigonal pyramid"],"a.ac":["triangular pyramidal"]}}],
 [
 {"i":51637,"m":4,"set":{"q":"The point (−3, 8) is rotated 90° clockwise around the origin, then reflected across the line y = x. What is the coordinates of the image of these transformations?","a.rj":["(8, 3)"]}}],
 [

@@ -454,7 +454,7 @@
 {"i":29370,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29371,"m":38,"set":{"a.ax":["TATA","goldberg-hogness box","tata element"]}},
 {"i":29372,"m":39,"set":{"a.ac":["18.75%"]}},
-{"i":29373,"m":40,"set":{"a.ax":["trigonal pyramid"]}},
+{"i":29373,"m":40,"set":{"a.ax":["trigonal pyramid"],"a.ac":["triangular pyramidal"]}},
 {"i":29374,"m":41},
 {"i":29376,"m":43},
 {"i":29378,"m":45,"set":{"q":"A car begins from rest and accelerates from rest at a rate of 4.5 m/s^2 until it has traveled 100 m. In m/s, what is the final velocity of the car?","a.ax":["30 m/s"]}}],

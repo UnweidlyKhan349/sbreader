@@ -211,7 +211,7 @@
 {"i":41836,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41837,"m":16,"set":{"a.ax":["Feynman graphs"]},"del":["a.ac"]},
 {"i":41838,"m":17},
-{"i":41839,"m":18,"set":{"a.ax":["reverse dip-slip fault"]}},
+{"i":41839,"m":18,"set":{"a.ax":["reverse dip-slip fault"],"a.ac":["thrust fault"]}},
 {"i":41840,"m":19},
 {"i":41841,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41842,"m":21,"set":{"a.t":"46"}},

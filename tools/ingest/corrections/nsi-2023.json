@@ -116,7 +116,7 @@
 {"i":42273,"m":37}],
 [
 {"i":42274,"m":1,"set":{"q":"Which effect describes the deformation of a material when subjected to a force or stress and states that a material will experience a proportional contraction or expansion in the perpendicular direction?"}},
-{"i":42275,"m":2},
+{"i":42275,"m":2,"set":{"a.ac":["cooperative binding"]}},
 {"i":42276,"m":3},
 {"i":42277,"m":4,"set":{"s":"bio","q":"Despite constantly evolving and adapting, species have had a relatively constant chance for extinction. What is the hypothesis that explains this fact by stating that species must constantly evolve and adapt simply to remain on equal footing with competing species?","a.ax":["red queen effect"]}},
 {"i":42278,"m":5,"set":{"s":"bio"}},

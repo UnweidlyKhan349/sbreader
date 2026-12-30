@@ -301,7 +301,7 @@
 {"i":52540,"m":12,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52541,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52542,"m":14,"set":{"q":"Oscar wants to create a Daniell cell as a gift for Daniel helping him with his electrochemistry homework. If the half reaction Zn^(2+) + 2e^- → Zn has a standard cell potential of -0.76V, and Cu^(2+) + 2e^- → Cu has a standard cell potential +0.34V, what is the standard cell potential of a Daniell cell, with a Zinc anode and Copper cathode in volts?"}},
-{"i":52543,"m":15,"set":{"a.ax":["work-kinetic energy theorem"]}},
+{"i":52543,"m":15,"set":{"a.ax":["work-kinetic energy theorem"],"a.ac":["work-energy principle"]}},
 {"i":52544,"m":16},
 {"i":52545,"m":17,"set":{"q":"Simplify the following expression: (8x/(3y)) · (6y/(4x^2))"}},
 {"i":52546,"m":18,"set":{"q":"Name all of the following three quadratics that have a root of 5 1) x^2 − 6x − 5 2) 2x^2 − 13x + 15 3) x^2 − 8x + 15"}},
@@ -367,7 +367,7 @@
 {"i":52605,"m":35,"set":{"a.ax":["gravity and spring force"]}},
 {"i":52606,"m":36,"set":{"a.t":"24/7 and 32/7 volts","a.ax":["24/7 V and 32/7 V","24/7, 32/7"]}}],
 [
-{"i":52607,"m":0,"set":{"a.ax":["n-doped"]}},
+{"i":52607,"m":0,"set":{"a.ax":["n-doped"],"a.ac":["N"]}},
 {"i":52608,"m":1},
 {"i":52609,"m":2,"set":{"q":"Which of the following values of f'(c) is guaranteed by the function f(x) = x^2 + 3x + 5 on the interval 1 to 5?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52610,"m":3,"set":{"a.ac":["0.125","12.5%"]}},

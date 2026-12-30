@@ -120,7 +120,7 @@
 {"i":28478,"m":8},
 {"i":28479,"m":9},
 {"i":28480,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":28481,"m":11,"set":{"q":"Parallel to glycolysis, what anabolic pathway takes in glucose - 6-phosphate and produces NADPH and ribose - 5-phosphate?","a.ax":["pentose phosphate shunt","PPP","hexose monophosphate shunt"]}},
+{"i":28481,"m":11,"set":{"q":"Parallel to glycolysis, what anabolic pathway takes in glucose - 6-phosphate and produces NADPH and ribose - 5-phosphate?","a.ax":["pentose phosphate shunt","PPP","hexose monophosphate shunt"],"a.ac":["HMP shunt"]}},
 {"i":28482,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":7,"q":"Connor measures diatomic oxygen gas at 300 K. Which of the following temperatures would his sample of sulfur dioxide gas have to be at so that the gas molecules have the same root mean square velocity?","c":true,"c.W":"150 K","c.X":"300 K","c.Y":"600 K","c.Z":"1200 K","a":true,"a.t":"600 K","a.l":"Y","pg":5},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":28483,"m":12,"set":{"c.W":"The sp hybridized nitrogen on cyanide attacks the sp^2 hybridized carbon on formaldehyde","c.X":"The sp hybridized nitrogen on cyanide attacks the sp^3 hybridized carbon on formaldehyde","c.Y":"The sp hybridized carbon on cyanide attacks the sp^2 hybridized carbon on formaldehyde","c.Z":"The sp hybridized carbon on cyanide attacks the sp^3 hybridized carbon on formaldehyde","a.t":"The sp hybridized carbon on cyanide attacks the sp^2 hybridized carbon on formaldehyde"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28484,"m":13},

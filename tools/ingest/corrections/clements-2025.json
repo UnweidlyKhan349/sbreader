@@ -324,7 +324,7 @@
 {"i":38608,"m":40},
 {"i":38609,"m":41},
 {"i":38610,"m":42},
-{"i":38611,"m":43},
+{"i":38611,"m":43,"set":{"a.ac":["MOHOROVICIC","MOHO","MOHO DISCONTINUITY","M-discontinuity"]}},
 {"i":38612,"m":44,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":38613,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -353,7 +353,7 @@
 {"i":38636,"m":23},
 {"i":38637,"m":24,"set":{"a.ac":["RIBULOSE 1-5 BISPHOSPHATE CARBOXYLASE OXYGENASE","ribulose bisphosphate carboxylase oxygenase"],"a.ax":["ribulose bisphosphate carboxylase","RuBP carboxylase oxygenase","rubp carboxylase"]}},
 {"i":38638,"m":25,"set":{"q":"Which protein has a quaternary protein structure?","c":true,"c.W":"Hemoglobin","c.X":"Prion","c.Y":"Cytochrome c","c.Z":"Lysozyme","a.t":"Hemoglobin","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
-{"i":38639,"m":26},
+{"i":38639,"m":26,"set":{"a.ac":["d2sp3"]}},
 {"i":38640,"m":27},
 {"i":38641,"m":28,"set":{"c.W":"μ^− → e^− + ν + ν̄ (negative muon to electron, neutrino, and antineutrino)","c.X":"μ^− → e^− + γ (negative muon to electron and photon)","c.Y":"μ^+ → e^+ + ν + ν̄ (positive muon to positron, neutrino, and antineutrino)","c.Z":"π^+ → μ^+ + ν_μ (positive pion to positive muon and muon neutrino)","a.t":"μ^− → e^− + γ (negative muon to electron and photon)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":38642,"m":29,"set":{"a.ac":["STRONG, ELECTROMAGNETIC, WEAK"]}},

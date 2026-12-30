@@ -136,7 +136,7 @@
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3585","q":[
 {"i":89092,"s":"bio","f":"MC","qt":"bonus","n":10,"q":"Which of the following responses do auxins NOT typically produce in plants:","c":{"W":"cell elongation","X":"fruit maturation","Y":"xylem differentiation","Z":"pollen tube growth"},"a":{"t":"pollen tube growth","l":"Z"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3586","q":[
-{"i":89093,"s":"chem","f":"SA","qt":"tossup","n":11,"q":"What molecule is characteristically prevalent in sour milk and tired muscles?","a":{"t":"LACTIC ACID"}}]},
+{"i":89093,"s":"chem","f":"SA","qt":"tossup","n":11,"q":"What molecule is characteristically prevalent in sour milk and tired muscles?","a":{"t":"LACTIC ACID","ac":["lactate"]}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3586","q":[
 {"i":89094,"s":"chem","f":"MC","qt":"bonus","n":11,"q":"Which of the following has the same electron configuration as neon:","c":{"W":"Ar","X":"F","Y":"Cl^-","Z":"Na^+"},"a":{"t":"Na^+","l":"Z"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3587","q":[
@@ -308,7 +308,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3629","q":[
 {"i":89178,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"Give the common name for the phenomenon which is the result of sunlight reflecting off the Earth and faintly illuminating the darkened portion of the moon:","a":{"t":"EARTHSHINE","ax":["ashen glow","Da Vinci glow"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3630","q":[
-{"i":89179,"s":"math","f":"SA","qt":"tossup","n":5,"q":"In statistics, what is the common term for the square root of the variance?","a":{"t":"STANDARD DEVIATION"}}]},
+{"i":89179,"s":"math","f":"SA","qt":"tossup","n":5,"q":"In statistics, what is the common term for the square root of the variance?","a":{"t":"STANDARD DEVIATION","ac":["std dev","sd"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3630","q":[
 {"i":89180,"s":"math","f":"SA","qt":"bonus","n":5,"q":"Rounded off to the nearest whole year, how many years would it take for your money to double in an investment that was increasing with an annual compound rate of 3.5%?","a":{"t":"20 YEARS"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3631","q":[
@@ -696,7 +696,7 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3728","q":[
 {"i":89373,"s":"phys","f":"MC","qt":"tossup","n":3,"q":"Which of the following is NOT an example of a transverse wave:","c":{"W":"ocean wave","X":"light wave","Y":"microwave","Z":"sound wave"},"a":{"t":"sound wave","l":"Z"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3728","q":[
-{"i":89374,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"What is the following statement most commonly known as: “A body immersed in a fluid is supported by a force equal to the weight of the fluid it displaces.”","a":{"t":"ARCHIMEDES’ PRINCIPLE"}}]},
+{"i":89374,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"What is the following statement most commonly known as: “A body immersed in a fluid is supported by a force equal to the weight of the fluid it displaces.”","a":{"t":"ARCHIMEDES’ PRINCIPLE","ac":["Archimedes' law"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3729","q":[
 {"i":89375,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"An emission or bright line spectrum consists of:","c":{"W":"a series of bright lines superimposed on a black or continuous background","X":"a series of bright and dark lines superimposed on a black-lined grid","Y":"a series of faint black lines superimposed on a bright background","Z":"a circular array of dark ring patterns on a bright background"},"a":{"t":"a series of bright lines superimposed on a black or continuous background","l":"W"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3729","q":[

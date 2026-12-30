@@ -1036,6 +1036,14 @@ The owner asked for isobowl links to use its `/packets` address. isobowl.com had
 - **Accepts added** (374 questions, 483 accepts): the same answer said in full, where another question already takes it so: `Sirius A`, `lung surfactant`, `supernova explosion`, `pioneer species`, `induced fit theory`, scientists' full names on questions that ask who (`Wilhelm Conrad Roentgen`, `Lord Rutherford`). They came from 652 pairs of alike questions, read one by one. Left out because they say less or more than the key: `cultural eutrophication`, `wind erosion` for the agent WIND, `type II supernova`, `classical Hall effect`, `anterior pituitary`.
 - **Checked**: the old and the new grader were given the same right answers to every question, about 1.7 million, and the same wrong ones for three fortieths of the bank. No right answer was lost and no more wrong ones pass. It was this comparison that showed `dioxygen` for OXYGEN and a few others should stay Close. `node tools/look-alikes.js` keeps the list of words up to date.
 
+### More names for the same answer, and three broken accept lists (December 30, 2026)
+
+- **434 accepts on 334 questions**: other everyday names a player types for the key, each checked to mean the same thing in its question. `calciferol` for VITAMIN D, `Messier 31` and `NGC 224` for ANDROMEDA, `propan-2-one` for ACETONE, `oxyntic cells` for PARIETAL CELLS, `gill cover` for OPERCULUM, `degeneracy pressure` for ELECTRON DEGENERACY, `760 torr`, `66.5 degrees` for the Arctic Circle keyed `66 DEGREES, 32 MINUTES NORTH`. Two that lean on the question: `thrust fault` for REVERSE FAULT and `producer` for AUTOTROPH.
+- **Three accept lists had been cut at a comma**, so that half an answer passed (found by looking for accepts that are each only a piece of the key):
+  - NSB Regs, "Organolithium reagents can be reacted with salts made from which element to form a Gilman reagent? Specify both the element and its oxidation state." (`COPPER 1+`): the packet's `ACCEPT: COPPER, 1` is one answer and had become two, `COPPER` and `1`.
+  - Mira Loma, "A large metal rod 5 m long … What is Young's modulus for this metal?" (`4 × 10^5 Pa`): `400,000 Pa` had become `400` and `000 Pa`.
+  - Stuyvesant, "State all the group numbers which consist of the representative elements." (`1,2,13,14,15,16,17, and 18`): `1-2, 13-18` had become `1-2` and `13-18`.
+
 ## Project conventions and hard-won lessons
 
 - **Never trust file or folder names.** The FE!M 2025 Drive file "DE1.pdf" was internally "Round 6". The Moose folder held DAST files (its copies were later merged away in the duplicate audit). Lexington's "Round 8.pdf" carried a leftover "[ROUND 3]" header. Always confirm by content.

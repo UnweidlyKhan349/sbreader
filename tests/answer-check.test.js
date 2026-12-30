@@ -1614,3 +1614,66 @@ test('words around the whole key: right when they add nothing, wrong when they n
     for (const [key, typed, asked] of list) assert.equal(grade(key, typed, asked), want, `${typed} for ${key}`);
   }
 });
+
+test('a short answer said out loud, in the unit asked for, or as an interval', () => {
+  const grade = (key, typed, question, accept = []) => {
+    const r = checkAnswer({ ...sa(key, { accept }), question }, typed);
+    return r.correct ? 'right' : r.close ? 'close' : 'wrong';
+  };
+  const right = [
+    ['81 AND 124', 'eighty-one and one hundred twenty-four', 'What are the two numbers?'],
+    ['5/3', 'five thirds', 'What is the slope of the line?'],
+    ['48', '48 mph', 'What was her average speed, in miles per hour?'],
+    ['8', '8 inches', 'What is the length of the side, in inches?'],
+    ['120', '120 degrees', 'What is the degree measure of each interior angle of a regular hexagon?'],
+    ['x < -2', '(-inf, -2)', 'Solve the following inequality: 3 - 6x > 15'],
+    ['x < -2', 'less than -2', 'Solve the following inequality: 3 - 6x > 15'],
+    ['HENRY', 'H', 'What is the SI unit of inductance?'],
+    ['5', 'fifth', 'The function is a polynomial of what degree?'],
+    ['80', '75', 'About what percent is it?', ['ANY VALUE FROM 70 TO 90']],
+    ['12 HOURS AND 25 MINUTES', '12:20', 'What is the time from one high tide to the next, in hours and minutes?', ['ANY ANSWER BETWEEN: 12:15 AND 12:45']],
+  ];
+  const wrong = [
+    ['81 AND 124', 'eighty-one and one hundred twenty-five', 'What are the two numbers?'],
+    ['48', '48 km/h', 'What was her average speed, in miles per hour?'],
+    ['600', '600 degrees', 'What is the area of a triangle with an angle measure of 30 degrees?'],
+    ['10', '10 degrees', 'To the nearest arcsecond, what parallax angle does it have?'],
+    ['36', '36 squared', 'How many 2 x 2 squares are there?'],
+    ['x < -2', '(-2, inf)', 'Solve the following inequality: 3 - 6x > 15'],
+    ['80', '95', 'About what percent is it?', ['ANY VALUE FROM 70 TO 90']],
+    ['6x^2 sin x + 2x^3 cos x', '7x^2 sin x + 2x^3 cos x', 'What is the derivative of 2x^3 sin x?'],
+  ];
+  for (const [key, typed, asked, accept] of right) assert.equal(grade(key, typed, asked, accept), 'right', `${typed} for ${key}`);
+  for (const [key, typed, asked, accept] of wrong) assert.notEqual(grade(key, typed, asked, accept), 'right', `${typed} for ${key}`);
+});
+
+test('half of an answer, or a number out of another form of it, does not pass', () => {
+  const passes = (key, typed, question, accept = []) => checkAnswer({ ...sa(key, { accept }), question }, typed).correct;
+  const wrong = [
+    ['A AND B', 'B', 'The Cassini division is located between which two rings of Saturn?'],
+    ['+2, OCTAHEDRAL', '+2', 'Answer the following two questions: 1. What is the oxidation state? 2. What is the geometry?'],
+    ['5 m/s TO THE LEFT', '5', "What is block A's speed and in what direction is it moving?", ['5 m/s left']],
+    ['SOUTH AT 3.3 M/S', '3.3', 'In which direction do the players move and at what speed?', ['3.3 M/S SOUTH']],
+    ['1 m/s', 'm/s', 'What is the final speed of the object?'],
+    ['NITRIC OXIDE', 'N', 'What gas makes blood vessels widen?'],
+    ['100 CALORIES', '418', 'How much heat is needed to warm 10 grams of water by 10 degrees Celsius?', ['418 JOULES']],
+    ['0.04', '4', 'What is the frequency of the recessive phenotype?', ['4%']],
+    ['1.8 × 10^-12', '1.8', 'In farads, what is the capacitance?', ['1.8 picofarads']],
+    ['TRIPLE ALPHA PROCESS', '3', 'By what process do stars fuse helium into carbon?', ['3 alpha process']],
+    ['2sec^2xtanx', '2', 'What is the second derivative of the function y = tan x?'],
+    ['A + 7', '7', 'In terms of A, what is the average of the 9 integers?'],
+    ['4f', '4', 'What subshell is being filled in the lanthanides?'],
+  ];
+  const right = [
+    ['0.25 mol; 1/4 mol', '1/4 mol', 'How many moles of the salt are formed?', ['0.25', '0.25 moles']],
+    ['40 m/sec^2', '40', 'What is the radial acceleration in m/sec^2?'],
+    ['178.6 Ω', '178.6', 'What is its resistance at 450 K?'],
+    ['FOUR', '4', 'How many d electrons are paired?', ['4 electrons']],
+    ['ABOUT ONE MILE', '1', 'Approximately how far away was the lightning?', ['1 MILE', '5300 FEET']],
+    ['1 MILLION METERS PER SECOND', '1000000', 'What is the speed of the train?', ['1000000 m/s']],
+    ['V ONLY', '5', 'Which of the following changes? I) speed II) frequency III) wavelength IV) direction V) intensity', ['5 ONLY']],
+    ['x = 4', '4', 'Solve for x if log_x 256 = 4.'],
+  ];
+  for (const [key, typed, asked, accept] of wrong) assert.equal(passes(key, typed, asked, accept), false, `${typed} for ${key}`);
+  for (const [key, typed, asked, accept] of right) assert.equal(passes(key, typed, asked, accept), true, `${typed} for ${key}`);
+});

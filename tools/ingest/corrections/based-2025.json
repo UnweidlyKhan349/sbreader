@@ -166,7 +166,7 @@
 {"i":51806,"m":15},
 {"i":51807,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51808,"m":17},
-{"i":51809,"m":18},
+{"i":51809,"m":18,"set":{"a.ac":["x-coordinate","x coordinate"]}},
 {"i":51810,"m":19,"set":{"q":"The point (5,6) is transformed in the following sequence of steps: 1) It is reflected across the line y=2x+1; 2) It is translated 9 units down; 3) It is translated 4 units to the right; 4) It is reflected across the x-axis; 5) The magnitude of its y-coordinate multiplied by 6. What are the new coordinates of this point?"}},
 {"i":51811,"m":20,"set":{"a.ax":["sigma star","sigma*"]}},
 {"i":51812,"m":21,"set":{"q":"A dihaloalkane is placed into a mass spectrometer and displays three peaks of M, M+2, and M+4 at a ratio of 9 : 6: 1. What is the identity of the halogen in this compound?","a.ax":["chlorine gas"]}},
@@ -573,7 +573,7 @@
 {"i":52199,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52200,"m":37,"set":{"q":"When arsine gas, AsH3, reacts with solid silver nitrate, AgNO3, a double replacement reaction occurs and Ag4AsNO3, along with nitric acid, is formed. What is the oxidation number of As in Ag4AsNO3?","a.ax":["-3"]},"sub":{"a":["t","ax","rj"]}},
 {"i":52201,"m":38},
-{"i":52202,"m":39},
+{"i":52202,"m":39,"set":{"a.ac":["MOHO DISCONTINUITY","MOHO","M-discontinuity"]}},
 {"i":52203,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":24,"q":"Arjun has some bubblegum made of teflon. If he stretches his bubblegum to be a single polymeric strand, then wraps it twice around the Earth's equator, estimate the mass of this strand to the nearest order of magnitude in grams.","a":true,"a.t":"-4","pg":26},"order":["s","f","qt","n","q","a","pg"]}],
 [
 {"i":52204,"m":0,"set":{"a.ax":["COR"]}},

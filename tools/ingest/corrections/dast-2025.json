@@ -134,7 +134,7 @@
 {"i":32737,"m":20,"set":{"q":"What principle is commonly applied in physical organic chemistry in order to obtain the activation energy of a reaction and explains that, for closely-related reactions, there is a linear relationship between activation energy and enthalpy of reaction?","a.t":"BELL-EVANS-POLANYI PRINCIPLE","a.ac":["EVANS-POLANYI PRINCIPLE"],"a.ax":["BEP principle"]}},
 {"i":32738,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":12,"q":"Which extrinsic salivary gland in humans possesses primarily mucous acini and produces a relatively viscous secretion?","a":true,"a.t":"SUBLINGUAL","a.rj":["SUBLINGUAL AND INTRINSIC"],"pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":32739,"m":21},
-{"i":32740,"m":22,"set":{"a.ax":["12:25","12 h 25 min"]}},
+{"i":32740,"m":22,"set":{"a.ac":["745","12h 25m"],"a.ax":["12:25","12 h 25 min"]}},
 {"i":32741,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32742,"m":24,"set":{"q":"Identify all of the following triangle centers which lie along the Euler line of a triangle: 1) Orthocenter 2) Incenter 3) Nine-point center 4) Centroid","a.t":"1, 3, 4","a.ac":["ALL BUT 2"]}},
 {"i":32743,"m":25,"set":{"q":"The sigmoid function is defined as S(x) = 1/(1 + e^(−x)). What is the limit of its first order derivative with respect to x of this function as x approaches zero?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

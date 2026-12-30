@@ -108,7 +108,7 @@
 {"i":33168,"m":9,"set":{"q":"What fictitious force points away from the center of a circle?","a.t":"Centrifugal force","a.rj":["CENTRIPETAL"],"pg":1}},
 {"i":33169,"m":4,"set":{"a.t":"3 × 10^8 Hz","a.ax":["300,000,000 Hz"]}},
 {"i":33170,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":22,"q":"Snata has a sphere of charge +C. Adhrit is standing 3 meters away from her and has a sphere of charge -2C. Let the electric force between them be represented by the letter F. If Adhrit moves 3 meters farther away from Snata, what is the new electric force in terms of F?","a":true,"a.t":"F/4","a.ac":["1/4 f"],"pg":2},"order":["s","f","qt","n","q","a","pg"]},
-{"i":33171,"m":7},
+{"i":33171,"m":7,"set":{"a.ac":["Huygens-Fresnel principle","Huygens' wave principle"]}},
 {"i":33172,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":22,"q":"What is the term for a lens that is thicker in the center than on the edges?","a":true,"a.t":"Convex","a.ac":["convex lens"],"pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":33173,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":22,"q":"When an object is placed 3 cm away from a mirror, a real image is formed 5 cm from the mirror. What is the focal length of the mirror in cm?","a":true,"a.t":"15/8 cm","a.ac":["1.875 cm"],"pg":3},"order":["s","f","qt","n","q","a","pg"]}],
 [

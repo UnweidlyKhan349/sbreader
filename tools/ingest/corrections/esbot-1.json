@@ -39,7 +39,7 @@
 {"i":51098,"m":35,"set":{"q":"How many times between x = 0 and x = 6π do the graphs sin(x) and sec(x) intersect?","a.ax":["never"]}},
 {"i":51099,"m":36,"set":{"q":"What is the value of ∑_(n=0)^∞ 2^n/n!? Express your answer to the nearest whole number."}},
 {"i":51100,"m":37,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":51101,"m":38,"set":{"a.ax":["e+ and electron neutrino","ANTIELECTRON AND ELECTRON NEUTRINO"]}},
+{"i":51101,"m":38,"set":{"a.ax":["e+ and electron neutrino","ANTIELECTRON AND ELECTRON NEUTRINO"],"a.ac":["positron and neutrino","e+ and neutrino"]}},
 {"i":51102,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51103,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":51104,"m":41},

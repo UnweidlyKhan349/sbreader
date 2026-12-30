@@ -7,7 +7,7 @@
 {"i":127573,"s":"phys","f":"SA","qt":"tossup","n":3,"q":"A book is on a table. What force from the table onto the book counteracts the force of gravity on the book?","a":{"t":"Normal Force","ac":["normal reaction force","normal reaction"]}},
 {"i":127574,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"A ball is thrown at an angle of 75 degrees to the horizontal at a rate of 10 m/s. To the nearest meter, how far does the ball travel horizontally if it lands at the same height it started at?","a":{"t":"5"}},
 {"i":127575,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"Which of the following types of faults is formed primarily due to extensional stress?","a":{"t":"Normal","l":"W"},"c":{"W":"Normal","X":"Reverse","Y":"Transform","Z":"Thrust"}},
-{"i":127576,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"What is the closest major galaxy to the Milky Way?","a":{"t":"Andromeda","ac":["M31"],"ax":["Messier 31"]}},
+{"i":127576,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"What is the closest major galaxy to the Milky Way?","a":{"t":"Andromeda","ac":["M31","NGC 224"],"ax":["Messier 31"]}},
 {"i":127577,"s":"math","f":"SA","qt":"tossup","n":5,"q":"Identify all of the following three transformations that can change the area of a figure: 1) Translation; 2) Rotation; 3) Dilation.","a":{"t":"3"}},
 {"i":127578,"s":"math","f":"SA","qt":"bonus","n":5,"q":"Abhinav wants to buy some IIT merch. He can buy 1 hoodie and 3 t-shirts for 42 dollars, or 3 hoodies and 1 t-shirt for 54 dollars. In dollars, what is the price of a single hoodie?","a":{"t":"15"}},
 {"i":127579,"s":"energy","f":"SA","qt":"tossup","n":6,"q":"In most statically-typed languages, what would be output when you divide the two integers 15 and 4?","a":{"t":"3"}},

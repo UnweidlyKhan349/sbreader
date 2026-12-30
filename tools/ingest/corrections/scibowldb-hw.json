@@ -258,7 +258,7 @@
 [
 {"i":96291,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
-{"i":96292,"m":0,"set":{"n":11}}],
+{"i":96292,"m":0,"set":{"n":11,"a.ac":["kaolin","china clay"]}}],
 [
 {"i":96293,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
@@ -460,7 +460,7 @@
 [
 {"i":93277,"m":0,"set":{"n":80}}],
 [
-{"i":93278,"m":0,"set":{"n":81,"q":"Find the following indefinite integral: ∫ xe^x dx","a.t":"xe^x - e^x + C"}}],
+{"i":93278,"m":0,"set":{"n":81,"q":"Find the following indefinite integral: ∫ xe^x dx","a.t":"xe^x - e^x + C","a.ac":["e^x(x-1) + C"]}}],
 [
 {"i":93279,"m":0,"set":{"s":"bio","n":82},"sub":{"a":["t","l"]}}],
 [
@@ -564,7 +564,7 @@
 [
 {"i":93328,"m":0,"set":{"n":46,"a.t":"0.5 NEWTONS","a.ax":["0.5 N","0.5"]}}],
 [
-{"i":93329,"m":0,"set":{"n":47}}],
+{"i":93329,"m":0,"set":{"n":47,"a.ac":["jolt"]}}],
 [
 {"i":93330,"m":0,"set":{"n":48},"sub":{"a":["t","l"]}}],
 [
@@ -1382,7 +1382,7 @@
 [
 {"i":93721,"m":0,"set":{"n":456,"a.ax":["KIRCHHOFF","gustav robert kirchhoff"]}}],
 [
-{"i":93722,"m":0,"set":{"n":457,"a.ac":["CONSERVATION OF CHARGE"],"a.ax":["THE LAW OF CONSERVATION OF ELECTRIC CHARGE","CHARGE CONSERVATION"]}}],
+{"i":93722,"m":0,"set":{"n":457,"a.ac":["CONSERVATION OF CHARGE","electric charge"],"a.ax":["THE LAW OF CONSERVATION OF ELECTRIC CHARGE","CHARGE CONSERVATION"]}}],
 [
 {"i":93723,"m":0,"set":{"f":"SA","n":458,"q":"The Sun is a white star. Why does it appear yellow when seen from the Earth?","a.t":"RAYLEIGH SCATTERING REMOVES THE SHORTER (BLUE) WAVELENGTHS FROM ITS DIRECT LIGHT","a.ac":["RAYLEIGH SCATTERING","BLUE LIGHT IS SCATTERED"],"a.ax":["BLUE LIGHT IS SCATTERED AWAY","SCATTERING OF BLUE LIGHT","THE ATMOSPHERE SCATTERS BLUE LIGHT"]},"del":["c","c.W","c.X","c.Y","c.Z"]}],
 [

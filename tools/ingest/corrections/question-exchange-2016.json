@@ -874,7 +874,7 @@
 [
 {"i":95427,"m":0,"set":{"n":5,"a.ax":["alpha particle","he-4 nucleus","helium-4 nucleus"]}}],
 [
-{"i":95428,"m":0,"set":{"n":6}}],
+{"i":95428,"m":0,"set":{"n":6,"a.ac":["nitrogen"]}}],
 [
 {"i":95430,"m":0,"set":{"n":8,"a.t":"Wind and Solar","a.l":"W"},"sub":{"a":["t","l"]}}],
 [
@@ -1208,7 +1208,7 @@
 [
 {"i":95573,"m":0,"set":{"n":18,"a.ax":["cisternal progression model"]}}],
 [
-{"i":95574,"m":0,"set":{"n":19,"a.ax":["actin filaments"]}}],
+{"i":95574,"m":0,"set":{"n":19,"a.ax":["actin filaments"],"a.ac":["actin","f-actin","thin filaments"]}}],
 [
 {"i":96172,"m":0,"set":{"n":20}}],
 [
@@ -1722,7 +1722,7 @@
 [
 {"i":95783,"m":0,"set":{"s":"chem","n":39,"a.t":"Americium","a.l":"W"}}],
 [
-{"i":95784,"m":0,"set":{"n":40,"a.ax":["andromeda galaxy","m31","messier 31"]}}],
+{"i":95784,"m":0,"set":{"n":40,"a.ax":["andromeda galaxy","m31","messier 31"],"a.ac":["NGC 224"]}}],
 [
 {"i":95785,"m":0,"set":{"n":41},"sub":{"a":["t","l"]}}],
 [
@@ -1744,7 +1744,7 @@
 [
 {"i":96237,"m":0,"set":{"n":50}}],
 [
-{"i":95794,"m":0,"set":{"s":"chem","n":51,"a.t":"RED","a.ax":["CRIMSON"]}}],
+{"i":95794,"m":0,"set":{"s":"chem","n":51,"a.t":"RED","a.ax":["CRIMSON"],"a.ac":["crimson red"]}}],
 [
 {"i":96238,"m":0,"set":{"n":52}}],
 [
@@ -1866,7 +1866,7 @@
 [
 {"i":95851,"m":0,"set":{"n":113,"a.ax":["chandrasekhar mass"]}}],
 [
-{"i":95852,"m":0,"set":{"n":114,"a.ax":["degenerate electron pressure","electron degenerate pressure"]}}],
+{"i":95852,"m":0,"set":{"n":114,"a.ax":["degenerate electron pressure","electron degenerate pressure"],"a.ac":["degeneracy pressure"]}}],
 [
 {"i":95853,"m":0,"set":{"n":115}}],
 [

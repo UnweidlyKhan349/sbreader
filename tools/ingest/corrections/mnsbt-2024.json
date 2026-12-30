@@ -628,7 +628,7 @@
 {"i":48499,"m":13,"set":{"a.t":"12√6 - 12√2"}},
 {"i":48500,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48501,"m":15,"set":{"a.t":"1) 1 AND 2; 2) 2 ONLY"}},
-{"i":48502,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":9,"q":"Identify all of the following 3 ions that increase in concentration in a guard cell during stomatal opening: 1) H^(+) 2) K^(+) 3) Cl^(-)","a":true,"a.t":"2 AND 3","pg":5},"order":["s","f","qt","n","q","a","pg"]},
+{"i":48502,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":9,"q":"Identify all of the following 3 ions that increase in concentration in a guard cell during stomatal opening: 1) H^(+) 2) K^(+) 3) Cl^(-)","a":true,"a.t":"2 AND 3","a.ac":["potassium and chloride"],"pg":5},"order":["s","f","qt","n","q","a","pg"]},
 {"i":48503,"m":16,"set":{"q":"The Ames test is a common method that uses Salmonella strains to determine whether a given chemical is carcinogenic. Identify all of the following 3 statements that are true of the Ames test: 1) Rat Liver extract is used to simulate a eukaryotic metabolic environment 2) The mutation rate is measured by the number of strains able to synthesize histidine 3) The chemical is less likely to be carcinogenic if more colonies of bacteria are observed"}},
 {"i":48504,"m":17,"set":{"a.t":"DIODE"}},
 {"i":48505,"m":18},

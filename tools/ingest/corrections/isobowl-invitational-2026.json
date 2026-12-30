@@ -42,7 +42,7 @@
 {"i":127361,"m":39,"order":["s","f","qt","n","q","a","c"]},
 {"i":127362,"m":40},
 {"i":127363,"m":41},
-{"i":127364,"m":42},
+{"i":127364,"m":42,"set":{"a.ac":["AAIW, NADW, AABW"]}},
 {"i":127365,"m":43,"order":["s","f","qt","n","q","a","c"]},
 {"i":127366,"m":44,"set":{"q":"Let x, y, and z be real numbers such that x^2 + y^2 + z^2 = 4. What is the maximum value of 3x+4y+12z?"}},
 {"i":127367,"m":45},

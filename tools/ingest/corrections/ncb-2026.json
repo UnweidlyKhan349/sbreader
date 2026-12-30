@@ -93,7 +93,7 @@
 {"i":43878,"m":27,"set":{"a.t":"Envelope","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":43879,"m":28,"set":{"a.t":"Hypodentate"}},
 {"i":43880,"m":29,"set":{"a.t":"Complex B has the longer bond length because tungsten engages in stronger pi backbonding.","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
-{"i":43881,"m":30,"set":{"a.t":"Chemical potential","a.ax":["mu","partial molar gibbs energy","chemical potential mu"]}},
+{"i":43881,"m":30,"set":{"a.t":"Chemical potential","a.ax":["mu","partial molar gibbs energy","chemical potential mu"],"a.ac":["partial molar gibbs free energy"]}},
 {"i":43882,"m":31,"set":{"a.t":"-1.7 kJ"}}],
 [
 {"i":43883,"m":0,"set":{"q":"What is the molecular geometry of the trihydrogen cation, H3^(+)?","a.t":"Equilateral Triangle","a.ax":["triangular","equilateral triangular"]}},
@@ -176,7 +176,7 @@
 {"i":43958,"m":11,"set":{"c.X":"three orbitals are increased in energy by ⅗ the octahedral splitting energy and two orbitals are lowered in energy by ⅖ the octahedral splitting energy","a.t":"two orbitals are increased in energy by ⅗ the octahedral splitting energy and three orbitals are lowered by ⅖ the octahedral splitting energy"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43959,"m":12,"set":{"a.t":"Fugacity"}},
 {"i":43961,"m":14,"set":{"a.t":"Hammett Scale","a.ax":["hammett acidity function","hammett function"]}},
-{"i":125561,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"What is the name for the temperature above which an antiferromagnetic material becomes paramagnetic?","a":true,"a.t":"NÉEL TEMPERATURE","a.ax":["NEEL TEMPERATURE","NEEL POINT","neel temp"]},"order":["qt","n","s","f","q","a"]},
+{"i":125561,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":8,"q":"What is the name for the temperature above which an antiferromagnetic material becomes paramagnetic?","a":true,"a.t":"NÉEL TEMPERATURE","a.ax":["NEEL TEMPERATURE","NEEL POINT","neel temp"],"a.ac":["magnetic ordering temperature"]},"order":["qt","n","s","f","q","a"]},
 {"i":43962,"m":15,"set":{"a.t":"Sulfuric Acid"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":43963,"m":16,"set":{"a.t":"Atropisomers"}},
 {"i":43964,"m":17,"set":{"q":"Order the following three reactions by increasing enantiomeric excess of the major organic product: 1) Solvolysis of (R)-3-bromo-3-methylhexane with methanol 2) Nucleophilic attack of (R)-2-bromobutane by cyanide 3) Reduction of 2-butanone by lithium aluminum hydride","a.t":"3,1,2"}},

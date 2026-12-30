@@ -42,7 +42,7 @@
 {"i":53051,"s":"math","f":"SA","qt":"bonus","n":20,"q":"Find the point (x, y) that satisfies the two equations: y = 2x - 5 and y = x^2 - 4.","a":{"t":"(1, -3)"}}]},
 {"rl":"DE2","r":7,"u":"https://docs.google.com/document/d/1xq6A1uEzY0kTQApb3zYsqRnfPWN2hvRer3mmxg84dXQ/edit","q":[
 {"i":53052,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What is the name for the process of light-dependent respiration in plants?","a":{"t":"Photorespiration","ax":["the photorespiratory pathway","photorespiratory pathway"]}},
-{"i":53053,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"What is the name for the part of the leaf that connects it to the stem?","a":{"t":"Petiole"}},
+{"i":53053,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"What is the name for the part of the leaf that connects it to the stem?","a":{"t":"Petiole","ac":["leaf stalk"]}},
 {"i":53054,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"By name or number, identify all of the following compounds that are ionic. 1. H2O 2. HCl 3. ZnBr2","a":{"t":"3"}},
 {"i":53055,"s":"chem","f":"MC","qt":"bonus","n":2,"q":"Interns in Liam's chemistry lab are dropping pieces of zinc metal into a solution of copper sulfate. Which type of reaction is most likely taking place here?","a":{"t":"Redox","l":"W"},"c":{"W":"Redox","X":"Neutralization","Y":"Double displacement","Z":"Decomposition"}},
 {"i":53056,"s":"phys","f":"MC","qt":"tossup","n":3,"q":"Convex mirrors always produce which of the following types of images?","a":{"t":"Virtual and upright","l":"Y"},"c":{"W":"Real and upright","X":"Real and inverted","Y":"Virtual and upright","Z":"Virtual and inverted"}},

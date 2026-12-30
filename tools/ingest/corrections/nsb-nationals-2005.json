@@ -136,7 +136,7 @@
 [
 {"i":89092,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
-{"i":89093,"m":0,"set":{"n":11}}],
+{"i":89093,"m":0,"set":{"n":11,"a.ac":["lactate"]}}],
 [
 {"i":89094,"m":0,"set":{"n":11,"c.Y":"Cl^-"},"sub":{"a":["t","l"]}}],
 [
@@ -308,7 +308,7 @@
 [
 {"i":89178,"m":0,"set":{"n":4,"a.ax":["ashen glow","Da Vinci glow"]}}],
 [
-{"i":89179,"m":0,"set":{"n":5}}],
+{"i":89179,"m":0,"set":{"n":5,"a.ac":["std dev","sd"]}}],
 [
 {"i":89180,"m":0,"set":{"n":5,"a.t":"20 YEARS"}}],
 [
@@ -696,7 +696,7 @@
 [
 {"i":89373,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
-{"i":89374,"m":0,"set":{"n":3}}],
+{"i":89374,"m":0,"set":{"n":3,"a.ac":["Archimedes' law"]}}],
 [
 {"i":89375,"m":0,"set":{"n":4,"c.W":"a series of bright lines superimposed on a black or continuous background","a.t":"a series of bright lines superimposed on a black or continuous background"},"sub":{"a":["t","l"]}}],
 [

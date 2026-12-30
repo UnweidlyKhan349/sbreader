@@ -393,7 +393,7 @@
 {"i":127060,"m":14},
 {"i":127061,"m":15},
 {"i":127062,"m":16},
-{"i":127063,"m":17,"set":{"a.ax":["uncertainty principle"]}},
+{"i":127063,"m":17,"set":{"a.ax":["uncertainty principle"],"a.ac":["heisenberg principle"]}},
 {"i":127064,"m":18},
 {"i":127065,"m":19},
 {"i":127066,"m":20,"order":["s","f","qt","n","q","a","c"]},

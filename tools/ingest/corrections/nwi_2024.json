@@ -25,7 +25,7 @@
 {"i":22779,"m":22},
 {"i":22780,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22781,"m":24,"set":{"c.Y":"Two hydrogen atoms move towards each other at equal speeds and collide with each other","a.t":"An arrow hits a swinging target hanging from a tree branch and is lodged inside"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":22782,"m":25,"set":{"a.t":"1 ONLY"}},
+{"i":22782,"m":25,"set":{"a.t":"1 ONLY","a.ac":["linear momentum"]}},
 {"i":22783,"m":26},
 {"i":22784,"m":27},
 {"i":22785,"m":28,"set":{"s":"ess","a.t":"Neutron stars"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

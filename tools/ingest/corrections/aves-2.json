@@ -407,7 +407,7 @@
 {"i":36511,"m":35,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":36512,"m":36,"set":{"a.ax":["law of superposition","the law of superposition"]}},
 {"i":36513,"m":37},
-{"i":36514,"m":38,"set":{"a.ax":["second law","law of areas"]}},
+{"i":36514,"m":38,"set":{"a.ax":["second law","law of areas"],"a.ac":["law of equal areas"]}},
 {"i":36515,"m":39,"set":{"a.ax":["16 times"]}}],
 [
 {"i":36516,"m":0,"set":{"a.ax":["drift","random genetic drift"]}},
