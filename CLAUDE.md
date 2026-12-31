@@ -57,4 +57,4 @@ The owner's rule (December 16, 2026): **consult the README and the documentation
 - No regex lookbehind (`(?<=`, `(?<!`) in anything the site serves: iPhones before iOS 16.4 can't load the script. After a change to layout, touch or Multiplayer's connection, run the Phones workflow (`tests/phones/`).
 - Every ingestion also runs `node tools/question-scan.js <slug>` (misspellings, two choices alike, leftover labels); a misspelling a reader finds goes in `tools/misspellings.json`.
 - A rule the owner gives about one question or a few applies to every question: search the whole bank for the same case, fix those too, and say how many there were (the owner's rule, December 22, 2026).
-- Deploys happen from `main` only, after CI passes (`.github/workflows/deploy.yml`). Don't push to `main` unless asked.
+- Deploys happen from `main` only, after CI passes (`.github/workflows/deploy.yml`). Don't push to `main` or merge into it without the owner's explicit permission for that merge (the owner's rule, December 31, 2026): a "yes" to other work isn't one.

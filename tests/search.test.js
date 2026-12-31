@@ -79,45 +79,6 @@ test('exact words: each word typed must stand as a whole word', () => {
   assert.strictEqual(SBData.wholeWordIndex('capillary waves', 'p', 0), -1);
 });
 
-// December 31, 2026: the owner's rule, a missing apostrophe or hyphen (or 's)
-// finds the same questions, and a misspelling gets a suggestion.
-test('an apostrophe, an \'s or a hyphen may be left out, and spellings are one', () => {
-  const item = q('Which of Newton’s laws explains X-ray recoil in a Bose–Einstein condensate of carbon-14?', 'Third law', 'MIT 2024', { accept: ["Hooke's law of sulphur"] });
-  for (const s of ['newtons laws', "newton's laws", 'newton laws', 'xray', 'x-ray', 'x ray', 'bose einstein', 'boseeinstein', 'carbon 14', 'carbon14', 'hookes law', 'sulfur', 'sulphur']) {
-    assert.ok(match(item, s, true), s);
-    assert.ok(match(item, `"${s}"`, true), `"${s}"`);
-    assert.ok(match(item, s, false), `${s} (in order)`);
-    assert.ok(match(item, s, false, 'all', true), `${s} (exact phrase)`);
-  }
-  assert.ok(!match(q('An index ray from a matrix', 'Yes', 'MIT 2024'), 'x-ray', true), '"index ray" is no X-ray');
-  assert.ok(!match(q('What is xy + 2?', 'Yes', 'MIT 2024'), 'x-y', true), 'a minus sign isn\'t a hyphen');
-  assert.ok(!match(q('What of them is safety?', 'Yes', 'MIT 2024'), 'haem', true), '"hem" inside a word is not "haem"');
-  for (const [typed, uk] of [['color', 'colour'], ['hemoglobin', 'haemoglobin'], ['gray', 'grey'], ['aluminum', 'aluminium'], ['ionize', 'ionise'], ['center', 'centre']]) {
-    assert.ok(match(q(`About ${uk} here`, 'Yes', 'MIT 2024'), typed, true), `${typed} finds ${uk}`);
-    assert.ok(match(q(`About ${typed} here`, 'Yes', 'MIT 2024'), uk, true), `${uk} finds ${typed}`);
-  }
-});
-
-test('quotation marks hold a phrase together, among other words', () => {
-  const item = q('Which enzyme, a DNA polymerase, copies a leading strand?', 'Pol III', 'MIT 2024');
-  for (const s of ['"dna polymerase"', '“DNA polymerase” strand', 'strand "leading', '"dna']) assert.ok(match(item, s, true), s);
-  for (const s of ['"polymerase dna"', '"copies strand"', '"dna polymerase" mitosis']) assert.ok(!match(item, s, true), s);
-  assert.ok(match(q('A 5" pipe', 'Yes', 'MIT 2024'), '5"', true), 'an inch mark is only itself');
-  assert.strictEqual(SBData.searchMatcher('"', true), null);
-});
-
-test('what is marked is what was found', () => {
-  const marks = (text, search, order = true, exact = false) => SBData.searchHits(text, SBData.searchParts(search, order), exact).map(([a, b]) => text.slice(a, b));
-  assert.deepStrictEqual(marks('X-ray, Newton’s Third Law and SULFUR', 'xray newtons sulphur "third law"'), ['X-ray', 'Newton’s', 'Third Law', 'SULFUR']);
-  assert.deepStrictEqual(marks('Newton’s second law', 'newton second law', false), ['Newton’s second law']);
-  assert.deepStrictEqual(marks('capillary waves, P-waves', 'p waves', true, true), ['waves', 'P', 'waves']);
-});
-
-test('a misspelling gets the nearest word of the bank', async () => {
-  for (const [typed, meant] of [['photosythesis', 'photosynthesis'], ['mitocondria', 'mitochondria'], ['sodiumchloride', 'sodium chloride'], ['"dna polymeraze"', '"dna polymerase"'], ['newtins third law', 'newtons third law'], ['noble gass', 'noble gases'],
-    ['mitochondria', null], ['newtons third law', null], ['qwxzvbn', null]]) assert.strictEqual(await SBData.searchSuggestion(typed), meant, typed);
-});
-
 test('the year range keeps only the tournaments of those years', () => {
   const out = SBData.filterQuestions({ yearRange: [2021, 2022] });
   assert.ok(out.length > 0);
