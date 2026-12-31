@@ -4,6 +4,7 @@
    - "all" / "all three" <-> "123" (when the question enumerates 1/2/3 items)
    - "3 only" <-> "3"
    - multiple choice: exact letter (W/X/Y/Z) and/or exact choice text
+     (a hyphen and an 's may be left out)
    - packet ACCEPT / DO NOT ACCEPT alternates
 */
 (function (global) {
@@ -2717,6 +2718,8 @@ ZYGOTENE
     // fuzzy/substring/typo matching, and no falling through to the
     // free-text answer-key checks, since with the choices on screen a
     // "close" answer is simply a different choice (or none of them).
+    // The one allowance: a hyphen typed as a space or left out, and a missing
+    // 's ("ohm law" for "Ohm's Law"; since December 31, 2026).
     if (question.format === 'MC' && question.choices) {
       const correctLetter = ans.letter;
       const correctText = correctLetter ? question.choices[correctLetter] : null;
@@ -2754,14 +2757,24 @@ ZYGOTENE
         }
         return null;
       };
-      const whole = correctText ? choiceOf(raw) : null;
+      // ... or with a hyphen typed as a space or an 's left out, when that
+      // makes it one choice and no other
+      const looseChoiceOf = (typed) => {
+        const t = looseChoice(typed);
+        const forms = ([, c]) => [c, choiceWithoutGuide(c) || c].map(looseChoice).filter((l) => normEqual(t, l) || compactEqual(t, l));
+        const hits = Object.entries(question.choices).filter(([, c]) => c != null && String(c).trim()).map((e) => [e[0], forms(e)]).filter(([, f]) => f.length);
+        // ("C C" reads as "C-C" and as "C=C", so it is neither)
+        if (hits.length !== 1 || !hits[0][1].some((l) => sameMarks(t, l) && wholeChoice(t, l))) return null;
+        return hits[0][0];
+      };
+      const whole = correctText ? choiceOf(raw) || looseChoiceOf(raw) : null;
       if (whole) return whole === correctLetter ? right : wrong;
 
       // "W) text" / "W. text" / "W: text" / "W - text" - the letter AND the
       // text must both be the correct choice's.
       const letterPrefix = lead.match(/^[([]?([WXYZwxyz])\s*[)\].:-]?\s+(.+)$/) || lead.match(/^[([]?([WXYZwxyz])\s*[)\].:-]\s*(.+)$/);
       if (letterPrefix && letterPrefix[1].toUpperCase() === correctLetter
-          && correctText && choiceOf(letterPrefix[2]) === correctLetter) {
+          && correctText && (choiceOf(letterPrefix[2]) || looseChoiceOf(letterPrefix[2])) === correctLetter) {
         return right;
       }
       return wrong;
@@ -3330,6 +3343,16 @@ ZYGOTENE
     .reduce((o, x) => { const [sym, name] = x.split(' '); o.bySym[sym.toUpperCase()] = sym; o.byName[name.toUpperCase()] = sym; return o; },
       { bySym: {}, byName: { ALUMINIUM: 'Al', SULPHUR: 'S', CAESIUM: 'Cs' } });
   const ELEMENT_SYMBOL_NAMES = Object.fromEntries(Object.entries(ELEMENT_NAMES.byName).filter(([n]) => !/^(?:ALUMINIUM|SULPHUR|CAESIUM)$/.test(n)).map(([n, sym]) => [sym, n.slice(0, 5)]));
+  // An isotope with a space for its hyphen: "Cl 37" for "Cl-37". The number
+  // is at least the element's own, so "N-2" is still N minus 2.
+  const ELEMENT_ORDER = Object.keys(ELEMENT_NAMES.bySym).concat('RF DB SG BH HS MT DS RG CN NH FL MC LV TS OG'.split(' '));
+  function isotopeSpaced(t) {
+    if (/[=+×*/^()]/.test(t)) return t;
+    return t.replace(/(^|[^A-Za-z])([A-Z][a-z]?)-(\d{1,3})(?![\dA-Za-z.])/g, (m, b, sym, n) => {
+      const z = ELEMENT_ORDER.indexOf(sym.toUpperCase()) + 1;
+      return z && +n >= (z === 1 ? 1 : z + 1) && +n <= 3 * z + 3 ? `${b}${sym} ${n}` : m;
+    });
+  }
   function isotopeOf(raw) {
     const s = String(raw == null ? '' : raw).trim().replace(/\s+(?:isotope|nucleus|atom)s?$/i, '');
     let m;
@@ -6264,6 +6287,23 @@ ZYGOTENE
   // word ("30%").
   const SIGN_FOR_WORD = [[/^percent$/, /%/], [/^(?:over|per|divided|by)$/, /\//], [/^(?:to|the|power|raised|squared|cubed)$/, /\^/], [/^(?:times|multiplied|by)$/, /[*×·]|\sx\s/i],
     [/^(?:negative|minus)$/, /[-−–]/], [/^plus$/, /\+/], [/^(?:equals?|is|to)$/, /=/], [/^degrees?$/, /[°º]/], [/^(?:square|cube|root|of|the)$/, /√|∛/], [/^(?:is|less|greater|than|or|equal|to)$/, /[<>≤≥]/], [/^dollars?$/, /\$/]];
+  // A choice's text with every possessive ending off and the hyphen between
+  // two words a space: "Ohm law" for "Ohm's Law", "chi squared test", "N m"
+  // for "N-m", "Cl 37" for "Cl-37". A minus sign and a bond stay.
+  // (Since December 31, 2026.)
+  const HYPHEN_UNITS_RE = /(^|[^A-Za-z])(kg|N|J|V|W|A|C|T|Pa)-(?=(?:m|s|h)(?![A-Za-z]))/g;
+  const FUNCTION_NAME_RE = /^(?:a?(?:sin|cos|tan|sec|csc|cot)h?|arc(?:sin|cos|tan)|ln|log|exp|sqrt)$/i;
+  function looseChoice(t) {
+    // (in an equation a hyphen is a minus sign: "ΔG = ΔH-TΔS")
+    const equation = /=/.test(t);
+    const isWord = (w) => w.length >= 3 && !/[Α-ω]/.test(w) && !FUNCTION_NAME_RE.test(w);
+    return isotopeSpaced(String(t).replace(/[‐‑–]/g, '-').replace(/[’‘]/g, "'"))
+      .replace(/([\p{L}]+)'s(?![\p{L}\p{N}])/gu, (m, w) => (/^(?:it|he|let|she|that|what|who|here|there|how|where|when)$/i.test(w) ? m : w))
+      .replace(/([\p{L}]{2,}s)'(?![\p{L}\p{N}])/gu, '$1')
+      .replace(HYPHEN_UNITS_RE, '$1$2 ')
+      .replace(/(\p{L}+)-(?=(\p{L}+))/gu, (m, a, b) => (!equation && (isWord(a) || isWord(b)) ? a + ' ' : m))
+      .replace(/\s+/g, ' ').trim();
+  }
   function wholeChoice(typed, choice) {
     const words = (x) => String(x).normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g, '').match(/[\p{L}\p{N}]+/gu) || [];
     const have = words(typed), want = words(choice), text = have.join('');
@@ -6661,7 +6701,14 @@ ZYGOTENE
     });
     return changed ? text : null;
   }
+  // "He 4" or "he4" is judged as the "He-4" of the key.
+  function asKeysIsotope(question, typed) {
+    if (!question || !question.answer || question.format === 'MC' || !/^\s*[A-Za-z]{1,2}\s*\d{1,3}\s*$/.test(String(typed))) return typed;
+    const flat = (x) => String(x).replace(/[\s-]/g, '').toUpperCase();
+    return [question.answer.text, ...(question.answer.accept || [])].find((k) => /^[A-Z][a-z]-\d{1,3}$/.test(k) && isotopeSpaced(k) !== k && flat(k) === flat(typed)) || typed;
+  }
   function checkAnswerOnce(question, userInput) {
+    userInput = asKeysIsotope(question, userInput);
     let result = checkAnswerInOrder(question, userInput);
     // "2T over root 3" and "1 / [A]" are 2T/√3 and 1/[A]
     if (!result.correct && !result.rejected && question && question.format !== 'MC' && /\s\/|\/\s|\bover\b/i.test(userInput || '')) {

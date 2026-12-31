@@ -2013,3 +2013,21 @@ test('an apostrophe or a dash left out is right, a misspelling is Close', () => 
   for (const [k, t] of [['SULFATE', 'sulfite'], ['COPPER NITRATE', 'copper nitrite'], ['-i-j + k', '-ij + k'], ['xy–yz', 'xyyz'], ['TETRATHIONATE', 'tetrathionite']]) assert.ok(!check(k, t).correct && !check(k, t).close, `${k} | ${t}`);
   for (const [k, t] of [['HYPOTHESES', 'hypothesis'], ['TESTIS', 'testes']]) assert.ok(check(k, t).correct, `${k} | ${t}`);
 });
+
+// December 31, 2026, the owner's rule: a hyphen typed as a space (or left
+// out) and a missing 's pass in multiple choice too
+test('a hyphen as a space and a missing \'s are right, in multiple choice too', () => {
+  const mc = (right, others = ['Alpha', 'Beta', 'Gamma']) => ({ question: 'Which is it?', format: 'MC', choices: { W: right, X: others[0], Y: others[1], Z: others[2] }, answer: { text: right, letter: 'W', accept: [], reject: [] } });
+  const grade = (right, typed, others) => checkAnswer(mc(right, others), typed).correct;
+  for (const [right, typed] of [["Ohm's Law", 'ohm law'], ["Ohm's Law", 'ohms law'], ["Ohm's Law", 'W) ohm law'], ['Charles’s Law', 'charles law'], ["Stokes' theorem", 'stokes theorem'], ['Chi-squared test', 'chi squared test'], ['Diels-Alder reaction', 'dielsalder reaction'], ['Volt-meter', 'volt meter'],
+    ['Cl-37', 'cl 37'], ['Bi-209', 'Bi 209'], ['kg-m/s', 'kg m/s'], ['X-Ray Absorption', 'xray absorption'], ["A planet's L1 point", 'a planet L1 point']]) assert.ok(grade(right, typed), `${typed} for ${right}`);
+  for (const [right, typed] of [['x-5', 'x 5'], ['1-cos(x)', '1 cos(x)'], ["Ohm's Law", 'ohm'], ["Ohm's Law", 'law'], ["It's a base", 'it a base']]) assert.ok(!grade(right, typed), `${typed} for ${right}`);
+  // when it could be two choices, it is neither
+  assert.ok(!grade('C-C', 'C C', ['C=C', 'C≡C', 'C-H']));
+  assert.ok(!grade('+Q', 'Q', ['−Q', '0', '+2Q']));
+  for (const t of ['ΔG = ΔH TΔS', 'ΔG = ΔH*T ΔS']) assert.ok(!grade('ΔG = ΔH-TΔS', t, ['ΔG = TΔS-2ΔH', 'ΔG = ΔH*T-ΔS', 'ΔG = (ΔH*T*ΔS)/2']), t);
+  assert.ok(!grade("Hooke's law", 'hooke-law', ["Hooke law", 'Beta', 'Gamma']) && !grade('Re-form', 'reform it', ['Reform', 'Beta', 'Gamma']));
+  const sa = (k, t) => checkAnswer({ id: 1, format: 'SA', question: 'What isotope is it?', answer: { text: k, accept: [], reject: [] } }, t);
+  for (const [k, t] of [['He-4', 'he 4'], ['Mo-99', 'Mo 99'], ['Rf-267', 'rf 267'], ['C-14', 'c 14']]) assert.ok(sa(k, t).correct, `${t} for ${k}`);
+  for (const [k, t] of [['He-4', 'he 3'], ['Mo-99', 'Tc 99']]) assert.ok(!sa(k, t).correct, `${t} for ${k}`);
+});

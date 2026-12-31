@@ -663,3 +663,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - About 110 questions read better: "by what factor … multiplied by?", "3-times", "H20" for H2O, "it speed" for "its speed".
 - 768 new questions: the ISOBowl Invitational's Double Eliminations (HS 1 to 8, MS 1 to 7) and MS Round Robin 2, with 15 pictures. The bank has 110,688 questions, 626 of them visual.
 - A dash left out with the words run together is right in every answer: "herbigharo objects", "debyehuckel theory". Apostrophes already were. More misspellings are Close instead of wrong or right ("climite" for CLIMATE, "isotopis" for ISOTOPES).
+- Database search: a missing apostrophe, 's or hyphen finds the same questions ("newtons third law", "xray"), "sulphur" and "sulfur" are one word, quotation marks search for a phrase, and a misspelling that finds nothing gets "Did you mean …?".
+- A hyphen typed as a space and a missing 's are right in multiple choice too: "ohm law" for "Ohm's Law", "chi squared test", "Cl 37" for "Cl-37". They already were on short answers, where "He 4" for He-4 now counts as well.
