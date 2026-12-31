@@ -620,3 +620,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Play and Multiplayer: the tournaments' list runs down over the Next and Buzz buttons to the bottom of the window, instead of stopping above them.
 - Play: Next is no longer switched off when there's nothing to play. It says why when you press it ("No starred questions.", "No questions found").
 - Layout browser tests: they wait for the Graphs page's charts to be redrawn after the window changes size, so a loaded machine can't measure them at the size before.
+- Multiplayer: the arrow beside a player's name is no longer left outlined after you press Votekick or Ban and close the message.
+- The Google tag is the default one again on every page: visits that say they come from aocr.org are counted like any other (they were left out from December 24, 2026).
