@@ -225,7 +225,8 @@ function parseIsobowl(data) {
       }
       if (x.accept) rec.a.ac = String(x.accept).split(/\s*;\s*/).map((y) => clean(latexToText(y))).filter(Boolean);
       if (x.subject) rec.ps = String(x.subject).replace(/_/g, ' ');
-      rec.raw = { q: asPrinted(latexToText(x.questionText)), a: asPrinted(latexToText(x.answerText)), items: x.possibleChoices ? asPrinted(latexToText(x.possibleChoices)) : '', accept: asPrinted(latexToText(x.accept)), reject: asPrinted(latexToText(x.doNotAccept)), note: '' };
+      // (isobowl keeps the letter in a field of its own; its packets print it: "ANSWER: Y) PARASITIC PLANT")
+      rec.raw = { q: asPrinted(latexToText(x.questionText)), a: (mc && x.correctChoice && !/^\(?[WXYZ]\s*[).:]/i.test(String(x.answerText || '').trim()) ? x.correctChoice + ') ' : '') + asPrinted(latexToText(x.answerText)), items: x.possibleChoices ? asPrinted(latexToText(x.possibleChoices)) : '', accept: asPrinted(latexToText(x.accept)), reject: asPrinted(latexToText(x.doNotAccept)), note: '' };
       if (mc) rec.raw.c = { W: asPrinted(latexToText(x.choiceW)), X: asPrinted(latexToText(x.choiceX)), Y: asPrinted(latexToText(x.choiceY)), Z: asPrinted(latexToText(x.choiceZ)) };
       if (x.doNotAccept) rec.a.rj = String(x.doNotAccept).split(/\s*;\s*/).map((y) => clean(latexToText(y))).filter(Boolean);
       return rec;

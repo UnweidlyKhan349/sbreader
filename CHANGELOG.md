@@ -622,3 +622,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Layout browser tests: they wait for the Graphs page's charts to be redrawn after the window changes size, so a loaded machine can't measure them at the size before.
 - Multiplayer: the arrow beside a player's name is no longer left outlined after you press Votekick or Ban and close the message.
 - The Google tag is the default one again on every page: visits that say they come from aocr.org are counted like any other (they were left out from December 24, 2026).
+- Set and packet pages: a multiple-choice answer from isobowl.com shows its letter, as the printed packet does ("ANSWER: Y) PARASITIC PLANT"). 1,182 answers had lost it.
