@@ -126,7 +126,7 @@
 "7139":{"al":"W) CHERT [DB]"},
 "7140":{"al":"Z) LITTORAL [DB]"},
 "7141":{"q":"According to trophic efficiency, if a caterpillar eats up to 500 joules of energy from plant material, on average, approximately how many joules of energy will be transferred to the secondary consumer that eats the caterpillar?","al":"50 JOULES [DB]"},
-"7142":{"c":{"W":"Population density in an area is amplified due to an influx","X":"Condition where a disease spreads faster in a community due to a factor such as temperature","Y":"Chemical concentration in an organism due to the ingestion of other plants and animals","Z":"Process that allows scientists to enlarge a sample of genes"},"al":"Y) CHEMICAL CONCENTRATION IN AN ORGANISM DUE TO THE INGESTION OF OTHER PLANTS AND ANIMALS [DB]"},
+"7142":{"c":{"W":"Population density in an area is amplified due to an influx","X":"Condition where a disease spreads faster in a community due a factor such as temperature","Y":"Chemical concentration in an organism due to the ingestion of other plants and animals","Z":"Process that allows scientists to enlarge a sample of genes"},"al":"Y) CHEMICAL CONCENTRATION IN AN ORGANISM DUE TO THE INGESTION OF OTHER PLANTS AND ANIMALS [DB]"},
 "7143":{"al":"GIBBS (ACCEPT: GIBBS FREE ENERGY, G) [NR]"},
 "7144":{"al":"600 [NR]"},
 "7145":{"al":"Y) 35 [NR]"},

@@ -130,7 +130,7 @@
 [
 {"i":95081,"m":0,"set":{"n":2,"a.ax":["IFN"]}}],
 [
-{"i":95082,"m":0,"set":{"n":3,"a.t":"CHARLES'S LAW","a.ac":["CHARLES' LAW","CHARLES’S LAW"]}}],
+{"i":95082,"m":0,"set":{"n":3,"a.t":"CHARLES'S LAW","a.ac":["CHARLES' LAW","CHARLES LAW"]}}],
 [
 {"i":95083,"m":0,"set":{"n":4,"a.ac":["BOILS"],"a.ax":["IT BOILS","BOILING"]}}],
 [
@@ -626,7 +626,7 @@
 [
 {"i":95311,"m":0,"set":{"n":3}}],
 [
-{"i":95312,"m":0,"set":{"n":4,"a.ax":["microtubule organizing center","MTOC"]}}],
+{"i":95312,"m":0,"set":{"n":4}}],
 [
 {"i":95313,"m":0,"set":{"n":5,"a.ax":["van der waals equation","johannes van der waals","dispersion forces","LONDON DISPERSION FORCES"]}}],
 [
@@ -652,7 +652,7 @@
 [
 {"i":95324,"m":0,"set":{"n":7,"q":"What was the observation device used to gather a decade’s worth of data to determine that the density parameter of the Universe is roughly 1, implying that the Universe is flat?"},"sub":{"a":["t","l"]}}],
 [
-{"i":95325,"m":0,"set":{"n":8,"a.t":"1.74","a.ax":["1.7","1.744"]}}],
+{"i":95325,"m":0,"set":{"n":8,"a.t":"1.74","a.ax":["1.7"]}}],
 [
 {"i":95326,"m":0,"set":{"n":9,"q":"Find the first three nonzero terms in the Maclaurin series for sin^2(x).","a.t":"x^2 - 1/3x^4 + 2/45x^6"}}],
 [
@@ -780,7 +780,7 @@
 [
 {"i":96142,"m":0,"set":{"n":8}}],
 [
-{"i":95384,"m":0,"set":{"n":9,"q":"This is a process by which Nickel can be extracted from its tetracarbonylnickel form. First a nickel oxide is reacted with a syngas to form an impure nickel sample. This is then reacted in excess with carbon monoxide to form tetracarbonylnickel, which can then be broken down into its pure form.","c.Z":"Haber-Bosch Process"},"sub":{"a":["t","l"]}}],
+{"i":95384,"m":0,"set":{"n":9,"q":"This is a process by which Nickel can be extracted from its tetracarbonylnickel form. First a nickel oxide is reacted with a syngas to form an impure nickel sample. This is then reacted in excess with carbon monoxide to form tetracarbonylnickel, which can then be broken down into its pure form."},"sub":{"a":["t","l"]}}],
 [
 {"i":95385,"m":0,"set":{"n":10,"a.t":"THYROID-STIMULATING IMMUNOGLOBULIN","a.ac":["IGG"],"a.ax":["TSI","TSH RECEPTOR ANTIBODY"]}}],
 [
@@ -874,7 +874,7 @@
 [
 {"i":95427,"m":0,"set":{"n":5,"a.ax":["alpha particle","he-4 nucleus","helium-4 nucleus"]}}],
 [
-{"i":95428,"m":0,"set":{"n":6,"a.ac":["nitrogen"]}}],
+{"i":95428,"m":0,"set":{"n":6}}],
 [
 {"i":95430,"m":0,"set":{"n":8,"a.t":"Wind and Solar","a.l":"W"},"sub":{"a":["t","l"]}}],
 [
@@ -1026,7 +1026,7 @@
 [
 {"i":96159,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
-{"i":95494,"m":0,"set":{"n":2,"a.ac":["virga rain"]}}],
+{"i":95494,"m":0,"set":{"n":2}}],
 [
 {"i":96160,"m":0,"set":{"n":3,"a.ax":["p-xylene"]}}],
 [
@@ -1090,7 +1090,7 @@
 [
 {"i":95520,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
-{"i":96165,"m":0,"set":{"n":3,"c.Z":"Komatiite"},"sub":{"a":["t","l"]}}],
+{"i":96165,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
 {"i":95522,"m":0,"set":{"n":4,"a.t":"PYROXENE","a.ax":["OLIVINE"]}}],
 [
@@ -1172,7 +1172,7 @@
 [
 {"i":96169,"m":0,"set":{"n":9,"q":"What scientist discovered the law of conservation of mass?","a.ax":["antoine-laurent lavoisier","Antoine-Laurent de Lavoisier"]}}],
 [
-{"i":95558,"m":0,"set":{"n":1,"a.t":"DNA POLYMERASE","a.ax":["DNA POLYMERASE DELTA","DNA POLYMERASE EPSILON","DNA pol","DNA polymerase delta and epsilon","DNA polymerase delta and DNA polymerase epsilon"]},"del":["a.ac"]}],
+{"i":95558,"m":0,"set":{"n":1,"a.t":"DNA POLYMERASE","a.ax":["DNA POLYMERASE DELTA","DNA POLYMERASE EPSILON","DNA pol"]},"del":["a.ac"]}],
 [
 {"i":95559,"m":0,"set":{"n":2}}],
 [
@@ -1186,7 +1186,7 @@
 [
 {"i":95563,"m":0,"set":{"n":7,"a.ax":["snRNP"]}}],
 [
-{"i":95564,"m":0,"set":{"n":8,"c.Y":"Accommodation"},"sub":{"a":["t","l"]}}],
+{"i":95564,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
 {"i":95565,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
@@ -1208,7 +1208,7 @@
 [
 {"i":95573,"m":0,"set":{"n":18,"a.ax":["cisternal progression model"]}}],
 [
-{"i":95574,"m":0,"set":{"n":19,"a.ax":["actin filaments"],"a.ac":["actin","f-actin","thin filaments"]}}],
+{"i":95574,"m":0,"set":{"n":19,"a.ax":["actin filaments"]}}],
 [
 {"i":96172,"m":0,"set":{"n":20}}],
 [
@@ -1310,7 +1310,7 @@
 [
 {"i":95619,"m":0,"set":{"n":70}}],
 [
-{"i":96178,"m":0,"set":{"n":71,"c.X":"Georges Cuvier","c.Z":"Auguste Comte","a.t":"Georges Cuvier"},"sub":{"a":["t","l"]}}],
+{"i":96178,"m":0,"set":{"n":71},"sub":{"a":["t","l"]}}],
 [
 {"i":95620,"m":0,"set":{"n":72,"a.ax":["DOMAIN, KINGDOM, PHYLUM, CLASS, ORDER, FAMILY, GENUS, SPECIES"]}}],
 [
@@ -1576,7 +1576,7 @@
 [
 {"i":95723,"m":0,"set":{"n":115},"sub":{"a":["t","l"]}}],
 [
-{"i":95724,"m":0,"set":{"n":116,"a.ax":["temp","absolute temperature"],"a.ac":["Kelvin temperature"]}}],
+{"i":95724,"m":0,"set":{"n":116,"a.ax":["temp","absolute temperature"]}}],
 [
 {"i":95725,"m":0,"set":{"n":117},"sub":{"a":["t","l"]}}],
 [
@@ -1602,7 +1602,7 @@
 [
 {"i":95734,"m":0,"set":{"n":128},"sub":{"a":["t","l"]}}],
 [
-{"i":96219,"m":0,"set":{"n":129,"q":"Name the molecule that has a formula of C60.","a.t":"BUCKMINSTERFULLERENE","a.ac":["BUCKYBALLS"],"a.ax":["BUCKYBALL","FULLERENE"]}}],
+{"i":96219,"m":0,"set":{"n":129,"a.t":"BUCKMINSTERFULLERENE","a.ac":["BUCKYBALLS"],"a.ax":["BUCKYBALL","FULLERENE"]}}],
 [
 {"i":95735,"m":0,"set":{"n":130},"sub":{"a":["t","l"]}}],
 [
@@ -1628,7 +1628,7 @@
 [
 {"i":95746,"m":0,"set":{"n":141},"sub":{"a":["t","l"]}}],
 [
-{"i":95747,"m":0,"set":{"n":142,"c.W":"when [HA] = [A^-]","c.Z":"in the Henderson-Hasselbalch equation","a.t":"when [HA] = [A^-]"},"sub":{"a":["t","l"]}}],
+{"i":95747,"m":0,"set":{"n":142,"c.W":"when [HA] = [A^-]","a.t":"when [HA] = [A^-]"},"sub":{"a":["t","l"]}}],
 [
 {"i":95748,"m":0,"set":{"n":143},"sub":{"a":["t","l"]}}],
 [
@@ -1722,7 +1722,7 @@
 [
 {"i":95783,"m":0,"set":{"s":"chem","n":39,"a.t":"Americium","a.l":"W"}}],
 [
-{"i":95784,"m":0,"set":{"n":40,"a.ax":["andromeda galaxy","m31","messier 31"],"a.ac":["NGC 224"]}}],
+{"i":95784,"m":0,"set":{"n":40,"a.ax":["andromeda galaxy","m31","messier 31"]}}],
 [
 {"i":95785,"m":0,"set":{"n":41},"sub":{"a":["t","l"]}}],
 [
@@ -1744,7 +1744,7 @@
 [
 {"i":96237,"m":0,"set":{"n":50}}],
 [
-{"i":95794,"m":0,"set":{"s":"chem","n":51,"a.t":"RED","a.ax":["CRIMSON"],"a.ac":["crimson red"]}}],
+{"i":95794,"m":0,"set":{"s":"chem","n":51,"a.t":"RED","a.ax":["CRIMSON"]}}],
 [
 {"i":96238,"m":0,"set":{"n":52}}],
 [
@@ -1808,7 +1808,7 @@
 [
 {"i":95824,"m":0,"set":{"n":84},"sub":{"a":["t","l"]}}],
 [
-{"i":95825,"m":0,"set":{"n":85,"q":"What is the time from when a star crosses an observer’s meridian until the same star next crosses the observer's meridian called?"}}],
+{"i":95825,"m":0,"set":{"n":85}}],
 [
 {"i":95826,"m":0,"set":{"n":86,"c.Z":"Different star constellations are seen from Earth at different times of the year","a.t":"Different star constellations are seen from Earth at different times of the year"},"sub":{"a":["t","l"]}}],
 [
@@ -1866,7 +1866,7 @@
 [
 {"i":95851,"m":0,"set":{"n":113,"a.ax":["chandrasekhar mass"]}}],
 [
-{"i":95852,"m":0,"set":{"n":114,"a.ax":["degenerate electron pressure","electron degenerate pressure"],"a.ac":["degeneracy pressure"]}}],
+{"i":95852,"m":0,"set":{"n":114,"a.ax":["degenerate electron pressure","electron degenerate pressure"]}}],
 [
 {"i":95853,"m":0,"set":{"n":115}}],
 [
@@ -1910,7 +1910,7 @@
 [
 {"i":95870,"m":0,"set":{"n":15},"sub":{"a":["t","l"]}}],
 [
-{"i":95871,"m":0,"set":{"s":"ess","n":16,"q":"A permeable rock that contains hydrocarbon fluids and gases is called:"},"sub":{"a":["t","l"]}}],
+{"i":95871,"m":0,"set":{"s":"ess","n":16},"sub":{"a":["t","l"]}}],
 [
 {"i":95872,"m":0,"set":{"n":17,"a.t":"THE MIDDLE EAST","a.ac":["MIDDLE EAST"],"a.ax":["PERSIAN GULF"]}}],
 [
@@ -2096,6 +2096,8 @@
 [
 {"i":95959,"m":0,"set":{"n":91,"q":"In triangle ABC, AB=14, AC=13, and BC=15. Let the incenter be I. Compute CI in simplest radical form.","a.t":"√65"}}],
 [
+{"i":124937,"m":0,"set":{"n":93,"q":"Simplify (sin 15 cos 75 - cos 15 sin 75)/(cos 15 cos 75 + sin 15 sin 75).","c.W":"-√3","c.Z":"(√6 - √2)/2","a.t":"-√3"},"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}}],
+[
 {"i":95960,"m":0,"set":{"n":1,"a.t":"SCHRÖDINGER EQUATION","a.ac":["SCHRODINGER'S"],"a.ax":["SCHRODINGER EQUATION"]}}],
 [
 {"i":95961,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
@@ -2116,7 +2118,7 @@
 [
 {"i":95969,"m":0,"set":{"n":10,"q":"When charging or discharging a capacitor, what is the quantity RC known as?","a.ax":["tau","rc time constant"]}}],
 [
-{"i":95970,"m":0,"set":{"n":11,"q":"At point 'A' on a circuit the wire is grounded. At point 'B' on the same circuit there is an emf of 30 volts. If there are two identical resistors with resistance of 10 ohms in parallel, between point 'A' and point 'B', what is the current in ampere flowing through either resistor?"},"sub":{"a":["t","l"]}}],
+{"i":95970,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
 {"i":95971,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
@@ -2176,7 +2178,7 @@
 [
 {"i":95997,"m":0,"set":{"n":42,"a.t":"ULTRAVIOLET CATASTROPHE","a.ax":["rayleigh-jeans catastrophe"]}}],
 [
-{"i":95998,"m":0,"set":{"n":43,"c.Y":"Planck's Law","c.Z":"Kirchhoff’s Law"},"sub":{"a":["t","l"]}}],
+{"i":95998,"m":0,"set":{"n":43,"c.Y":"Planck's Law"},"sub":{"a":["t","l"]}}],
 [
 {"i":96261,"m":0,"set":{"n":44,"a.ax":["gauss's law of electricity","Gauss's law for electricity","Gauss's law for electric fields"]}}],
 [
@@ -2256,7 +2258,7 @@
 [
 {"i":96034,"m":0,"set":{"n":83,"q":"A Carnot refrigerator runs between a cold reservoir at temperature T_C and a hot reservoir at temperature T_H. You want to increase its coefficient of performance. Of the following, which change results in the greatest increase in the coefficient? The value of ΔT is the same for all changes.","c.W":"Raise the temperature of the hot reservoir by ΔT","c.X":"Raise the temperature of the cold reservoir by ΔT","c.Y":"Lower the temperature of the hot reservoir by ½ΔT and raise the temperature of the cold reservoir by ½ΔT","c.Z":"Lower the temperature of the cold reservoir by ΔT","a.t":"Raise the temperature of the cold reservoir by ΔT"},"sub":{"a":["t","l"]}}],
 [
-{"i":96035,"m":0,"set":{"n":84,"q":"Find the angular frequency of oscillations in an LC circuit if the total inductance is 2 henry and the total capacitance is 8 farad.","a.t":"1/4","a.l":"W"}}],
+{"i":96035,"m":0,"set":{"n":84,"a.t":"1/4","a.l":"W"}}],
 [
 {"i":96036,"m":0,"set":{"n":85,"a.t":"4.9 × 10^-7","a.ax":["4.9 × 10^-7 J"]},"del":["a.ac"]}],
 [

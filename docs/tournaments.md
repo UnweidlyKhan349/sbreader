@@ -4,7 +4,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 
 | Tournament | Questions | Visual | Level |
 |---|---|---|---|
-| 2016 Question Exchange | 1,146 |  | hs |
+| 2016 Question Exchange | 1,147 |  | hs |
 | 2026 Texas Science Bowl Invitational | 649 |  | hs |
 | AVES 2 | 580 | 17 | hs |
 | AVES 2025 | 521 |  | hs |
@@ -42,15 +42,14 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Fall 2023 | 642 | 22 | hs |
 | FE!M 2025 | 602 | 5 | hs |
 | GWHS Rounds | 778 |  | hs |
-| HSBT 2026 | 648 | 27 | hs |
+| HSBT 2026 | 642 | 27 | hs |
 | ICSBT 2 | 547 | 5 | hs |
 | ICSBT 2025 | 458 |  | hs |
 | ICSBT 3 | 519 | 9 | hs |
 | IGNIS 2022 | 720 |  | hs |
 | ISBI 2025 | 337 |  | hs |
 | ISBL 2024 | 292 |  | hs |
-| ISOBowl Invitational 2026 | 624 | 10 | hs |
-| ISOBowl Invitational 2026 MS | 576 | 5 | ms |
+| ISOBowl Invitational 2026 | 48 |  | hs |
 | LADWP 2023 | 37 |  | hs |
 | Lexington Biology Bowl 2026 | 445 |  | hs |
 | Lexington HS 2020-21 | 821 |  | hs |
@@ -61,7 +60,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | LOST 3 MS | 493 | 18 | ms |
 | MEHS Rounds | 780 |  | hs |
 | MHS Rounds | 828 |  | hs |
-| Mira Loma Question Database | 16,142 | 6 | hs |
+| Mira Loma Question Database | 16,177 | 6 | hs |
 | MIT 2020 | 598 |  | hs |
 | MIT 2021 | 598 |  | hs |
 | MIT 2022 | 648 |  | hs |
@@ -96,30 +95,30 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | Olympus 2022 | 623 |  | hs |
 | Pohaku 2024 | 322 |  | hs |
 | Prometheus 2021 | 820 |  | hs |
-| Random | 756 |  | hs |
-| Random Stuff | 350 |  | hs |
+| Random | 757 |  | hs |
+| Random Stuff | 352 |  | hs |
 | SBL | 1,257 | 44 | hs |
 | SBST | 643 |  | hs |
 | SBST (Spring) | 637 |  | hs |
 | SCB 2025 | 480 | 1 | hs |
-| scibowl.com Submissions | 4,349 |  | hs |
-| ScibowlDB HW | 2,046 |  | hs |
+| scibowl.com Submissions | 4,353 |  | hs |
+| ScibowlDB HW | 2,053 |  | hs |
 | Science Bowl Subject Sets 1991–93 | 3,285 |  | hs |
 | SMH 2025 | 513 | 11 | hs |
 | SMH 2026 | 619 | 17 | hs |
 | SSBT 2023 | 553 | 10 | hs |
 | Stanford 2025 | 644 |  | hs |
 | Stanford 2026 | 644 |  | hs |
-| Stuyvesant Question Bank | 2,178 |  | hs |
-| Summer 2019 | 119 |  | hs |
+| Stuyvesant Question Bank | 2,202 |  | hs |
+| Summer 2019 | 120 |  | hs |
 | Texas Sci Bowl 2025 | 649 |  | hs |
 | THUMB 2025 | 206 |  | hs |
 | TJSBT 2025 | 598 |  | hs |
 | Trio Online Math Bowl 2026 | 560 | 12 | hs |
-| Tycho Practice Rounds | 507 |  | hs |
+| Tycho Practice Rounds | 510 |  | hs |
 | University Prep | 49 |  | hs |
 | Walton Rounds | 782 |  | hs |
 | WISC 2021 | 368 | 5 | hs |
 | WSBT | 459 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (118)** | **110,688** | **626** | |
+| **Total (117)** | **109,608** | **611** | |

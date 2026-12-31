@@ -8,7 +8,7 @@
 "29442":{"al":"Enteric [en-TAIR-ik] nervous system"},
 "29446":{"q":"A Carnot [car-NOH] engine with hot reservoir at 200 kelvins and cold reservoir at 50 kelvins takes in 50 joules of heat from the hot reservoir. How much heat is transferred to the cold reservoir, in joules?","al":"25/2 (ACCEPT: 12.5)"},
 "29454":{"c":{"W":"Hydroxyl [hy-DROX-ul]","X":"Sulfhydryl [sulf-HY-drul]","Y":"Carboxyl [car-BOX-ul]","Z":"Carbonyl [CAR-buh-neel]"},"al":"W) Hydroxyl"},
-"29457":{"c":{"W":"Braided","X":"Straight","Y":"Meandering","Z":"Anastomosing [uh-NAS-tuh-moh-sing]"}},
+"29457":{"c":{"W":"Braided","X":"Straight","Y":"Meandering","Z":"Anastamosing [uh-NAS-tuh-moh-sing]"}},
 "29458":{"c":{"W":"Bajada [buh-HAW-duh]","X":"Cuesta [KWES-tuh]","Y":"Scarp","Z":"Talus [TAL-is]"}},
 "29462":{"q":"According to VSEPR [VES-per] theory, what is the molecular geometry around the central carbon in formaldehyde, a compound with chemical formula CH2O?"},
 "29464":{"al":"40 (ACCEPT: -40)"},
@@ -203,7 +203,7 @@
 "30054":{"c":{"W":"Bundle sheath cells","X":"Spongy mesophyll [MEH-soh-fill] cells","Y":"Guard cells","Z":"Palisade mesophyll cells"}},
 "30055":{"q":"Identify all of the following three actions that commonly contribute to DNA deactivation: 1) Acetylation [uh-SET-uh-lay-shun] of histone tails; 2) Loosening of chromatin strands; 3) CRP protein binding to cyclic AMP."},
 "30056":{"q":"Which of the following reactions must be performed to turn an alkene [al-KEEN] to an alkane?"},
-"70000":{"c":{"W":"Prevents tRNA anticodon binding to mRNA","X":"Blocks large and small ribosome subunit joining","Y":"Enables proteasome [PROH-tee-oh-sohm] recruitment to degrade emerging peptide sequences","Z":"Facilitates mRNA recognition in protein complexes that cleaves mRNA"}},
+"70000":{"c":{"W":"Prevents tRNA anticodon binding to mRNA","X":"Blocks large and small ribosome subunit joining","Y":"Enables proteosome [PROH-tee-oh-sohm] recruitment to degrade emerging peptide sequences","Z":"Facilitates mRNA recognition in protein complexes that cleaves mRNA"}},
 "70001":{"q":"Caspases [CAS-pay-siz] initiate apoptosis [ay- pop-TOH-sis] by acting via which of the following enzymatic mechanisms?","c":{"W":"Kinase [KY-nase]","X":"Protease [PROH-tee-ase]","Y":"Ubiquitinase [you-BIK-wuh-tin-ase]","Z":"Nuclease [NEW-klee-ase]"},"al":"X) Protease"},
 "70002":{"q":"Wadati-Benioff [wuh-DAW-tee BEN-ee-off] zones are located at which of the following types of plate boundaries?"},
 "70003":{"q":"Let p(x) be a degree m polynomial, q(x) be a degree n polynomial, and r(x) = p(q(x)) [r of x equals p of q of x]. In terms of m and n, what is the degree of r′ (x) [r prime of x]?"},
@@ -214,6 +214,7 @@
 "70014":{"q":"Let a sequence be defined by d_1 = 1 and d_(n+1) = 2d_n + n^2 [d sub n plus one equals 2 d sub n plus n squared] for n greater than or equal to 1. Which of the following is the value of d_4?"},
 "70016":{"q":"What is the sum of i^(5k) [i to the power of quantity 5k] for all positive integers k less than or equal to 2025, where i = √(−1)?"},
 "70019":{"q":"Sheldon is drawing rectangles on a 4 × 4 grid in the xyplane. He will not draw rectangles that are squares and will only draw rectangles with sides parallel to the coordinate axes. How many possible rectangles can Sheldon draw?"},
+"70021":{"q":"Suppose a container of volume 2V is partitioned into two equal sections of volume V. One of the partitions is filled with n moles of gas A, and the other partition contains a vacuum. The partition is then removed so that the gas expands irreversibly into the entire container. Which of the following best describes the entropy increase of the system?"},
 "70025":{"q":"How many (possibly empty) subsets of {1, 2, 3, 4, 5 [the set 1, 2, 3, 4, 5]} have no two consecutive numbers?"},
 "70027":{"q":"Evaluate the derivative of sin(x^2) cos(x^2) [sine of x squared times cosine of x squared] at x = √π."},
 "70032":{"q":"The Schrödinger equation of the hydrogen atom is the only one for the elements which is exactly solvable in quantum mechanics. Disregarding effects from fine structure, what is the degeneracy of the first excited energy level of hydrogen?"},
@@ -225,5 +226,6 @@
 "70049":{"q":"Let z = e^(5πi/3) [e to the power of the quantity 5 pi i over 3]. What is the complex conjugate of −z?","al":"e^(4πi/3) (ACCEPT: e^(-2πi/3), −1 2 − √ 3 2 i)"},
 "70050":{"q":"A reaction with positive values for both ΔH [delta H] and ΔS [delta S] best fits which of the following descriptions?"},
 "70057":{"q":"Pāhoehoe [pah-HOY-hoy] and ‘a‘ā [AH-ah] lava flows are most commonly formed by lavas with which of the following compositions?"},
-"70060":{"q":"Let ΔS [delta S] denote the change in entropy of a sample for an irreversible process from state A to state B. A different reversible process then causes a change from state A to state B. Which of the following best describes how the change in entropy of this second process compares to ΔS?","al":"X) Less than ΔS"}
+"70060":{"q":"Let ΔS [delta S] denote the change in entropy of a sample for an irreversible process from state A to state B. A different reversible process then causes a change from state A to state B. Which of the following best describes how the change in entropy of this second process compares to ΔS?","al":"X) Less than ΔS"},
+"70061":{"q":"A hollow metal sphere is charged to a potential V. In terms of V, what is the potential at the center of this sphere?"}
 }

@@ -12,7 +12,7 @@
 "52285":{"al":"1, 2, 4 (Accept: All but 3; 2,20,82)"},
 "52286":{"al":"Y (Accept: 1/140)"},
 "52287":{"q":"What is the equation of the line that is tangent to the graph y = x^3 − 3x^2 − 2x + 5(Read as: y equals x cubed minus 3 x squared minus 2 x plus 5) at the point (2,-3)?"},
-"52292":{"al":"1 AND 2 (Accept: Schwarzschild and Kerr)"},
+"52292":{"al":"1 AND 2 (Accept: Schwarzchild and Kerr)"},
 "52293":{"al":"40% (Accept: 0.4)"},
 "52295":{"al":"X) CRI DU CHAT"},
 "52297":{"q":"If reactions A and B have similar ΔHo (Read as: Delta H naught) values but reaction A has a much smaller ΔSo value, which of the following statements must be true?","al":"X) REACTION B HAS A GREATER Keq"},
