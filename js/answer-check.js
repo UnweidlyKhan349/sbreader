@@ -1350,6 +1350,7 @@
     ['COMMENSAL', 'AMENSAL'], ['COMMENSAL', 'AMMENSAL'], ['SIN', 'SINH'], ['COS', 'COSH'], ['TAN', 'TANH'],
   ];
   // Prefixes that negate the word they're on: AEROBIC/ANAEROBIC, BIOTIC/ABIOTIC.
+  const SALT_RE = /(?:SUL(?:F|PH)|NITR|PHOSPH|CHLOR|BROM|IOD|CHROM|SELEN|TELLUR|ARSEN|ANTIMON|MANGAN|FERR|SILIC|TITAN|TUNGST|URAN|STANN|PLUMB|ALUMIN|VANAD|CARBON|THION|BOR)[AI]TES?$/;
   const NEGATING_PREFIXES = ['A', 'AN', 'UN', 'NON', 'IN', 'IM', 'IR', 'IL', 'DIS', 'DE', 'ANTI'];
   function swapsTo(a, b, from, to) {
     for (let i = a.indexOf(from); i !== -1; i = a.indexOf(from, i + 1)) {
@@ -1361,6 +1362,9 @@
     // (a doubled M is a slip: "tetrammethyl" isn't tetraethyl)
     if (/MM(?:ETHYL|ETHAN)/.test(a) || /MM(?:ETHYL|ETHAN)/.test(b)) return false;
     for (const [x, y] of CONTRAST_SWAPS) {
+      // (only a salt or an ion has an -ate and an -ite: "climite" and
+      // "postulite" are slips)
+      if (x === 'ATE' && y === 'ITE' && !SALT_RE.test(a)) continue;
       if (swapsTo(a, b, x, y) || swapsTo(a, b, y, x)) return true;
     }
     return NEGATING_PREFIXES.some((p) => a === p + b || b === p + a);
@@ -1609,6 +1613,9 @@ ZYGOTENE
   // "test" "testes" (all passed until December 23, 2026).
   const GREEK_ON_RE = /(?:HEDR|CHONDRI|GANGLI|HELI|CRITERI|PHENOMEN|TAX|ARCHAE|ZO|AUTOMAT)$/;
   const TAKES_ES_RE = /(?:S|X|Z|CH|SH|O)$/;
+  // ...and only these are -IS one and -ES many: "axes", "mitoses", "testes",
+  // while "isotopis" is a slip of ISOTOPES.
+  const IS_NOUN_RE = /(?:[SXV]|TEST|GLOTT|PEN|DERM|IR|AMANUENS)$/;
   function inflectionOnly(a, b) {
     if (NOT_PLURALS.test(a) && NOT_PLURALS.test(b)) return false;
     let i = 0;
@@ -1617,7 +1624,7 @@ ZYGOTENE
     const stem = a.slice(0, i), ta = a.slice(i), tb = b.slice(i);
     return INFLECTION_PAIRS.some(([x, y]) => ((ta === x && tb === y) || (ta === y && tb === x))
       && (x !== 'ON' || GREEK_ON_RE.test(stem))
-      && (y !== 'ES' || x === 'IS' || TAKES_ES_RE.test(stem) || (x === 'S' && /NTH$/.test(stem))));
+      && (y !== 'ES' || (x === 'IS' && IS_NOUN_RE.test(stem)) || TAKES_ES_RE.test(stem) || (x === 'S' && /NTH$/.test(stem))));
   }
 
   // One word written two ways: a possessive counts with or without its
@@ -3546,10 +3553,18 @@ ZYGOTENE
     return t.word === k.word || (!t.word && (!k.word || /^(?:ORDER|DEGREE)$/.test(k.word))) || (!k.word && /^(?:ORDER|DEGREE)$/.test(t.word));
   }
   // A hyphenated key typed as one word: "nonpolar", "xray", "lightyear".
+  // An en dash is a hyphen too, and an accent or a curly apostrophe changes
+  // nothing: "herbigharo objects", "debyehuckel theory" (wrong until
+  // December 31, 2026).
   function sameJoined(typed, key) {
-    if (!/[A-Za-z]-[A-Za-z]/.test(String(key)) || !/^[A-Za-z' -]+$/.test(String(key).trim()) || !/^[A-Za-z' -]+$/.test(String(typed).trim())) return false;
-    const j = (s) => normalize(String(s).replace(/([A-Za-z])-(?=[A-Za-z])/g, '$1')).replace(/ /g, '');
-    return j(key).length >= 4 && j(typed) === j(key);
+    const plain = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[øØ]/g, 'o').replace(/[’‘]/g, "'").replace(/[‐‑–]/g, '-').replace(/\//g, ' ').replace(/^["“](.*)["”]$/, '$1').trim();
+    const k = plain(key), t = plain(typed);
+    if (!/[A-Za-z]-[A-Za-z]/.test(k) || !/^[A-Za-z' -]+$/.test(k) || !/^[A-Za-z' -]+$/.test(t)) return false;
+    // (a minus sign in front isn't a hyphen, nor the one in "xy–yz")
+    if (!/[A-Za-z]{3}/.test(k)) return false;
+    if (/^-/.test(k) !== /^-/.test(t)) return false;
+    const j = (s) => normalize(s.replace(/([A-Za-z])-(?=[A-Za-z])/g, '$1')).replace(/[ ']/g, '');
+    return j(k).length >= 4 && j(t) === j(k);
   }
   // Standard abbreviations, either way round: "DNA" for "DEOXYRIBONUCLEIC
   // ACID" and the reverse.

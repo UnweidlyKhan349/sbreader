@@ -662,3 +662,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - More ways to type a right answer count: "3root3" and "3rad3" for 3√3, "60k" for 60,000, "reals" for all real numbers, "the end point" for ENDPOINT, a prime factorization written out. The right number with its root not simplified (1/√2 for √2/2) is Close instead of wrong.
 - About 110 questions read better: "by what factor … multiplied by?", "3-times", "H20" for H2O, "it speed" for "its speed".
 - 768 new questions: the ISOBowl Invitational's Double Eliminations (HS 1 to 8, MS 1 to 7) and MS Round Robin 2, with 15 pictures. The bank has 110,688 questions, 626 of them visual.
+- A dash left out with the words run together is right in every answer: "herbigharo objects", "debyehuckel theory". Apostrophes already were. More misspellings are Close instead of wrong or right ("climite" for CLIMATE, "isotopis" for ISOTOPES).

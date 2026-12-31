@@ -1999,3 +1999,17 @@ test('a sixth sample: roots said in words, thousands with a k, matching and labe
   for (const t of ['mean 7, median 19/3', 'median is 19/3 and mean is 7']) wrong('MEAN IS 19/3 AND MEDIAN IS 7', t, mean);
   right('FIRST: OLIVINE, LAST: QUARTZ', 'last quartz, first olivine'); wrong('FIRST: OLIVINE, LAST: QUARTZ', 'first quartz, last olivine');
 });
+
+// December 31, 2026, the owner's rule: a missing apostrophe or dash is right,
+// a misspelling is Close
+test('an apostrophe or a dash left out is right, a misspelling is Close', () => {
+  const check = (text, typed) => checkAnswer({ id: 1, format: 'SA', question: 'What is it called?', answer: { text, accept: [], reject: [] } }, typed);
+  for (const [k, t] of [["SNELL'S LAW", 'snells law'], ['Hess’s Law', 'hesss law'], ['Herbig–Haro objects', 'herbigharo objects'], ['Herbig–Haro objects', 'herbig haro objects'],
+    ['Debye-Hückel Theory', 'debyehuckel theory'], ['GAY-LUSSAC’S LAW', 'gaylussacs law'], ['BRØNSTED-LOWRY THEORY', 'bronstedlowry theory'], ['X-RAY', 'xray'],
+    ['WNT/BETA-CATENIN SIGNALING PATHWAY', 'wnt betacatenin signaling pathway']]) assert.ok(check(k, t).correct, `${k} | ${t}`);
+  for (const [k, t] of [["SNELL'S LAW", 'snels law'], ['CLIMATE', 'climite'], ["HAMMOND'S POSTULATE", 'hammonds postulite'], ['ISOTOPES', 'isotopis']]) {
+    assert.ok(!check(k, t).correct, `${k} | ${t}`); assert.equal(check(k, t).close, true, `${k} | ${t}`);
+  }
+  for (const [k, t] of [['SULFATE', 'sulfite'], ['COPPER NITRATE', 'copper nitrite'], ['-i-j + k', '-ij + k'], ['xy–yz', 'xyyz'], ['TETRATHIONATE', 'tetrathionite']]) assert.ok(!check(k, t).correct && !check(k, t).close, `${k} | ${t}`);
+  for (const [k, t] of [['HYPOTHESES', 'hypothesis'], ['TESTIS', 'testes']]) assert.ok(check(k, t).correct, `${k} | ${t}`);
+});
