@@ -1,0 +1,108 @@
+# ISOBowl Invitational 2026, HS Round Robins 2 to 5 and MS 1, 3, 4 and 5 (ids 127377 to 127760): the audit's trail (December 30, 2026)
+# A reviewer and a verifier read all 384 questions; every key was then worked out once more. See docs/data-history.md.
+
+# Applied, id|action|value as tools/keycheck.js apply reads them
+127413|ac|CBD
+127426|ac|homeotic selector genes
+127450|ac|12 map units
+127450|ac|12 centimorgans
+127450|ac|12 mu
+127485|ac|oval foramen
+127497|ac|polyubiquitination
+127497|ac|ubiquitinylation
+127498|ac|tau tangles
+127545|ac|allelopathic inhibition
+127558|ac|glomerulosa
+127582|ac|hydrolysis reaction
+127606|ac|gravitropic response
+127653|ac|convergence
+127665|ac|transpiration stream
+127665|ac|transpirational pull
+127666|ac|U
+127701|ac|western blotting
+127701|ac|immunoblotting
+127738|ac|gastric intrinsic factor
+127738|ac|IF
+127415|ac|second power
+127415|ac|the square
+127451|ac|40 s
+127512|ac|14.0
+127583|ac|0 V
+127583|ac|0.00 volts
+127584|ac|buffer solution
+127584|ac|buffered solution
+127595|ac|28 g/mol
+127667|ac|first ionization energy
+127667|ac|ionization potential
+127727|ac|supercritical
+127727|ac|supercritical phase
+127728|ac|XRD
+127728|ac|single crystal x-ray diffraction
+127739|ac|minus
+127739|ac|-
+127435|ac|A
+127447|ac|minimal spanning tree
+127447|ac|minimum weight spanning tree
+127460|ac|breadth first
+127484|ac|ensembling
+127484|ac|ensemble methods
+127520|ac|k-fold
+127520|ac|CV
+127592|ac|context limit
+127592|ac|context window size
+127628|ac|d = 27
+127688|ac|2.5x
+127699|ac|integer overflow
+127699|ac|arithmetic overflow
+127711|ac|overfit
+127724|ac|50%
+127724|ac|50 percent
+127747|ac|SGD
+127395|ac|tectonic melange
+127396|ac|buys-ballot's rule
+127469|q|["where p is a Fermat prime","where p is a product of distinct Fermat primes"]
+127432|ac|anvil dome
+127515|ac|pr drag
+127515|ac|pr effect
+127540|ac|low velocity zone, d double prime layer, gutenberg discontinuity
+127551|ac|fujiwara effect
+127564|ac|60, 90, 30
+127599|ac|uhi
+127623|ac|crystal twinning
+127672|ac|einstein equivalence principle
+127720|ac|4 years
+127421|ac|impulse function
+127422|ac|x=-2, x=-3
+127458|ac|sqrt(32)
+127554|ac|3 plus or minus sqrt 10
+127590|ac|322 base 4
+127417|ac|legendre transformation
+127441|ac|2g downward
+127442|ac|c/sqrt(18)
+127442|ac|c/(3sqrt2)
+127465|ac|klitzing constant
+127586|ac|vacuum permittivity
+127586|ac|electric constant
+127753|ac|1.2:1
+127425|ac|Bcd
+127576|ac|Messier 31
+127653|ac|convergent
+127672|ac|Einstein's equivalence principle
+127586|ac|permittivity of vacuum
+127346|ac|horizontal transfer
+127739|ac|less than zero
+127478|q|["Assuming g = 10 meters per second,","Assuming g = 10 meters per second squared,"]
+127573|ac|normal reaction force
+127573|ac|normal reaction
+127667|ac|IE
+127727|ac|supercritical state
+127739|ac|<0
+
+# The two changes to a question's words, judged by two graders working apart (id|verdict|sure|key|reason)
+127469|EDIT|certain|Y) 21|Gauss-Wantzel: n must be a power of 2 times a product of distinct Fermat primes; 3 = 3, 12 = 4·3 and 30 = 2·3·5 pass, 21 = 3·7 fails since 7 is not a Fermat prime. The original's rule (one Fermat prime, "no other" n-gons) is false and also rules out 30 = 15·2, giving a second right answer; the edit states the rule correctly and leaves only 21.
+127478|EDIT|certain|110 N|Top rope holds 8 kg (80 N), lower rope holds 3 kg (30 N), sum 110 N, so the key is right in both. The original gives g in meters per second, a wrong unit for an acceleration; the edit only adds the missing "squared" and changes nothing else.
+127469|EDIT|certain|Y) 21|By the original's own rule (n = one Fermat prime times a power of 2, no others) 30 = 15 · 2 fails as well as 21, so Z is a second right answer, and the rule is false since the 15-gon and 30-gon are constructible. With a product of distinct Fermat primes (Gauss-Wantzel) 3, 12 = 3 · 4 and 30 = 3 · 5 · 2 all pass and only 21 = 3 · 7 fails (7 is not a Fermat prime); powers of 2 need the empty product, but no choice turns on that.
+127478|EDIT|certain|110 N|Top rope holds (5 + 3)(10) = 80 N and lower rope 3(10) = 30 N, sum 110 N, in both versions. The original gives g in meters per second, which is a unit of speed and plainly a slip; the edit only adds the missing "squared".
+
+# Proposed and not done
+127679|rm|Both readers would have left out "Rank the following types of chemical bonding from strongest to weakest: 1) Covalent; 2) Ionic; 3) Metallic" (key 2, 1, 3), as no single ranking holds for every compound. Kept: it is the usual textbook ranking and the packet's own.

@@ -379,7 +379,7 @@ test('Database: Search for exact phrase finds whole words only, marks only them,
   // word (a subscript or exponent set beside it is its own piece of text).
   const marks = await page.locator('#results mark').evaluateAll((ms) => ms.map((m) => {
     const side = (n, last) => (n && n.nodeType === 3 ? (last ? n.nodeValue.slice(-1) : n.nodeValue[0] || '') : '');
-    return [m.textContent.toLowerCase(), /[a-z0-9]/i.test(side(m.previousSibling, true)), /[a-z0-9]/i.test(side(m.nextSibling, false))];
+    return [m.textContent.toLowerCase().replace(/['’]/g, ''), /[a-z0-9]/i.test(side(m.previousSibling, true)), /[a-z0-9]/i.test(side(m.nextSibling, false))];
   }));
   assert.ok(marks.length > 0);
   for (const [text, before, after] of marks) { assert.ok(text === 'p' || text === 'waves', text); assert.ok(!before && !after, 'a mark stands alone'); }
@@ -392,6 +392,35 @@ test('Database: Search for exact phrase finds whole words only, marks only them,
   await page.locator('#searchTypeQuestion').check();
   assert.ok(await search('hyperbolic') > 50);
   assert.ok(await page.locator('#results .choices mark').count() > 0, 'choices are marked');
+  assert.deepStrictEqual(page.errors, []);
+  await ctx.close();
+});
+
+// December 31, 2026: a search as a player types it, and "Did you mean".
+test('Database: a missing apostrophe or hyphen and quotation marks still find and mark; a misspelling gets a suggestion that works', async () => {
+  const ctx = await newContext(browser);
+  const page = await openPage(ctx, server.url + 'database');
+  await page.waitForFunction(() => /seconds/.test(document.getElementById('resultCount').textContent), null, { timeout: 60000 });
+  const search = async (text) => { await page.fill('#searchBox', text); await page.keyboard.press('Enter'); await page.waitForTimeout(500); return results(page); };
+  const marks = () => page.locator('#results mark').allInnerTexts();
+  assert.ok(await search('newtons third law') > 30);
+  assert.ok((await marks()).some((m) => /^newton['’]s$/i.test(m)));
+  assert.strictEqual(await search('xray'), await search('x-ray'));
+  assert.ok((await marks()).some((m) => /^x[-–]ray$/i.test(m)));
+  assert.ok(await search('"dna polymerase"') > 100);
+  assert.ok((await marks()).every((m) => /^dna[ -]polymerase$/i.test(m)));
+  assert.strictEqual(await page.locator('#didYouMean').count(), 0);
+  assert.strictEqual(await search('photosythesis'), 0);
+  const offer = page.locator('#didYouMean button');
+  await offer.waitFor();
+  assert.strictEqual(await offer.innerText(), 'photosynthesis');
+  await offer.click();
+  assert.ok(await results(page) > 300);
+  assert.strictEqual(await page.inputValue('#searchBox'), 'photosynthesis');
+  assert.match(page.url(), /query=photosynthesis$/);
+  await page.goBack();
+  assert.match(page.url(), /query=photosythesis$/);
+  await offer.waitFor();
   assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });

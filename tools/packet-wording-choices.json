@@ -180,6 +180,14 @@
   "126592": {"q":null},
   "126645": {"q":"A gaseous organic compound that is best known for its use in preservative solutions has the chemical formula HCHO","al":null},
   "126646": {"al":null},
-  "126647": {"al":null}
+  "126647": {"al":null},
+  "127469": {"q": "A regular n-gon is constructible if n = p · 2^q, where p is a Fermat prime and q is a nonnegative integer. No other regular n-gons are constructible. Which of the following n-gons is not constructible when using only a compass and straightedge?"},
+  "127478": {"q": "A massless rope is attached to the ceiling, with a block of mass 5 kilograms at the bottom. Another massless rope is attached to the bottom of the 5-kilogram block with a mass of 3 kilograms at the bottom of the second rope. Assuming g = 10 meters per second, if the system is not accelerating, in Newtons, what is the sum of the tensions in both ropes?"},
+  "127769": {"q":"Name all of the following values of x that satisfy the equation: (x-1)(x)(x+2) = (x+3)(x+2)?"},
+  "127814": {"q":"Identify all of the following three values that are present in the Compton wavelength equation: 1) Planck's constant; 2) speed of light; 3) weight of the particle"},
+  "128023": {"q":"Order the following four Java access modifiers by increasing accessibility by other classes: 1) no modifier; 2) protected; 3) private"},
+  "128249": {"q":"Travis has 6 boxes and 5 shoes. Because he has more shoes than boxes, he can infer that there will be at least one box that contains two or more shoes. This is an example of what mathematical principle?"},
+  "127937": {"al":"A TWO-DIMENSIONAL SUBSPACE OF ℝ^4"},
+  "128316": {"c":null,"al":null}
  }
 }

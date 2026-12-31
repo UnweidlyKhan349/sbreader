@@ -112,7 +112,7 @@
 {"i":5928,"m":4,"set":{"a.ac":["TYPE 1B, TYPE 1C"],"a.ax":["1b and 1c"]}},
 {"i":5929,"m":5},
 {"i":5930,"m":6},
-{"i":69400,"m":7},
+{"i":69400,"m":7,"set":{"q":"Ethan has seen Eratosthenes’ sieve, but misunderstands the point. He writes out every number from 1 to 50, and, starting from 2, crosses off every multiple of that number other than itself, and then goes on to the next number – 3, 4, 5, 6, and so on up to 50. He calls every number that has been crossed out exactly 6 times hextuple composite, because he is super sure they’re composite. How many hextuple composite numbers are there?"}},
 {"i":5932,"m":8,"set":{"c.W":"Synchrotron radiation","c.Y":"Bremsstrahlung"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5933,"m":9},
 {"i":5934,"m":10,"set":{"s":"phys","a.ax":["charge screening"]}},
@@ -137,7 +137,7 @@
 {"i":5953,"m":29,"set":{"a.t":"Positive-phase ENSO weakens MJO, causing weaker South Asian monsoons"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5954,"m":30},
 {"i":5955,"m":31,"set":{"q":"Determine the least prime factor of 2^2019 - 1."}},
-{"i":5956,"m":32,"set":{"q":"Many physical constants are exactly the required values they need to be for life to develop in this universe. What principle states that this is not a mystery because if fundamental constants were not the value they are, we would not be here to observe th em?"}},
+{"i":5956,"m":32},
 {"i":69404,"m":33},
 {"i":5958,"m":34,"set":{"s":"ess","a.ax":["herbig haro","HH object","herbig-haro"]}},
 {"i":5959,"m":35,"set":{"s":"ess"}},
@@ -161,7 +161,7 @@
 {"i":5976,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5977,"m":7},
 {"i":5978,"m":8,"set":{"a.ax":["legendre transform","a legendre transform"]}},
-{"i":5979,"m":9,"set":{"a.t":"Stars emit so much light in other wavelengths that our eyes do not perceive the peak wavelength strongly enough"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":5979,"m":9,"set":{"q":"Objects such as stars can be approximated to be blackbodies. By Wien’s law, there should be stars whose emissions peak in all areas of the visible spectrum. Stars never appear green or purple, even though some stars undoubtedly peak in those sections. Which of the following best explains this discrepancy?","a.t":"Stars emit so much light in other wavelengths that our eyes do not perceive the peak wavelength strongly enough"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5980,"m":10,"set":{"s":"bio","q":"Davidson HS A team members are studying the enteric nervous system. What cells in gastric pits release histamine, which upregulates H^(+)/K^(+) ATPases on parietal cells?"}},
 {"i":5981,"m":11,"set":{"a.ax":["cryo-electron microscopy"]}},
 {"i":5982,"m":12},
@@ -347,7 +347,7 @@
 [
 {"i":73644,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":1,"q":"If x + 2y = 11 and 2x - y = 12, find x^2 + y^2.","a":true,"a.t":"53"},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":6156,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":6156,"m":2,"set":{"q":"Which of the following reactions results in a Hofmann product if a bulky base is used?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69471,"m":3,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6158,"m":4,"set":{"a.ax":["lagrange point 2","sun-earth L2"]},"sub":{"a":["t","ax","rj"]}},
 {"i":6159,"m":5,"set":{"a.t":"3 ONLY","a.ax":["11"]}},
@@ -424,7 +424,7 @@
 {"i":69431,"m":23,"set":{"q":"Davidson HS A Team members are studying the Messinian Salinity Crisis, a period of time in the late Miocene where the Mediterranean Sea dried up due to closing of the strait of Gibraltar. By name or number, order the following three minerals from the last to the first to precipitate from evaporating seawater: 1) Calcite 2) Halite 3) Sylvite","a.ac":["SYLVITE, HALITE, CALCITE"]}},
 {"i":69432,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":69433,"m":25,"set":{"q":"Identify all of the following three regions you would expect to find chondrocytes in the long bones of a 12-year-old boy: 1) Epiphysis 2) Diaphysis 3) Metaphysis","a.t":"1 and 3"},"del":["a.ac"]},
-{"i":69434,"m":26,"set":{"q":"Suppose that you have two chambers A and B, each with identical volume but filled with a different kind of gas molecule. When these two gasses are mixed isothermally into a third chamber C, which has the same volume as A and B, what is the resultant change in entropy? Give your answer to the two nearest significant figures."}},
+{"i":69434,"m":26,"set":{"q":"Suppose that you have two chambers A and B, each with identical volume but filled with a different kind of gas molecule. When these two gases are mixed isothermally into a third chamber C, which has the same volume as A and B, what is the resultant change in entropy? Give your answer to the two nearest significant figures."}},
 {"i":69435,"m":27},
 {"i":69436,"m":28,"set":{"q":"What is the adjective used to describe magma that becomes increasingly iron-rich as it cools?"}},
 {"i":69437,"m":29,"set":{"q":"By name or number, identify all of the three statements about dwarf novae, also known as U Geminorum variables that are true: 1) Dwarf novae are thought to be caused by fusion of hydrogen accreted onto the white dwarf from a companion star 2) The companion star mass is accreted from is smaller in a U Geminorum pair than a classical nova pair 3) During outbursts, mass transfer through the white dwarf’s accretion disk is faster than the rate of accretion"}},
@@ -442,5 +442,5 @@
 {"i":69450,"m":42},
 {"i":69451,"m":43,"set":{"q":"Which of the following is the largest?","c":true,"c.W":"e","c.X":"√6","c.Y":"0.6π","c.Z":"32/11","a.t":"32/11","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":69452,"m":44,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":69453,"m":45}]
+{"i":69453,"m":45,"set":{"q":"A non-rotating black hole with mass M has a Schwarzschild radius of R. This black hole then eats some gas from its binary partner, increasing its mass by 3M. What is the photon sphere radius of the new black hole in terms of the Schwarzschild radius of the original black hole R?"}}]
 ]

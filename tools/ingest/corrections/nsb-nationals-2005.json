@@ -106,7 +106,7 @@
 [
 {"i":89077,"m":0,"set":{"n":2,"a.ax":["GENERA"]}}],
 [
-{"i":89078,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
+{"i":89078,"m":0,"set":{"n":3,"c.W":"deep sea divers breathe a mixture of helium and oxygen"},"sub":{"a":["t","l"]}}],
 [
 {"i":89079,"m":0,"set":{"n":3}}],
 [
@@ -136,7 +136,7 @@
 [
 {"i":89092,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
-{"i":89093,"m":0,"set":{"n":11}}],
+{"i":89093,"m":0,"set":{"n":11,"a.ac":["lactate"]}}],
 [
 {"i":89094,"m":0,"set":{"n":11,"c.Y":"Cl^-"},"sub":{"a":["t","l"]}}],
 [
@@ -168,7 +168,7 @@
 [
 {"i":89108,"m":0,"set":{"n":18}}],
 [
-{"i":89109,"m":0,"set":{"n":19},"sub":{"a":["t","l"]}}],
+{"i":89109,"m":0,"set":{"n":19,"c.Y":"they always contain the hydroxide ion in its structure"},"sub":{"a":["t","l"]}}],
 [
 {"i":89110,"m":0,"set":{"n":19}}],
 [
@@ -230,7 +230,7 @@
 [
 {"i":89139,"m":0,"set":{"n":10}}],
 [
-{"i":89140,"m":0,"set":{"n":10,"a.t":"a colloidal suspension"},"sub":{"a":["t","l"]}}],
+{"i":89140,"m":0,"set":{"n":10,"c.Z":"mixtures of gases","a.t":"a colloidal suspension"},"sub":{"a":["t","l"]}}],
 [
 {"i":89141,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
@@ -308,7 +308,7 @@
 [
 {"i":89178,"m":0,"set":{"n":4,"a.ax":["ashen glow","Da Vinci glow"]}}],
 [
-{"i":89179,"m":0,"set":{"n":5}}],
+{"i":89179,"m":0,"set":{"n":5,"a.ac":["std dev","sd"]}}],
 [
 {"i":89180,"m":0,"set":{"n":5,"a.t":"20 YEARS"}}],
 [
@@ -338,7 +338,7 @@
 [
 {"i":89193,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
-{"i":89194,"m":0,"set":{"n":12,"a.ax":["Nicolaus Copernicus"]}}],
+{"i":89194,"m":0,"set":{"n":12,"q":"Whose book, titled “Concerning the Revolutions of Celestial Spheres”, is considered to mark the birth of modern astronomy?","a.ax":["Nicolaus Copernicus"]}}],
 [
 {"i":89195,"m":0,"set":{"n":13,"c.W":"Pythagoras"},"sub":{"a":["t","l"]}}],
 [
@@ -530,7 +530,7 @@
 [
 {"i":89290,"m":0,"set":{"n":10,"a.ax":["indole-3-acetic acid"]}}],
 [
-{"i":89291,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
+{"i":89291,"m":0,"set":{"n":11,"q":"Which of the following dominates the gases in the Earth’s atmosphere, making up some 78% of the air by volume:"},"sub":{"a":["t","l"]}}],
 [
 {"i":89292,"m":0,"set":{"n":11}}],
 [
@@ -696,7 +696,7 @@
 [
 {"i":89373,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
-{"i":89374,"m":0,"set":{"n":3}}],
+{"i":89374,"m":0,"set":{"n":3,"a.ac":["Archimedes' law"]}}],
 [
 {"i":89375,"m":0,"set":{"n":4,"c.W":"a series of bright lines superimposed on a black or continuous background","a.t":"a series of bright lines superimposed on a black or continuous background"},"sub":{"a":["t","l"]}}],
 [
@@ -760,7 +760,7 @@
 [
 {"i":89405,"m":0,"set":{"n":19,"a.ax":["fundamental frequency","first harmonic"]}}],
 [
-{"i":89406,"m":0,"set":{"n":20,"a.ax":["dwarf galaxies"]}}],
+{"i":89406,"m":0,"set":{"n":20,"q":"The Magellanic clouds are actually what type of celestial body?","a.ax":["dwarf galaxies"]}}],
 [
 {"i":89407,"m":0,"set":{"n":20,"a.ax":["3^4","81x"]},"del":["a.ac"]}],
 [
@@ -810,13 +810,13 @@
 [
 {"i":89430,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
 [
-{"i":89431,"m":0,"set":{"s":"phys","n":7},"sub":{"a":["t","l"]}}],
+{"i":89431,"m":0,"set":{"s":"phys","n":7,"c.Z":"Reynolds Numbers"},"sub":{"a":["t","l"]}}],
 [
 {"i":89432,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
 {"i":89433,"m":0,"set":{"n":8}}],
 [
-{"i":89434,"m":0,"set":{"n":9,"a.ax":["peptide linkages","peptide"]},"sub":{"a":["t","ac","ax","rj"]}}],
+{"i":89434,"m":0,"set":{"n":9,"q":"Long chains of amino acids are linked together through what type of bond?","a.ax":["peptide linkages","peptide"]},"sub":{"a":["t","ac","ax","rj"]}}],
 [
 {"i":89435,"m":0,"set":{"n":9,"a.t":"200 MILLILITERS"}}],
 [
@@ -824,7 +824,7 @@
 [
 {"i":89437,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
-{"i":89438,"m":0,"set":{"n":11}}],
+{"i":89438,"m":0,"set":{"n":11,"q":"What is the name of a Graafian follicle after it releases an egg, turns into a yellow body, and begins to secrete progesterone?"}}],
 [
 {"i":89439,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
@@ -966,13 +966,13 @@
 [
 {"i":89510,"m":0,"set":{"n":22},"sub":{"a":["t","l"]}}],
 [
-{"i":89511,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
+{"i":89511,"m":0,"set":{"n":23,"c.X":"Reynolds number","a.t":"Reynolds number"},"sub":{"a":["t","l"]}}],
 [
 {"i":89512,"m":0,"set":{"n":23,"a.t":"0.33 MICROFARADS"}}],
 [
 {"i":89513,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
-{"i":89514,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
+{"i":89514,"m":0,"set":{"n":24,"q":"Tight junctions, adherens junctions, and desmosomes are:"},"sub":{"a":["t","l"]}}],
 [
 {"i":89515,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
@@ -1018,7 +1018,7 @@
 [
 {"i":89537,"m":0,"set":{"n":11,"q":"Which of the following does NOT occur in mitotic cell division:","c.Y":"sister chromatids separate as the centromere divides","c.Z":"synapsis","a.t":"synapsis"},"sub":{"a":["t","l"]}}],
 [
-{"i":89538,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
+{"i":89538,"m":0,"set":{"n":11,"c.Z":"a type of plant found in the Kamchatka peninsula which use hydrogen sulfide as its proton donor"},"sub":{"a":["t","l"]}}],
 [
 {"i":89539,"m":0,"set":{"n":12,"c.W":"only during totality can you safely view a solar eclipse with the naked eye","a.t":"only during totality can you safely view a solar eclipse with the naked eye"},"sub":{"a":["t","l"]}}],
 [
@@ -1260,7 +1260,7 @@
 [
 {"i":89659,"m":0,"set":{"n":22,"q":"This nurse/statistician was one of the first people in the English speaking world to apply statistics to the study of public health and popularized the polar area diagram, or \"coxcomb\":","a.ax":["nightingale"]}}],
 [
-{"i":89660,"m":0,"set":{"s":"ess","n":22},"sub":{"a":["t","l"]}}],
+{"i":89660,"m":0,"set":{"s":"ess","n":22,"c.Y":"the oceans have only a minor effect on atmospheric CO2 concentration"},"sub":{"a":["t","l"]}}],
 [
 {"i":89661,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
 [
@@ -1362,7 +1362,7 @@
 [
 {"i":89710,"m":0,"set":{"s":"chem","n":22,"c.Z":"an acid system with a hydrogen ion concentration of 10^14"},"sub":{"a":["t","l"]}}],
 [
-{"i":89711,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
+{"i":89711,"m":0,"set":{"n":23,"c.Z":"voltages many times greater than the average lightning bolt"},"sub":{"a":["t","l"]}}],
 [
 {"i":89712,"m":0,"set":{"n":23,"a.ax":["2nd law of thermodynamics"]}}],
 [
@@ -1498,7 +1498,7 @@
 [
 {"i":89780,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
-{"i":89781,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
+{"i":89781,"m":0,"set":{"n":9,"c.Z":"post prandial distension","a.t":"post prandial distension"},"sub":{"a":["t","l"]}}],
 [
 {"i":89782,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
@@ -1522,7 +1522,7 @@
 [
 {"i":89792,"m":0,"set":{"n":14,"a.ax":["Archean eon","Archaean","Archeozoic"]}}],
 [
-{"i":89793,"m":0,"set":{"n":15}}],
+{"i":89793,"m":0,"set":{"n":15,"q":"What publication of Rachel Carson ushered in a new era of environmental awareness in the USA?"}}],
 [
 {"i":89794,"m":0,"set":{"n":15,"a.t":"ZARYA AND UNITY","a.ax":["zarya and unity module"]}}],
 [

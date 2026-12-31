@@ -190,19 +190,29 @@ function parsePacketText(text, opts = {}) {
 
 // isobowl's round records (fetch.js: isobowl-<slug>.json) -> { round number: records }.
 function latexToText(s) {
-  return String(s || '')
+  let t = String(s || '')
     .replace(/\$\$?([^$]*)\$\$?/g, '$1')
+    // a function in pieces: "\begin{cases} a & if x<1 \\ b & if x\geq 1 \end{cases}"
+    .replace(/\\begin\{cases\}([\s\S]*?)\\end\{cases\}/g, (_, rows) => rows.split(/\\\\/).map((r) => r.replace(/&/g, ' ').replace(/\s+/g, ' ').trim()).filter(Boolean).join('; '))
     .replace(/\\(?:mathrm|text|operatorname)\{([^{}]*)\}/g, '$1')
+    // an exponent of several characters first, so a fraction or root holding
+    // one has no braces left inside it: \frac{4^{19}-1}{19}
     .replace(/\\frac\{(\w+)\}\{(\w+)\}/g, '$1/$2')
     .replace(/\\sqrt\{(\w+)\}/g, '√$1')
-    .replace(/\^([+-])/g, '^($1)')
-    .replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g, '($1)/($2)')
-    .replace(/\\sqrt\{([^{}]*)\}/g, '√($1)')
+    .replace(/\^([+-])/g, '^($1)');
+  for (let last = null; last !== t;) {
+    last = t;
+    t = t.replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g, '($1)/($2)')
+      .replace(/\\sqrt\{([^{}]*)\}/g, '√($1)')
+      .replace(/\^\{([^{}]*)\}/g, '^($1)').replace(/_\{([^{}]*)\}/g, '_($1)');
+  }
+  return t
     .replace(/\\(alpha|beta|gamma|delta|theta|lambda|mu|pi|sigma|omega|Delta|Omega|phi|rho|tau|epsilon)/g, (_, g) => ({ alpha: 'α', beta: 'β', gamma: 'γ', delta: 'δ', theta: 'θ', lambda: 'λ', mu: 'μ', pi: 'π', sigma: 'σ', omega: 'ω', Delta: 'Δ', Omega: 'Ω', phi: 'φ', rho: 'ρ', tau: 'τ', epsilon: 'ε' }[g]))
-    .replace(/\\(sin|cos|tan|ln|log|exp)\b\s*/g, '$1 ')
+    .replace(/\\(arcsin|arccos|arctan|sin|cos|tan|ln|log|exp)\b\s*/g, '$1 ')
     .replace(/\\(cdot|times)/g, (_, x) => (x === 'cdot' ? '·' : '×'))
-    .replace(/\\(le|leq)/g, '≤').replace(/\\(ge|geq)/g, '≥').replace(/\\infty/g, '∞')
-    .replace(/\^\{([^{}]*)\}/g, '^($1)').replace(/_\{([^{}]*)\}/g, '_($1)')
+    .replace(/\\(?:rightleftharpoons|leftrightarrow)\b/g, '⇌').replace(/\\(?:rightarrow|to)\b/g, '→')
+    .replace(/\\langle\s*/g, '⟨').replace(/\s*\\rangle/g, '⟩')
+    .replace(/\\(?:leq|le)\b/g, '≤').replace(/\\(?:geq|ge)\b/g, '≥').replace(/\\infty/g, '∞')
     .replace(/\\(left|right|,|;|!|text|mathrm)/g, '').replace(/[{}]/g, '');
 }
 function parseIsobowl(data) {

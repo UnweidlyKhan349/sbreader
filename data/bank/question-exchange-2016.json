@@ -130,7 +130,7 @@
 {"rl":"Aug 11 · Oxford","r":null,"u":"https://scibowldb.com/bonus/4612","q":[
 {"i":95081,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"These are proteins that provide an innate defense against viral infections. Virus-infected body cells secrete these proteins. What are they?","a":{"t":"Interferons","ax":["IFN"]}}]},
 {"rl":"Aug 11 · Oxford","r":null,"u":"https://scibowldb.com/tossup/4613","q":[
-{"i":95082,"s":"chem","f":"SA","qt":"tossup","n":3,"q":"The volume of a fixed amount of gas at constant pressure is directly proportional to the Kelvin temperature. What is this law also known as?","a":{"t":"CHARLES'S LAW","ac":["CHARLES' LAW","CHARLES LAW"]}}]},
+{"i":95082,"s":"chem","f":"SA","qt":"tossup","n":3,"q":"The volume of a fixed amount of gas at constant pressure is directly proportional to the Kelvin temperature. What is this law also known as?","a":{"t":"CHARLES'S LAW","ac":["CHARLES' LAW","CHARLES’S LAW"]}}]},
 {"rl":"Aug 11 · Oxford","r":null,"u":"https://scibowldb.com/bonus/4613","q":[
 {"i":95083,"s":"chem","f":"SA","qt":"bonus","n":4,"q":"When the pressure exerted by escaping molecules equals that exerted by molecules of the atmosphere, what happens in a liquid?","a":{"t":"IT BEGINS TO BOIL","ac":["BOILS"],"ax":["IT BOILS","BOILING"]}}]},
 {"rl":"Aug 11 · Oxford","r":null,"u":"https://scibowldb.com/tossup/4614","q":[
@@ -626,7 +626,7 @@
 {"rl":"Jul 28 · WWP South","r":null,"u":"https://scibowldb.com/tossup/4753","q":[
 {"i":95311,"s":"bio","f":"SA","qt":"tossup","n":3,"q":"Which of the following cell structures are made up of the 9 + 2 pattern of microtubules. This means 9 doublets of microtubules. 1) Cilia 2) Centriole 3) Flagella","a":{"t":"1 and 3"}}]},
 {"rl":"Jul 28 · WWP South","r":null,"u":"https://scibowldb.com/bonus/4753","q":[
-{"i":95312,"s":"bio","f":"SA","qt":"bonus","n":4,"q":"In many cells, microtubules radiate from what region near the nucleus?","a":{"t":"Centrosome"}}]},
+{"i":95312,"s":"bio","f":"SA","qt":"bonus","n":4,"q":"In many cells, microtubules radiate from what region near the nucleus?","a":{"t":"Centrosome","ax":["microtubule organizing center","MTOC"]}}]},
 {"rl":"Jul 28 · WWP South","r":null,"u":"https://scibowldb.com/tossup/4754","q":[
 {"i":95313,"s":"chem","f":"SA","qt":"tossup","n":5,"q":"Whose equation builds upon the Ideal Gas Law that instead applies to non ideal gases?","a":{"t":"Van der Waals","ax":["van der waals equation","johannes van der waals","dispersion forces","LONDON DISPERSION FORCES"]}}]},
 {"rl":"Jul 28 · WWP South","r":null,"u":"https://scibowldb.com/bonus/4754","q":[
@@ -652,7 +652,7 @@
 {"rl":"Jun 16 · Blair","r":null,"u":"https://scibowldb.com/tossup/4760","q":[
 {"i":95324,"s":"ess","f":"MC","qt":"tossup","n":7,"q":"What was the observation device used to gather a decade’s worth of data to determine that the density parameter of the Universe is roughly 1, implying that the Universe is flat?","c":{"W":"Compton Gamma Ray Observatory","X":"Wilkinson Microwave Anisotropy Probe","Y":"Hubble Space Telescope","Z":"Cosmic Background Explorer"},"a":{"t":"Wilkinson Microwave Anisotropy Probe","l":"X"}}]},
 {"rl":"Jun 16 · Blair","r":null,"u":"https://scibowldb.com/bonus/4760","q":[
-{"i":95325,"s":"ess","f":"SA","qt":"bonus","n":8,"q":"Scientists observe planet abcd1234-F in an orbit on edge with respect to the Earth. During the transit, abcd1234-F blocks a whopping 19% of the light coming off of its parent star, whose radius is known to be 4 solar radii. What is the radius of the planet in solar radii?","a":{"t":"1.74","ax":["1.7"]}}]},
+{"i":95325,"s":"ess","f":"SA","qt":"bonus","n":8,"q":"Scientists observe planet abcd1234-F in an orbit on edge with respect to the Earth. During the transit, abcd1234-F blocks a whopping 19% of the light coming off of its parent star, whose radius is known to be 4 solar radii. What is the radius of the planet in solar radii?","a":{"t":"1.74","ax":["1.7","1.744"]}}]},
 {"rl":"Jun 16 · Blair","r":null,"u":"https://scibowldb.com/bonus/4761","q":[
 {"i":95326,"s":"math","f":"SA","qt":"bonus","n":9,"q":"Find the first three nonzero terms in the Maclaurin series for sin^2(x).","a":{"t":"x^2 - 1/3x^4 + 2/45x^6"}}]},
 {"rl":"Jun 16 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4762","q":[
@@ -780,7 +780,7 @@
 {"rl":"Jun 30 · WWP South","r":null,"u":"https://scibowldb.com/tossup/4795","q":[
 {"i":96142,"s":"chem","f":"SA","qt":"tossup","n":8,"q":"Which law states that the vapor pressure of a solution of a non-volatile solute is equal to the vapor pressure of the pure solvent at that temperature multiplied by its mole fraction.","a":{"t":"Raoult’s Law"}}]},
 {"rl":"Jun 30 · WWP South","r":null,"u":"https://scibowldb.com/bonus/4795","q":[
-{"i":95384,"s":"chem","f":"MC","qt":"bonus","n":9,"q":"This is a process by which Nickel can be extracted from its tetracarbonylnickel form. First a nickel oxide is reacted with a syngas to form an impure nickel sample. This is then reacted in excess with carbon monoxide to form tetracarbonylnickel, which can then be broken down into its pure form.","c":{"W":"Frasch Process","X":"Mond Process","Y":"Claus Process","Z":"Haber-Bosh Process"},"a":{"t":"Mond Process","l":"X"}}]},
+{"i":95384,"s":"chem","f":"MC","qt":"bonus","n":9,"q":"This is a process by which Nickel can be extracted from its tetracarbonylnickel form. First a nickel oxide is reacted with a syngas to form an impure nickel sample. This is then reacted in excess with carbon monoxide to form tetracarbonylnickel, which can then be broken down into its pure form.","c":{"W":"Frasch Process","X":"Mond Process","Y":"Claus Process","Z":"Haber-Bosch Process"},"a":{"t":"Mond Process","l":"X"}}]},
 {"rl":"Jun 30 · WWP South","r":null,"u":"https://scibowldb.com/bonus/4796","q":[
 {"i":95385,"s":"bio","f":"SA","qt":"bonus","n":10,"q":"Graves’ disease is an autoimmune disorder of the thyroid. Typically, TSH from the pituitary binds with TSH Receptors to produce Thyroxine and other thyroid products. However, a person afflicted with this disease has a different substance attach to the TSH receptors resulting in endless productions of thyroxine. Name this substance that mimics TSH.","a":{"t":"THYROID-STIMULATING IMMUNOGLOBULIN","ac":["IGG"],"ax":["TSI","TSH RECEPTOR ANTIBODY"]}}]},
 {"rl":"Sep 1 · Blair","r":null,"u":"https://scibowldb.com/tossup/4797","q":[
@@ -874,7 +874,7 @@
 {"rl":"Sep 1 · Palo Alto","r":null,"u":"https://scibowldb.com/tossup/4823","q":[
 {"i":95427,"s":"chem","f":"SA","qt":"tossup","n":5,"q":"What particle is released during Alpha Decay?","a":{"t":"Helium nucleus","ac":["2 proton and 2 neutrons"],"ax":["alpha particle","he-4 nucleus","helium-4 nucleus"]}}]},
 {"rl":"Sep 1 · Palo Alto","r":null,"u":"https://scibowldb.com/bonus/4823","q":[
-{"i":95428,"s":"chem","f":"SA","qt":"bonus","n":6,"q":"What does Carbon 14 decay into during beta decay?","a":{"t":"Nitrogen-14"}}]},
+{"i":95428,"s":"chem","f":"SA","qt":"bonus","n":6,"q":"What does Carbon 14 decay into during beta decay?","a":{"t":"Nitrogen-14","ac":["nitrogen"]}}]},
 {"rl":"Sep 1 · Palo Alto","r":null,"u":"https://scibowldb.com/bonus/4824","q":[
 {"i":95430,"s":"energy","f":"MC","qt":"bonus","n":8,"q":"Which of the following energy sources typically uses the least amount of water to process?","c":{"W":"Wind and Solar","X":"Nuclear","Y":"Coal","Z":"Natural gas"},"a":{"t":"Wind and Solar","l":"W"}}]},
 {"rl":"Sep 1 · Palo Alto","r":null,"u":"https://scibowldb.com/tossup/4825","q":[
@@ -1026,7 +1026,7 @@
 {"rl":"Sep 22 · Princeton","r":null,"u":"https://scibowldb.com/tossup/4868","q":[
 {"i":96159,"s":"ess","f":"MC","qt":"tossup","n":1,"q":"The Coriolis Effect deflects winds in the Northern Hemisphere:","c":{"W":"To the west","X":"To the east","Y":"To the left","Z":"To the right"},"a":{"t":"To the right","l":"Z"}}]},
 {"rl":"Sep 22 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4868","q":[
-{"i":95494,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"Sometimes a shaft of precipitation falling from a cloud may evaporate before reaching the ground. What is this known as?","a":{"t":"Virga"}}]},
+{"i":95494,"s":"ess","f":"SA","qt":"bonus","n":2,"q":"Sometimes a shaft of precipitation falling from a cloud may evaporate before reaching the ground. What is this known as?","a":{"t":"Virga","ac":["virga rain"]}}]},
 {"rl":"Sep 22 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4869","q":[
 {"i":96160,"s":"chem","f":"SA","qt":"bonus","n":3,"q":"Using arene substitution patterns, what is another name for 1,4-Dimethylbenzene?","a":{"t":"Para-xylene","ax":["p-xylene"]}}]},
 {"rl":"Sep 22 · Princeton","r":null,"u":"https://scibowldb.com/bonus/4870","q":[
@@ -1090,7 +1090,7 @@
 {"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/tossup/4886","q":[
 {"i":95520,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"The musculoskeletal injury known as Game Keeper’s Thumb or Skier’s Thumb mainly involves a tear to which structure?","c":{"W":"Abductor pollicis muscle","X":"Proximal phalanx","Y":"Metacarpophalangeal joint","Z":"Ulnar collateral ligament"},"a":{"t":"Ulnar collateral ligament","l":"Z"}}]},
 {"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/tossup/4887","q":[
-{"i":96165,"s":"ess","f":"MC","qt":"tossup","n":3,"q":"Which of the following igneous rocks is felsic?","c":{"W":"Rhyolite","X":"Diorite","Y":"Gabbro","Z":"Komatite"},"a":{"t":"Rhyolite","l":"W"}}]},
+{"i":96165,"s":"ess","f":"MC","qt":"tossup","n":3,"q":"Which of the following igneous rocks is felsic?","c":{"W":"Rhyolite","X":"Diorite","Y":"Gabbro","Z":"Komatiite"},"a":{"t":"Rhyolite","l":"W"}}]},
 {"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/bonus/4887","q":[
 {"i":95522,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"Besides calcium-rich plagioclase feldspar, what is a dominant mineral that helps compose mafic igneous rocks?","a":{"t":"PYROXENE","ax":["OLIVINE"]}}]},
 {"rl":"Sep 8 · Palo Alto","r":null,"u":"https://scibowldb.com/tossup/4888","q":[
@@ -1186,7 +1186,7 @@
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4913","q":[
 {"i":95563,"s":"bio","f":"SA","qt":"bonus","n":7,"q":"What is the name of the cellular machinery that removes introns?","a":{"t":"Spliceosome","ax":["snRNP"]}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4914","q":[
-{"i":95564,"s":"bio","f":"MC","qt":"tossup","n":8,"q":"Which process is in play when we respond less strongly to repeated stimuli over time?","c":{"W":"Sensory Adaptation","X":"Habituation","Y":"Accomodation","Z":"Maturation"},"a":{"t":"Habituation","l":"X"}}]},
+{"i":95564,"s":"bio","f":"MC","qt":"tossup","n":8,"q":"Which process is in play when we respond less strongly to repeated stimuli over time?","c":{"W":"Sensory Adaptation","X":"Habituation","Y":"Accommodation","Z":"Maturation"},"a":{"t":"Habituation","l":"X"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4914","q":[
 {"i":95565,"s":"bio","f":"MC","qt":"bonus","n":9,"q":"The learning phase during which a conditioned response is established is called:","c":{"W":"Learning","X":"Possession","Y":"Acquisition","Z":"Incubation"},"a":{"t":"Acquisition","l":"Y"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4915","q":[
@@ -1208,7 +1208,7 @@
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4920","q":[
 {"i":95573,"s":"bio","f":"SA","qt":"tossup","n":18,"q":"Which model is currently accepted as representative of the dynamic nature of the Golgi apparatus?","a":{"t":"Cisternal Maturation model","ax":["cisternal progression model"]}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4920","q":[
-{"i":95574,"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Which cytoskeletal element functions in cleavage furrow formation?","a":{"t":"Microfilament","ax":["actin filaments"]}}]},
+{"i":95574,"s":"bio","f":"SA","qt":"bonus","n":19,"q":"Which cytoskeletal element functions in cleavage furrow formation?","a":{"t":"Microfilament","ax":["actin filaments"],"ac":["actin","f-actin","thin filaments"]}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4921","q":[
 {"i":96172,"s":"bio","f":"SA","qt":"tossup","n":20,"q":"Name the two types of cell death.","a":{"t":"Apoptosis, Necrosis"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4921","q":[
@@ -1310,7 +1310,7 @@
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4946","q":[
 {"i":95619,"s":"bio","f":"SA","qt":"bonus","n":70,"q":"How many ATP molecules are used in the Calvin cycle to make one glucose molecule?","a":{"t":"18"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4947","q":[
-{"i":96178,"s":"bio","f":"MC","qt":"tossup","n":71,"q":"Who is considered the father of paleontology?","c":{"W":"Marquis de Condorcet","X":"George Cuvier","Y":"Marie Antoinette","Z":"Auguste Compte"},"a":{"t":"George Cuvier","l":"X"}}]},
+{"i":96178,"s":"bio","f":"MC","qt":"tossup","n":71,"q":"Who is considered the father of paleontology?","c":{"W":"Marquis de Condorcet","X":"Georges Cuvier","Y":"Marie Antoinette","Z":"Auguste Comte"},"a":{"t":"Georges Cuvier","l":"X"}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/bonus/4947","q":[
 {"i":95620,"s":"bio","f":"SA","qt":"bonus","n":72,"q":"List the taxonomic groups from least to most specific","a":{"t":"KINGDOM, PHYLUM, CLASS, ORDER, FAMILY, GENUS, SPECIES","ax":["DOMAIN, KINGDOM, PHYLUM, CLASS, ORDER, FAMILY, GENUS, SPECIES"]}}]},
 {"rl":"Stuy Biology","r":null,"u":"https://scibowldb.com/tossup/4948","q":[
@@ -1576,7 +1576,7 @@
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5024","q":[
 {"i":95723,"s":"chem","f":"MC","qt":"tossup","n":115,"q":"The number of degrees of freedom of a triatomic molecule is:","c":{"W":"1","X":"3","Y":"6","Z":"9"},"a":{"t":"9","l":"Z"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5024","q":[
-{"i":95724,"s":"chem","f":"SA","qt":"bonus","n":116,"q":"The internal energy of an ideal gas depends on which of the following: temperature, pressure, volume.","a":{"t":"Temperature","ax":["temp","absolute temperature"]}}]},
+{"i":95724,"s":"chem","f":"SA","qt":"bonus","n":116,"q":"The internal energy of an ideal gas depends on which of the following: temperature, pressure, volume.","a":{"t":"Temperature","ax":["temp","absolute temperature"],"ac":["Kelvin temperature"]}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5025","q":[
 {"i":95725,"s":"chem","f":"MC","qt":"bonus","n":117,"q":"An ideal monatomic gas has a molar specific heat Cv at constant volume of:","c":{"W":"R","X":"3R/2","Y":"5R/2","Z":"7R/2"},"a":{"t":"3R/2","l":"X"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5026","q":[
@@ -1628,7 +1628,7 @@
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5039","q":[
 {"i":95746,"s":"chem","f":"MC","qt":"tossup","n":141,"q":"When the reaction of Silver Nitrate (aqueous) and Sodium Chloride (aqueous) goes to completion, what is formed?","c":{"W":"A Gas","X":"Water","Y":"An Acid","Z":"A Precipitate"},"a":{"t":"A Precipitate","l":"Z"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5039","q":[
-{"i":95747,"s":"chem","f":"MC","qt":"bonus","n":142,"q":"When does the value of pH equal the value of pKa?","c":{"W":"when [HA] = [A^-]","X":"at the end point of a titration","Y":"everywhere in the buffer region","Z":"in the Henderson-Hasselbach equation"},"a":{"t":"when [HA] = [A^-]","l":"W"}}]},
+{"i":95747,"s":"chem","f":"MC","qt":"bonus","n":142,"q":"When does the value of pH equal the value of pKa?","c":{"W":"when [HA] = [A^-]","X":"at the end point of a titration","Y":"everywhere in the buffer region","Z":"in the Henderson-Hasselbalch equation"},"a":{"t":"when [HA] = [A^-]","l":"W"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/5040","q":[
 {"i":95748,"s":"chem","f":"MC","qt":"tossup","n":143,"q":"Which of the following is not a reason for the use of nitrogen in many explosives?","c":{"W":"these explosives form gases, which expand","X":"the bond between two nitrogen atoms is very strong","Y":"these explosives form toxic compounds such as cyanide","Z":"nitrogen is widely available"},"a":{"t":"these explosives form toxic compounds such as cyanide","l":"Y"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/5040","q":[
@@ -1722,7 +1722,7 @@
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5069","q":[
 {"i":95783,"s":"chem","f":"MC","qt":"bonus","n":39,"q":"Which radioactive element is generally present in smoke detectors today?","c":{"W":"Americium","X":"Radium","Y":"Radon","Z":"Actinium"},"a":{"t":"Americium","l":"W"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5070","q":[
-{"i":95784,"s":"ess","f":"SA","qt":"tossup","n":40,"q":"In approximately 4 billion years, another galaxy is predicted to collide with the Milky Way. What is the name of this galaxy?","a":{"t":"Andromeda","ax":["andromeda galaxy","m31","messier 31"]}}]},
+{"i":95784,"s":"ess","f":"SA","qt":"tossup","n":40,"q":"In approximately 4 billion years, another galaxy is predicted to collide with the Milky Way. What is the name of this galaxy?","a":{"t":"Andromeda","ax":["andromeda galaxy","m31","messier 31"],"ac":["NGC 224"]}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5070","q":[
 {"i":95785,"s":"ess","f":"MC","qt":"bonus","n":41,"q":"What is the third most abundant element in the universe?","c":{"W":"Helium","X":"Lithium","Y":"Carbon","Z":"Oxygen"},"a":{"t":"Oxygen","l":"Z"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5071","q":[
@@ -1744,7 +1744,7 @@
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5076","q":[
 {"i":96237,"s":"ess","f":"SA","qt":"tossup","n":50,"q":"What type of rock comes in layers?","a":{"t":"Sedimentary"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5076","q":[
-{"i":95794,"s":"chem","f":"SA","qt":"bonus","n":51,"q":"What color is a flame of lithium?","a":{"t":"RED","ax":["CRIMSON"]}}]},
+{"i":95794,"s":"chem","f":"SA","qt":"bonus","n":51,"q":"What color is a flame of lithium?","a":{"t":"RED","ax":["CRIMSON"],"ac":["crimson red"]}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5077","q":[
 {"i":96238,"s":"ess","f":"SA","qt":"tossup","n":52,"q":"Which planet has the least eccentric orbit?","a":{"t":"Venus"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5077","q":[
@@ -1808,7 +1808,7 @@
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5093","q":[
 {"i":95824,"s":"ess","f":"MC","qt":"tossup","n":84,"q":"The time between two successive passages of the Sun across a given meridian is called a","c":{"W":"civil day","X":"conventional day","Y":"mean solar day","Z":"solar day"},"a":{"t":"solar day","l":"Z"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5093","q":[
-{"i":95825,"s":"ess","f":"SA","qt":"bonus","n":85,"q":"What is the time from when a star crosses an observers meridian until the same star next crosses the observer's meridian called?","a":{"t":"sidereal day"}}]},
+{"i":95825,"s":"ess","f":"SA","qt":"bonus","n":85,"q":"What is the time from when a star crosses an observer’s meridian until the same star next crosses the observer's meridian called?","a":{"t":"sidereal day"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5094","q":[
 {"i":95826,"s":"ess","f":"MC","qt":"tossup","n":86,"q":"Which observation provides the best evidence that Earth revolves around the Sun?","c":{"W":"Stars seen from Earth appear to circle Polaris","X":"Earth's planetary winds are deflected by the Coriolis effect","Y":"The change from high ocean tide to low ocean tide is a repeating pattern","Z":"Different star constellations are seen from Earth at different times of the year"},"a":{"t":"Different star constellations are seen from Earth at different times of the year","l":"Z"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5094","q":[
@@ -1866,7 +1866,7 @@
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5109","q":[
 {"i":95851,"s":"ess","f":"SA","qt":"tossup","n":113,"q":"After reaching what mass can a white dwarf no longer remain stable?","a":{"t":"The Chandrasekhar Limit","ax":["chandrasekhar mass"]}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5109","q":[
-{"i":95852,"s":"ess","f":"SA","qt":"bonus","n":114,"q":"What is the pressure that prevents the gravitational collapse of a stable white dwarf?","a":{"t":"Electron degeneracy pressure","ax":["degenerate electron pressure","electron degenerate pressure"]}}]},
+{"i":95852,"s":"ess","f":"SA","qt":"bonus","n":114,"q":"What is the pressure that prevents the gravitational collapse of a stable white dwarf?","a":{"t":"Electron degeneracy pressure","ax":["degenerate electron pressure","electron degenerate pressure"],"ac":["degeneracy pressure"]}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5110","q":[
 {"i":95853,"s":"ess","f":"SA","qt":"tossup","n":115,"q":"Order the following structures by descending concentration of stars: 1. Globular cluster 2. Arms of the Milky Way 3. Bulge of the Milky Way 4. Halo of the Milky Way","a":{"t":"1,3,2,4"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5110","q":[
@@ -1910,7 +1910,7 @@
 {"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/tossup/5122","q":[
 {"i":95870,"s":"energy","f":"MC","qt":"tossup","n":15,"q":"Oil, coal, and natural gas supply what percent of energy used in the US?","c":{"W":"10","X":"35","Y":"55","Z":"90"},"a":{"t":"90","l":"Z"}}]},
 {"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/bonus/5122","q":[
-{"i":95871,"s":"ess","f":"MC","qt":"bonus","n":16,"q":"A permeable rock that contains hydrocarbon fluids and gasses is called:","c":{"W":"An oil trap","X":"A source bed","Y":"An oil reservoir","Z":"An oil pocket"},"a":{"t":"An oil reservoir","l":"Y"}}]},
+{"i":95871,"s":"ess","f":"MC","qt":"bonus","n":16,"q":"A permeable rock that contains hydrocarbon fluids and gases is called:","c":{"W":"An oil trap","X":"A source bed","Y":"An oil reservoir","Z":"An oil pocket"},"a":{"t":"An oil reservoir","l":"Y"}}]},
 {"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/bonus/5123","q":[
 {"i":95872,"s":"energy","f":"SA","qt":"bonus","n":17,"q":"What region of the world holds the majority of already discovered oil fields?","a":{"t":"THE MIDDLE EAST","ac":["MIDDLE EAST"],"ax":["PERSIAN GULF"]}}]},
 {"rl":"Stuy Energy","r":null,"u":"https://scibowldb.com/tossup/5124","q":[
@@ -2095,8 +2095,6 @@
 {"i":95957,"s":"math","f":"SA","qt":"tossup","n":89,"q":"What is the value of (sin^4 x + 2cos^2 x sin^2 x + cos^4 x)^2?","a":{"t":"1"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5177","q":[
 {"i":95959,"s":"math","f":"SA","qt":"bonus","n":91,"q":"In triangle ABC, AB=14, AC=13, and BC=15. Let the incenter be I. Compute CI in simplest radical form.","a":{"t":"√65"}}]},
-{"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5129","q":[
-{"i":124937,"qt":"tossup","n":93,"s":"math","f":"MC","q":"Simplify (sin 15 cos 75 - cos 15 sin 75)/(cos 15 cos 75 + sin 15 sin 75).","c":{"W":"-√3","X":"1/2","Y":"-1/2","Z":"(√6 - √2)/2"},"a":{"t":"-√3","l":"W"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5178","q":[
 {"i":95960,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Maxwell’s equations are to electric and magnetic fields as [ ] equation is to the wave function for a particle.","a":{"t":"SCHRÖDINGER EQUATION","ac":["SCHRODINGER'S"],"ax":["SCHRODINGER EQUATION"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5179","q":[
@@ -2118,7 +2116,7 @@
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5184","q":[
 {"i":95969,"s":"phys","f":"SA","qt":"tossup","n":10,"q":"When charging or discharging a capacitor, what is the quantity RC known as?","a":{"t":"Time constant","ax":["tau","rc time constant"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5184","q":[
-{"i":95970,"s":"phys","f":"MC","qt":"bonus","n":11,"q":"At point 'A' on a circuit the wire is grounded. At point 'B' on the same circuit there is a emf of 30 volts. If there are two identical resistors with resistance of 10 ohms in parallel, between point 'A' and point 'B', what is the current in ampere flowing through either resistor?","c":{"W":"15","X":"3","Y":"9","Z":"6"},"a":{"t":"3","l":"X"}}]},
+{"i":95970,"s":"phys","f":"MC","qt":"bonus","n":11,"q":"At point 'A' on a circuit the wire is grounded. At point 'B' on the same circuit there is an emf of 30 volts. If there are two identical resistors with resistance of 10 ohms in parallel, between point 'A' and point 'B', what is the current in ampere flowing through either resistor?","c":{"W":"15","X":"3","Y":"9","Z":"6"},"a":{"t":"3","l":"X"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5185","q":[
 {"i":95971,"s":"phys","f":"MC","qt":"tossup","n":12,"q":"A magnetic field CANNOT:","c":{"W":"Exert a force on a charged particle","X":"Change the trajectory of a charged particle","Y":"Change the kinetic energy of a charged particle","Z":"Do no work on a charged particle"},"a":{"t":"Change the kinetic energy of a charged particle","l":"Y"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5186","q":[
@@ -2178,7 +2176,7 @@
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5202","q":[
 {"i":95997,"s":"phys","f":"SA","qt":"tossup","n":42,"q":"What is a famous impossible result of the classical modeling of blackbody intensity as a function of frequency?","a":{"t":"ULTRAVIOLET CATASTROPHE","ax":["rayleigh-jeans catastrophe"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5202","q":[
-{"i":95998,"s":"phys","f":"MC","qt":"bonus","n":43,"q":"What is the classical law that attempts to map blackbody intensity as a function of frequency and leads to \"ultraviolet catastrophe\"?","c":{"W":"Henderson-Hasselbalch's Law","X":"Rayleigh-Jeans Law","Y":"Planck's Law","Z":"Kirchhoff Law"},"a":{"t":"Rayleigh-Jeans Law","l":"X"}}]},
+{"i":95998,"s":"phys","f":"MC","qt":"bonus","n":43,"q":"What is the classical law that attempts to map blackbody intensity as a function of frequency and leads to \"ultraviolet catastrophe\"?","c":{"W":"Henderson-Hasselbalch's Law","X":"Rayleigh-Jeans Law","Y":"Planck's Law","Z":"Kirchhoff’s Law"},"a":{"t":"Rayleigh-Jeans Law","l":"X"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5203","q":[
 {"i":96261,"s":"phys","f":"SA","qt":"tossup","n":44,"q":"Which law says that the total electric flux of a closed surface is equal to the charge enclosed divided by the permittivity?","a":{"t":"Gauss's Law","ax":["gauss's law of electricity","Gauss's law for electricity","Gauss's law for electric fields"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5203","q":[
@@ -2258,7 +2256,7 @@
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5225","q":[
 {"i":96034,"s":"phys","f":"MC","qt":"bonus","n":83,"q":"A Carnot refrigerator runs between a cold reservoir at temperature T_C and a hot reservoir at temperature T_H. You want to increase its coefficient of performance. Of the following, which change results in the greatest increase in the coefficient? The value of ΔT is the same for all changes.","c":{"W":"Raise the temperature of the hot reservoir by ΔT","X":"Raise the temperature of the cold reservoir by ΔT","Y":"Lower the temperature of the hot reservoir by ½ΔT and raise the temperature of the cold reservoir by ½ΔT","Z":"Lower the temperature of the cold reservoir by ΔT"},"a":{"t":"Raise the temperature of the cold reservoir by ΔT","l":"X"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5226","q":[
-{"i":96035,"s":"phys","f":"MC","qt":"tossup","n":84,"q":"Find the angular frequency of oscillations in a LC circuit if the total inductance is 2 henry and the total capacitance is 8 farad.","c":{"W":"1/4","X":"1/2","Y":"1/3","Z":"1/5"},"a":{"t":"1/4","l":"W"}}]},
+{"i":96035,"s":"phys","f":"MC","qt":"tossup","n":84,"q":"Find the angular frequency of oscillations in an LC circuit if the total inductance is 2 henry and the total capacitance is 8 farad.","c":{"W":"1/4","X":"1/2","Y":"1/3","Z":"1/5"},"a":{"t":"1/4","l":"W"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5226","q":[
 {"i":96036,"s":"phys","f":"SA","qt":"bonus","n":85,"q":"An LC circuit has an inductance of 20mH and a capacitance of 5.0 pF. At time t = 0 the charge on the capacitor is 3.0 pC and the current is 7.0mA. The total energy in joules is:","a":{"t":"4.9 × 10^-7","ax":["4.9 × 10^-7 J"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5227","q":[

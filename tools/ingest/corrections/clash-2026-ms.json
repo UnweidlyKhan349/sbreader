@@ -30,7 +30,7 @@
 {"i":46406,"m":27},
 {"i":46407,"m":28},
 {"i":86738,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":15,"q":"Shown in the figure is an example of the stellar structure of stars of different masses. Answer the following three questions about this image: 1) For the star of 0.3 to 1.5 solar masses, what is the prominent fusion pathway for energy generation in the core of the star? 2) For the star of larger than 1.5 solar masses, what is the prominent form of energy transfer within the core of the star? 3) What is the largest difference in the cores of these stars, which drives the different fusion pathways?","a":true,"a.t":"1) Proton-proton chain; 2) Convection; 3) Temperature","a.ac":["pp chain, convection, temperature"],"im":[{"f":"clash-2026-ms/86738.webp","w":1400,"h":698}]},"order":["s","f","qt","n","q","a","im"]},
-{"i":46408,"m":30,"set":{"a.ax":["polarizing angle"]}},
+{"i":46408,"m":30,"set":{"a.ax":["polarizing angle"],"a.ac":["polarization angle"]}},
 {"i":46409,"m":31,"set":{"q":"An object placed 120 centimeters from a converging lens with a focal length of 30 centimeters is moved to 60 centimeters from the converging lens. By what factor does the image's height change?","a.t":"3","a.ax":["3x","triples"]}},
 {"i":46410,"m":32},
 {"i":86739,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":17,"q":"Shown in the image is the transformation of a mug into a donut under the mathematical branch of topology. Answer the following two questions about this figure: 1) A mug and a donut are considered homeomorphic because they both have 1 of what features? 2) Identify all of the following three shapes that could be homeomorphic with a mug and a donut: 1) Ball 2) Unknot 3) Klein bottle","a":true,"a.t":"1) Holes; 2) 2 only","a.ac":["Genus","1) holes; 2) unknot","1) genus; 2) 2"],"im":[{"f":"clash-2026-ms/86739.webp","w":984,"h":778}]},"order":["s","f","qt","n","q","a","im"]},
@@ -107,7 +107,7 @@
 {"i":46478,"m":16},
 {"i":46479,"m":17,"set":{"a.ax":["e-"]}},
 {"i":46480,"m":18},
-{"i":46481,"m":19,"set":{"a.ax":["M31"]}},
+{"i":46481,"m":19,"set":{"a.ax":["M31"],"a.ac":["Messier 31","NGC 224"]}},
 {"i":46482,"m":20},
 {"i":46483,"m":21},
 {"i":46484,"m":22},
@@ -300,7 +300,7 @@
 {"i":46666,"m":33},
 {"i":46667,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46668,"m":35,"set":{"a.ax":["eusociality"]}},
-{"i":46669,"m":36},
+{"i":46669,"m":36,"set":{"a.ac":["Q","reaction quotient Q"]}},
 {"i":46670,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46671,"m":38},
 {"i":46672,"m":39},
@@ -359,7 +359,7 @@
 {"i":46723,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46724,"m":5,"set":{"a.ax":["thymus gland"]}},
 {"i":46725,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46726,"m":7,"set":{"s":"phys"}},
+{"i":46726,"m":7,"set":{"s":"phys","a.ac":["photoelectric work function"]}},
 {"i":46727,"m":8},
 {"i":46728,"m":9},
 {"i":46729,"m":10,"set":{"a.ax":["first power"]}},
@@ -383,7 +383,7 @@
 {"i":46747,"m":28},
 {"i":46748,"m":29},
 {"i":46749,"m":30,"set":{"a.ax":["one eighth"]}},
-{"i":46750,"m":31,"set":{"a.ax":["electric charge"]}},
+{"i":46750,"m":31,"set":{"a.ax":["electric charge"],"a.ac":["charge conservation"]}},
 {"i":46751,"m":32,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46752,"m":33},
 {"i":46753,"m":34},
@@ -391,7 +391,7 @@
 {"i":46755,"m":36,"set":{"a.ax":["buffer solution"]}},
 {"i":46756,"m":37,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46757,"m":38,"set":{"a.ax":["fizzing"]}},
-{"i":46758,"m":39,"set":{"a.ax":["free-floating planet","orphan planet"]}},
+{"i":46758,"m":39,"set":{"a.ax":["free-floating planet","orphan planet","rogue exoplanet","rogue"]}},
 {"i":46759,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":21,"q":"If the shepherd moons of Saturn did not exist, dust particles composing some of Saturn's rings would fall in towards Saturn due to the Poynting-Robertson effect which is based on what force arising from the sun's light rays providing mechanical force on a surface?","a":true,"a.t":"Radiation pressure","a.ac":["radiation pressure force"],"a.ax":["photon pressure","light pressure"]},"order":["s","f","qt","n","q","a"]},
 {"i":46760,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":21,"q":"Varyan recently learned that gypsum is sometimes used in bread to improve bread quality. Which of the following three options is likely a use for the gypsum: 1) Acting as a buffer for dough acidity 2) Providing food for yeast for leavening 3) Encouraging powder agglomeration","a":true,"a.t":"1 and 2"},"order":["s","f","qt","n","q","a"]},
 {"i":46761,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":21,"q":"Which of the following describes how planetary differentiation affects a planet's center of mass and its chemical distribution?","c":true,"c.W":"Shifts inward, siderophiles rise over lithophiles","c.X":"Shifts inward, lithophiles rise over siderophiles","c.Y":"Stays the same, siderophiles rise over lithophiles","c.Z":"Stays the same, lithophiles rise over siderophiles","a":true,"a.t":"Stays the same, lithophiles rise over siderophiles","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
@@ -424,7 +424,7 @@
 [
 {"i":71159,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":3,"q":"Which of the following elements is present in the highest mass in the human body?","c":true,"c.W":"Hydrogen","c.X":"Carbon","c.Y":"Oxygen","c.Z":"Nitrogen","a":true,"a.t":"Oxygen","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":71202,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":3,"q":"Which law relates the temperature of a black body and the wavelength of the radiation it emits?","c":true,"c.W":"Stefan-Boltzmann law","c.X":"Wien's law","c.Y":"Schrödinger Equation","c.Z":"Rayleigh-Jean's law","a":true,"a.t":"Wien's law","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
+{"i":71202,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":3,"q":"Which law relates the temperature of a black body and the wavelength of the radiation it emits?","c":true,"c.W":"Stefan-Boltzmann law","c.X":"Wien's law","c.Y":"Schrödinger Equation","c.Z":"Rayleigh-Jeans law","a":true,"a.t":"Wien's law","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":71208,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":3,"q":"Between what 2 geological periods did the extinction occurring about 60 million years ago, which wiped out over 75% of the species at the time, occur?","a":true,"a.t":"Cretaceous and Paleogene"},"order":["s","f","qt","n","q","a"]}],
 [
@@ -477,7 +477,7 @@
 [
 {"i":71171,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":9,"q":"What is the term for the small, repeating sequences of DNA throughout the human genome that serves as the gold standard for DNA fingerprinting in forensics?","a":true,"a.t":"Short Tandem Repeats","a.ac":["STRs"],"a.ax":["microsatellites"]},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":71221,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":9,"q":"The Mohs scale is not linear! Approximately how many time harder is diamond than corundum?","c":true,"c.W":"1","c.X":"4","c.Y":"10","c.Z":"25","a":true,"a.t":"4","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
+{"i":71221,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":9,"q":"The Mohs scale is not linear! Approximately how many times harder is diamond than corundum?","c":true,"c.W":"1","c.X":"4","c.Y":"10","c.Z":"25","a":true,"a.t":"4","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":96435,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":25,"q":"What highly porous, crystalline nanomaterials can be used to extensively improve carbon capture and water harvesting?","a":true,"a.t":"Metal-organic frameworks","a.ac":["MOFS","METAL ORGANIC FRAMEWORKS"]},"order":["s","f","qt","n","q","a"]}]
 ]

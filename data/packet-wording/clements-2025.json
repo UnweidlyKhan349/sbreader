@@ -118,7 +118,7 @@
 "38521":{"c":{"W":"Succinate [SUCK-sin-ate]","X":"Hydrogen cyanide","Y":"Rotenone [ROH-tuh-none]","Z":"Rapamycin [rap-uh-MY-sin]"},"al":"Y) ROTENONE"},
 "38522":{"al":"X) PARALOGS"},
 "38523":{"q":"By name or number, identify all of the following nuclides that undergo beta decay? 1) carbon-11; 2) nitrogen-13; 3) oxygen-19; 4) sodium-22."},
-"38526":{"q":"In a AC RLC series circuit driven at 5 radians/s the resistance is 1000 ohms, capacitance is 10 microfarads, and inductance is 50 millihenries. What is the magnitude of the voltage V_C [V sub C] across the capacitor in terms of the magnitude of the voltage V_R [V sub R] across the resistor?"},
+"38526":{"q":"In an AC RLC series circuit driven at 5 radians/s the resistance is 1000 ohms, capacitance is 10 microfarads, and inductance is 50 millihenries. What is the magnitude of the voltage V_C [V sub C] across the capacitor in terms of the magnitude of the voltage V_R [V sub R] across the resistor?"},
 "38528":{"al":"Y) IT ESTABLISHES AN UPPER BOUND ON THE INNER PRODUCT BETWEEN TWO VECTORS IN TERMS OF THEIR NORMS"},
 "38529":{"c":{"W":"Abyssal clay","X":"Calcareous ooze [kal-KAIR-ee-uhs ooz]","Y":"Siliceous ooze [sih-LISH-uhs ooz]","Z":"Terrigenous sediment [teh-RIJ-uh-nuhs SED-uh-ment]"},"al":"Y) SILICEOUS OOZE"},
 "38532":{"c":{"W":"For any integer n, A^n is symmetric if A is symmetric","X":"All symmetric matrices are normal matrices","Y":"If A is symmetric and A^-1 exists, then A^-1 is symmetric","Z":"The product of two symmetric matrices that commute is a symmetric matrix"},"al":"X) ALL SYMMETRIC MATRICES ARE NORMAL MATRICES"},

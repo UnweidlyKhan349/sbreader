@@ -106,7 +106,7 @@
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3577","q":[
 {"i":89077,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"What does the first word designate in the binomial nomenclature system?","a":{"t":"GENUS","ax":["GENERA"]}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3578","q":[
-{"i":89078,"s":"chem","f":"MC","qt":"tossup","n":3,"q":"Which of the following is NOT true of helium?","c":{"W":"deep sea divers breath a mixture of helium and oxygen","X":"breathing helium causes a temporary change in the pitch and quality of one’s voice","Y":"helium gas is commonly used by dentists as a mild anesthetic","Z":"a mixture of helium and neon gas produced the first gas laser"},"a":{"t":"helium gas is commonly used by dentists as a mild anesthetic","l":"Y"}}]},
+{"i":89078,"s":"chem","f":"MC","qt":"tossup","n":3,"q":"Which of the following is NOT true of helium?","c":{"W":"deep sea divers breathe a mixture of helium and oxygen","X":"breathing helium causes a temporary change in the pitch and quality of one’s voice","Y":"helium gas is commonly used by dentists as a mild anesthetic","Z":"a mixture of helium and neon gas produced the first gas laser"},"a":{"t":"helium gas is commonly used by dentists as a mild anesthetic","l":"Y"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3578","q":[
 {"i":89079,"s":"chem","f":"SA","qt":"bonus","n":3,"q":"It is estimated that each person in the United States consumes an average of 100 pounds of sucrose each year. Which two simple sugars are linked to make a sucrose molecule?","a":{"t":"GLUCOSE AND FRUCTOSE","ac":["D-GLUCOSE AND D-FRUCTOSE","ALDOHEXOSE AND KETOHEXOSE"]}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3579","q":[
@@ -136,7 +136,7 @@
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3585","q":[
 {"i":89092,"s":"bio","f":"MC","qt":"bonus","n":10,"q":"Which of the following responses do auxins NOT typically produce in plants:","c":{"W":"cell elongation","X":"fruit maturation","Y":"xylem differentiation","Z":"pollen tube growth"},"a":{"t":"pollen tube growth","l":"Z"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3586","q":[
-{"i":89093,"s":"chem","f":"SA","qt":"tossup","n":11,"q":"What molecule is characteristically prevalent in sour milk and tired muscles?","a":{"t":"LACTIC ACID"}}]},
+{"i":89093,"s":"chem","f":"SA","qt":"tossup","n":11,"q":"What molecule is characteristically prevalent in sour milk and tired muscles?","a":{"t":"LACTIC ACID","ac":["lactate"]}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3586","q":[
 {"i":89094,"s":"chem","f":"MC","qt":"bonus","n":11,"q":"Which of the following has the same electron configuration as neon:","c":{"W":"Ar","X":"F","Y":"Cl^-","Z":"Na^+"},"a":{"t":"Na^+","l":"Z"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3587","q":[
@@ -168,7 +168,7 @@
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3593","q":[
 {"i":89108,"s":"bio","f":"SA","qt":"bonus","n":18,"q":"What kind of microscopy does the following describe: Samples are treated with an electron-dense material and then cut into thin layers. While inside the microscope’s column, electrons that are passed through the sample and differentially scattered to show a silhouetted image on a phosphorescent screen:","a":{"t":"TRANSMISSION ELECTRON MICROSCOPY","ac":["TEM"],"rj":["SCANNING ELECTRON MICROSCOPY","SEM"]}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3594","q":[
-{"i":89109,"s":"chem","f":"MC","qt":"tossup","n":19,"q":"Which of the following is true of bases:","c":{"W":"they give rise to hydrogen ions when dissolved in water","X":"they are substances that accept or react with hydrogen ions","Y":"they always contain the hydroxide ion in it’s structure","Z":"they have a pH below 7"},"a":{"t":"they are substances that accept or react with hydrogen ions","l":"X"}}]},
+{"i":89109,"s":"chem","f":"MC","qt":"tossup","n":19,"q":"Which of the following is true of bases:","c":{"W":"they give rise to hydrogen ions when dissolved in water","X":"they are substances that accept or react with hydrogen ions","Y":"they always contain the hydroxide ion in its structure","Z":"they have a pH below 7"},"a":{"t":"they are substances that accept or react with hydrogen ions","l":"X"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/bonus/3594","q":[
 {"i":89110,"s":"chem","f":"SA","qt":"bonus","n":19,"q":"Myoglobin binds oxygen in what tissue in the human body?","a":{"t":"MUSCLE"}}]},
 {"rl":"Round 3","r":3,"u":"https://scibowldb.com/tossup/3595","q":[
@@ -230,7 +230,7 @@
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3610","q":[
 {"i":89139,"s":"chem","f":"SA","qt":"tossup","n":10,"q":"How many significant figures are there in the number 0.0036:","a":{"t":"2"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3610","q":[
-{"i":89140,"s":"chem","f":"MC","qt":"bonus","n":10,"q":"The Tyndall Effect can be demonstrated when light is passed through which of the following:","c":{"W":"a colloidal suspension","X":"supercritical water","Y":"aqueous solutions","Z":"mixtures of gasses"},"a":{"t":"a colloidal suspension","l":"W"}}]},
+{"i":89140,"s":"chem","f":"MC","qt":"bonus","n":10,"q":"The Tyndall Effect can be demonstrated when light is passed through which of the following:","c":{"W":"a colloidal suspension","X":"supercritical water","Y":"aqueous solutions","Z":"mixtures of gases"},"a":{"t":"a colloidal suspension","l":"W"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/tossup/3611","q":[
 {"i":89141,"s":"bio","f":"MC","qt":"tossup","n":11,"q":"Which of the following is most accurate about the pasteurization of milk:","c":{"W":"it makes milk taste better","X":"it kills all bacteria","Y":"it lowers the milk’s pH","Z":"it reduces the population of bacteria"},"a":{"t":"it reduces the population of bacteria","l":"Z"}}]},
 {"rl":"Round 4","r":4,"u":"https://scibowldb.com/bonus/3611","q":[
@@ -308,7 +308,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3629","q":[
 {"i":89178,"s":"ess","f":"SA","qt":"bonus","n":4,"q":"Give the common name for the phenomenon which is the result of sunlight reflecting off the Earth and faintly illuminating the darkened portion of the moon:","a":{"t":"EARTHSHINE","ax":["ashen glow","Da Vinci glow"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3630","q":[
-{"i":89179,"s":"math","f":"SA","qt":"tossup","n":5,"q":"In statistics, what is the common term for the square root of the variance?","a":{"t":"STANDARD DEVIATION"}}]},
+{"i":89179,"s":"math","f":"SA","qt":"tossup","n":5,"q":"In statistics, what is the common term for the square root of the variance?","a":{"t":"STANDARD DEVIATION","ac":["std dev","sd"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3630","q":[
 {"i":89180,"s":"math","f":"SA","qt":"bonus","n":5,"q":"Rounded off to the nearest whole year, how many years would it take for your money to double in an investment that was increasing with an annual compound rate of 3.5%?","a":{"t":"20 YEARS"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3631","q":[
@@ -338,7 +338,7 @@
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3637","q":[
 {"i":89193,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"According to Kepler’s Third Law, plotting the squares of the periods of the planet against the cubes of the semi-major axes of their orbits will result in what sort of graph:","c":{"W":"a parabolic line","X":"a straight line","Y":"an irregular jagged line","Z":"a hyperbolic line"},"a":{"t":"a straight line","l":"X"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3637","q":[
-{"i":89194,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"Who’s book, titled “Concerning the Revolutions of Celestial Spheres”, is considered to mark the birth of modern astronomy?","a":{"t":"COPERNICUS","ax":["Nicolaus Copernicus"]}}]},
+{"i":89194,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"Whose book, titled “Concerning the Revolutions of Celestial Spheres”, is considered to mark the birth of modern astronomy?","a":{"t":"COPERNICUS","ax":["Nicolaus Copernicus"]}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/tossup/3638","q":[
 {"i":89195,"s":"math","f":"MC","qt":"tossup","n":13,"q":"Which of the following mathematicians is responsible for the Cartesian plane that is also known as the rectangular coordinate system:","c":{"W":"Pythagoras","X":"Rene Descartes","Y":"Kirk Godel","Z":"Fredric Gauss"},"a":{"t":"Rene Descartes","l":"X"}}]},
 {"rl":"Round 5","r":5,"u":"https://scibowldb.com/bonus/3638","q":[
@@ -530,7 +530,7 @@
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3685","q":[
 {"i":89290,"s":"bio","f":"SA","qt":"bonus","n":10,"q":"In plants, this naturally occurring auxin has the abbreviation IAA:","a":{"t":"INDOLE ACETIC ACID","ax":["indole-3-acetic acid"]}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3686","q":[
-{"i":89291,"s":"chem","f":"MC","qt":"tossup","n":11,"q":"Which of the following dominates the gasses in the Earth’s atmosphere, making up some 78% of the air by volume:","c":{"W":"nitrogen","X":"oxygen","Y":"helium","Z":"hydrogen"},"a":{"t":"nitrogen","l":"W"}}]},
+{"i":89291,"s":"chem","f":"MC","qt":"tossup","n":11,"q":"Which of the following dominates the gases in the Earth’s atmosphere, making up some 78% of the air by volume:","c":{"W":"nitrogen","X":"oxygen","Y":"helium","Z":"hydrogen"},"a":{"t":"nitrogen","l":"W"}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/bonus/3686","q":[
 {"i":89292,"s":"chem","f":"SA","qt":"bonus","n":11,"q":"Never found uncombined on Earth, what element occurs abundantly in limestone, gypsum and fluorite:","a":{"t":"CALCIUM","ac":["Ca"]}}]},
 {"rl":"Round 7","r":7,"u":"https://scibowldb.com/tossup/3687","q":[
@@ -696,7 +696,7 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3728","q":[
 {"i":89373,"s":"phys","f":"MC","qt":"tossup","n":3,"q":"Which of the following is NOT an example of a transverse wave:","c":{"W":"ocean wave","X":"light wave","Y":"microwave","Z":"sound wave"},"a":{"t":"sound wave","l":"Z"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3728","q":[
-{"i":89374,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"What is the following statement most commonly known as: “A body immersed in a fluid is supported by a force equal to the weight of the fluid it displaces.”","a":{"t":"ARCHIMEDES’ PRINCIPLE"}}]},
+{"i":89374,"s":"phys","f":"SA","qt":"bonus","n":3,"q":"What is the following statement most commonly known as: “A body immersed in a fluid is supported by a force equal to the weight of the fluid it displaces.”","a":{"t":"ARCHIMEDES’ PRINCIPLE","ac":["Archimedes' law"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3729","q":[
 {"i":89375,"s":"ess","f":"MC","qt":"tossup","n":4,"q":"An emission or bright line spectrum consists of:","c":{"W":"a series of bright lines superimposed on a black or continuous background","X":"a series of bright and dark lines superimposed on a black-lined grid","Y":"a series of faint black lines superimposed on a bright background","Z":"a circular array of dark ring patterns on a bright background"},"a":{"t":"a series of bright lines superimposed on a black or continuous background","l":"W"}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3729","q":[
@@ -760,7 +760,7 @@
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3744","q":[
 {"i":89405,"s":"phys","f":"SA","qt":"tossup","n":19,"q":"The lowest frequency that determines the pitch of a musical note is most commonly called the:","a":{"t":"FUNDAMENTAL","ac":["FUNDAMENTAL TONE"],"ax":["fundamental frequency","first harmonic"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3745","q":[
-{"i":89406,"s":"ess","f":"SA","qt":"tossup","n":20,"q":"The Magellan clouds are actually what type of celestial body?","a":{"t":"GALAXIES","ax":["dwarf galaxies"]}}]},
+{"i":89406,"s":"ess","f":"SA","qt":"tossup","n":20,"q":"The Magellanic clouds are actually what type of celestial body?","a":{"t":"GALAXIES","ax":["dwarf galaxies"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/bonus/3745","q":[
 {"i":89407,"s":"ess","f":"SA","qt":"bonus","n":20,"q":"If the temperature of a star increases from 10,000K to 30,000K, by what factor will the rate of energy radiated per second increase?","a":{"t":"81","ax":["3^4","81x"]}}]},
 {"rl":"Round 9","r":9,"u":"https://scibowldb.com/tossup/3746","q":[
@@ -810,13 +810,13 @@
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3357","q":[
 {"i":89430,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"The “Skinner Box” has been most extensively used in the evaluation and study of which of the following:","c":{"W":"drugs and behavior","X":"emotions","Y":"social behavior","Z":"neurological assessment of behavior"},"a":{"t":"drugs and behavior","l":"W"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3357","q":[
-{"i":89431,"s":"phys","f":"MC","qt":"bonus","n":7,"q":"Which of the following explains why a sailboat can sail into the wind:","c":{"W":"Bernoulli's Principle","X":"Pascal's Law","Y":"Archimedes's Principle","Z":"Reynold's Numbers"},"a":{"t":"Bernoulli's Principle","l":"W"}}]},
+{"i":89431,"s":"phys","f":"MC","qt":"bonus","n":7,"q":"Which of the following explains why a sailboat can sail into the wind:","c":{"W":"Bernoulli's Principle","X":"Pascal's Law","Y":"Archimedes's Principle","Z":"Reynolds Numbers"},"a":{"t":"Bernoulli's Principle","l":"W"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3358","q":[
 {"i":89432,"s":"energy","f":"MC","qt":"tossup","n":8,"q":"The global address of documents and other resources on the World Wide Web is called the:","c":{"W":"USB","X":"UPS","Y":"URA","Z":"URL"},"a":{"t":"URL","l":"Z"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3358","q":[
 {"i":89433,"s":"energy","f":"SA","qt":"bonus","n":8,"q":"The most common connection point on the motherboard whereby new peripheral devices, such as printers, drives and monitors, can be connected through their respective interface cards is called:","a":{"t":"THE EXPANSION BUS","ac":["I/O","INPUT/OUTPUT BUS"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3359","q":[
-{"i":89434,"s":"chem","f":"SA","qt":"tossup","n":9,"q":"Long chains of amino acids are linked together through what type ofbond?","a":{"t":"PEPTIDE BONDS","ac":["AMIDE BOND"],"ax":["peptide linkages","peptide"],"rj":["POLYPEPTIDE"]}}]},
+{"i":89434,"s":"chem","f":"SA","qt":"tossup","n":9,"q":"Long chains of amino acids are linked together through what type of bond?","a":{"t":"PEPTIDE BONDS","ac":["AMIDE BOND"],"ax":["peptide linkages","peptide"],"rj":["POLYPEPTIDE"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3359","q":[
 {"i":89435,"s":"chem","f":"SA","qt":"bonus","n":9,"q":"A patient in the Emergency Room required 20 grams of a clot-busting drug based on his body weight of 150 pounds. The weight per volume (w/v) of the drug solution is 10%. How many milliliters of the drug solution should be administered?","a":{"t":"200 MILLILITERS","ac":["200mL"]}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3360","q":[
@@ -824,7 +824,7 @@
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3361","q":[
 {"i":89437,"s":"bio","f":"MC","qt":"tossup","n":11,"q":"The tectorial membrane is found in which of the following anatomical structures of a human:","c":{"W":"inner ear","X":"eye","Y":"testes","Z":"ovaries"},"a":{"t":"inner ear","l":"W"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3361","q":[
-{"i":89438,"s":"bio","f":"SA","qt":"bonus","n":11,"q":"What is the name of a graffian follicle after it releases an egg, turns into a yellow body, and begins to secrete progesterone?","a":{"t":"CORPUS LUTEUM"}}]},
+{"i":89438,"s":"bio","f":"SA","qt":"bonus","n":11,"q":"What is the name of a Graafian follicle after it releases an egg, turns into a yellow body, and begins to secrete progesterone?","a":{"t":"CORPUS LUTEUM"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/tossup/3362","q":[
 {"i":89439,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"Which of the following is a pulsating variable star whose brightness varies in a very regular time period of about 1-50 days:","c":{"W":"Lyrae star","X":"Cepheid","Y":"Mira star","Z":"Cannon Star"},"a":{"t":"Cepheid","l":"X"}}]},
 {"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3362","q":[
@@ -966,13 +966,13 @@
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3397","q":[
 {"i":89510,"s":"energy","f":"MC","qt":"bonus","n":22,"q":"After thorough cleaning and repeated applications of ammonium polysulfide followed by drying, the steel is then rubbed briskly with a cloth and sealed with linseed oil. This process describes which of the following:","c":{"W":"bluing of steel","X":"preparation of steel for cheap jewelry","Y":"long term storage preparation of high grade steel","Z":"preparation of steel for use in nuclear reactors"},"a":{"t":"bluing of steel","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3398","q":[
-{"i":89511,"s":"phys","f":"MC","qt":"tossup","n":23,"q":"Which of the following enables the aviation designer to extrapolate from the model to the prototype:","c":{"W":"Goddard equivalence","X":"Reynold’s number","Y":"Mach’s equivalence","Z":"Bernoulli’s number"},"a":{"t":"Reynold’s number","l":"X"}}]},
+{"i":89511,"s":"phys","f":"MC","qt":"tossup","n":23,"q":"Which of the following enables the aviation designer to extrapolate from the model to the prototype:","c":{"W":"Goddard equivalence","X":"Reynolds number","Y":"Mach’s equivalence","Z":"Bernoulli’s number"},"a":{"t":"Reynolds number","l":"X"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3398","q":[
 {"i":89512,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"Three capacitors, each rated at 1 microfarad, are connected in series. What is the total capacitance, in microfarads, rounded to the second decimal place?","a":{"t":"0.33 MICROFARADS"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3399","q":[
 {"i":89513,"s":"bio","f":"MC","qt":"tossup","n":24,"q":"Which of the following is TRUE about inactivated X chromosomes in humans:","c":{"W":"they are the cause of Turner’s syndrome","X":"they are lethal","Y":"they are an expression of naked DNA","Z":"they result in the human female being a genetic mosaic"},"a":{"t":"they result in the human female being a genetic mosaic","l":"Z"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3399","q":[
-{"i":89514,"s":"bio","f":"MC","qt":"bonus","n":24,"q":"Tight junctions, adherans junctions, and desmosomes are:","c":{"W":"forms of intercellular attachment","X":"forms of communication between cells","Y":"all variations of gap junctions","Z":"methods of active transport"},"a":{"t":"forms of intercellular attachment","l":"W"}}]},
+{"i":89514,"s":"bio","f":"MC","qt":"bonus","n":24,"q":"Tight junctions, adherens junctions, and desmosomes are:","c":{"W":"forms of intercellular attachment","X":"forms of communication between cells","Y":"all variations of gap junctions","Z":"methods of active transport"},"a":{"t":"forms of intercellular attachment","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/tossup/3400","q":[
 {"i":89515,"s":"chem","f":"MC","qt":"tossup","n":25,"q":"The characteristic bad odor emitted in skunk spray is caused by which of the following:","c":{"W":"thiols","X":"aldehydes","Y":"phenols","Z":"alkenes"},"a":{"t":"thiols","l":"W"}}]},
 {"rl":"Round 11","r":11,"u":"https://scibowldb.com/bonus/3400","q":[
@@ -1018,7 +1018,7 @@
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3411","q":[
 {"i":89537,"s":"bio","f":"MC","qt":"tossup","n":11,"q":"Which of the following does NOT occur in mitotic cell division:","c":{"W":"cytokinesis","X":"sets of sister chromatids line up singly","Y":"sister chromatids separate as the centromere divides","Z":"synapsis"},"a":{"t":"synapsis","l":"Z"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3411","q":[
-{"i":89538,"s":"bio","f":"MC","qt":"bonus","n":11,"q":"CAM plants are:","c":{"W":"a variation of C4 plants which allows them to fix carbon only at night","X":"a variation of C3 plants allowing for more efficient use of water","Y":"a type of C3 plant adapted to the tropical rain forest","Z":"a type of plant found in the Kamchaka peninsula which use hydrogen sulfide as its proton donor"},"a":{"t":"a variation of C4 plants which allows them to fix carbon only at night","l":"W"}}]},
+{"i":89538,"s":"bio","f":"MC","qt":"bonus","n":11,"q":"CAM plants are:","c":{"W":"a variation of C4 plants which allows them to fix carbon only at night","X":"a variation of C3 plants allowing for more efficient use of water","Y":"a type of C3 plant adapted to the tropical rain forest","Z":"a type of plant found in the Kamchatka peninsula which use hydrogen sulfide as its proton donor"},"a":{"t":"a variation of C4 plants which allows them to fix carbon only at night","l":"W"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/tossup/3412","q":[
 {"i":89539,"s":"ess","f":"MC","qt":"tossup","n":12,"q":"Which of the following is correct advice to give a person viewing a solar eclipse from Earth:","c":{"W":"only during totality can you safely view a solar eclipse with the naked eye","X":"you can safely view a solar eclipse with common mirrored sunglasses","Y":"there is no safe way to view any part of a solar eclipse","Z":"looking at an eclipse in any phase through a single lens reflex camera is safe"},"a":{"t":"only during totality can you safely view a solar eclipse with the naked eye","l":"W"}}]},
 {"rl":"Round 12","r":12,"u":"https://scibowldb.com/bonus/3412","q":[
@@ -1260,7 +1260,7 @@
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3472","q":[
 {"i":89659,"s":"energy","f":"SA","qt":"tossup","n":22,"q":"This nurse/statistician was one of the first people in the English speaking world to apply statistics to the study of public health and popularized the polar area diagram, or \"coxcomb\":","a":{"t":"FLORENCE NIGHTINGALE","ax":["nightingale"]}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3472","q":[
-{"i":89660,"s":"ess","f":"MC","qt":"bonus","n":22,"q":"Over a time period of thousands of years, which of the following is true for the Carbon Cycle:","c":{"W":"the oceans determine atmospheric CO2 concentration","X":"the atmosphere determines the oceanic CO2 concentration","Y":"the oceans have only a minor affect on atmospheric CO2 concentration","Z":"the terrestrial CO2 reservoir directly determines the oceanic CO2 concentration"},"a":{"t":"the oceans determine atmospheric CO2 concentration","l":"W"}}]},
+{"i":89660,"s":"ess","f":"MC","qt":"bonus","n":22,"q":"Over a time period of thousands of years, which of the following is true for the Carbon Cycle:","c":{"W":"the oceans determine atmospheric CO2 concentration","X":"the atmosphere determines the oceanic CO2 concentration","Y":"the oceans have only a minor effect on atmospheric CO2 concentration","Z":"the terrestrial CO2 reservoir directly determines the oceanic CO2 concentration"},"a":{"t":"the oceans determine atmospheric CO2 concentration","l":"W"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/tossup/3473","q":[
 {"i":89661,"s":"chem","f":"MC","qt":"tossup","n":23,"q":"Which of the following is NOT an example of a chelating agent:","c":{"W":"EDTA","X":"hemoglobin","Y":"chlorophyll","Z":"lead"},"a":{"t":"lead","l":"Z"}}]},
 {"rl":"Round 14","r":14,"u":"https://scibowldb.com/bonus/3473","q":[
@@ -1362,7 +1362,7 @@
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3497","q":[
 {"i":89710,"s":"chem","f":"MC","qt":"bonus","n":22,"q":"Which of the following is the accepted definition of a superacid:","c":{"W":"an acid system stronger than 100% sulfuric acid","X":"an acid system stronger than 100% nitric acid","Y":"an acid system stronger than a pH of 1","Z":"an acid system with a hydrogen ion concentration of 10^14"},"a":{"t":"an acid system stronger than 100% sulfuric acid","l":"W"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3498","q":[
-{"i":89711,"s":"phys","f":"MC","qt":"tossup","n":23,"q":"Van de Graaff generators are capable of producing:","c":{"W":"only low voltages","X":"high enough voltages for x-ray equipment","Y":"only small sparks","Z":"voltages many times greater than the average lightening bolt"},"a":{"t":"high enough voltages for x-ray equipment","l":"X"}}]},
+{"i":89711,"s":"phys","f":"MC","qt":"tossup","n":23,"q":"Van de Graaff generators are capable of producing:","c":{"W":"only low voltages","X":"high enough voltages for x-ray equipment","Y":"only small sparks","Z":"voltages many times greater than the average lightning bolt"},"a":{"t":"high enough voltages for x-ray equipment","l":"X"}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/bonus/3498","q":[
 {"i":89712,"s":"phys","f":"SA","qt":"bonus","n":23,"q":"What specific law most directly dictates that no heat engine can convert all its heat energy into mechanical energy:","a":{"t":"THE SECOND LAW OF THERMODYNAMICS","ax":["2nd law of thermodynamics"]}}]},
 {"rl":"Round 15","r":15,"u":"https://scibowldb.com/tossup/3499","q":[
@@ -1498,7 +1498,7 @@
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3533","q":[
 {"i":89780,"s":"energy","f":"MC","qt":"bonus","n":8,"q":"Which of the following programming languages would be the LEAST efficient, in terms of the time required to write the program, for writing a large accounting program:","c":{"W":"C++","X":"dBASE","Y":"File Maker","Z":"Visual Basic"},"a":{"t":"C++","l":"W"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3534","q":[
-{"i":89781,"s":"bio","f":"MC","qt":"tossup","n":9,"q":"Which of the following is NOT an autoimmune disease:","c":{"W":"lupus","X":"rheumatoid arthritis","Y":"most cases of Addison’s disease","Z":"post prandrial distension"},"a":{"t":"post prandrial distension","l":"Z"}}]},
+{"i":89781,"s":"bio","f":"MC","qt":"tossup","n":9,"q":"Which of the following is NOT an autoimmune disease:","c":{"W":"lupus","X":"rheumatoid arthritis","Y":"most cases of Addison’s disease","Z":"post prandial distension"},"a":{"t":"post prandial distension","l":"Z"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3534","q":[
 {"i":89782,"s":"bio","f":"MC","qt":"bonus","n":9,"q":"A protein’s tertiary structure is most strongly influenced by:","c":{"W":"ATP synthetase","X":"imbedding in the plasma membrane","Y":"ionic and hydrogen bonds between R groups","Z":"the quaternary structure"},"a":{"t":"ionic and hydrogen bonds between R groups","l":"Y"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3535","q":[
@@ -1522,7 +1522,7 @@
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3539","q":[
 {"i":89792,"s":"ess","f":"SA","qt":"bonus","n":14,"q":"Four of the eras of geologic time are the Proterozoic, Paleozoic, Mesozoic, and the Cenozoic. What is the fifth?","a":{"t":"ARCHEAN","ax":["Archean eon","Archaean","Archeozoic"]}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3540","q":[
-{"i":89793,"s":"energy","f":"SA","qt":"tossup","n":15,"q":"What publication of Rachael Carson ushered in a new era of environmental awareness in the USA?","a":{"t":"SILENT SPRING"}}]},
+{"i":89793,"s":"energy","f":"SA","qt":"tossup","n":15,"q":"What publication of Rachel Carson ushered in a new era of environmental awareness in the USA?","a":{"t":"SILENT SPRING"}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/bonus/3540","q":[
 {"i":89794,"s":"energy","f":"SA","qt":"bonus","n":15,"q":"What are the names for the International Space Station’s first two segments?","a":{"t":"ZARYA AND UNITY","ax":["zarya and unity module"]}}]},
 {"rl":"Round 17","r":17,"u":"https://scibowldb.com/tossup/3541","q":[

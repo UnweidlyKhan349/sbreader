@@ -404,7 +404,7 @@
 "41492":{"al":"W) 0.2 [W: OW, E: EB; MDE]"},
 "41493":{"al":"Z) LINOLEIC ACID [W: OW, E: EB; MDE]"},
 "41494":{"al":"GUANINE [W: SG, E: EB; MDE Bio-CB]"},
-"41495":{"q":"In Arachnoids, the gene for pincer size is epistatically controlled by gene B such that little b little b individuals have a second set of pincers. Otherwise, small pincers are dominant to large pincers. If an arachnoid heterozygous for both genes mates with an arachnoid with two sets of small pincers, what is the probability that their first baby bug has two sets of large pincers?","al":"1/24 [W: EB, E: OW; MDE Bio-G]"},
+"41495":{"q":"In Arachnids, the gene for pincer size is epistatically controlled by gene B such that little b little b individuals have a second set of pincers. Otherwise, small pincers are dominant to large pincers. If an arachnoid heterozygous for both genes mates with an arachnoid with two sets of small pincers, what is the probability that their first baby bug has two sets of large pincers?","al":"1/24 [W: EB, E: OW; MDE Bio-G]"},
 "41496":{"c":{"W":"l = 0, ml [M sub L] = 1","X":"l = 1, ml = -1","Y":"l = 2, ml = 0","Z":"l = 3, ml = -3"},"al":"W) l = 0, ml = 1 [W: HJ, E: AS; MDE Chem-AM]"},
 "41497":{"al":"1 ONLY [W: AS, E: HJ; MDE Chem-EK]"},
 "41498":{"al":"Z) CALLISTO [W: SC, E: EB; MDE ESS-SS]"},

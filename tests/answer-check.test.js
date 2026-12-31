@@ -84,7 +84,7 @@ test('incomplete answers are wrong', () => {
 test('typos and the key plus extra words are close, not correct', () => {
   for (const [key, typed] of [
     ['DEUTEROSTOMES', 'deuterosomes'],
-    ['PROTON', 'photon'],
+    ['PROTON', 'prton'],
     ['SODIUM', 'sodium chloride'],
     ['NITROGEN', 'nitrogen dioxide'],
     ['SUPERNOVA', 'supernova remnant'],
@@ -1213,7 +1213,9 @@ test('second look: SI prefixes and scientific notation', () => {
   assert.ok(isCorrect('207 J', '2.07 x 10^2 J', { question: 'How much energy?' }));
   assert.ok(!isCorrect('25 GRAMS', '0.25 kg', { question: 'What mass?' }));
   assert.ok(!isCorrect('360 KJ', '360000 watts', { question: 'How much energy?' }));
-  assert.ok(!isCorrect('207 J', '2.07 x 10^2 J', { question: 'Give your answer to three significant figures.' }));
+  // (it shows as many figures as the question asks for; refused until December 30, 2026)
+  assert.ok(isCorrect('207 J', '2.07 x 10^2 J', { question: 'Give your answer to three significant figures.' }));
+  assert.ok(!isCorrect('207 J', '2.070 x 10^2 J', { question: 'Give your answer to three significant figures.' }));
   // A bare number in the unit the question asks in, for a key with another prefix.
   assert.ok(isCorrect('5 kJ', '5000', { question: 'How many joules of work are done?' }));
   assert.ok(isCorrect('38 km', '38000', { question: 'How far apart, to the nearest whole meter?' }));
@@ -1539,4 +1541,493 @@ test('a typo with a space, a possessive or more words is Close, and another term
   for (const [key, typed] of [['NONCOMPETITIVE INHIBITION', 'uncompetitive inhibition'], ['INCREASE', 'decrease'], ['IT WILL INCREASE', 'it will decrease'], ['NORTHEAST', 'southeast'], ['PHOTON', 'phonon'],
     ['MOLALITY', 'molarity'], ['LACTASE', 'lactose'], ['VITAMIN KA', 'vitamin'], ['REFRACTION', 'reflection of light'], ['CARBON', 'Rachel Carson'], ['II, III, IV', 'I, II, III, and IV']]) assert.equal(grade(key, typed), 'wrong', `${typed} for ${key}`);
   for (const [key, typed] of [['GAUSS’S LAW', 'gauss law'], ['NONCOMPETITIVE INHIBITION', 'non-competitive inhibition']]) assert.equal(grade(key, typed), 'right', `${typed} for ${key}`);
+});
+
+test('another word spelled right is not a typo, and another form of the word is Close', () => {
+  const grade = (key, typed, extra = {}) => { const r = checkAnswer(sa(key, extra), typed); return r.correct ? 'right' : r.close ? 'close' : 'wrong'; };
+  for (const [key, typed] of [['TRANSCRIPTION', 'transpiration'], ['PROTON', 'photon'], ['WAXING CRESCENT', 'waning crescent'], ['STALACTITE', 'stalagmite'], ['CONDUCTOR', 'conduction'], ['SILICA', 'silicate'],
+    ['CYTOKINESIS', 'cytokines'], ['REPLICATION FORK', 'replication form'], ['APATITE', 'appetite'], ['PHOSPHORUS PENTACHLORIDE', 'phosphorus pentafluoride']]) assert.equal(grade(key, typed), 'wrong', `${typed} for ${key}`);
+  for (const [key, typed] of [['TRANSCRIPTION', 'transcripton'], ['PROTON', 'prton'], ['STALACTITE', 'stalagtite'], ['POLYPLOID', 'polyploidy'], ['SPECTROSCOPY', 'spectroscope'], ['THOMSON', 'thompson'],
+    ['MALLEABILITY', 'malleable'], ['ESTIVATION', 'estivate'], ['TWENTY', 'twennty'], ['4.6 BILLION', '4.6 billlion'], ['RICHTER SCALE', 'richer scale']]) assert.equal(grade(key, typed), 'close', `${typed} for ${key}`);
+  // a slip in a short form that is right spelled well
+  const geo = { question: 'What type of energy comes from the heat of the Earth?' };
+  assert.equal(grade('GEOTHERMAL ENERGY', 'geothermal', geo), 'right');
+  assert.equal(grade('GEOTHERMAL ENERGY', 'geotehrmal', geo), 'close');
+});
+
+test('"none" is a set question keyed 0, and the A of an A site is a letter', () => {
+  const grade = (key, typed, question, accept = []) => { const r = checkAnswer({ question, format: 'SA', answer: { text: key, accept, reject: [] } }, typed); return r.correct ? 'right' : r.close ? 'close' : 'wrong'; };
+  const which = 'Identify all of the following three statements that are true: 1) Eskers are erosional; 2) Pingos are glacial; 3) Drumlins are volcanic.';
+  assert.equal(grade('0', 'none', which), 'right');
+  assert.equal(grade('0', 'none of them', which), 'right');
+  assert.notEqual(grade('1', 'none', which), 'right');
+  const site = 'What site of the ribosome does the tRNA enter first?';
+  for (const [typed, want] of [['A site', 'right'], ['A', 'right'], ['site', 'wrong'], ['the site', 'wrong'], ['P site', 'wrong']]) assert.equal(grade('A SITE', typed, site), want, typed);
+});
+
+test('a plus sign can be a word but not left out, and one value is not a ranking', () => {
+  const grade = (key, typed, question = 'What are the roots?', accept = []) => { const r = checkAnswer({ question, format: 'SA', answer: { text: key, accept, reject: [] } }, typed); return r.correct ? 'right' : r.close ? 'close' : 'wrong'; };
+  const roots = '3 + √10 AND 3 - √10';
+  for (const typed of ['3+sqrt10, 3-sqrt10', '3 plus root 10 and 3 minus root 10', '3 - √10 and 3 + √10']) assert.equal(grade(roots, typed), 'right', typed);
+  for (const typed of ['3√10 and 3-√10', '3 + √10 and 3√10']) assert.equal(grade(roots, typed), 'wrong', typed);
+  for (const typed of ['2, -2, 2i, -2i', '2 & -2 & 2i & -2i']) assert.equal(grade('2, -2, 2i AND -2i', typed, 'What are the fourth roots of 16?', ['±2, ±2i']), 'right', typed);
+  assert.equal(grade('1) 7; 2) √5; 3) −12πi', '1) 7; 2) sqrt(5); 3) -12pii'), 'right');
+  assert.equal(grade('3 + 2i', '3 plus 2i'), 'right');
+  assert.equal(grade('3 + 2i', '3 minus 2i'), 'wrong');
+  const rank = 'Order the following three latitudes by increasing sea-level pressure: 1) 30 degrees; 2) 60 degrees; 3) 90 degrees';
+  for (const [typed, want] of [['2, 3, 1', 'right'], ['60, 90, 30', 'right'], ['three', 'wrong'], ['3,', 'wrong']]) assert.equal(grade('2, 3, 1', typed, rank, ['60, 90, 30']), want, typed);
+});
+
+test('words around the whole key: right when they add nothing, wrong when they name something else, otherwise Close', () => {
+  const grade = (key, typed, question) => {
+    const r = checkAnswer({ ...sa(key), question }, typed);
+    return r.correct ? 'right' : r.close ? 'close' : 'wrong';
+  };
+  const right = [
+    ['NITROGEN', 'nitrogen gas', 'What is the most abundant gas in the atmosphere?'],
+    ['OXYGEN', 'molecular oxygen', 'In cellular respiration, what is the final electron acceptor?'],
+    ['PYRUVATE', 'pyruvate ion', 'What is the end product of glycolysis?'],
+    ['VESUVIUS', 'Mount Vesuvius', 'What volcano erupted in 79 AD?'],
+    ['KARMAN LINE', 'von Karman line', 'What is the boundary between the atmosphere and outer space?'],
+    ['ANGULAR MOMENTUM', 'conservation of angular momentum', "Kepler's second law is a consequence of the conservation of what quantity?"],
+    ['PROTONS', 'the number of protons', 'The atomic number represents the number of what in an atom?'],
+    ['INCREASES', 'it increases', 'What happens to the speed of sound as the temperature increases?'],
+    ['NONE', 'there are none', 'How many real roots does x^4 + 1 have?'],
+    ['LIVER', 'in the liver', 'Where is bile made?'],
+  ];
+  const wrong = [
+    ['SODIUM', 'sodium chloride', 'What element has the symbol Na?'],
+    ['NITROGEN', 'nitrogen dioxide', 'What element makes up most of the atmosphere?'],
+    ['HYDROGEN', 'hydrogen bond', 'What element is the lightest?'],
+    ['INSULIN', 'insulin receptor', 'What hormone lowers blood sugar?'],
+    ['HEART', 'heart attack', 'What organ pumps blood?'],
+    ['NEUTRON', 'neutron star', 'What particle has no charge?'],
+  ];
+  const close = [
+    ['ZINC', 'copper and zinc', 'What metal is the anode?'],
+    ['SUPERNOVA', 'type II supernova', 'What event made the Crab Nebula?'],
+    ['HYDROGEN', 'hydrogen gas', 'What metallic element makes up the inside of Jupiter?'],
+    ['OXYGEN', 'diatomic oxygen', "What is the most common element in the Earth's crust?"],
+    ['IRON', 'iron oxide', 'What gives Mars its red color?'],
+    ['HYDROGEN CYANIDE', 'hydrogen cyanide ion', 'What poison smells of almonds?'],
+    ['POSITRON', 'positron emission', 'What is given off in beta plus decay?'],
+  ];
+  for (const [list, want] of [[right, 'right'], [wrong, 'wrong'], [close, 'close']]) {
+    for (const [key, typed, asked] of list) assert.equal(grade(key, typed, asked), want, `${typed} for ${key}`);
+  }
+});
+
+test('a short answer said out loud, in the unit asked for, or as an interval', () => {
+  const grade = (key, typed, question, accept = []) => {
+    const r = checkAnswer({ ...sa(key, { accept }), question }, typed);
+    return r.correct ? 'right' : r.close ? 'close' : 'wrong';
+  };
+  const right = [
+    ['81 AND 124', 'eighty-one and one hundred twenty-four', 'What are the two numbers?'],
+    ['5/3', 'five thirds', 'What is the slope of the line?'],
+    ['48', '48 mph', 'What was her average speed, in miles per hour?'],
+    ['8', '8 inches', 'What is the length of the side, in inches?'],
+    ['120', '120 degrees', 'What is the degree measure of each interior angle of a regular hexagon?'],
+    ['x < -2', '(-inf, -2)', 'Solve the following inequality: 3 - 6x > 15'],
+    ['x < -2', 'less than -2', 'Solve the following inequality: 3 - 6x > 15'],
+    ['HENRY', 'H', 'What is the SI unit of inductance?'],
+    ['5', 'fifth', 'The function is a polynomial of what degree?'],
+    ['80', '75', 'About what percent is it?', ['ANY VALUE FROM 70 TO 90']],
+    ['12 HOURS AND 25 MINUTES', '12:20', 'What is the time from one high tide to the next, in hours and minutes?', ['ANY ANSWER BETWEEN: 12:15 AND 12:45']],
+  ];
+  const wrong = [
+    ['81 AND 124', 'eighty-one and one hundred twenty-five', 'What are the two numbers?'],
+    ['48', '48 km/h', 'What was her average speed, in miles per hour?'],
+    ['600', '600 degrees', 'What is the area of a triangle with an angle measure of 30 degrees?'],
+    ['10', '10 degrees', 'To the nearest arcsecond, what parallax angle does it have?'],
+    ['36', '36 squared', 'How many 2 x 2 squares are there?'],
+    ['x < -2', '(-2, inf)', 'Solve the following inequality: 3 - 6x > 15'],
+    ['80', '95', 'About what percent is it?', ['ANY VALUE FROM 70 TO 90']],
+    ['6x^2 sin x + 2x^3 cos x', '7x^2 sin x + 2x^3 cos x', 'What is the derivative of 2x^3 sin x?'],
+  ];
+  for (const [key, typed, asked, accept] of right) assert.equal(grade(key, typed, asked, accept), 'right', `${typed} for ${key}`);
+  for (const [key, typed, asked, accept] of wrong) assert.notEqual(grade(key, typed, asked, accept), 'right', `${typed} for ${key}`);
+});
+
+test('half of an answer, or a number out of another form of it, does not pass', () => {
+  const passes = (key, typed, question, accept = []) => checkAnswer({ ...sa(key, { accept }), question }, typed).correct;
+  const wrong = [
+    ['A AND B', 'B', 'The Cassini division is located between which two rings of Saturn?'],
+    ['+2, OCTAHEDRAL', '+2', 'Answer the following two questions: 1. What is the oxidation state? 2. What is the geometry?'],
+    ['5 m/s TO THE LEFT', '5', "What is block A's speed and in what direction is it moving?", ['5 m/s left']],
+    ['SOUTH AT 3.3 M/S', '3.3', 'In which direction do the players move and at what speed?', ['3.3 M/S SOUTH']],
+    ['1 m/s', 'm/s', 'What is the final speed of the object?'],
+    ['NITRIC OXIDE', 'N', 'What gas makes blood vessels widen?'],
+    ['100 CALORIES', '418', 'How much heat is needed to warm 10 grams of water by 10 degrees Celsius?', ['418 JOULES']],
+    ['0.04', '4', 'What is the frequency of the recessive phenotype?', ['4%']],
+    ['1.8 × 10^-12', '1.8', 'In farads, what is the capacitance?', ['1.8 picofarads']],
+    ['TRIPLE ALPHA PROCESS', '3', 'By what process do stars fuse helium into carbon?', ['3 alpha process']],
+    ['2sec^2xtanx', '2', 'What is the second derivative of the function y = tan x?'],
+    ['A + 7', '7', 'In terms of A, what is the average of the 9 integers?'],
+    ['4f', '4', 'What subshell is being filled in the lanthanides?'],
+  ];
+  const right = [
+    ['0.25 mol; 1/4 mol', '1/4 mol', 'How many moles of the salt are formed?', ['0.25', '0.25 moles']],
+    ['40 m/sec^2', '40', 'What is the radial acceleration in m/sec^2?'],
+    ['178.6 Ω', '178.6', 'What is its resistance at 450 K?'],
+    ['FOUR', '4', 'How many d electrons are paired?', ['4 electrons']],
+    ['ABOUT ONE MILE', '1', 'Approximately how far away was the lightning?', ['1 MILE', '5300 FEET']],
+    ['1 MILLION METERS PER SECOND', '1000000', 'What is the speed of the train?', ['1000000 m/s']],
+    ['V ONLY', '5', 'Which of the following changes? I) speed II) frequency III) wavelength IV) direction V) intensity', ['5 ONLY']],
+    ['x = 4', '4', 'Solve for x if log_x 256 = 4.'],
+  ];
+  for (const [key, typed, asked, accept] of wrong) assert.equal(passes(key, typed, asked, accept), false, `${typed} for ${key}`);
+  for (const [key, typed, asked, accept] of right) assert.equal(passes(key, typed, asked, accept), true, `${typed} for ${key}`);
+});
+
+test('"order the ... from the lowest to the highest" and "from the top to the bottom" ask for an order', () => {
+  const passes = (key, typed, question) => checkAnswer({ ...sa(key), question }, typed).correct;
+  const gap = 'Three vials hold quantum dots, with colors blue, red, and green. Order the vials from the color with the lowest band gap to the highest band gap.';
+  const germ = 'From the OUTSIDE to the INSIDE, name the 3 embryonic germ layers in mammals:';
+  const lake = 'Give the names of these 3 layers from the top of a lake to the bottom:';
+  assert.equal(passes('RED, GREEN, BLUE', 'red, green, blue', gap), true);
+  assert.equal(passes('RED, GREEN, BLUE', 'blue, green, red', gap), false);
+  assert.equal(passes('ECTODERM; MESODERM; ENDODERM', 'ectoderm mesoderm endoderm', germ), true);
+  assert.equal(passes('ECTODERM; MESODERM; ENDODERM', 'mesoderm, ectoderm, endoderm', germ), false);
+  assert.equal(passes('EPILIMNION; THERMOCLINE; HYPOLIMNION', 'hypolimnion, thermocline, epilimnion', lake), false);
+  assert.equal(passes('EPILIMNION; THERMOCLINE; HYPOLIMNION', 'hypolimnion, thermocline, epilimnion', 'What are the 3 layers of a lake?'), true);
+});
+
+test('an ion however its charge is typed, and its other names', () => {
+  const grade = (key, typed, question = 'What ion is it?', accept = []) => checkAnswer({ format: 'SA', question, answer: { text: key, accept, reject: [] } }, typed);
+  const passes = (...a) => grade(...a).correct;
+  for (const t of ['Ca(2+)', 'Ca (2+)', 'Ca2+', 'Ca 2+', 'Ca+2', 'Ca^+2', 'Ca^{2+}', 'Ca++', 'ca(+2)']) assert.equal(passes('Ca^(2+)', t), true, t);
+  for (const t of ['Ca(3+)', 'Ca(2-)', 'Ca+', 'Ca(+)']) assert.equal(passes('Ca^(2+)', t, undefined, ['calcium']), false, t);
+  assert.equal(passes('Ca^(2+)', 'calcium', undefined, ['calcium']), true);
+  for (const t of ['PO4-3', 'PO4(3-)', 'PO4^-3', 'PO4---']) assert.equal(passes('PO4^(3-)', t), true, t);
+  assert.equal(passes('HSO4^-', 'HSO4(2-)'), false);
+  assert.equal(passes('Ba^(2+) + SO4^(2-) → BaSO4', 'Ba+2 + SO4-2 -> BaSO4'), true);
+  for (const t of ['ferrous', 'ferrous ion', 'iron(II)', 'iron 2+', 'Fe(II)', 'Fe II']) assert.equal(passes('Fe^(2+)', t), true, t);
+  for (const t of ['ferric', 'iron(III)', 'Fe3+']) { assert.equal(passes('Fe^(2+)', t), false, t); assert.ok(!grade('Fe^(2+)', t).close, t); }
+  assert.equal(passes('Fe^(2+)', 'iron'), false);
+  assert.equal(grade('Fe^(2+)', 'iron').close, true);
+  assert.equal(passes('HEMATITE', 'ferric oxide', 'What mineral is it?', ['iron(III) oxide']), true);
+  assert.equal(passes('IRON', 'Fe(I)'), false);
+  // the question wants the systematic name
+  assert.equal(passes('COPPER(I) BROMIDE', 'cuprous bromide', 'Give the IUPAC name for the compound CuBr.'), false);
+  // the I2 of I1 < I2 < I3 isn't iodine
+  const axes = 'A body has moments of inertia I1, I2, and I3, where I1 < I2 < I3; which is the moment of the unstable axis?';
+  assert.equal(passes('I2', 'I2', axes), true);
+  assert.equal(passes('I2', 'iodine', axes), false);
+});
+
+test('an accept that gives every part of the key is a whole answer', () => {
+  const passes = (key, typed, accept) => checkAnswer({ format: 'SA', question: 'What are they?', answer: { text: key, accept, reject: [] } }, typed).correct;
+  assert.equal(passes('2; 1/π', 'period 2 phase shift 1/pi', ['period 2 phase shift 1/pi']), true);
+  assert.equal(passes('TUESDAY; 12:47 AM', '12:47 am Tuesday', ['12:47 am tuesday']), true);
+  assert.equal(passes('CARBON = 8; HYDROGEN = 18', 'C8H18', ['C8H18']), true);
+  assert.equal(passes('CARBON; NITROGEN; OXYGEN', 'CNO', ['cno']), true);
+  // one part's other name is still only one part
+  assert.equal(passes('CATHODE = COPPER; ANODE = CHLORINE', 'chlorine gas', ['CHLORINE GAS']), false);
+  assert.equal(passes('COPPER; OXYGEN', 'copper', ['OXYGEN', 'COPPER']), false);
+  assert.equal(passes('G-1; S; G-2', 'gap 2', ['GAP ONE', 'DNA SYNTHESIS', 'GAP 2']), false);
+});
+
+test('the key\'s own number or list, typed the ways a fresh sample missed', () => {
+  const grade = (key, typed, question = 'What is it?', accept = []) => checkAnswer({ format: 'SA', question, answer: { text: key, accept, reject: [] } }, typed);
+  const right = (...a) => assert.equal(grade(...a).correct, true, a.join(' | ')), wrong = (...a) => assert.equal(grade(...a).correct, false, a.join(' | '));
+  // scientific notation for a plain key, also where the precision is asked for
+  const tension = 'To two significant figures, what is the tension in newtons?';
+  for (const t of ['1.7*10^2', '1.7 x 10^2 N', '1.7e2']) right('170', t, tension);
+  for (const t of ['1.70 x 10^2', '1.7*10^3', '1.72*10^2', '1.7 x 10^2 J', '1.7*10^-2']) wrong('170', t, tension);
+  right('100', '1.0 x 10^2', tension);
+  wrong('100', '1 x 10^2', tension);
+  right('130 dB', '1.3*10^2');
+  wrong('2, 3, 1', '2.31*10^2', 'Order the following by mass: 1) A; 2) B; 3) C.');
+  // a ratio to one, not turned round
+  const ratio = 'What is the ratio of the area of the first circle to that of the second?';
+  for (const t of ['9:1', '9 to 1']) right('9', t, ratio);
+  right('√2', 'sqrt(2):1', ratio);
+  for (const t of ['1:9', '1 to 9', '9:2']) wrong('9', t, ratio);
+  wrong('9', '9:1', 'How many moons does it have?');
+  // "4 times", "a factor of 4"
+  for (const t of ['4 times', 'a factor of 4', 'by a factor of 4']) right('4', t, 'By what factor does the speed increase?');
+  for (const t of ['1/4 times', 'a factor of 2']) wrong('4', t, 'By what factor does the speed increase?');
+  // π with its unit
+  const volume = 'In terms of pi, how fast is the volume increasing in cubic centimeters per second?';
+  for (const t of ['288pi cm^3/s', '288π cubic centimeters per second']) right('288π', t, volume);
+  for (const t of ['288π m^3/s', '288 cm^3/s', '144π cm^3/s']) wrong('288π', t, volume);
+  // the question's own words for the unit
+  right('300', '300 revolutions per minute', 'What is the spin rate in revolutions per minute?');
+  wrong('300', '300 revolutions per hour', 'What is the spin rate in revolutions per minute?');
+  right('POSITIVE X-DIRECTION', '+x direction');
+  wrong('POSITIVE X-DIRECTION', '-x direction');
+  // the word a list shares, said once or not at all
+  const types = 'What are the two types of ribosomes?';
+  for (const t of ['free and bound', 'bound and free ribosomes']) right('Free Ribosomes and Bound Ribosomes', t, types);
+  for (const t of ['free', 'free ribosomes', 'free and free', 'ribosomes']) wrong('Free Ribosomes and Bound Ribosomes', t, types);
+  const clouds = 'List these clouds from lowest to highest: cirrus, fog, and strato-cumulus.';
+  right('FOG, STRATO-CUMULUS, CIRRUS', 'fog, stratocumulus, cirrus', clouds);
+  wrong('FOG, STRATO-CUMULUS, CIRRUS', 'stratocumulus, fog, cirrus', clouds);
+});
+
+// A second sample of 300 (December 30, 2026).
+test('the key said another way: run-together products, intercepts, units on a list, ages and counts', () => {
+  const grade = (key, typed, question = 'What is it?', accept = []) => checkAnswer({ format: 'SA', question, answer: { text: key, accept, reject: [] } }, typed);
+  const right = (...a) => assert.equal(grade(...a).correct, true, a.join(' | ')), wrong = (...a) => assert.equal(grade(...a).correct, false, a.join(' | '));
+  const slope = 'Give the derivative of sin(x)/x.', quotient = '(x cos(x) − sin(x))/x^2';
+  for (const t of ['(xcosx-sinx)/x^2', '(xcos(x)-sin(x))/x^2']) right(quotient, t, slope);
+  for (const t of ['(cosx-xsinx)/x^2', 'xcosx-sinx/x^2', '(xsinx-cosx)/x^2']) wrong(quotient, t, slope);
+  const turns = 'A point rotates at 40° per second. Convert this to revolutions per minute.';
+  right('20/3', '20/3 rpm', turns);
+  wrong('20/3', '20/3 rpm', 'What is the speed in meters per second?');
+  const cut = 'What is the x-intercept of the line?';
+  for (const t of ['x=19/11', '(19/11, 0)']) right('19/11', t, cut);
+  for (const t of ['y=19/11', '(0, 19/11)', 'x=11/19']) wrong('19/11', t, cut);
+  for (const t of ['y = 7', '(0,7)']) right('7', t, 'What is the y-intercept of the graph?');
+  for (const t of ['x=7', '(7,0)']) wrong('7', t, 'What is the y-intercept of the graph?');
+  const photons = 'What are the energies of the photons in mega-electron volts?';
+  for (const t of ['0.25 MeV and 1 MeV', '0.25 MeV, 1 MeV']) right('0.25 AND 1', t, photons);
+  for (const t of ['0.25 keV and 1 keV', '0.25 meV and 1 meV', '0.25 MeV and 2 MeV']) wrong('0.25 AND 1', t, photons);
+  wrong('1 AND 3', '1 kg and 3 kg', 'Identify all of the following three that are true, in kilograms: 1) A; 2) B; 3) C.');
+  right('+8/3', '+2 2/3');
+  for (const t of ['-2 2/3', '+2 1/3']) wrong('+8/3', t);
+  for (const t of ['17 years', '17 years old']) right('17', t, 'At what age will he know them all?');
+  for (const t of ['18 years old', '17 days']) wrong('17', t, 'At what age will he know them all?');
+  const quiz = 'What is the standard deviation of the number of questions he answers correctly?';
+  right('2.5', '2.5 questions', quiz);
+  for (const t of ['2.5 answers', '3 questions']) wrong('2.5', t, quiz);
+  const stars = 'By name or number, arrange these spectral classes by temperature: I. O II. G III. A IV. F';
+  right('2,4,3,1', 'GFAO', stars, ['G, F, A, O']);
+  wrong('2,4,3,1', 'OAFG', stars, ['G, F, A, O']);
+  for (const t of ['9.9e-5', '9.9 x 10^-5']) right('99/1000000', t, 'What is the probability?');
+  for (const t of ['9.9e-6', '1e-4']) wrong('99/1000000', t, 'What is the probability?');
+  const area = 'What is the area in square inches inside the circle but outside the square?';
+  right('32π – 64', '32π - 64 square inches', area);
+  for (const t of ['32π - 64 square feet', '32π + 64 square inches']) wrong('32π – 64', t, area);
+  const one = 'Name one of the two discoverers of the cosmic microwave background.';
+  right('Robert Wilson', 'penzias and wilson', one, ['penzias', 'wilson']);
+  wrong('Robert Wilson', 'penzias and bohr', one, ['penzias', 'wilson']);
+  const pair = 'Which 2 of these hormones regulate sperm production: luteinizing hormone; estradiol; follicle stimulating hormone';
+  right('LUTEINIZING HORMONE; FOLLICLE STIMULATING HORMONE', 'luteinizing and follicle stimulating', pair);
+  wrong('LUTEINIZING HORMONE; FOLLICLE STIMULATING HORMONE', 'luteinizing', pair);
+  // the packet's own range, in another size of its unit
+  const mark = 'About how high will the mark be?';
+  for (const t of ['0.95 m', '1.05 meters', '95 cm']) right('100 CENTIMETERS', t, mark, ['BETWEEN 90-110 CENTIMETERS']);
+  for (const t of ['2 m', '0.95 cm', '0.95 kg']) wrong('100 CENTIMETERS', t, mark, ['BETWEEN 90-110 CENTIMETERS']);
+});
+
+// A third sample of 300 (December 30, 2026).
+test('the key said another way: no change, doubles, numbered parts, plurals in a list, refused signs', () => {
+  const grade = (key, typed, question = 'What is it?', accept = [], reject = []) => checkAnswer({ format: 'SA', question, answer: { text: key, accept, reject } }, typed);
+  const right = (...a) => assert.equal(grade(...a).correct, true, a.join(' | ')), wrong = (...a) => assert.equal(grade(...a).correct, false, a.join(' | '));
+  const bob = 'What happens to the period of a simple pendulum when the mass of the pendulum bob is doubled?';
+  for (const t of ['stays the same', 'it remains the same', 'unchanged', 'remains constant', 'unaffected', 'no change']) right('NOTHING', t, bob);
+  for (const t of ['doubles', 'it increases', 'halves']) wrong('NOTHING', t, bob);
+  wrong('NOTHING', 'unchanged', 'What is found inside a perfect vacuum?');
+  const factor = 'By what factor does the magnetic field at that point increase?';
+  for (const t of ['doubles', 'it doubles', 'twice']) right('2', t, factor);
+  for (const t of ['triples', 'halves']) wrong('2', t, factor);
+  wrong('2', 'doubles', 'By what factor does the force decrease?');
+  const rocks = 'Name the intrusive equivalents of the following extrusive igneous rocks: 1. rhyolite 2. andesite 3. basalt';
+  for (const t of ['granite, diorite, gabbro', 'granite; diorite; gabbro', '1) granite 2) diorite 3) gabbro']) right('1. GRANITE 2. DIORITE 3. GABBRO', t, rocks);
+  for (const t of ['diorite, granite, gabbro', 'granite, diorite', '1) granite 2) gabbro 3) diorite']) wrong('1. GRANITE 2. DIORITE 3. GABBRO', t, rocks);
+  const scid = '1) VDJ Recombination; 2) T-Cell Receptor Excision Circles (TRECs); 3) Adenosine Deaminase (ADA)';
+  for (const t of ['1) VDJ recombination 2) TRECs 3) adenosine deaminase', 'VDJ recombination, TREC, ADA']) right(scid, t, 'Answer the following 3 questions.');
+  for (const t of ['VDJ recombination, plasmids, ADA', 'VDJ recombination, TRECs']) wrong(scid, t, 'Answer the following 3 questions.');
+  wrong('1) Trehalose; 2) Alpha-1,1; 3) Blue', 'Trehalose; Alpha-1,1', 'Answer the following 3 questions.');
+  wrong('1) Triclinic, 3) Orthorhombic, AND 4) Hexagonal', '1) Triclinic 2) Orthorhombic 3) Hexagonal', 'Which are Bravais lattices? 1) Triclinic 2) Uniclimic 3) Orthorhombic 4) Hexagonal');
+  const folds = 'What are the two most common protein secondary structures?';
+  right('Alpha helix and Beta pleated sheet', 'alpha helices and beta pleated sheets', folds);
+  wrong('Alpha helix and Beta pleated sheet', 'alpha helices and beta barrels', folds);
+  // a refused answer that differs only in its signs isn't the one typed
+  const parts = 'What is the indefinite integral of (x^2) * cos(x) with respect to x?', refused = ['x^2 sin x-2x cos x + 2 sin x + C'];
+  right('x^2*sin(x) + 2x*cos(x)-2sin(x) + C', 'x^2sinx+2xcosx-2sinx+C', parts, [], refused);
+  for (const t of ['x^2sinx-2xcosx+2sinx+C', 'x^2sinx-2xcosx-2sinx+C']) wrong('x^2*sin(x) + 2x*cos(x)-2sin(x) + C', t, parts, [], refused);
+  assert.equal(grade('9 + 4√5', '9 - 4√5', 'What is it?', [], ['9-4√5']).rejected, true);
+  for (const t of ['2 cosh pi', '2coshpi', '2 cosh(pi)']) right('2cosh(π)', t, 'What is the value of f(π)?');
+  for (const t of ['2 sinh pi', 'cosh pi']) wrong('2cosh(π)', t, 'What is the value of f(π)?');
+  const share = 'What is the ratio of the area of the circle to the area of the square?';
+  right('π/4', 'pi:4', share);
+  wrong('π/4', '4:pi', share);
+  const axle = 'What is the ideal mechanical advantage of a wheel and axle?';
+  right('100', '100:1', axle);
+  wrong('100', '1:100', axle);
+  wrong('4', '4:1', 'What force, in newtons, is needed to lift the load if the lever has a mechanical advantage of 5?');
+  const ramps = 'What is the difference in the work done, if a ball is rolled up both planes?';
+  for (const t of ['0 J', '0 joules']) right('0', t, ramps);
+  for (const t of ['0 newtons', '5 J']) wrong('0', t, ramps);
+  wrong('0', '0 meters', 'The solubility is proportional to the concentration of silver chloride raised to what power?');
+  const paper = 'What is the minimum total folds so the paper is at least 1 meter tall?';
+  right('21', '21 folds', paper);
+  for (const t of ['22 folds', '21 sheets']) wrong('21', t, paper);
+});
+
+// A fourth sample of 300 (December 30, 2026).
+test('the key said another way: numbered statements, squared units, derived units, roots, nicknames, orders with >', () => {
+  const grade = (key, typed, question = 'What is it?', accept = [], reject = []) => checkAnswer({ format: 'SA', question, answer: { text: key, accept, reject } }, typed);
+  const right = (...a) => assert.equal(grade(...a).correct, true, a.join(' | ')), wrong = (...a) => assert.equal(grade(...a).correct, false, a.join(' | '));
+  const all = 'Identify all of the following three statements that are true: 1) A; 2) B; 3) C';
+  for (const t of ['statements 1 and 3', 'numbers 1 and 3']) right('1 AND 3', t, all);
+  for (const t of ['statements 1 and 2', 'statement 1', 'statements 1, 2 and 3']) wrong('1 AND 3', t, all);
+  right('II ONLY', 'statement II', all);
+  wrong('II ONLY', 'statement III', all);
+  right('1 AND 3', 'molecules 1 and 3', 'Identify all of the following three molecules that are polar: 1) A; 2) B; 3) C');
+  wrong('III ONLY', 'aureus III', 'Identify all of the following three bacteria that stain pink: I. M. leprae II. B. aureus III. E. coli');
+  const taxa = 'Rank the following three taxa from most to least inclusive: order, class, family';
+  right('CLASS, ORDER, FAMILY', 'class > order > family', taxa);
+  wrong('CLASS, ORDER, FAMILY', 'class > family > order', taxa);
+  wrong('2, 1, 3', '2 > 1 > 3', 'Order the following three by increasing mass: 1) A; 2) B; 3) C');
+  const trig = 'Expand sin(3x).';
+  for (const t of ['3sin(x)-4sin(x)^3', '3sinx-4(sinx)^3']) right('3sin(x)-4sin^3(x)', t, trig);
+  wrong('sin^2(x)', 'sinx^2', trig);
+  const trend = 'What happens to the density with depth at 1) low latitudes; 2) high latitudes?';
+  right('INCREASE; REMAINS THE SAME', 'increases; stays the same', trend);
+  wrong('INCREASE; REMAINS THE SAME', 'stays the same; increases', trend);
+  right('0', 'none', 'How many real roots does the equation have?');
+  wrong('0', 'none', 'What is the slope of the line?');
+  for (const t of ['negative root 5', '-root 5', 'minus root 5']) right('–√5', t, 'Find the smaller root.');
+  for (const t of ['root 5', 'negative root 3']) wrong('–√5', t, 'Find the smaller root.');
+  right('(√41)/5', 'root 41 over 5', 'What is the eccentricity of the ellipse?');
+  wrong('1/(2√b)', 'square root of 1/(2√b)', 'What is the limit of (√x-√b)/(x-b) as x approaches b?');
+  const area = 'What is the area of the square, in square centimeters?';
+  for (const t of ['52 cm2', '52 square cm', '52 sq cm', '52 cm^2']) right('52 SQUARE CENTIMETERS', t, area);
+  for (const t of ['52 cm', '52 cm3', '52 square m']) wrong('52 SQUARE CENTIMETERS', t, area);
+  const units = [['pressure', '40000 Pa', '40000 N/m^2', '40000 N/m'], ['power', '5 W', '5 J/s', '5 J s'], ['work', '5 J', '5 N m', '5 N/m'], ['force', '5 N', '5 kg m/s^2', '5 kg m/s'], ['voltage', '5 V', '5 J/C', '5 C/J'], ['charge', '5 C', '5 A s', '5 A/s']];
+  for (const [what, k, t, no] of units) { right(k, t, `What is the ${what}?`); wrong(k, no, `What is the ${what}?`); }
+  wrong('24 degrees Celsius', '24 A s', 'What is the final temperature, in degrees Celsius?', ['24 C']);
+  wrong('1600 square decimeters', '1600 m^2', 'A cube has a volume of 64 cubic meters. In decimeters, what is the surface area of one of its faces?');
+  wrong('9.6 METERS', '9.6 kilometers', 'What is the diameter of the beam 8 kilometers away?', ['9.6']);
+  const who = 'Who flew a kite in a thunderstorm?';
+  for (const t of ['ben franklin', 'b franklin', 'franklin']) right('Benjamin Franklin', t, who);
+  wrong('Benjamin Franklin', 'bob franklin', who);
+  wrong('Benjamin', 'ben', 'What was the first name of the scientist Franklin?');
+  const limit = 'What is the limit of 1/x as x approaches 0?';
+  for (const t of ['not defined', 'dne', 'does not exist']) right('UNDEFINED', t, limit);
+  wrong('UNDEFINED', 'does not exist', 'What is f(3)?');
+  for (const t of ['(-oo, 4]', '(-infty,4]']) right('(-∞, 4]', t, 'What is the domain?');
+  wrong('(-∞, 4]', '(-oo, 4)', 'What is the domain?');
+  // what these must not let in
+  wrong('10', '10 m', 'What is the moment of inertia of a cylinder with a mass of 5 kilograms and a radius of 2 meters?');
+  right('143', '143 m', 'A train is 132 meters long. What must the rest length of the tunnel be?');
+  for (const t of ['-√5', 'negative root 5']) wrong('√5 T', t);
+  for (const t of ['√5', 'root 5']) right('√5 T', t);
+  for (const t of ['790 m^2', '790 square m']) wrong('790 mm', t, 'What is the pressure, in mm of mercury?');
+  wrong('7 m^2', '7 mm', 'What is the area?');
+  wrong('Josephson junction', 'j junction', 'Which junction, named after a scientist, joins two superconductors?');
+  wrong('1, 3', '1 > 3', 'Identify all of the following three changes that raise the pressure: 1) Decreasing volume; 2) Cooling; 3) Adding gas');
+});
+
+// December 30, 2026: a fifth sample of 300 questions, and wrong units typed
+// after every bare-number key.
+test('a number with another unit than the one asked for is wrong; the unit asked for is right in symbols', () => {
+  const grade = (text, typed, question, accept = []) => checkAnswer({ id: 1, format: 'SA', question, answer: { text, accept, reject: [] } }, typed).correct;
+  const right = (k, t, q, a) => assert.ok(grade(k, t, q, a), `${k} | ${t} | ${q}`);
+  const wrong = (k, t, q, a) => assert.ok(!grade(k, t, q, a), `${k} | ${t} | ${q}`);
+  const speed = 'To the nearest whole number, 100 kilometers per hour is how many meters per second?';
+  right('28', '28 m/s', speed); right('28', '28 meters per second', speed);
+  wrong('28', '28 seconds', speed); wrong('28', '28 meters', speed);
+  const mass = 'Ibuprofen has a molar mass of 206 grams per mole. How many grams is a 0.2-mole sample of ibuprofen?';
+  right('41.2', '41.2 g', mass); right('41.2', '41.2 grams', mass);
+  wrong('41.2', '41.2 A', mass); wrong('41.2', '41.2 M', mass);
+  const work = 'A block is moved to the coordinates (6, -5) in meters. What is the total amount of work done on the block in joules?';
+  for (const t of ['48 J', '48 joules', '48 N m', '48']) right('48', t, work);
+  for (const t of ['48 N', '48 m', '48 s']) wrong('48', t, work);
+  const times = 'A star with a temperature in kelvins twice that of the Sun emits how many times as much energy as the Sun?';
+  right('16', '16 times', times); right('16', '16x', times); wrong('16', '16 K', times);
+  const rate = 'The position is x(t), where x is in meters and t is in seconds. In meters per second squared, what is the acceleration at t = 5?';
+  right('38', '38 m/s^2', rate); right('38', '38 m/s2', rate); wrong('38', '38 m', rate); wrong('38', '38 s', rate);
+  right('0', '0 kJ', 'In joules, how much work is done on the block by gravity?'); wrong('0', '0 N', 'In joules, how much work is done on the block by gravity?');
+  const heat = 'What is the final temperature of the water, in degrees Celsius?';
+  right('20', '20 C', heat); right('20', '20 °C', heat); wrong('20', '20 J', heat);
+  const p = 'What is the momentum, in kilogram meters per second, of an 8 kilogram ball traveling at 5 meters per second?';
+  for (const t of ['40 kg*m/s', '40 kg m/s', '40 kg·m/s']) right('40', t, p);
+  for (const t of ['40 kg', '40 kg/m/s', '40 m/s', '41 kg*m/s']) wrong('40', t, p);
+  const d = 'What is the density of the ball in grams per cubic centimeter?';
+  right('2.5', '2.5 g/mL', d); right('2.5', '2.5 g/cm^3', d); wrong('2.5', '2.5 kg/mL', d);
+  right('5', '5 Nm', 'In newton-meters, what is the magnitude of the torque produced by the force?');
+  right('50', '50 J/K', 'Calculate, to one significant figure, the entropy change for this process in J/K.');
+});
+
+test('a fifth sample: units after a root, "between … and …", items without their shared word, a change said as a verb', () => {
+  const grade = (text, typed, question = '', accept = []) => checkAnswer({ id: 1, format: 'SA', question, answer: { text, accept, reject: [] } }, typed).correct;
+  const right = (k, t, q, a) => assert.ok(grade(k, t, q, a), `${k} | ${t} | ${q}`);
+  const wrong = (k, t, q, a) => assert.ok(!grade(k, t, q, a), `${k} | ${t} | ${q}`);
+  right('10√3', '10√3 m/s', 'In meters per second, how fast is it moving?');
+  right('10√3', '10rt3', 'In meters per second, how fast is it moving?');
+  wrong('10√3', '10√3 m', 'In meters per second, how fast is it moving?');
+  right('PFK-1', 'pfk1', 'What enzyme is the main point of control of glycolysis?');
+  right('1000 HZ', '10^3 Hz', 'What is the frequency?');
+  right('2', 'square', 'The energy is proportional to the amplitude raised to what power?');
+  wrong('2', 'cube', 'The energy is proportional to the amplitude raised to what power?');
+  right('0 TO 14', 'between 0 and 14', 'What is the range of the pH scale?');
+  wrong('0 TO 14', 'between 1 and 14', 'What is the range of the pH scale?');
+  const beta = 'What change takes place in the nucleus in beta minus decay?';
+  right('THE CHANGE OF A NEUTRON TO A PROTON', 'a neutron turns into a proton', beta);
+  right('THE CHANGE OF A NEUTRON TO A PROTON', 'neutron -> proton', beta);
+  wrong('THE CHANGE OF A NEUTRON TO A PROTON', 'a proton turns into a neutron', beta);
+  const acids = 'Order the following three acids from strongest to weakest: 1) Acetic acid; 2) Sulfuric acid; 3) Hydrochloric acid.';
+  right('3, 2, 1', 'hydrochloric, sulfuric, acetic', acids);
+  wrong('3, 2, 1', 'sulfuric, hydrochloric, acetic', acids);
+  // "I only" was read as a person's initial where the question names scientists
+  const found = 'Two scientists found which of the following: I. Helium; II. Neon; IV. Argon?';
+  wrong('IV ONLY', 'I only', found); wrong('II only', 'I only', found);
+  // a unit of concentration on a question about time
+  wrong('100 seconds', '100 M', 'The solution is 2 molar. How long will the reaction take?');
+});
+
+// December 30, 2026: a sixth sample of 300 questions, and labelled answers
+// with the values at the wrong labels
+test('a sixth sample: roots said in words, thousands with a k, matching and labelled answers', () => {
+  const check = (text, typed, question = '', accept = []) => checkAnswer({ id: 1, format: 'SA', question, answer: { text, accept, reject: [] } }, typed);
+  const right = (k, t, q, a) => assert.ok(check(k, t, q, a).correct, `${k} | ${t} | ${q}`);
+  const wrong = (k, t, q, a) => assert.ok(!check(k, t, q, a).correct, `${k} | ${t} | ${q}`);
+  for (const t of ['3root3', '3rad3', '3 rad 3', '3 root 3']) right('3√3', t, 'What is the area?');
+  for (const t of ['3root2', '2rad3', '3 rad']) wrong('3√3', t, 'What is the area?');
+  // the right number, not simplified, is Close
+  for (const [k, t] of [['√2/2', '1/√2'], ['10√17/17', '10/sqrt(17)'], ['4√2', '√32']]) assert.equal(check(k, t, 'What is the length?').close, true, `${k} | ${t}`);
+  assert.ok(!check('√2/2', '1/√3', 'What is the length?').close);
+  right('60,000', '60k', 'How many people live there?'); wrong('60,000', '6k', 'How many people live there?'); wrong('0', '0k', 'How many are left?');
+  right('ENDPOINT', 'the end point', 'What is it called when the indicator changes color?');
+  for (const t of ['reals', 'ℝ', 'all real numbers', '-inf < x < inf']) right('ALL REALS', t, 'What is the domain?');
+  for (const t of ['real', 'positive reals', '0 to infinity']) wrong('ALL REALS', t, 'What is the domain?');
+  right('2^3 × 3^2 × 5', '2*2*2*3*3*5', 'What is the prime factorization of 360?'); wrong('2^3 × 3^2 × 5', '2*2*3*3*5', 'What is the prime factorization of 360?');
+  const far = 'Rank the following three distances from largest to smallest: 1) 10 kiloparsecs; 2) 50 kiloparsecs; 3) 80 kiloparsecs.';
+  right('3, 2, 1', '80, 50, 10', far); wrong('3, 2, 1', '50, 80, 10', far);
+  // matching: by the pairs, whichever way round they are typed
+  const shapes = 'Match the shapes: 1. spherical 2. twisted 3. rod A. spirochete B. coccus C. bacillus';
+  for (const t of ['BAC', 'b a c', '1B 2A 3C', '1. b, 2. a, 3. c', 'A-2, B-1, C-3']) right('1. B 2. A 3. C', t, shapes);
+  for (const t of ['ABC', '1A 2B 3C', '1: B; 2: C; 3: A', 'A-1, B-2, C-3', 'A, B, C']) wrong('1. B 2. A 3. C', t, shapes);
+  // each value at its own label
+  const mean = 'What are the mean and median of the first 6 positive integers that are not prime?';
+  for (const t of ['mean 19/3, median 7', 'median = 7, mean = 19/3', 'the mean is 19/3 and the median is 7']) right('MEAN IS 19/3 AND MEDIAN IS 7', t, mean);
+  for (const t of ['mean 7, median 19/3', 'median is 19/3 and mean is 7']) wrong('MEAN IS 19/3 AND MEDIAN IS 7', t, mean);
+  right('FIRST: OLIVINE, LAST: QUARTZ', 'last quartz, first olivine'); wrong('FIRST: OLIVINE, LAST: QUARTZ', 'first quartz, last olivine');
+});
+
+// December 31, 2026, the owner's rule: a missing apostrophe or dash is right,
+// a misspelling is Close
+test('an apostrophe or a dash left out is right, a misspelling is Close', () => {
+  const check = (text, typed) => checkAnswer({ id: 1, format: 'SA', question: 'What is it called?', answer: { text, accept: [], reject: [] } }, typed);
+  for (const [k, t] of [["SNELL'S LAW", 'snells law'], ['Hess’s Law', 'hesss law'], ['Herbig–Haro objects', 'herbigharo objects'], ['Herbig–Haro objects', 'herbig haro objects'],
+    ['Debye-Hückel Theory', 'debyehuckel theory'], ['GAY-LUSSAC’S LAW', 'gaylussacs law'], ['BRØNSTED-LOWRY THEORY', 'bronstedlowry theory'], ['X-RAY', 'xray'],
+    ['WNT/BETA-CATENIN SIGNALING PATHWAY', 'wnt betacatenin signaling pathway']]) assert.ok(check(k, t).correct, `${k} | ${t}`);
+  for (const [k, t] of [["SNELL'S LAW", 'snels law'], ['CLIMATE', 'climite'], ["HAMMOND'S POSTULATE", 'hammonds postulite'], ['ISOTOPES', 'isotopis']]) {
+    assert.ok(!check(k, t).correct, `${k} | ${t}`); assert.equal(check(k, t).close, true, `${k} | ${t}`);
+  }
+  for (const [k, t] of [['SULFATE', 'sulfite'], ['COPPER NITRATE', 'copper nitrite'], ['-i-j + k', '-ij + k'], ['xy–yz', 'xyyz'], ['TETRATHIONATE', 'tetrathionite']]) assert.ok(!check(k, t).correct && !check(k, t).close, `${k} | ${t}`);
+  for (const [k, t] of [['HYPOTHESES', 'hypothesis'], ['TESTIS', 'testes']]) assert.ok(check(k, t).correct, `${k} | ${t}`);
+});
+
+// December 31, 2026, the owner's rule: a hyphen typed as a space (or left
+// out) and a missing 's pass in multiple choice too
+test('a hyphen as a space and a missing \'s are right, in multiple choice too', () => {
+  const mc = (right, others = ['Alpha', 'Beta', 'Gamma']) => ({ question: 'Which is it?', format: 'MC', choices: { W: right, X: others[0], Y: others[1], Z: others[2] }, answer: { text: right, letter: 'W', accept: [], reject: [] } });
+  const grade = (right, typed, others) => checkAnswer(mc(right, others), typed).correct;
+  for (const [right, typed] of [["Ohm's Law", 'ohm law'], ["Ohm's Law", 'ohms law'], ["Ohm's Law", 'W) ohm law'], ['Charles’s Law', 'charles law'], ["Stokes' theorem", 'stokes theorem'], ['Chi-squared test', 'chi squared test'], ['Diels-Alder reaction', 'dielsalder reaction'], ['Volt-meter', 'volt meter'],
+    ['Cl-37', 'cl 37'], ['Bi-209', 'Bi 209'], ['kg-m/s', 'kg m/s'], ['X-Ray Absorption', 'xray absorption'], ["A planet's L1 point", 'a planet L1 point']]) assert.ok(grade(right, typed), `${typed} for ${right}`);
+  for (const [right, typed] of [['x-5', 'x 5'], ['1-cos(x)', '1 cos(x)'], ["Ohm's Law", 'ohm'], ["Ohm's Law", 'law'], ["It's a base", 'it a base']]) assert.ok(!grade(right, typed), `${typed} for ${right}`);
+  // when it could be two choices, it is neither
+  assert.ok(!grade('C-C', 'C C', ['C=C', 'C≡C', 'C-H']));
+  assert.ok(!grade('+Q', 'Q', ['−Q', '0', '+2Q']));
+  for (const t of ['ΔG = ΔH TΔS', 'ΔG = ΔH*T ΔS']) assert.ok(!grade('ΔG = ΔH-TΔS', t, ['ΔG = TΔS-2ΔH', 'ΔG = ΔH*T-ΔS', 'ΔG = (ΔH*T*ΔS)/2']), t);
+  assert.ok(!grade("Hooke's law", 'hooke-law', ["Hooke law", 'Beta', 'Gamma']) && !grade('Re-form', 'reform it', ['Reform', 'Beta', 'Gamma']));
+  const sa = (k, t) => checkAnswer({ id: 1, format: 'SA', question: 'What isotope is it?', answer: { text: k, accept: [], reject: [] } }, t);
+  for (const [k, t] of [['He-4', 'he 4'], ['Mo-99', 'Mo 99'], ['Rf-267', 'rf 267'], ['C-14', 'c 14']]) assert.ok(sa(k, t).correct, `${t} for ${k}`);
+  for (const [k, t] of [['He-4', 'he 3'], ['Mo-99', 'Tc 99']]) assert.ok(!sa(k, t).correct, `${t} for ${k}`);
 });
