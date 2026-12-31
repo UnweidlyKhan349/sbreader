@@ -798,12 +798,6 @@
     header.className = 'card-header d-flex justify-content-between align-items-start gap-2';
     const title = document.createElement('b');
     title.className = 'q-card-title';
-    if (opts.grade && opts.grade !== 'skipped') {
-      const badge = document.createElement('span');
-      badge.className = 'grade-badge me-2 ' + opts.grade;
-      badge.textContent = GRADE_LABELS[opts.grade];
-      title.appendChild(badge);
-    }
     // "AVES 2025 | RR 1 | Toss-up 7 | Biology | Short Answer" (the kind and
     // its number together, as packets print them), bold and underlined,
     // linking to the source packet when there is one.
@@ -860,7 +854,16 @@
     if (opts.note) {
       const note = document.createElement('div');
       note.className = 'small-note mt-1';
-      note.textContent = opts.note;
+      // Stats' Recent: "[Correct] (+4) in Play, ...", the chip starting the
+      // line (until December 31, 2026 it was before the title, and the line
+      // had the word again).
+      if (opts.grade && opts.grade !== 'skipped') {
+        const badge = document.createElement('span');
+        badge.className = 'grade-badge me-1 ' + opts.grade;
+        badge.textContent = GRADE_LABELS[opts.grade];
+        note.append(badge, ' ');
+      }
+      note.append(opts.note);
       body.appendChild(note);
     }
     card.appendChild(body);
@@ -1501,8 +1504,13 @@
   // December 25, 2026; before, a switch said whether to include them.)
   SBData.filterQuestions = function (opts) {
     opts = opts || {};
-    const subjects = toSetOrNull(opts.subjects);
-    const tournaments = toSetOrNull(opts.tournaments);
+    // Every subject or every tournament picked is the same as none picked, and
+    // then there's nothing to look up for each question.
+    const meta = SBData.meta || {};
+    const unlessAll = (set, all) => (set && all && all.length && all.every((k) => set.has(k)) ? null : set);
+    const subjects = unlessAll(toSetOrNull(opts.subjects), (meta.subjects || []).map((s) => s.key));
+    const picked = toSetOrNull(opts.tournaments);
+    const tournaments = unlessAll(picked, (meta.tournaments || []).map((t) => t.slug));
     const formats = toSetOrNull(opts.formats);
     const qtypes = toSetOrNull(opts.qtypes);
     const levels = toSetOrNull(opts.levels);
@@ -1511,15 +1519,24 @@
     const bookmarks = bookmarkedOnly ? bookmarkSet() : null;
     const matchesSearch = SBData.searchMatcher(opts.search, opts.ignoreWordOrder, opts.searchType, opts.exactWords);
     let roundRange = opts.roundRange || null; // [min, max] inclusive
-    if (roundRange && roundRange[0] <= 1 && roundRange[1] >= SBData.maxRoundFor(tournaments)) roundRange = null; // every round
+    if (roundRange && roundRange[0] <= 1 && roundRange[1] >= SBData.maxRoundFor(picked)) roundRange = null; // every round
     const yearRange = opts.yearRange || null; // [min, max] inclusive
+
+    // A tournament's questions come one after another, so whether it's picked
+    // is looked up once for each run of them.
+    let runSlug = null;
+    let runPicked = false;
+    const inPicked = (slug) => {
+      if (slug !== runSlug) { runSlug = slug; runPicked = tournaments.has(slug); }
+      return runPicked;
+    };
 
     // opts.pool: these questions instead of the whole bank.
     let out = (opts.pool || SBData.questions).filter((q) => {
       if (subjects && !subjects.has(q.subject)) return false;
       if (roundRange && (q.round == null || q.round < roundRange[0] || q.round > roundRange[1])) return false;
       if (yearRange && (q.year == null || q.year < yearRange[0] || q.year > yearRange[1])) return false;
-      if (tournaments && !tournaments.has(q.tSlug)) return false;
+      if (tournaments && !inPicked(q.tSlug)) return false;
       if (formats && !formats.has(q.format)) return false;
       if (qtypes && !qtypes.has(q.qtype)) return false;
       if (levels && !levels.has(q.level)) return false;
@@ -2247,8 +2264,12 @@
         raise(dragHandle);
       }
       const val = valueFromClientX(e.clientX - grabOffset);
+      // A pointer moves many times between two steps of the slider. Only a
+      // step is a change (until December 31, 2026 every move was reported,
+      // and the page filtered the whole bank again for each).
+      const was = minInput.value + '-' + maxInput.value;
       setHandleValue(dragHandle, val);
-      render();
+      if (minInput.value + '-' + maxInput.value !== was) render();
     });
     function endDrag(e) {
       if (!dragHandle) return;

@@ -60,9 +60,8 @@
     return { ...r, qtype: r.qtype === 'bonus' ? 'bonus' : 'tossup', points, outcome, celerity, day: dayKey(r.created_at) };
   }
 
-  // f: { qtype, tossups, bonuses, solo, mp, set, tournaments, rounds,
-  // levels, start, end }: one question type, or tossups / bonuses switched
-  // off; which modes count (both unless switched off), one tournament by
+  // f: { qtype, solo, mp, set, tournaments, rounds, levels, start, end }:
+  // one question type; which modes count (both unless switched off), one tournament by
   // name, or several (none means all), a range of rounds [lo, hi] (an
   // answer whose round isn't known counts only when the range is
   // `roundsAll`, every round), the levels (none means all), and the first
@@ -80,8 +79,6 @@
         else if (r.round < rounds[0] || r.round > rounds[1]) return false;
       }
       if (f.qtype && r.qtype !== f.qtype) return false;
-      if (f.tossups === false && r.qtype !== 'bonus') return false;
-      if (f.bonuses === false && r.qtype === 'bonus') return false;
       if (f.solo === false && r.mode !== 'mp') return false;
       if (f.mp === false && r.mode === 'mp') return false;
       if (set && String(r.tournament || '').toLowerCase() !== set) return false;

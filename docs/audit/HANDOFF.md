@@ -108,6 +108,6 @@ What this doesn't catch is a fault the first reader never noticed. Only a second
 
 - Work on the given branch only. No model names in commits, PRs or code.
 - Never edit `data/bank/` by hand; use `tools/keycheck.js apply` or `tools/bank.js unpack`/`pack`.
-- Never hand-edit `meta.json` counts; `tools/meta-counts.js` rebuilds them.
+- Never hand-edit `meta.json` counts; `tools/meta-counts.js` rebuilds them, and the frequency lists with them. Run it last in every ingestion, so the lists count the new questions (the owner's rule, December 31, 2026).
 - The README's inclusion rules apply to anything touched ("Inclusion and duplicate policy"). Dated facts are removed, not repaired. Place-name geography, minor history and non-science are no longer removed for that reason (rules 6 and 7, since November 24, 2026): they stay under Energy, except the Energy trivia rule 8 leaves out. (Until December 20, 2026 this line still said they were removed.)
 - Visual questions are read with their pictures (step 3 under New ingestions). (Until December 20, 2026 this line still said they were skipped.)

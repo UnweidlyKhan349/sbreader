@@ -22,7 +22,7 @@
 <meta property="og:url" content="https://sbreader.org/multiplayer" />
 <meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=f7fb83c0a9" />
+<link rel="stylesheet" href="css/style.css?v=a4bb6faa17" />
 <script src="js/site.js?v=6d04e450e5"></script>
 <link rel="preload" href="data/meta.json" as="fetch" crossorigin />
 <link rel="icon" href="favicon.ico" sizes="32x32" />
@@ -37,7 +37,7 @@
      nothing needs it until you join a room, so there it's fetched at low
      priority, behind the lobby's own files and the room list; a link
      straight into a room (?room= or ?lobby=) fetches it as Play does. -->
-<script src="js/data.js?v=e80d3df32b"></script>
+<script src="js/data.js?v=6931fccdaa"></script>
 <script>if (!/[?&](room|lobby)=/.test(location.search)) SBData.load({ lowPriority: true });</script>
 <!-- A link straight into a room (?room= or ?lobby=) shows the room at once,
      with "Connecting…", instead of the lobby first. -->
@@ -101,8 +101,9 @@
   </p>
   <p class="mb-0 pb-2">Create/Join a Room:</p>
   <form id="roomForm">
+    <!-- The label is outside the group: inside, Bootstrap squares the box's left corners. -->
+    <label class="d-none" for="newRoomName">Room name</label>
     <div class="input-group justify-content-center pb-2">
-      <label class="d-none" for="newRoomName">Room name</label>
       <input class="form-control" id="newRoomName" type="text" maxlength="32" autocomplete="off" />
       <button class="btn btn-success" type="submit">Go</button>
     </div>
@@ -262,12 +263,12 @@
 <script src="js/names.js?v=f39814a576"></script>
 <script src="js/mp-rules.js?v=8075398b35"></script>
 <script src="js/config.js?v=d72942fd70"></script>
-<script src="js/account-core.js?v=aba60751ad"></script>
+<script src="js/account-core.js?v=6312efee53"></script>
 <script src="js/account.js?v=fa11bc8849"></script>
-<script src="js/reports.js?v=2291585d93"></script>
+<script src="js/reports.js?v=3d21f9948a"></script>
 <script src="js/question-stats.js?v=8e8b07c891"></script>
 <script src="js/rooms.js?v=3e17ac435a"></script>
 <script src="js/play-common.js?v=fe39d6ee10"></script>
-<script src="js/multiplayer.js?v=c0d84527fa"></script>
+<script src="js/multiplayer.js?v=d9c394b991"></script>
 </body>
 </html>

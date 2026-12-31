@@ -59,6 +59,33 @@ test('skipping a paused question resumes the room', async () => {
   await ctx.close();
 });
 
+test('while a room connects, its whole sidebar shows, and nothing in it works until the room has answered', async () => {
+  const ctx = await newContext(browser);
+  const r = room();
+  const a = await joinRoom(ctx, server.url, r);
+  const g = await ctx.newPage();
+  await g.addInitScript(() => { window.__SLOW_MS = 1500; });
+  await g.goto(`${server.url}multiplayer?room=${r}`);
+  await g.waitForSelector('#mpSubjectButtons .btn-subject');
+  const look = () => g.evaluate(() => {
+    const el = (id) => document.getElementById(id);
+    return {
+      text: el('mpQDisplay').textContent, start: !el('mpNextBtn').disabled, off: el('mpRoomSettings').inert,
+      subjects: document.querySelectorAll('#mpSubjectButtons .btn-subject.active').length, me: document.querySelectorAll('.mp-player-row.user-score').length,
+      rounds: el('mpSettingsRoundRangeLabel').textContent, count: !!el('mpSettingsMatchCount').textContent, sets: el('mpRandomSettings').textContent.includes('All tournaments'), pause: !!el('mpPauseBtn').querySelector('svg'),
+    };
+  });
+  const whole = { off: true, subjects: 6, me: 1, rounds: 'Rounds 1-20', count: true, sets: true, pause: true };
+  assert.deepStrictEqual(await look(), { text: `Connecting to ${r}…`, start: false, ...whole });
+  // Still so once the link is up and the room hasn't answered yet.
+  await a.waitForFunction(() => document.querySelectorAll('.mp-player-row').length === 2, null, { timeout: 30000 });
+  assert.deepStrictEqual(await look(), { text: `Connecting to ${r}…`, start: false, ...whole });
+  await g.waitForFunction(() => /joined the game/.test(document.getElementById('mpHistory').textContent), null, { timeout: 30000 });
+  assert.deepStrictEqual(await look(), { ...whole, text: '', start: true, off: false });
+  assert.deepStrictEqual(a.errors, []);
+  await ctx.close();
+});
+
 test('a newcomer sees the room\'s past chat, buzzes and question cards, in order', async () => {
   const ctx = await newContext(browser);
   const r = room();

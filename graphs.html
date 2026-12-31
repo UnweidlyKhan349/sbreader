@@ -16,7 +16,7 @@
 <meta name="description" content="Your SB Reader stats plotted over time: questions heard, points per question and celerity." />
 <meta name="robots" content="noindex" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=f7fb83c0a9" />
+<link rel="stylesheet" href="css/style.css?v=a4bb6faa17" />
 <script src="js/site.js?v=6d04e450e5"></script>
 <link rel="icon" href="favicon.ico" sizes="32x32" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -25,7 +25,7 @@
 <meta name="apple-mobile-web-app-title" content="SBReader" />
 <meta name="theme-color" content="#dfebfb" media="(prefers-color-scheme: light)" />
 <meta name="theme-color" content="#333333" media="(prefers-color-scheme: dark)" />
-<script src="js/data.js?v=e80d3df32b"></script>
+<script src="js/data.js?v=6931fccdaa"></script>
 </head>
 <body>
 <nav class="navbar navbar-expand-lg" id="navbar">
@@ -86,21 +86,20 @@
     <form class="mb-3" id="form">
       <div class="row">
         <div class="col-12 col-md-6">
-          <div class="form-check form-switch">
-            <input class="form-check-input" type="checkbox" role="switch" id="include-tossups" checked />
-            <label class="form-check-label" for="include-tossups">Include tossups</label>
-          </div>
-          <div class="form-check form-switch">
-            <input class="form-check-input" type="checkbox" role="switch" id="include-bonuses" checked />
-            <label class="form-check-label" for="include-bonuses">Include bonuses</label>
-          </div>
-          <div class="form-check form-switch">
-            <input class="form-check-input" type="checkbox" role="switch" id="include-multiplayer" checked />
-            <label class="form-check-label" for="include-multiplayer">Include multiplayer stats</label>
-          </div>
-          <div class="form-check form-switch">
-            <input class="form-check-input" type="checkbox" role="switch" id="include-singleplayer" checked />
-            <label class="form-check-label" for="include-singleplayer">Include singleplayer stats</label>
+          <!-- Which games count, as the Database's "All text / Question only / Answer only". -->
+          <div class="mb-1" id="statsMode" role="radiogroup" aria-label="Games">
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="statsMode" id="statsModeAll" value="all" checked />
+              <label class="form-check-label" for="statsModeAll">All stats</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="statsMode" id="statsModeMp" value="mp" />
+              <label class="form-check-label" for="statsModeMp">Multiplayer only</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="statsMode" id="statsModeSolo" value="solo" />
+              <label class="form-check-label" for="statsModeSolo">Singleplayer only</label>
+            </div>
           </div>
           <div class="form-check form-switch">
             <input class="form-check-input" type="checkbox" role="switch" id="cumulative" />
@@ -126,9 +125,9 @@
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js" integrity="sha384-jb8JQMbMoBUzgWatfe6COACi2ljcDdZQ2OxczGA3bGNeWe+6DChMTBJemed7ZnvJ" crossorigin="anonymous"></script>
 <script src="js/config.js?v=d72942fd70"></script>
-<script src="js/account-core.js?v=aba60751ad"></script>
+<script src="js/account-core.js?v=6312efee53"></script>
 <script src="js/account.js?v=fa11bc8849"></script>
-<script src="js/user-stats.js?v=0bdf2b6009"></script>
-<script src="js/graphs.js?v=187c8d12f3"></script>
+<script src="js/user-stats.js?v=10dd88d938"></script>
+<script src="js/graphs.js?v=8894a1f76c"></script>
 </body>
 </html>

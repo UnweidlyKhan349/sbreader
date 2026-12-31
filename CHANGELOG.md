@@ -665,3 +665,11 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - A dash left out with the words run together is right in every answer: "herbigharo objects", "debyehuckel theory". Apostrophes already were. More misspellings are Close instead of wrong or right ("climite" for CLIMATE, "isotopis" for ISOTOPES).
 - Database search: a missing apostrophe, 's or hyphen finds the same questions ("newtons third law", "xray"), "sulphur" and "sulfur" are one word, quotation marks search for a phrase, and a misspelling that finds nothing gets "Did you mean …?".
 - A hyphen typed as a space and a missing 's are right in multiple choice too: "ohm law" for "Ohm's Law", "chi squared test", "Cl 37" for "Cl-37". They already were on short answers, where "He 4" for He-4 now counts as well.
+- Stats and Graphs have three choices, **All stats**, **Multiplayer only** and **Singleplayer only**, in place of the four switches for tossups, bonuses, multiplayer and singleplayer.
+- Graphs: point anywhere on a chart (or tap it) to see that day's numbers for every line. You no longer have to be right on a point.
+- Stats, Recent: the Correct or Incorrect chip is on the line under the answer.
+- Database: dragging the Years and Rounds sliders no longer stutters, however much is picked, and changing a filter or page is quicker. Play's and Multiplayer's round sliders are smoother too.
+- Multiplayer: a room shows its players, subjects and other settings while it connects, and says "Connecting to …" until you're really in.
+- Logging in, signing up, resetting a password and reporting a question say what happened in a browser alert, as QB Reader does. A wrong password says "Invalid email or password."
+- Night: a subject that's on has white text, and the reading speed's handle stays blue while you drag it (it turned almost white).
+- Multiplayer's room name box has round corners on the left as well.
