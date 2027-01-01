@@ -87,7 +87,7 @@
     const key = state.tournaments.size === 0 ? 'recent' : 'az';
     return inOrder[key] || (inOrder[key] = SBData.sortByPacketOrder(bank, { recent: key === 'recent' }));
   }
-  let kept = { key: null, of: null, searchKey: null, list: [] };
+  let kept = { key: null, of: null, searchKey: null, list: [], ms: 0 };
   // Searching the text is the slow part, so when a filter changes under the
   // same search, the search is made once on the whole bank and kept, and that
   // filter and the ones after it only go through what it found.
@@ -96,7 +96,9 @@
     const of = bankInOrder();
     const key = JSON.stringify([search, exactAnswer, state.searchType, state.ignoreWordOrder, state.exactWords,
       ...['subjects', 'qtypes', 'formats', 'levels', 'visuals', 'tournaments'].map((k) => [...state[k]])]);
-    if (kept.key === key && kept.of === of) return kept.list;
+    reusedMs = 0;
+    if (kept.key === key && kept.of === of) { reusedMs = kept.ms; return kept.list; }
+    const started = performance.now();
     const text = exactAnswer ? '' : search;
     const how = { search: text, searchType: state.searchType, ignoreWordOrder: state.ignoreWordOrder, exactWords: state.exactWords };
     const searchKey = text ? JSON.stringify(how) : null;
@@ -113,7 +115,7 @@
       ...(isSearched() ? {} : how),
     });
     if (exactAnswer) list = list.filter((q) => SBData.answerKeyMatches(SBData.answerKey(q), exactAnswer));
-    kept = { key, of, searchKey, list };
+    kept = { key, of, searchKey, list, ms: performance.now() - started };
     return list;
   }
   function findMatches(search = state.search, exactAnswer = state.exactAnswer) {
@@ -124,9 +126,12 @@
     return SBData.filterQuestions({ pool: list, roundRange: everyRound ? null : rounds, yearRange: state.yearRange });
   }
 
-  // As on QB Reader: "Showing 25 of 2111 results (1.59 seconds)".
+  // As on QB Reader: "Showing 25 of 2111 results (1.59 seconds)". Matches that
+  // were kept count the time they took to find: pressing Enter on a search
+  // already made as it was typed would say 0.00 seconds otherwise.
+  let reusedMs = 0;
   function showCount(shown, total, started) {
-    const seconds = ((performance.now() - started) / 1000).toFixed(2);
+    const seconds = ((performance.now() - started + reusedMs) / 1000).toFixed(2);
     document.getElementById('resultCount').textContent = `Showing ${shown} of ${total} results (${seconds} seconds)${SBData.missingText()}`;
   }
 

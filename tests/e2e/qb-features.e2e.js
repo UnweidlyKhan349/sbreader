@@ -600,6 +600,9 @@ test('Database: a dragged slider keeps up, and the questions and the address fol
   await page.waitForFunction(() => /seconds\)/.test(document.getElementById('resultCount').textContent), null, { timeout: 40000 });
   const total = () => page.evaluate(() => Number(document.getElementById('resultCount').textContent.match(/of (\d+)/)[1]));
   const all = await total();
+  // Making the same search again shows the time it took, not 0.00 seconds.
+  await page.press('#searchBox', 'Enter');
+  assert.doesNotMatch(await page.textContent('#resultCount'), /\(0\.00 seconds/);
   await page.evaluate(() => { window.__drawn = 0; new MutationObserver(() => { window.__drawn++; }).observe(document.getElementById('results'), { childList: true }); });
   const box = await page.locator('#yearSlider').boundingBox();
   const y = box.y + box.height / 2;
