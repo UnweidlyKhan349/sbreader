@@ -5,7 +5,7 @@
 "5846":{"q":"In prokaryotes, what sequence of nucleotides in the 5’ [five prime] untranslated region binds the 16S ribosomal RNA, leading to initiation of translation?"},
 "5847":{"q":"What metal carbene complexes serve as catalysts for olefin (o-le-fin) metathesis (meh-TAA-thih-sis) reactions?"},
 "5849":{"c":{"W":"Conrad discontinuity","X":"Gutenberg Discontinuity","Y":"Mohorovicic [mo-ho-RO-vitch-itch] discontinuity","Z":"Repetti [ruh-PEH-tee] discontinuity"},"al":"X) GUTENBERG DISCONTINUITY"},
-"5852":{"q":"What is (1 + i*sqrt(3))^8?","al":"-128 + 128*sqrt(3)*i"},
+"5852":{"al":"-128 + 128*sqrt(3)*i"},
 "5853":{"al":"0.028 * pi"},
 "5854":{"q":"An airplane is in level flight over horizontal ground. Earth’s magnetic field near the plane points downward. The wings can be treated as a conducting rod with a slight amount of resistance oriented perpendicular to the plane's velocity. By what factor will the force that an electron in the wings will feel be multiplied if the plane goes twice as fast, the electrical resistance of the wing material is tripled, and the magnetic field is tripled? DASONI 2022"},
 "5857":{"q":"Which of the following best describes the purpose of phosphorylating [foss-FOR-uh-lay-ding] glucose in the first step of glycolysis?","al":"Z) TRAPPING GLUCOSE INSIDE THE CELL"},

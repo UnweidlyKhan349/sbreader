@@ -113,10 +113,15 @@ test('what is marked is what was found', () => {
   assert.deepStrictEqual(marks('capillary waves, P-waves', 'p waves', true, true), ['waves', 'P', 'waves']);
 });
 
-test('√3 and sqrt(3) find the same questions', () => {
-  const a = q('What is tan 60 degrees over 3?', '√3/3', 'T', { accept: ['1/sqrt(3)'] });
-  for (const typed of ['1/√3', '1/sqrt(3)', '√3/3', 'sqrt(3)/3', 'sqrt', 'sqrt(', 'SQRT 3']) assert.ok(match(a, typed, true), typed);
-  assert.ok(!match(a, 'sqrt(5)', true));
+test('√3, sqrt(3) and sqrt3 find, and mark, each other', () => {
+  for (const key of ['7/√3', '7/sqrt(3)', '7/sqrt3']) {
+    const item = q('What is it?', key, 'T');
+    for (const typed of ['7/√3', '7/sqrt(3)', '7/sqrt3', '√3', 'SQRT(3)', 'sqrt', '"7/sqrt(3)"']) {
+      assert.ok(match(item, typed, true), `${typed} for ${key}`);
+      assert.equal(SBData.searchHits(key, SBData.searchParts(typed, true), false).length, 1, `${typed} marked in ${key}`);
+    }
+    assert.ok(!match(item, 'sqrt(5)', true));
+  }
 });
 
 test('a misspelling gets the nearest word of the bank', async () => {

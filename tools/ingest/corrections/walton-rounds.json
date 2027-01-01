@@ -137,7 +137,7 @@
 {"i":31345,"m":37,"set":{"q":"Synapsids, a group of tetrapods from which mammals originated, notably contained what opening behind the eye socket through which powerful cheek muscles passed?","a.ax":["temporal fenestrae"]}},
 {"i":31346,"m":38,"set":{"a.ax":["pedomorphosis"]}},
 {"i":31347,"m":39,"set":{"a.ac":["1"]}},
-{"i":31348,"m":40,"set":{"c.X":"-√280","c.Y":"-√350","c.Z":"-36*√7","a.t":"-√350"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":31348,"m":40,"set":{"c.X":"-sqrt(280)","c.Y":"-sqrt(350)","c.Z":"-36*sqrt(7)","a.t":"-sqrt(350)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31349,"m":41,"set":{"s":"phys","q":"Researchers at SLAC National Accelerator Lab have found a way to increase the efficiency of particle accelerators and make them smaller by utilizing terahertz radiation. What device is conventionally used to steer particles in accelerators and can be contrasted with ferromagnets?"}},
 {"i":31350,"m":42,"set":{"s":"phys","q":"Researchers at SLAC National Accelerator Lab have been studying the formation and interactions of superconductors. According to BCS theory, electrons in superconductors pair up to form bosons so that they might collapse into one quantum state and overcome what principle?","a.ax":["Pauli principle","exclusion principle"]}}],
 [
@@ -183,8 +183,8 @@
 {"i":31389,"m":37,"set":{"q":"A beaker contains a saturated solution of copper(I) chloride, a slightly soluble salt with a solubility product of 1.2 × 10^-6. The addition of which of the salts listed below to the solution would cause the precipitation of copper(I) chloride?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31390,"m":38},
 {"i":85909,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":21,"q":"Assuming a sinusoidal input current waveform, the output waveform of a full wave rectifier is the equivalent of the output of what function given an input of sin(x)?","a":true,"a.t":"ABSOLUTE VALUE","a.ac":["abs","modulus"],"pg":11},"order":["s","f","qt","n","q","a","pg"]},
-{"i":31391,"m":39,"set":{"a.t":"-√3/2","a.ax":["-3/(2√3)"]}},
-{"i":31392,"m":40,"set":{"c.W":"3/√2","c.X":"4/√2","c.Y":"5/√2","c.Z":"2√10","a.t":"3/√2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":31391,"m":39,"set":{"a.t":"-sqrt(3)/2","a.ax":["-3/(2√3)"]}},
+{"i":31392,"m":40,"set":{"c.W":"3/sqrt(2)","c.X":"4/sqrt(2)","c.Y":"5/sqrt(2)","c.Z":"2sqrt(10)","a.t":"3/sqrt(2)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31393,"m":41},
 {"i":31394,"m":42,"set":{"a.ax":["degassing"],"a.ac":["volcanic outgassing"]}}],
 [
@@ -320,7 +320,7 @@
 {"i":31520,"m":33,"set":{"s":"math","q":"Scientists at Argonne National Lab have implemented centroidal Voronoi tessellation in order to find the optimal placement rain gauges to accurately assess an area's precipitation. By name or number, identify all of the following 4 sets of shapes which are able to tessellate a two-dimensional plane. 1) Regular pentagon 2) Square and isosceles trapezoid 3) Regular hexagon 4) Kite","a.t":"2, 3, AND 4","a.ax":["SQUARE AND ISOSCELES TRAPEZOID, REGULAR HEXAGON, KITE"]}},
 {"i":31521,"m":34,"set":{"q":"To the nearest whole and in seconds, what is the half life at 5 seconds of a first-order reaction with rate constant equal to 6.9 × 10^-3 inverse seconds and initial concentration of the rate determining reactant .4 molar?"}},
 {"i":31522,"m":35},
-{"i":85911,"m":36,"set":{"f":"SA","q":"What is the area of a regular hexagon with side length 4?","a.t":"24√3"}},
+{"i":85911,"m":36,"set":{"f":"SA","q":"What is the area of a regular hexagon with side length 4?","a.t":"24SQRT 3"}},
 {"i":31523,"m":37},
 {"i":31524,"m":38,"set":{"q":"The Hall - Héroult process dissolves alumina, refined from the ore bauxite, into the molten form of what aluminum-containing mineral."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31525,"m":39},

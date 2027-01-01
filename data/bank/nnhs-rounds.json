@@ -513,7 +513,7 @@
 {"i":20905,"s":"ess","f":"SA","qt":"tossup","n":21,"q":"What proposed geological epoch spans from around 1950 to the present day and is characterized by human-induced climate change?","a":{"t":"ANTHROPOCENE"},"pg":11},
 {"i":20906,"s":"ess","f":"SA","qt":"bonus","n":21,"q":"Telescopes rely on what device, which often consists of an equatorial mounting in combination with a polar axis, to track stars across the sky as Earth rotates?","a":{"t":"SIDEREAL DRIVE","ax":["clock drive"]},"pg":11},
 {"i":20907,"s":"math","f":"SA","qt":"tossup","n":22,"q":"What is the sum of the cubes of the first 4 positive integers?","a":{"t":"100"},"pg":11},
-{"i":20908,"s":"math","f":"SA","qt":"bonus","n":22,"q":"What is the tangent of the largest angle in a triangle with side lengths of 3, 5, and 7?","a":{"t":"-√3","rj":["sqrt(3)"]},"pg":11},
+{"i":20908,"s":"math","f":"SA","qt":"bonus","n":22,"q":"What is the tangent of the largest angle in a triangle with side lengths of 3, 5, and 7?","a":{"t":"-√3","rj":["√3"]},"pg":11},
 {"i":20909,"s":"chem","f":"MC","qt":"tossup","n":23,"q":"Which of the following is commonly used as a catalyst for the esterification of carboxylic acid and alcohol?","a":{"t":"Sulfuric Acid","l":"Y"},"c":{"W":"Water","X":"Methane","Y":"Sulfuric Acid","Z":"Pentane"},"pg":12},
 {"i":20910,"s":"chem","f":"MC","qt":"bonus","n":23,"q":"Which of the following compounds will absorb moisture from the atmosphere when exposed to air, forming an aqueous solution?","a":{"t":"NaOH","l":"W"},"c":{"W":"NaOH","X":"AlCl3","Y":"H2SO4","Z":"SO2"},"pg":12}]},
 {"rl":"NNHS 2020-21 Round 13 (done)","r":13,"u":"https://lebot.djiang.xyz/packets/NNHS%20Rounds/NNHS%20Rounds%205-13%20%28Regionals%20DE%29/NNHS%202020-21%20Round%2013%20%28done%29.pdf","q":[

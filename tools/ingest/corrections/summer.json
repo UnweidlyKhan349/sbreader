@@ -64,7 +64,7 @@
 {"i":30132,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30133,"m":14,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30134,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":30136,"m":18,"set":{"a.t":"√2"}},
+{"i":30136,"m":18,"set":{"a.t":"sqrt(2)"}},
 {"i":30137,"m":19,"set":{"a.t":"sin(sin(x)) + C","a.ax":["sin(sin(x))"]}},
 {"i":30139,"m":21,"set":{"a.ax":["0 flux"]}},
 {"i":30140,"m":22,"set":{"a.ax":["photoperiodic response","PHOTOPERIODICITY"]}},

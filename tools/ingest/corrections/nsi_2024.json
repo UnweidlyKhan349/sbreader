@@ -136,7 +136,7 @@
 {"i":22261,"m":28,"set":{"a.ax":["upper crust and lower crust"]}},
 {"i":22262,"m":29,"set":{"a.ax":["seiche wave"]}},
 {"i":22263,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":22264,"m":31,"set":{"a.t":"1","a.rj":["sqrt(2)/2"]}},
+{"i":22264,"m":31,"set":{"a.t":"1","a.rj":["√2/2"]}},
 {"i":22265,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22267,"m":34,"set":{"s":"bio","c.W":"Hosts and parasites reach a stable equilibrium, with little evolutionary change over time","c.X":"Parasites evolve more slowly than hosts, leading to eventual host resistance"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22268,"m":35,"set":{"a.ax":["linear"]}}],
@@ -245,7 +245,7 @@
 {"i":22374,"m":34,"set":{"s":"ess","q":"Scientists at Niskayuna Newtons Lab are researching the various layers of the earth. What is the approximate depth of the Earth’s D'’ layer?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22375,"m":35,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":45188,"m":21,"set":{"f":"SA","q":"What is the shortest distance between the point (4,3) and the equation 3y=5x+1?","a.t":"6√34/17","a.ax":["12/sqrt(34)"]}}],
+{"i":45188,"m":21,"set":{"f":"SA","q":"What is the shortest distance between the point (4,3) and the equation 3y=5x+1?","a.t":"6sqrt(34)/17","a.ax":["12/sqrt(34)"]}}],
 [
 {"i":45189,"m":26,"set":{"q":"What is the lowest unoccupied molecular orbital in a molecule of O2?","c":true,"c.W":"Sigma 2p","c.X":"Pi 2p","c.Y":"Pi 2p star","c.Z":"Sigma 2p star","a.t":"Sigma 2p star","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]}],
 [

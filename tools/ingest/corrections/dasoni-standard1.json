@@ -203,7 +203,7 @@
 {"i":54881,"m":29},
 {"i":54882,"m":31},
 {"i":54883,"m":32},
-{"i":54884,"m":33,"set":{"a.t":"√2"}},
+{"i":54884,"m":33,"set":{"a.t":"sqrt(2)"}},
 {"i":54885,"m":34,"set":{"s":"ess"}},
 {"i":54886,"m":35,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":54887,"m":36},
@@ -248,7 +248,7 @@
 {"i":54925,"m":28,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":54926,"m":29},
 {"i":54927,"m":30,"set":{"a.t":"15"}},
-{"i":54928,"m":31,"set":{"q":"The Great Pyramids of Egypt plus one less-great pyramid are standing side by side on the ground. Each has a square base, and all the edges of the smallest are 100 meters, the next are all 200, then 300, and then 400 meters. What is the total area, in square meters, of the faces that are not on the ground?","a.t":"300000√3"}},
+{"i":54928,"m":31,"set":{"q":"The Great Pyramids of Egypt plus one less-great pyramid are standing side by side on the ground. Each has a square base, and all the edges of the smallest are 100 meters, the next are all 200, then 300, and then 400 meters. What is the total area, in square meters, of the faces that are not on the ground?","a.t":"300000*sqrt(3)"}},
 {"i":54929,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":54930,"m":33,"set":{"q":"Akshansh takes a job as a test dummy and his 50 kilogram body is dropped from a height of 10 meters in Ultra-siberia, where the temperature is -173.15 degrees celsius. What is the change in entropy of the system, taking g to be 9.8 m/s^2 and in Joules per Kelvin?"}},
 {"i":54931,"m":34,"set":{"s":"ess"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -303,7 +303,7 @@
 {"i":54979,"m":39,"set":{"q":"What mesophase of matter is considered to have anisotropic properties?","a.ax":["liquid crystal phase"]}},
 {"i":54980,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":54981,"m":41,"set":{"a.t":"Three to one","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":54982,"m":42,"set":{"q":"When fully simplified, what is the value of (-3-√5)/(1 - √5)?","a.t":"2 + √5"}},
+{"i":54982,"m":42,"set":{"q":"When fully simplified, what is the value of (-3-sqrt(5))/(1 - sqrt(5))?","a.t":"2 + sqrt(5)"}},
 {"i":54983,"m":43},
 {"i":54984,"m":44,"set":{"a.ax":["energy operator"]}}],
 [
@@ -338,7 +338,7 @@
 {"i":55014,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55015,"m":30},
 {"i":55016,"m":31,"set":{"q":"In a new futuristic ice cream vending machine, you input how many scoops of ice cream you want, and then the machine serves you that many scoops. The machine is bugging out one day, and you are offered free ice cream – if it survives. If you input n scoops, the ice cream has a (0.7)^n chance of making the drop. How many scoops should you input for the best expected amount of ice cream?"}},
-{"i":55017,"m":32,"set":{"q":"A light beam enters a mystery liquid from air at 90 degrees to the surface. If the index of refraction of the liquid is √3 times that of air, by how many degrees is it refracted?"}},
+{"i":55017,"m":32,"set":{"q":"A light beam enters a mystery liquid from air at 90 degrees to the surface. If the index of refraction of the liquid is sqrt(3) times that of air, by how many degrees is it refracted?"}},
 {"i":55018,"m":33},
 {"i":55019,"m":34,"set":{"s":"math"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55020,"m":35,"set":{"a.t":"Increased erosion downstream due to cutoff of longshore drift"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -512,7 +512,7 @@
 [
 {"i":71010,"m":12,"set":{"q":"Akshansh discovers a plant where the locations of the primary and secondary xylem are swapped and the locations of the primary and secondary phloem are swapped. Order the following four tissues from outermost to innermost in this plant: 1) Primary xylem 2) Secondary xylem 3) Primary phloem 4) Secondary phloem","a.ac":["SECONDARY PHLOEM, PRIMARY PHLOEM, PRIMARY XYLEM, SECONDARY XYLEM"]}},
 {"i":71011,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":71012,"m":45,"set":{"q":"A photon has frequency 10^23 hertz in jelly, where its speed is √3/2 that in vacuum. How much energy, in joules and to two sig figs, does this photon have after it exits the jelly and enters vacuum?","a.t":"6.6 × 10^-11"}}],
+{"i":71012,"m":45,"set":{"q":"A photon has frequency 10^23 hertz in jelly, where its speed is sqrt(3)/2 that in vacuum. How much energy, in joules and to two sig figs, does this photon have after it exits the jelly and enters vacuum?","a.t":"6.6 × 10^-11"}}],
 [
 {"i":71013,"m":14}],
 [

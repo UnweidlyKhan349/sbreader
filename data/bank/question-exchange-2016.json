@@ -220,7 +220,7 @@
 {"rl":"Aug 11 · WWP North","r":null,"u":"https://scibowldb.com/bonus/4638","q":[
 {"i":95122,"s":"bio","f":"SA","qt":"bonus","n":6,"q":"What are calcareous mounds built up of layers of cyanobacteria called? These mounds are the earliest known fossils and still exist in Australia.","a":{"t":"Stromatolites"}}]},
 {"rl":"Aug 11 · WWP North","r":null,"u":"https://scibowldb.com/tossup/4639","q":[
-{"i":95123,"s":"phys","f":"SA","qt":"tossup","n":7,"q":"A ball is thrown in vacuum at 30 degrees from directly upwards with an initial velocity of 30 m/s. How far away from the initial location does the ball land? Let g = 10 N/kg, and give an exact answer.","a":{"t":"45√3 METERS","ax":["45√3","45 ROOT 3"]}}]},
+{"i":95123,"s":"phys","f":"SA","qt":"tossup","n":7,"q":"A ball is thrown in vacuum at 30 degrees from directly upwards with an initial velocity of 30 m/s. How far away from the initial location does the ball land? Let g = 10 N/kg, and give an exact answer.","a":{"t":"45 sqrt(3) METERS","ax":["45√3","45 ROOT 3"]}}]},
 {"rl":"Aug 11 · WWP North","r":null,"u":"https://scibowldb.com/bonus/4639","q":[
 {"i":95124,"s":"phys","f":"SA","qt":"bonus","n":8,"q":"A small ball of mass m is thrown in the absence of gravity at low speed in a fluid with resistance constant a. After how much time has the ball lost 95% of its initial speed? Give your answer in exact, simplest form.","a":{"t":"(m/a) ln 20","ax":["(m/a) ln(20)"]}}]},
 {"rl":"Aug 11 · WWP North","r":null,"u":"https://scibowldb.com/bonus/4640","q":[
@@ -968,7 +968,7 @@
 {"rl":"Sep 15 · Centennial","r":null,"u":"https://scibowldb.com/bonus/4850","q":[
 {"i":95469,"s":"bio","f":"SA","qt":"bonus","n":2,"q":"What post-translational modification of mucins allows them to hold large amounts of water?","a":{"t":"Glycosylation"}}]},
 {"rl":"Sep 15 · Centennial","r":null,"u":"https://scibowldb.com/tossup/4851","q":[
-{"i":95470,"s":"phys","f":"MC","qt":"tossup","n":3,"q":"Which of the following describes, relative to the original cyclotron frequency, the new cyclotron frequency when the mass of the particle is doubled?","c":{"W":"It is multiplied by 2","X":"It is multiplied by √2","Y":"It is divided by 2","Z":"It is divided by √2"},"a":{"t":"It is divided by 2","l":"Y"}}]},
+{"i":95470,"s":"phys","f":"MC","qt":"tossup","n":3,"q":"Which of the following describes, relative to the original cyclotron frequency, the new cyclotron frequency when the mass of the particle is doubled?","c":{"W":"It is multiplied by 2","X":"It is multiplied by sqrt(2)","Y":"It is divided by 2","Z":"It is divided by sqrt(2)"},"a":{"t":"It is divided by 2","l":"Y"}}]},
 {"rl":"Sep 15 · Centennial","r":null,"u":"https://scibowldb.com/bonus/4852","q":[
 {"i":95471,"s":"chem","f":"MC","qt":"bonus","n":4,"q":"Which metal, other than aluminum, does the alloy duralumin contain in the greatest proportion?","c":{"W":"Iron","X":"Copper","Y":"Molybdenum","Z":"Nickel"},"a":{"t":"Copper","l":"X"}}]},
 {"rl":"Sep 15 · Centennial","r":null,"u":"https://scibowldb.com/tossup/4853","q":[
@@ -1930,7 +1930,7 @@
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5129","q":[
 {"i":95880,"s":"math","f":"MC","qt":"tossup","n":4,"q":"Simplify (sin15° cos75° − cos15° sin75°)/(cos15° cos75° + sin15° sin75°)","c":{"W":"−√3","X":"1/2","Y":"-1/2","Z":"(√6 − √2)/2"},"a":{"t":"−√3","l":"W"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5129","q":[
-{"i":95881,"s":"math","f":"SA","qt":"bonus","n":5,"q":"Compute (2 + 2√3 i)^6.","a":{"t":"4096"}}]},
+{"i":95881,"s":"math","f":"SA","qt":"bonus","n":5,"q":"Compute (2 + 2sqrt(3) i)^6.","a":{"t":"4096"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5130","q":[
 {"i":95882,"s":"math","f":"MC","qt":"tossup","n":6,"q":"If the test scores of Mr. Coco's Calculus test are assumed to have a normal distribution, and if the mean test score was 91, what can be said about the median test score of that test?","c":{"W":"The median was lower than 91","X":"The median was higher than 91","Y":"The median was 91","Z":"The median cannot be determined"},"a":{"t":"The median was 91","l":"Y"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5130","q":[
@@ -1950,7 +1950,7 @@
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5134","q":[
 {"i":95890,"s":"math","f":"SA","qt":"tossup","n":14,"q":"If n is a positive integer, what is the smallest value of n such that n! + 1 is a perfect square?","a":{"t":"4"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5134","q":[
-{"i":95891,"s":"math","f":"SA","qt":"bonus","n":15,"q":"If z_1 = 3 − 4i and z_2 = 7 + i, find the absolute value of z_1 z_2 in simplest terms.","a":{"t":"25√2"}}]},
+{"i":95891,"s":"math","f":"SA","qt":"bonus","n":15,"q":"If z_1 = 3 − 4i and z_2 = 7 + i, find the absolute value of z_1 z_2 in simplest terms.","a":{"t":"25*sqrt(2)"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5135","q":[
 {"i":95892,"s":"math","f":"SA","qt":"tossup","n":16,"q":"What is the inverse of the 2x2 matrix (row 1: 6 10), (row 2: 3 5)?","a":{"t":"The matrix has no inverse","ac":["NO INVERSE (THE DETERMINANT IS 0)"],"ax":["IT HAS NO INVERSE","DOES NOT EXIST","singular","none","undefined"]}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5136","q":[
@@ -1962,7 +1962,7 @@
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5137","q":[
 {"i":95896,"s":"math","f":"MC","qt":"bonus","n":20,"q":"Compute log_2(2048^2)","c":{"W":"20","X":"22","Y":"24","Z":"26"},"a":{"t":"22","l":"X"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5138","q":[
-{"i":95897,"s":"math","f":"MC","qt":"tossup","n":21,"q":"Which of the following cannot be the root of a polynomial with rational coefficients?","c":{"W":"5*i + 6","X":"phi -1/2, where phi is the golden ratio","Y":"√(3+i)","Z":"6 - π*i"},"a":{"t":"6 - π*i","l":"Z"}}]},
+{"i":95897,"s":"math","f":"MC","qt":"tossup","n":21,"q":"Which of the following cannot be the root of a polynomial with rational coefficients?","c":{"W":"5*i + 6","X":"phi -1/2, where phi is the golden ratio","Y":"sqrt(3+i)","Z":"6 - π*i"},"a":{"t":"6 - π*i","l":"Z"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5138","q":[
 {"i":95898,"s":"math","f":"SA","qt":"bonus","n":22,"q":"What is the name given to a number that is not a root of any non-zero polynomial equation with rational coefficients?","a":{"t":"Transcendental number","ac":["transcendental"]}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5139","q":[
@@ -2004,7 +2004,7 @@
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5151","q":[
 {"i":95915,"s":"math","f":"SA","qt":"tossup","n":43,"q":"How many vertices does a dodecahedron have?","a":{"t":"20"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5151","q":[
-{"i":95916,"s":"math","f":"SA","qt":"bonus","n":44,"q":"In a+bi form, what is √i (give the answer with positive imaginary part)?","a":{"t":"√2/2 + (√2/2)i","ax":["1/√2 + i/√2"]}}]},
+{"i":95916,"s":"math","f":"SA","qt":"bonus","n":44,"q":"In a+bi form, what is √i (give the answer with positive imaginary part)?","a":{"t":"sqrt2/2 + (sqrt2/2)i","ax":["1/√2 + i/√2"]}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5152","q":[
 {"i":95917,"s":"math","f":"SA","qt":"tossup","n":45,"q":"What is 11 base 5 in base 2?","a":{"t":"110"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5152","q":[
@@ -2090,7 +2090,7 @@
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5174","q":[
 {"i":95955,"s":"math","f":"SA","qt":"tossup","n":87,"q":"What is the 5th non-triangular number?","a":{"t":"8"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5175","q":[
-{"i":95956,"s":"math","f":"SA","qt":"bonus","n":88,"q":"In a circle O, diameter AB is drawn. Chord CD intersects AB at P. If CP =3, DP =6, AP =x, and BP =x+4, compute the radius of the circle.","a":{"t":"√22"}}]},
+{"i":95956,"s":"math","f":"SA","qt":"bonus","n":88,"q":"In a circle O, diameter AB is drawn. Chord CD intersects AB at P. If CP =3, DP =6, AP =x, and BP =x+4, compute the radius of the circle.","a":{"t":"sqrt(22)"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/tossup/5176","q":[
 {"i":95957,"s":"math","f":"SA","qt":"tossup","n":89,"q":"What is the value of (sin^4 x + 2cos^2 x sin^2 x + cos^4 x)^2?","a":{"t":"1"}}]},
 {"rl":"Stuy Math","r":null,"u":"https://scibowldb.com/bonus/5177","q":[
@@ -2216,9 +2216,9 @@
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5214","q":[
 {"i":96014,"s":"phys","f":"SA","qt":"bonus","n":63,"q":"A concave spherical mirror has a focal length of 12 cm. If an object is placed 6 cm in front of it the image position is:","a":{"t":"12 CM BEHIND THE MIRROR","ac":["−12 CM"],"ax":["virtual image 12 cm behind the mirror"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5215","q":[
-{"i":96015,"s":"phys","f":"SA","qt":"tossup","n":64,"q":"Given G as the gravitational constant and there exists an equilateral triangle with side length \"a\" and identical objects with mass of \"x\" what is the total gravitational potential energy of an object with mass \"y\" that is located at the center?","a":{"t":"−3√3·Gxy/a","ax":["−3√3 G x y / a"]}}]},
+{"i":96015,"s":"phys","f":"SA","qt":"tossup","n":64,"q":"Given G as the gravitational constant and there exists an equilateral triangle with side length \"a\" and identical objects with mass of \"x\" what is the total gravitational potential energy of an object with mass \"y\" that is located at the center?","a":{"t":"−3*sqrt(3)·Gxy/a","ax":["−3√3 G x y / a"]}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5215","q":[
-{"i":96016,"s":"phys","f":"MC","qt":"bonus","n":65,"q":"Given G as the gravitational constant and there exists an equilateral triangle with side length \"a\" and identical objects with mass of \"x\" what is the total gravitational potential energy of this system?","c":{"W":"−9√3·Gxy/a","X":"−3√3·Gx^2/a","Y":"−3Gx^2/a","Z":"−√3·Gx^2/a"},"a":{"t":"−3Gx^2/a","l":"Y"}}]},
+{"i":96016,"s":"phys","f":"MC","qt":"bonus","n":65,"q":"Given G as the gravitational constant and there exists an equilateral triangle with side length \"a\" and identical objects with mass of \"x\" what is the total gravitational potential energy of this system?","c":{"W":"−9*sqrt(3)·Gxy/a","X":"−3*sqrt(3)·Gx^2/a","Y":"−3Gx^2/a","Z":"−sqrt(3)·Gx^2/a"},"a":{"t":"−3Gx^2/a","l":"Y"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/tossup/5216","q":[
 {"i":96017,"s":"phys","f":"MC","qt":"tossup","n":66,"q":"A closed hemispherical shell of radius R is filled with fluid at uniform pressure p. The net force of the fluid on the curved portion of the shell is given by:","c":{"W":"2πR^2 p","X":"4πR^2 p","Y":"πR^2 p","Z":"(4/3)πR^2 p"},"a":{"t":"πR^2 p","l":"Y"}}]},
 {"rl":"Stuy Physics","r":null,"u":"https://scibowldb.com/bonus/5216","q":[

@@ -28,7 +28,6 @@
 "52744":{"al":"36/pi"},
 "52745":{"q":"Name all of the following three values of r that would cause r^n to diverge as n approaches infinity. 1. r = -⅔ 2. r = ⅘ + (⅕ * i) (read as: r equals 4 over 5 plus open parentheses 1 over 5 times i closed parentheses) 3. r = 6/7 - (4/7 * i) (read as: r equals 6 over 7 minus open parentheses 4 over 7 times i closed parentheses)"},
 "52749":{"q":"The somatosensory cortex is involved in proprioception (read as: pro-pree-oh-cep-shun) and the processing of sensory input. In which of the following lobes of the brain is the somatosensory cortex found?","c":{"W":"frontal","X":"parietal (read as: per-rye-uh-tull)","Y":"temporal","Z":"occipital (read as: ock-sip-it-ull)"},"al":"X) parietal"},
-"52754":{"c":{"W":"sqrt2","X":"sqrt3","Y":"2","Z":"sqrt5"}},
 "52759":{"c":{"W":"Sinoatrial node","X":"Bundle of His","Y":"Atrioventricular node","Z":"Purkinje (read as: per-KIN-jee) fibers"}},
 "52766":{"q":"Which of the following graphs would best model a Cepheid (read as: ceph-eed) Variable star's luminosity through the course of a year?"},
 "52771":{"al":"3MgCl2 + 2FePO4 → 3Mg3(PO4)2 + 2FeCl3 (NOTE: They may list the reactants or products in a different order; that is fine.)"},
@@ -60,7 +59,6 @@
 "52830":{"q":"The name “dinoflagellate” (read as: die-no-flaa-JUH-lates) comes from the Greek word dinos, which means whirling. Dinoflagellates are known to spin in water due to which of the following characteristics?","c":{"W":"A flagellum in the groove of its cellulose plates","X":"Cilia (read as: seal-ee-uh) that encircle its cellulose plates","Y":"Uneven distribution of cellulose in its plates","Z":"Three flagella that beat rhythmically below the cellulose plates"},"al":"W) a flagellum in the groove of its cellulose plates"},
 "52831":{"al":"Trigonal Pyramidal and Tetrahedral (DO NOT ACCEPT: Tetrahedral and Trigonal Pyramidal, Trigonal Planar and Tetrahedral)"},
 "52834":{"al":"2 and 3 (DO NOT ACCEPT: 1 - Aluminum is not ferromagnetic)"},
-"52836":{"q":"Order the following four irrational numbers from least to greatest. 1. Golden ratio 2. sqrt3 3. π/2 4. 1+ln(2)"},
 "52838":{"t":"1, 2, 3, 4","ac":["ALL"]},
 "52840":{"al":"Z) EUDICOT POLLEN GRAINS TYPICALLY HAVE MULTIPLE OPENINGS"},
 "52841":{"c":{"W":"Any foreign substance added to water will cause a freezing point drop","X":"Methane has a higher boiling point than ethane","Y":"Freezing point depression is a colligative property","Z":"A nonvolatile solute raises the boiling point of a solvent"}},
@@ -139,7 +137,6 @@
 "52997":{"al":"X) epithelial-mesenchymal transition"},
 "53008":{"q":"Identify all of the following 4 statements that are true regarding Carnot (CAR-NO) engines operating between two thermal reservoirs: 1) Increasing the temperature of the hot reservoir increases maximum efficiency 2) Efficiency depends only on the working substance type 3) Operating in reverse acts as a refrigerator 4) Leaving the hot reservoir unchanged while the cold reservoir is halved exactly doubles the efficiency"},
 "53009":{"q":"Rounded to the nearest tenth, what is the approximate de Broglie (de-BROY) wavelength, in nanometers, of an electron accelerated from rest through a potential difference of 150 volts?"},
-"53011":{"q":"Compute the shortest distance between the graph of x^2+y^2=1 and y=sqrt(45-6x)"},
 "74090":{"c":{"W":"It provides the same reaction pathway with a lower activation energy.","X":"It provides an alternate pathway with a higher activation energy.","Y":"It provides an alternate pathway with a lower activation energy.","Z":"It provides the same reaction pathway with a higher activation energy."}},
 "74521":{"c":{"W":"Elution of the RNA pellet","X":"Isolation of RNA in the aqueous phase","Y":"Denaturation of DNA","Z":"Lysing of the sample cells \\"},"al":"Z) Lysing of the sample cells"},
 "85443":{"al":"1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 3d^10 4p^6 5s^1 (DO NOT ACCEPT: [Kr] 5s1)"}

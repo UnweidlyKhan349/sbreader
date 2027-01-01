@@ -673,7 +673,7 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Logging in, signing up and resetting a password say what happened in a browser alert, as QB Reader does. A wrong password says "Invalid email or password."
 - Night: a subject that's on has white text, and the reading speed's handle stays blue while you drag it (it turned almost white).
 - Multiplayer's room name box has round corners on the left as well.
-- Square roots show as √3, never "sqrt(3)", in questions, choices and answers. You can still type either.
+- Square roots show as the packet writes them: "sqrt(3)" where the packet types that, √3 where it has the symbol (about 390 questions changed). Typing either is graded the same ("25-sqrt(2)" no longer passes for 25√2), and searching the Database for either finds both.
 - On a phone, with the Database menu open, one tap on the theme button or Log in is enough (the first only closed the menu).
 - Play on a phone: the line of counts, points and celerity always takes two lines, so the question no longer moves up and down between questions.
 - Multiplayer and Play on a phone: a Correct, Incorrect or Toggle Correct chip that wraps to a new line starts at the edge.

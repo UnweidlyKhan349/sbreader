@@ -1,5 +1,5 @@
 {
-"51065":{"q":"What is the area of the region in the xy plane corresponding to the domain of the function f(x, y)=sqrt(1 - x^2 - y^2)?","al":"pi"},
+"51065":{"al":"pi"},
 "51066":{"al":"sqrt(3)/2"},
 "51067":{"q":"Identify all of the following 4 polysaccharides that are incorrectly matched with their type of glycosidic (gly-ko-si-dic) linkage I) Sucrose: 1,2 glycosidic linkage II) Lactose: Beta 1,4 glycosidic linkage III) Amylopectin: 1,4 glycosidic linkage with 1,2 branching points IV) Glycogen: 1,4 glycosidic linkage with 1,6 branching points"},
 "51070":{"q":"The two legs of a right triangle are equal to the roots of the polynomial x^2 - 15x + 48 [READ: x squared minus 15 x plus 48]. What is the area of the triangle?"},
@@ -72,7 +72,6 @@
 "51252":{"c":{"W":"Kmax reduced, Vmax increased","X":"Kmax increased, Vmax reduced","Y":"Kmax unaffected, Vmax increased","Z":"Kmax reduced, Vmax reduced"},"al":"Z"},
 "51253":{"al":"Z"},
 "51255":{"q":"According to Bent’s rule, orbitals associated with the oxygen-hydrogen bond in water molecules have a bond order of sp^x [READ: sp to the x]. What is x to the nearest integer?"},
-"51256":{"q":"What is the volume of a tetrahedron with side lengths 2, 3, 4, 5, sqrt(13), and sqrt(20)."},
 "51261":{"c":{"W":"Partial melting in the zone yields a lower bulk modulus.","X":"Partial melting in the zone yields a higher bulk modulus","Y":"Partial melting in the zone yields a lower density","Z":"Partial melting in the zone yields a higher density"}},
 "51264":{"al":"X"},
 "51265":{"al":"ML6 (Accept 6L, MnL6, answers that mention 6 L classified bonds)"},
