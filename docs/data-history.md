@@ -1074,3 +1074,10 @@ The owner asked for isobowl links to use its `/packets` address. isobowl.com had
   - Left as they are, because without the added clue a second answer is right too: 1719, 3378, 5023, 7210, 36166, 36334, 36361 and 37788.
 - **Three sentences mended afterwards** (same day): reading the applied text back showed that three of my own replacements had left broken grammar (5098 "that are whose deficiency", 7155 "researching the how", 7348 "receptors, ... produces signals"). All three are fixed.
 - The packet pages keep the packets' words (`packet-wording.js record`).
+
+**Roots as the packets write them (January 1, 2027).** The owner: "if original packet question text has the word sqrt, use that instead. only use the symbol if the packet uses it too". Earlier passes had written every `sqrt(…)` as √. The packets of all 1,960 or so questions with a root (played or not) were downloaded again and each root set beside its packet's, field by field. 371 questions went back to the packet's `sqrt` (356 played), and 35 went the other way, mostly accepts and rejects added here as `sqrt(…)` to questions whose packets have √. Only the root's writing changed, and 5,999 answers typed at those questions grade as before: the grader now reads a key's `sqrt(3)` as √3, as `root 3/2` was refused where a key said `sqrt(3)/2`. Decided by hand:
+  - A root spelled out in words ("the square root of 7", `2 ROOT 3`; about 400 questions) stays √, by the owner's rule of December 20, 2026 on math read aloud.
+  - LaTeX (`\sqrt{3}`) and scibowldb's backticked math are code for the symbol, so they are √.
+  - About 170 packets' text has no root at all where the page draws one; those stay √. ESBOT 2's 8063 (√(6/5)) and Mira Loma's 116998 (√3) had been `SQRT(…)` and are √ on their pages. LOST 2, which is pictures of pages, was read from the pages.
+  - Where the packet has no root and the key here does (5150, 11979), it is √.
+  - The set and packet pages of about 20 questions drew √ where the packet types `sqrt`; they are corrected too.

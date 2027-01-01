@@ -70,6 +70,99 @@
     .map(([key, id]) => ({ key, el: document.getElementById(id) }));
 
   let subjectItems, roundSliderApi, yearSliderApi;
+
+  /* ----- Finding the matches -----
+     A slider being dragged asks for the matches again at every step, so what
+     a step doesn't change is kept: the bank in the order it's listed, and the
+     questions that match everything but the two sliders. A step then only
+     looks at those questions' years and rounds. (Until December 31, 2026 each
+     one filtered and sorted the whole bank, search included, and dragging was
+     slow.) */
+  const inOrder = { of: null, n: 0 };
+  // With no tournament picked, newest tournaments come first; picking
+  // tournaments lists them A-Z, as in the picker.
+  function bankInOrder() {
+    const bank = SBData.questions;
+    if (inOrder.of !== bank || inOrder.n !== bank.length) Object.assign(inOrder, { of: bank, n: bank.length, recent: null, az: null });
+    const key = state.tournaments.size === 0 ? 'recent' : 'az';
+    return inOrder[key] || (inOrder[key] = SBData.sortByPacketOrder(bank, { recent: key === 'recent' }));
+  }
+  let kept = { key: null, of: null, searchKey: null, list: [], ms: 0 };
+  // Searching the text is the slow part, so when a filter changes under the
+  // same search, the search is made once on the whole bank and kept, and that
+  // filter and the ones after it only go through what it found.
+  let searched = { key: null, of: null, list: [] };
+  function matchesBut(search, exactAnswer) {
+    const of = bankInOrder();
+    const key = JSON.stringify([search, exactAnswer, state.searchType, state.ignoreWordOrder, state.exactWords,
+      ...['subjects', 'qtypes', 'formats', 'levels', 'visuals', 'tournaments'].map((k) => [...state[k]])]);
+    reusedMs = 0;
+    if (kept.key === key && kept.of === of) { reusedMs = kept.ms; return kept.list; }
+    const started = performance.now();
+    const text = exactAnswer ? '' : search;
+    const how = { search: text, searchType: state.searchType, ignoreWordOrder: state.ignoreWordOrder, exactWords: state.exactWords };
+    const searchKey = text ? JSON.stringify(how) : null;
+    const isSearched = () => searchKey && searched.key === searchKey && searched.of === of;
+    if (searchKey && kept.searchKey === searchKey && !isSearched()) searched = { key: searchKey, of, list: SBData.filterQuestions({ pool: of, ...how }) };
+    let list = SBData.filterQuestions({
+      pool: isSearched() ? searched.list : of,
+      subjects: state.subjects,
+      qtypes: state.qtypes,
+      formats: state.formats,
+      levels: state.levels,
+      visuals: state.visuals,
+      tournaments: state.tournaments,
+      ...(isSearched() ? {} : how),
+    });
+    if (exactAnswer) list = list.filter((q) => SBData.answerKeyMatches(SBData.answerKey(q), exactAnswer));
+    kept = { key, of, searchKey, list, ms: performance.now() - started };
+    return list;
+  }
+  function findMatches(search = state.search, exactAnswer = state.exactAnswer) {
+    const list = matchesBut(search, exactAnswer);
+    const rounds = state.roundRange;
+    const everyRound = !rounds || (rounds[0] <= 1 && rounds[1] >= roundTop());
+    if (everyRound && !state.yearRange) return list;
+    return SBData.filterQuestions({ pool: list, roundRange: everyRound ? null : rounds, yearRange: state.yearRange });
+  }
+
+  // As on QB Reader: "Showing 25 of 2111 results (1.59 seconds)". Matches that
+  // were kept count the time they took to find: pressing Enter on a search
+  // already made as it was typed would say 0.00 seconds otherwise.
+  let reusedMs = 0;
+  function showCount(shown, total, started) {
+    const seconds = ((performance.now() - started + reusedMs) / 1000).toFixed(2);
+    document.getElementById('resultCount').textContent = `Showing ${shown} of ${total} results (${seconds} seconds)${SBData.missingText()}`;
+  }
+
+  // A slider's step: the count follows at once, and the questions (and the
+  // address) once the handle rests a moment or is let go, since drawing 40
+  // of them for every step it passes is what makes a drag stutter.
+  const SETTLE_MS = 120;
+  let stepFrame = 0;
+  let stepTimer = 0;
+  function sliderMoved() {
+    if (applying) return;
+    state.page = 1;
+    if (!ready) { render(); return; }
+    clearTimeout(stepTimer);
+    stepTimer = setTimeout(render, SETTLE_MS);
+    if (!stepFrame) {
+      stepFrame = requestAnimationFrame(() => {
+        stepFrame = 0;
+        const started = performance.now();
+        const total = findMatches().length;
+        showCount(Math.min(total, state.random ? RANDOM_COUNT : PAGE_SIZE), total, started);
+      });
+    }
+  }
+  function sliderLetGo() { if (stepTimer) render(); }
+  function stepDone() {
+    clearTimeout(stepTimer);
+    cancelAnimationFrame(stepFrame);
+    stepTimer = stepFrame = 0;
+  }
+
   // Set once the whole bank is in and the filters are wired: until then the
   // sliders' setup doesn't filter the bank (once per slider) for nothing.
   let ready = false;
@@ -148,7 +241,8 @@
         fillEl: document.getElementById('roundSliderFill'),
         labelEl: document.getElementById('roundRangeLabel'),
         maxRound,
-        onChange: (lo, hi) => { state.roundRange = [lo, hi]; state.page = 1; render(); },
+        onChange: (lo, hi) => { state.roundRange = [lo, hi]; sliderMoved(); },
+        onCommit: sliderLetGo,
       });
       // Years, to the right of the rounds: the tournaments' years.
       const [firstYear, lastYear] = SBData.yearSpan();
@@ -160,7 +254,8 @@
         min: firstYear,
         maxRound: lastYear,
         label: (lo, hi) => `Years ${lo}-${hi}`,
-        onChange: (lo, hi) => { state.yearRange = lo === firstYear && hi === lastYear ? null : [lo, hi]; state.page = 1; render(); },
+        onChange: (lo, hi) => { state.yearRange = lo === firstYear && hi === lastYear ? null : [lo, hi]; sliderMoved(); },
+        onCommit: sliderLetGo,
       });
 
       const tSelect = document.getElementById('tournamentSelect');
@@ -396,6 +491,7 @@
 
   function render() {
     if (applying) return;
+    stepDone();
     syncFilters();
     if (!ready) {
       // A filter used before the bank is in: the first questions on show
@@ -412,22 +508,7 @@
       if (moved) state.roundRange = moved;
     }
     const started = performance.now();
-    // With no tournament picked, newest tournaments come first; picking
-    // tournaments lists them A-Z, as in the picker.
-    const filtered = SBData.sortByPacketOrder(SBData.filterQuestions({
-      subjects: state.subjects,
-      roundRange: state.roundRange,
-      qtypes: state.qtypes,
-      formats: state.formats,
-      levels: state.levels,
-      visuals: state.visuals,
-      tournaments: state.tournaments,
-      yearRange: state.yearRange,
-      search: state.exactAnswer ? '' : state.search,
-      searchType: state.searchType,
-      ignoreWordOrder: state.ignoreWordOrder,
-      exactWords: state.exactWords,
-    }).filter((q) => !state.exactAnswer || SBData.answerKeyMatches(SBData.answerKey(q), state.exactAnswer)), { recent: state.tournaments.size === 0 });
+    const filtered = findMatches();
 
     let pageItems;
     let totalPages = 1;
@@ -444,9 +525,7 @@
       const start = (state.page - 1) * PAGE_SIZE;
       pageItems = filtered.slice(start, start + PAGE_SIZE);
     }
-    // As on QB Reader: "Showing 25 of 2111 results (1.59 seconds)".
-    const seconds = ((performance.now() - started) / 1000).toFixed(2);
-    document.getElementById('resultCount').textContent = `Showing ${pageItems.length} of ${filtered.length} results (${seconds} seconds)${SBData.missingText()}`;
+    showCount(pageItems.length, filtered.length, started);
 
     const resultsEl = document.getElementById('results');
     resultsEl.innerHTML = '';
@@ -547,7 +626,7 @@
     // Marked only where the search looked (the question text, or the
     // answer); a phrase as a whole when word order counts.
     const where = { question: [...card.querySelectorAll('.q-text, .choices')], answer: [...card.querySelectorAll('.a-text')] }[state.searchType] || [card];
-    const terms = state.ignoreWordOrder ? SBData.searchWords(state.search) : [SBData.searchPhrase(state.search)].filter(Boolean);
+    const terms = (state.ignoreWordOrder ? SBData.searchWords(state.search) : [SBData.searchPhrase(state.search)].filter(Boolean)).flatMap(SBData.rootForms);
     where.forEach((root) => highlightMatches(root, terms, state.exactWords));
     return card;
   }
@@ -598,8 +677,6 @@
       node.parentNode.replaceChild(frag, node);
     });
   }
-
-
 
   init();
 })();

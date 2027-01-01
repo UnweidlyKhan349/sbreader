@@ -8719,7 +8719,7 @@
 {"i":81670,"m":30,"set":{"q":"The Ames Laboratory produced approximately 2 million pounds of uranium to contribute to what World War II effort?"}},
 {"i":81671,"m":31,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":81672,"m":32,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":81673,"m":33,"set":{"q":"Solve the following equation for x over the negative real numbers: x^4 – 3x^2 – 28 = 0","a.ax":["-root 7"],"a.rj":["sqrt(7)"]}},
+{"i":81673,"m":33,"set":{"q":"Solve the following equation for x over the negative real numbers: x^4 – 3x^2 – 28 = 0","a.ax":["-root 7"],"a.rj":["√7"]}},
 {"i":85301,"m":34,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":81674,"m":35,"set":{"a.ax":["brownian movement","brownian"]}},
 {"i":81675,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

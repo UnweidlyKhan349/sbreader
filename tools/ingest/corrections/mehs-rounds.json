@@ -262,7 +262,7 @@
 {"i":12470,"m":25,"set":{"q":"Identify all of the following 3 statements regarding photoperiodism that are true: 1) Short-day plants generally flower in early spring or fall; 2) Long-day plants are controlled by day length; 3) Blue light is the most effective color in interrupting the night length because type II phytochromes are activated by blue light."}},
 {"i":12471,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12472,"m":27},
-{"i":12474,"m":29,"set":{"a.t":"√(2 - √2)/2","a.ax":["(1/2)sqrt(2-sqrt(2))"]}},
+{"i":12474,"m":29,"set":{"a.t":"SQRT(2 - SQRT(2))/2","a.ax":["(1/2)sqrt(2-sqrt(2))"]}},
 {"i":12473,"m":28,"set":{"q":"What is the equation of a hyperbola centered at (1,0) with vertices at (-1, 0) and (3, 0) and asymptotes of slope 1 and -1?","a.t":"(x - 1)^2 - y^2 = 4","a.ax":["(x-1)^2/4-y^2/4=1"]}},
 {"i":12475,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12476,"m":31,"set":{"a.ax":["iodide and tetrathionate","I- and S4O6 2-"]}},

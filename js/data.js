@@ -287,9 +287,10 @@
   // (case, hyphens and spacing ignored). Number-only and "identify all"
   // answers ("2", "1 AND 3", "ALL", "NONE"), and numbers with a unit, get
   // no key: they'd top every
-  // list without saying anything.
+  // list without saying anything. A root a packet types as "sqrt(3)" is √3
+  // here, or "Sqrt" would be math's most frequent answer.
   function answerHead(q) {
-    const t = String(answerDisplayText(q) || '').split(/[([]/)[0];
+    const t = String(answerDisplayText(q) || '').replace(/sqrt\s*\(\s*(\d+|[a-z])\s*\)/gi, '√$1').replace(/\s?sqrt\s*(?=[\d([])/gi, '√').split(/[([]/)[0];
     return t.replace(/\s+/g, ' ').trim().replace(/[.;,:]+$/, '').trim();
   }
   function answerKey(q) {
@@ -777,11 +778,10 @@
   //   footer - the packet and question number, and the packet link
   // Used by the Database and the Stats page.
   // opts: {
-  //   grade: 'correct'|'incorrect'|'skipped'  badge before the source label
   //   answer: reveal data for answerBlock (multiplayer; default the question's own)
   //   sourceUrl: packet link (default the question's own)
   //   hideAnswer: start with the answer hidden behind a "Show answer" link
-  //   note: an extra line under the answer ("You answered: ...")
+  //   note: an extra line under the answer ("Correct (+4) in Play, ...")
   //   buzzAt: how much had been read at a buzz to mark with "(#)" (0 to 1)
   //   onBookmark(isBookmarked)
   // }
@@ -798,12 +798,6 @@
     header.className = 'card-header d-flex justify-content-between align-items-start gap-2';
     const title = document.createElement('b');
     title.className = 'q-card-title';
-    if (opts.grade && opts.grade !== 'skipped') {
-      const badge = document.createElement('span');
-      badge.className = 'grade-badge me-2 ' + opts.grade;
-      badge.textContent = GRADE_LABELS[opts.grade];
-      title.appendChild(badge);
-    }
     // "AVES 2025 | RR 1 | Toss-up 7 | Biology | Short Answer" (the kind and
     // its number together, as packets print them), bold and underlined,
     // linking to the source packet when there is one.
@@ -1501,8 +1495,13 @@
   // December 25, 2026; before, a switch said whether to include them.)
   SBData.filterQuestions = function (opts) {
     opts = opts || {};
-    const subjects = toSetOrNull(opts.subjects);
-    const tournaments = toSetOrNull(opts.tournaments);
+    // Every subject or every tournament picked is the same as none picked, and
+    // then there's nothing to look up for each question.
+    const meta = SBData.meta || {};
+    const unlessAll = (set, all) => (set && all && all.length && all.every((k) => set.has(k)) ? null : set);
+    const subjects = unlessAll(toSetOrNull(opts.subjects), (meta.subjects || []).map((s) => s.key));
+    const picked = toSetOrNull(opts.tournaments);
+    const tournaments = unlessAll(picked, (meta.tournaments || []).map((t) => t.slug));
     const formats = toSetOrNull(opts.formats);
     const qtypes = toSetOrNull(opts.qtypes);
     const levels = toSetOrNull(opts.levels);
@@ -1511,15 +1510,24 @@
     const bookmarks = bookmarkedOnly ? bookmarkSet() : null;
     const matchesSearch = SBData.searchMatcher(opts.search, opts.ignoreWordOrder, opts.searchType, opts.exactWords);
     let roundRange = opts.roundRange || null; // [min, max] inclusive
-    if (roundRange && roundRange[0] <= 1 && roundRange[1] >= SBData.maxRoundFor(tournaments)) roundRange = null; // every round
+    if (roundRange && roundRange[0] <= 1 && roundRange[1] >= SBData.maxRoundFor(picked)) roundRange = null; // every round
     const yearRange = opts.yearRange || null; // [min, max] inclusive
+
+    // A tournament's questions come one after another, so whether it's picked
+    // is looked up once for each run of them.
+    let runSlug = null;
+    let runPicked = false;
+    const inPicked = (slug) => {
+      if (slug !== runSlug) { runSlug = slug; runPicked = tournaments.has(slug); }
+      return runPicked;
+    };
 
     // opts.pool: these questions instead of the whole bank.
     let out = (opts.pool || SBData.questions).filter((q) => {
       if (subjects && !subjects.has(q.subject)) return false;
       if (roundRange && (q.round == null || q.round < roundRange[0] || q.round > roundRange[1])) return false;
       if (yearRange && (q.year == null || q.year < yearRange[0] || q.year > yearRange[1])) return false;
-      if (tournaments && !tournaments.has(q.tSlug)) return false;
+      if (tournaments && !inPicked(q.tSlug)) return false;
       if (formats && !formats.has(q.format)) return false;
       if (qtypes && !qtypes.has(q.qtype)) return false;
       if (levels && !levels.has(q.level)) return false;
@@ -1551,12 +1559,14 @@
   SBData.SEARCH_TYPES = ['all', 'question', 'answer'];
   SBData.searchMatcher = function (search, ignoreWordOrder, searchType, exactWords) {
     const type = SBData.SEARCH_TYPES.includes(searchType) ? searchType : 'all';
-    const has = exactWords ? (text, term) => SBData.wholeWordIndex(text, term, 0) !== -1 : (text, term) => text.includes(term);
+    const hasOne = exactWords ? (text, term) => SBData.wholeWordIndex(text, term, 0) !== -1 : (text, term) => text.includes(term);
+    const has = (text, forms) => forms.some((f) => hasOne(text, f));
     if (ignoreWordOrder === false) {
       const phrase = SBData.searchPhrase(search);
-      return phrase ? (q) => has(searchText(q, type), phrase) : null;
+      const forms = SBData.rootForms(phrase);
+      return phrase ? (q) => has(searchText(q, type), forms) : null;
     }
-    const words = SBData.searchWords(search);
+    const words = SBData.searchWords(search).map(SBData.rootForms);
     return words.length ? (q) => { const text = searchText(q, type); return words.every((w) => has(text, w)); } : null;
   };
 
@@ -1602,6 +1612,14 @@
   // order. Folded, with repeats dropped.
   SBData.searchWords = function (search) {
     return Array.from(new Set(searchKey(search || '').split(' ').filter(Boolean)));
+  };
+
+  // A root's ways of being typed: "4/√3", "4/sqrt(3)", "4/sqrt3" (since
+  // January 1, 2027; each question shows the one its packet uses).
+  SBData.rootForms = function (w) {
+    if (!/√|sqrt(?![a-z])/.test(w)) return [w];
+    const sign = w.replace(/sqrt\((\d+(?:\.\d+)?|[a-zα-ω])\)/g, '√$1').replace(/sqrt(?![a-z])/g, '√');
+    return [...new Set([w, sign, sign.replace(/√(\d+(?:\.\d+)?|[a-zα-ω])/g, 'sqrt($1)').replace(/√/g, 'sqrt'), sign.replace(/√/g, 'sqrt')])];
   };
 
   // Where `term` next stands in `text` as a whole word (or run of words), at
@@ -2033,8 +2051,12 @@
         raise(dragHandle);
       }
       const val = valueFromClientX(e.clientX - grabOffset);
+      // A pointer moves many times between two steps of the slider. Only a
+      // step is a change (until December 31, 2026 every move was reported,
+      // and the page filtered the whole bank again for each).
+      const was = minInput.value + '-' + maxInput.value;
       setHandleValue(dragHandle, val);
-      render();
+      if (minInput.value + '-' + maxInput.value !== was) render();
     });
     function endDrag(e) {
       if (!dragHandle) return;

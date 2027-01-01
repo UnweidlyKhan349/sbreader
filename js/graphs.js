@@ -2,7 +2,9 @@
 // pages, with Chart.js: questions heard and how they went, points per
 // question, the share answered right and the share missed, and celerity.
 // "Show cumulative view" adds the counts up over time; days with fewer than
-// 5 questions are left out unless that switch is turned off.
+// 5 questions are left out unless that switch is turned off. Pointing (or
+// tapping) anywhere on a chart shows the nearest day's numbers, all its lines
+// together, with a line down through that day's points.
 (function () {
   const $ = (id) => document.getElementById(id);
   const core = window.SBAccountCore;
@@ -40,12 +42,37 @@
     axis.ticks = ticks;
   }
 
-  function makeChart(id, y) {
+  // The line through the day whose numbers are on show.
+  const dayLine = {
+    id: 'dayLine',
+    beforeDatasetsDraw(chart) {
+      const [at] = chart.getActiveElements();
+      if (!at) return;
+      const { ctx, chartArea } = chart;
+      ctx.save();
+      ctx.strokeStyle = chart.options.color;
+      ctx.globalAlpha = 0.45;
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(at.element.x, chartArea.top);
+      ctx.lineTo(at.element.x, chartArea.bottom);
+      ctx.stroke();
+      ctx.restore();
+    },
+  };
+
+  // `unit`: written after each value ("66.7%").
+  function makeChart(id, y, unit) {
     return new Chart($(id), {
       type: 'line',
       data: { datasets: [] },
+      plugins: [dayLine],
       options: {
         animation: false,
+        // The day nearest the pointer sideways, however far it is from a
+        // point (until December 31, 2026 the pointer had to be on one).
+        interaction: { mode: 'index', axis: 'x', intersect: false },
+        elements: { point: { radius: 3, hoverRadius: 6, hoverBorderWidth: 2 } },
         // The chart fills its box (.chart-box sets the height), so it stays
         // a readable size on a phone, where a 2:1 chart would be a sliver.
         maintainAspectRatio: false,
@@ -57,14 +84,17 @@
           },
           y: y || { beginAtZero: true, ticks: { precision: 0 } },
         },
-        plugins: { legend: { labels: { boxWidth: phone ? 10 : 24, padding: phone ? 6 : 10 } }, tooltip: { callbacks: { title: (items) => (items.length ? dateLabel(items[0].parsed.x) : '') } } },
+        plugins: { legend: { labels: { boxWidth: phone ? 10 : 24, padding: phone ? 6 : 10 } }, tooltip: { callbacks: {
+          title: (items) => (items.length ? dateLabel(items[0].parsed.x) : ''),
+          ...(unit ? { label: (item) => ` ${item.dataset.label}: ${Math.round(item.parsed.y * 10) / 10}${unit}` } : {}),
+        } } },
       },
     });
   }
   const charts = {
     count: makeChart('question-count'),
     ppq: makeChart('ppq', { min: -4, max: 4 }),
-    result: makeChart('result-per-question', { min: 0, max: 100 }),
+    result: makeChart('result-per-question', { min: 0, max: 100 }, '%'),
     celerity: makeChart('celerity', { min: 0, max: 1 }),
   };
 

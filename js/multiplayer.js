@@ -25,6 +25,8 @@
   // kept in sync on room creation and whenever the in-game settings panel is
   // applied, and used to seed that panel each time it's reopened.
   let activeFilterState = null;
+  // "Connecting to …" while a room is being entered (showConnecting).
+  let connectingText = '';
 
   // publicLobby: the built-in public room (from SBMpRules.publicLobbies)
   // this is, or null. roomName: the room's name (multiplayer.html?room=).
@@ -545,6 +547,9 @@
     // first and last rows that show keep the list's border and corners.
     const offline = showOffline ? offlineRows() : [];
     const everyone = game.players.concat(offline).sort((a, b) => (b.score - a.score) || a.name.localeCompare(b.name));
+    // Connecting: your own row, with no points yet (you may have some here
+    // from earlier today), until the room says who's in it.
+    if (connectingText && !game.players.length) container.innerHTML = `<div class="list-group-item mp-player-row user-score"><span class="me-1">${escapeHtml(myName())}</span></div>`;
     everyone.forEach((p) => {
       const key = p.id || 'pid:' + p.pid;
       const item = document.createElement('div');
@@ -817,12 +822,12 @@
     li.querySelector('.badge').className = cls;
     li.querySelector('.live-answer').textContent = userText || '';
     const second = document.createElement('span');
-    second.className = cls + ' ms-1';
+    second.className = cls;
     second.textContent = correct ? 'Correct' : 'Incorrect';
     li.appendChild(second);
     if (!correct && close) {
       const hint = document.createElement('span');
-      hint.className = 'close-hint ms-2';
+      hint.className = 'close-hint';
       hint.textContent = 'Close';
       li.appendChild(hint);
     }
@@ -836,12 +841,12 @@
   function pastBuzzLine(a, qtype, qIndex) {
     const li = document.createElement('li');
     const cls = a.correct ? 'badge text-white bg-success' : 'badge text-white bg-danger';
-    li.innerHTML = `<span class="${cls}">${buzzLabel(!!a.early)}</span> <b></b> <span class="live-answer"></span><span class="${cls} ms-1">${a.correct ? 'Correct' : 'Incorrect'}</span>`;
+    li.innerHTML = `<span class="${cls}">${buzzLabel(!!a.early)}</span> <b></b> <span class="live-answer"></span><span class="${cls}">${a.correct ? 'Correct' : 'Incorrect'}</span>`;
     li.querySelector('b').textContent = a.playerName || '?';
     li.querySelector('.live-answer').textContent = a.userText || '';
     if (!a.correct && a.close) {
       const hint = document.createElement('span');
-      hint.className = 'close-hint ms-2';
+      hint.className = 'close-hint';
       hint.textContent = 'Close';
       li.appendChild(hint);
     }
@@ -1011,7 +1016,8 @@
       nextBtn.textContent = 'Start';
       nextBtn.title = 'Shortcut: n';
       nextBtn.dataset.mode = 'next';
-      document.getElementById('mpQDisplay').textContent = '';
+      document.getElementById('mpQDisplay').textContent = connectingText;
+      if (connectingText) nextBtn.disabled = true;
     } else if (game.phase === 'reading' || game.phase === 'buzzwindow') {
       nextBtn.textContent = isRealSkip() ? 'Skip' : 'Next';
       nextBtn.dataset.mode = 'skip';
@@ -2993,6 +2999,7 @@
   // Carry on the room from this player's own copy, exactly where it stands.
   function takeOver() {
     admitted = true;
+    doneConnecting();
     term += 1;
     coordinatorId = mesh.id;
     myState.role = 'host';
@@ -3306,6 +3313,7 @@
     // showing on a phone, as on QB Reader, so the subjects and the rest are
     // there to set before the first question folds them away.
     if (!WIDE.matches) document.getElementById('settings').classList.add('show');
+    doneConnecting();
     showSettingsFromState();
     broadcastLobby();
     // The room's first line, as for everyone who comes in after.
@@ -3374,8 +3382,12 @@
   }
   function sleep(ms) { return new Promise((r) => setTimeout(r, ms)); }
 
-  // While connecting, the room is already on screen, saying so.
+  // While connecting, the room is already on screen, saying so: until the
+  // room has answered with its settings and players, not only until the link
+  // to it is up. (Until December 31, 2026 the message went, and Start looked
+  // ready, as soon as the link was: seconds early on a slow connection.)
   function showConnecting(text) {
+    connectingText = text;
     enterGameScreen();
     document.getElementById('mpUsername').value = myName();
     const q = document.getElementById('mpQDisplay');
@@ -3383,12 +3395,29 @@
     q.textContent = text;
     ['mpNextBtn', 'mpBuzzBtn', 'mpPauseBtn'].forEach((id) => { document.getElementById(id).disabled = true; });
   }
+  // The rest of the room while it connects: its sidebar, with the settings a
+  // new room of its kind starts with, your own row and the Pause icon, so the
+  // page is whole from the start and hardly moves once you're in. The settings
+  // can't be changed until the room's own arrive (doneConnecting). (Until
+  // December 31, 2026 the subjects, the question count, the round numbers and
+  // the players were missing until then, and the tournaments were an empty box.)
+  function showRoomAhead(filters) {
+    activeFilterState = withLobbySubjects(copyFilters(filters));
+    document.getElementById('mpRoomSettings').inert = true;
+    showSettingsFromState(); // (and everything else: fullRenderFromState)
+  }
+  function doneConnecting() {
+    connectingText = '';
+    document.getElementById('mpRoomSettings').inert = false;
+  }
   // Couldn't get in: back to the lobby, with the reason in a popup, as QB
   // Reader does. (Until December 14, 2026 it was a red line under the Go
   // box, easy to miss.)
   function backToLobby(text) {
     myState.publicLobby = null;
     myState.roomName = '';
+    activeFilterState = null; // (showRoomAhead's)
+    doneConnecting();
     document.documentElement.classList.remove('mp-direct');
     document.getElementById('mpGameScreen').style.display = 'none';
     document.getElementById('mpButtonBar').style.display = 'none';
@@ -3405,6 +3434,7 @@
     joining = true;
     unwatchLobby();
     showConnecting(`Connecting to ${label}…`);
+    showRoomAhead(filters);
     document.title = `SBReader - Multiplayer - ${label}`;
     const infoFull = SBRooms.roomInfo(key);
     const infoP = within(infoFull, 4000, null);
@@ -3559,6 +3589,7 @@
       game.overrideLocked = msg.overrideLocked || false;
       game.liveTypingText = ''; game.liveTypingFrom = null;
       myState.rate = SBMpRules.readingSpeed(msg.rate);
+      doneConnecting();
       if (msg.settings) { applySettingsStateLocal(msg.settings); showSettingsFromState(); }
       // Rebuild the history from the room's chat and question log together,
       // oldest first, so it reads in the order things happened.

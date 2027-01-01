@@ -356,7 +356,7 @@
 "21599":{"al":"10 SECONDS [GW, Kinematics]"},
 "21600":{"al":"BELL’S THEOREM (DO NOT ACCEPT: BELL’S INEQUALIT Y) [GW, Stock]"},
 "21601":{"q":"In a rod cell with no incoming light, Na+ is attached to what biomolecule that is present in high amounts in the cytosol.","al":"cGMP (ACCEPT: CYCLIC GMP) [DJ, EYES]"},
-"21602":{"c":{"W":"1/2 - i * sqrt(3)/2","X":"sqrt(3)/2 - i/2","Y":"1/2 + i * sqrt(3)/2","Z":"sqrt(3)/2 + i/2"},"al":"Y) 1/2 + i * sqrt(3)/2 [GW, Complex Numbers]"},
+"21602":{"al":"Y) 1/2 + i * sqrt(3)/2 [GW, Complex Numbers]"},
 "21604":{"al":"1 ONLY [BZ, Rivers and Streams]"},
 "21605":{"al":"Y) OLD AND LOW METALLICITY [SS]"},
 "21606":{"al":"1 AND 3 [SS/GW, Matter States]"},

@@ -331,7 +331,7 @@
 "36446":{"al":"1, 2, 3 [EH]"},
 "36447":{"al":"Competition [EH]"},
 "36448":{"q":"Identify all of the following three expressions that are equivalent to log base 2 of 3 times log base 3 of 4: 1) Log base 2 of 9 times log base 3 of 2 2) 2 3) Log base 6 of 12","al":"1 and 2 [ZZ]"},
-"36449":{"q":"What is the surface area of a cone with radius 2 and height 2sqrt(15)?","al":"20π [ZZ]"},
+"36449":{"al":"20π [ZZ]"},
 "36450":{"al":"Y) Sulfur dioxide [EH]"},
 "36451":{"al":"X) Volume [EH]"},
 "36452":{"al":"3, 2, 1 [EW]"},

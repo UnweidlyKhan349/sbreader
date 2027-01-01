@@ -1,8 +1,8 @@
 [
 [
-{"i":46386,"m":0,"set":{"q":"Nihar cuts a hole 4 meters below the top of a 5-meter tall barrel of water, open to the atmosphere. In meters per second and using g as 10 meters per second squared, what is the speed of the water exiting the hole?","a.t":"4√5"}},
+{"i":46386,"m":0,"set":{"q":"Nihar cuts a hole 4 meters below the top of a 5-meter tall barrel of water, open to the atmosphere. In meters per second and using g as 10 meters per second squared, what is the speed of the water exiting the hole?","a.t":"4sqrt(5)"}},
 {"i":86731,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Shown in the image is an example of a U-tube manometer in 2 different scenarios, with pressures P1 and P2 in each scenario labeled. Answer the following three questions about this image: 1) Which of the following describes the relationship between P1 and P2 on the left? W) P1 is less than P2 X) P1 is greater than P2 Y) P1 is equal to P2 Z) A relationship cannot be determined 2) Identify all of the following changes that could lead to the state on the left shifting to the state on the right: 1) Increasing P1 2) Increasing P2 3) Increasing the density of the fluid 3) Pressure is proportional to the density of a fluid raised to what power?","a":true,"a.t":"1) Y) P1 is equal to P2; 2) 1 only; 3) 1","a.ac":["equal, 1 only, 1"],"im":[{"f":"clash-2026-ms/86731.webp","w":902,"h":844}]},"order":["s","f","qt","n","q","a","im"]},
-{"i":46387,"m":2,"set":{"q":"An isosceles triangle with sides of length 1, 1, and √3 is inscribed inside of a circle. In degrees, what is the measure of the minor arc intercepted by one of the two base angles?"}},
+{"i":46387,"m":2,"set":{"q":"An isosceles triangle with sides of length 1, 1, and sqrt(3) is inscribed inside of a circle. In degrees, what is the measure of the minor arc intercepted by one of the two base angles?"}},
 {"i":46388,"m":3,"set":{"q":"Which of the following is equivalent to the p-adic valuation, v_p(x^n - y^n) for all odd primes p that divide x − y but neither x nor y?","c.W":"v_p(x - y) + v_p(n)","c.X":"v_p(x - y) - v_p(n)","c.Y":"v_p(x - y) * v_p(n)","c.Z":"v_p(x - y) / v_p(n)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46389,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46390,"m":5,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -152,7 +152,7 @@
 {"i":46522,"m":17,"set":{"a.ax":["left","toward the reactants","reverse direction","leftward"]}},
 {"i":46523,"m":18,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46524,"m":19,"set":{"q":"What astronomical objects, such as Type 1a supernovae and Cepheid variable stars, have known luminosities and can be used to determine cosmic distances based on their apparent brightness?"}},
-{"i":46525,"m":20,"set":{"a.t":"10√2"}},
+{"i":46525,"m":20,"set":{"a.t":"10sqrt(2)"}},
 {"i":46526,"m":21,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46527,"m":22},
 {"i":46528,"m":23},
@@ -199,7 +199,7 @@
 {"i":46567,"m":20},
 {"i":46568,"m":21,"set":{"q":"A force due to gravity is applied perpendicular to an axis at distance R as a result of a block of mass M hanging from a wheel, enacting a torque of magnitude MgR upon the wheel-block system. The block is then removed, but a torque of the same magnitude is still applied to the axis. Which of the following statements correctly describes the effect that this change has on the angular acceleration of the wheel?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46569,"m":22,"set":{"q":"If A star B = A × B − 1, what is the value of 3 star (4 star 5)?"}},
-{"i":46570,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":12,"q":"Let f(x) = (x-2)^2 + 5 and g(x) = √x. What is f(g(4)) - g(f(4))?","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]},
+{"i":46570,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":12,"q":"Let f(x) = (x-2)^2 + 5 and g(x) = sqrt(x). What is f(g(4)) - g(f(4))?","a":true,"a.t":"2"},"order":["s","f","qt","n","q","a"]},
 {"i":46571,"m":24},
 {"i":46572,"m":25,"set":{"a.ax":["central dogma of molecular biology"]}},
 {"i":46573,"m":26},
@@ -253,7 +253,7 @@
 {"i":46620,"m":30,"set":{"a.ax":["140 m/s"]}},
 {"i":46621,"m":31,"set":{"a.ax":["32 kg m^2"]}},
 {"i":46622,"m":32},
-{"i":46623,"m":33,"set":{"q":"Which of the following is equivalent to e^(i*π/6)?","c.W":"1/2 + i*√3/2","c.X":"1/2 - i*√3/2","c.Y":"√3/2 + i/2","c.Z":"√3/2 - i/2","a.t":"√3/2 + i/2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":46623,"m":33,"set":{"q":"Which of the following is equivalent to e^(i*π/6)?","c.W":"1/2 + i*sqrt(3)/2","c.X":"1/2 - i*sqrt(3)/2","c.Y":"sqrt(3)/2 + i/2","c.Z":"sqrt(3)/2 - i/2","a.t":"sqrt(3)/2 + i/2"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46624,"m":34,"set":{"q":"To what type of codons do release factors bind?","a.ax":["termination codons"]}},
 {"i":46625,"m":35,"set":{"a.ax":["phalanx"]}},
 {"i":46626,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -320,7 +320,7 @@
 {"i":46685,"m":9,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46686,"m":10,"set":{"a.ax":["change in momentum","momentum change","change of momentum"]}},
 {"i":46687,"m":11,"set":{"q":"After water crosses its critical point, it forms a special phase of matter in which the liquid and gas phases are indistinguishable. What is the name of this type of fluid?"}},
-{"i":46688,"m":12,"set":{"a.t":"√5"}},
+{"i":46688,"m":12,"set":{"a.t":"sqrt(5)"}},
 {"i":46689,"m":13},
 {"i":46690,"m":14,"set":{"q":"Identify all of the following 3 molecules that serve as second-messengers in signal transduction: 1) cAMP 2) IP3 3) Ca^(2+)"}},
 {"i":46691,"m":15,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -338,7 +338,7 @@
 {"i":46703,"m":27,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46704,"m":28,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46705,"m":29},
-{"i":46706,"m":30,"set":{"a.t":"√2"}},
+{"i":46706,"m":30,"set":{"a.t":"sqrt(2)"}},
 {"i":46707,"m":31},
 {"i":46708,"m":32},
 {"i":46709,"m":33},
@@ -353,7 +353,7 @@
 {"i":46718,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":21,"q":"If described using mineralogy terms, what type of luster would the cornea have?","a":true,"a.t":"Vitreous","a.ac":["Glassy"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":46719,"m":0,"set":{"a.ax":["quantum mechanical tunneling","barrier penetration","tunnel effect","tunneling","tunnelling","barrier tunneling"]}},
-{"i":46720,"m":1,"set":{"a.t":"8√3"}},
+{"i":46720,"m":1,"set":{"a.t":"8sqrt(3)"}},
 {"i":46721,"m":2,"set":{"q":"In line segment AB, point A has coordinates (3, -2), and the midpoint of AB has coordinates (-9, 4). What are the coordinates of B?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46722,"m":3,"set":{"a.ax":["360 dollars"]}},
 {"i":46723,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -365,7 +365,7 @@
 {"i":46729,"m":10,"set":{"a.ax":["first power"]}},
 {"i":46730,"m":11},
 {"i":46731,"m":12,"set":{"q":"What are the dimensions of a matrix with 6 entries and first row 4, -2?","a.ax":["3x2","3 x 2","3 rows by 2 columns"],"a.rj":["2 by 3"]}},
-{"i":46732,"m":13,"set":{"q":"What is the set of solutions to the inequality √(x - 6) < 3?","c.W":"[6, 15]","c.X":"(6, 15]","c.Y":"[6, 15)","c.Z":"(6, 15)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":46732,"m":13,"set":{"q":"What is the set of solutions to the inequality sqrt(x - 6) < 3?","c.W":"[6, 15]","c.X":"(6, 15]","c.Y":"[6, 15)","c.Z":"(6, 15)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46733,"m":14,"set":{"a.ax":["triploid endosperm"]}},
 {"i":46734,"m":15,"set":{"q":"In contrast to Osteichthyes that have bony skeletons, what class of fishes includes sharks and rays and possesses skeletons made of cartilage?","a.ac":["cartilaginous fishes","chondrichthyans"],"a.ax":["CONDRICHTHYANS"]}},
 {"i":46735,"m":16,"set":{"q":"Water and ethanol form a minimum-boiling example of what special type of mixture that has a constant boiling point and weaker intermolecular forces than either of its components?","a.ax":["azeotropic mixture","minimum boiling azeotrope"]}},
@@ -420,7 +420,7 @@
 [
 {"i":71207,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":2,"q":"What sulfide mineral is the most common ore of lead?","a":true,"a.t":"Galena","a.ac":["pbs"]},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":71249,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":2,"q":"Varyan draws 3 circles of radius 2, with one centered at the point (0,0), another centered at the point (2,0), and the third centered at the point (1, √3). What is the area of the region overlapped by all 3 circles?","a":true,"a.t":"2π - 2√3","a.ac":["2pi - 2√3"]},"order":["s","f","qt","n","q","a"]}],
+{"i":71249,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":2,"q":"Varyan draws 3 circles of radius 2, with one centered at the point (0,0), another centered at the point (2,0), and the third centered at the point (1, sqrt(3)). What is the area of the region overlapped by all 3 circles?","a":true,"a.t":"2π - 2sqrt(3)","a.ac":["2pi - 2sqrt(3)"]},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":71159,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":3,"q":"Which of the following elements is present in the highest mass in the human body?","c":true,"c.W":"Hydrogen","c.X":"Carbon","c.Y":"Oxygen","c.Z":"Nitrogen","a":true,"a.t":"Oxygen","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
