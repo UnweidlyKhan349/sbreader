@@ -531,41 +531,12 @@
     resultsEl.innerHTML = '';
     if (!pageItems.length) {
       resultsEl.innerHTML = '<div class="empty-state">No questions match these filters. Try widening your search.</div>';
-      if (state.search && !state.exactAnswer) suggestSearch(resultsEl);
     } else {
       pageItems.forEach((q) => resultsEl.appendChild(renderCard(q)));
     }
 
     renderPagination(totalPages);
     updateAddress();
-  }
-
-  // "Did you mean photosynthesis?" when a search finds nothing and a word of
-  // it is nowhere in the bank. Pressing it makes that search.
-  function suggestSearch(resultsEl) {
-    const box = resultsEl.firstElementChild;
-    SBData.searchSuggestion(state.search).then((better) => {
-      if (!better || !box.isConnected) return; // another search was made meanwhile
-      const found = findMatches(better, '').length;
-      if (!found) return;
-      const line = document.createElement('p');
-      line.className = 'mt-2 mb-0';
-      line.id = 'didYouMean';
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'btn btn-link p-0 align-baseline fw-bold';
-      btn.textContent = better;
-      btn.addEventListener('click', () => {
-        state.search = better;
-        ui.searchBox.value = better;
-        state.page = 1;
-        historyMode = 'push';
-        render();
-        ui.searchBox.focus({ preventScroll: true });
-      });
-      line.append('Did you mean ', btn, `? (${found} result${found === 1 ? '' : 's'})`);
-      box.appendChild(line);
-    });
   }
 
   // Changes page from the pager under the results and, as on QB Reader,
@@ -655,19 +626,19 @@
     // Marked only where the search looked (the question text, or the
     // answer); a phrase as a whole when word order counts.
     const where = { question: [...card.querySelectorAll('.q-text, .choices')], answer: [...card.querySelectorAll('.a-text')] }[state.searchType] || [card];
-    const parts = SBData.searchParts(state.search, state.ignoreWordOrder);
-    where.forEach((root) => highlightMatches(root, parts, state.exactWords));
+    const terms = (state.ignoreWordOrder ? SBData.searchWords(state.search) : [SBData.searchPhrase(state.search)].filter(Boolean)).flatMap(SBData.rootForms);
+    where.forEach((root) => highlightMatches(root, terms, state.exactWords));
     return card;
   }
 
-  // Wraps every occurrence of each part of the search (a word, or a whole
-  // phrase) in a <mark>, compared as the search compares them
-  // (SBData.searchHits); only whole words when `exact`.
+  // Wraps every occurrence of each search term (a word, or the whole
+  // phrase) in a <mark>, compared as the search compares them (SBData.searchFold:
+  // no case, accents or curly quotes); only whole words when `exact`.
   // Works on the rendered DOM's text nodes rather than the HTML string, so
   // the <sup>/<sub> math markup and escaped characters stay intact. Buttons
   // are skipped (their labels aren't searched).
-  function highlightMatches(root, parts, exact) {
-    if (!parts.length) return;
+  function highlightMatches(root, words, exact) {
+    if (!words.length) return;
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
       acceptNode: (n) => (n.parentElement.closest('button')
         ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT),
@@ -676,10 +647,16 @@
     while (walker.nextNode()) nodes.push(walker.currentNode);
     nodes.forEach((node) => {
       const text = node.nodeValue;
-      // Every match of every part, sorted, with overlapping ones merged
+      const lower = SBData.searchFold(text);
+      // Every match of every word, sorted, with overlapping ones merged
       // ("sod" and "sodium" both hitting "sodium" give one mark).
-      const hits = SBData.searchHits(text, parts, exact);
+      const hits = [];
+      words.forEach((w) => {
+        const next = exact ? (from) => SBData.wholeWordIndex(lower, w, from) : (from) => lower.indexOf(w, from);
+        for (let idx = next(0); idx !== -1; idx = next(idx + 1)) hits.push([idx, idx + w.length]);
+      });
       if (!hits.length) return;
+      hits.sort((a, b) => a[0] - b[0]);
       const ranges = [hits[0]];
       hits.slice(1).forEach(([start, end]) => {
         const prev = ranges[ranges.length - 1];
@@ -700,8 +677,6 @@
       node.parentNode.replaceChild(frag, node);
     });
   }
-
-
 
   init();
 })();

@@ -671,6 +671,25 @@ test('a link to a room that doesn\'t exist says so in a popup, as QB Reader does
   await ctx.close();
 });
 
+// Pressing Votekick shuts the menu, and its arrow with it: the arrow kept its
+// outline once the "answered a question correctly" message was closed.
+test("the arrow beside a player isn't left outlined after Votekick's message is closed", async () => {
+  const ctx = await newContext(browser);
+  const r = room();
+  const a = await joinRoom(ctx, server.url, r);
+  const g = await joinRoom(ctx, server.url, r);
+  const aName = await a.evaluate(() => document.getElementById('mpUsername').value);
+  const row = g.locator('.mp-player-row:not(.user-score):visible', { hasText: aName }).first();
+  await row.locator('[data-sb-dropdown]').click();
+  await row.locator('[data-votekick]').click();
+  await g.locator('#alert-modal-close').click();
+  await g.locator('#alert-modal').waitFor({ state: 'hidden' });
+  await g.mouse.move(2, 2);
+  const arrow = await row.locator('[data-sb-dropdown]').evaluate((b) => ({ open: b.classList.contains('show'), said: b.getAttribute('aria-expanded'), border: getComputedStyle(b).borderTopColor }));
+  assert.deepStrictEqual(arrow, { open: false, said: 'false', border: 'rgba(0, 0, 0, 0)' });
+  await ctx.close();
+});
+
 test('a vote kick without enough votes runs out, the room hears so, and a new one can be started', async () => {
   const ctx = await newContext(browser);
   await ctx.addInitScript(() => { window.__VOTEKICK_OPEN_MS = 3000; }); // 30 seconds on the site

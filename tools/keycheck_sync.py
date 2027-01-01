@@ -38,10 +38,5 @@ def rewrite(path, keep, extra=()):
 for name in ('source-subjects.json', 'subject-overrides.json'):
     print(name, 'dropped', rewrite(R + 'data/' + name, lambda k, v: k in ids))
 pairs = [tuple(map(int, a.split('='))) for a in sys.argv[1:]]
-# An older alias of a copy that is now removed too follows it to the kept question
-known = {int(k) for k, _ in pairs}
-kept = dict(pairs)
-older = json.load(open(R + 'data/bank/aliases.json'))
-pairs += [(int(k), kept[v]) for k, v in older.items() if v in kept and int(k) not in known]
 print('aliases.json dropped', rewrite(R + 'data/bank/aliases.json', lambda k, v: v in ids and k not in ids, pairs), 'added', len(pairs))
 print('bank', len(ids))

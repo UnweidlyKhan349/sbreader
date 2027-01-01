@@ -267,19 +267,15 @@ test('search matches every word in what a card shows, ignoring case, order, acce
     .replace(/[‐‑‒–—−]/g, '-').replace(/[     ]/g, ' ').toLowerCase().replace(/\s+/g, ' ');
   const fields = (q) => [q.question, ...Object.values(q.choices || {}), q.answer.text, ...(q.answer.accept || []), ...(q.answer.reject || []), q.tournament].filter(Boolean);
   const folded = new Map(questions.map((q) => [q, fields(q).map(fold).flatMap((f) => [f, plain(f)])]));
-  // (a word with a hyphen or an apostrophe counts without it too)
-  const joinedWords = (f) => f.split(/[^\p{L}\p{N}'-]+/u).filter((w) => /[\p{L}\p{N}][-'][\p{L}\p{N}]/u.test(w) && /\p{L}{3}/u.test(w)).map((w) => w.replace(/[-']/g, ''));
-  const joined = new Map(questions.map((q) => [q, folded.get(q).flatMap(joinedWords)]));
-  const forms = (w) => (/\p{L}{3}/u.test(w) ? [w, w.replace(/'/g, '')] : [w]);
   const esc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const wordRe = (w) => new RegExp((/^[\p{L}\p{N}]/u.test(w) ? '(?<![\\p{L}\\p{N}])' : '') + esc(w) + (/[\p{L}\p{N}]$/u.test(w) ? '(?![\\p{L}\\p{N}])' : ''), 'u');
   // (A few searches of each kind: the small cases are in search.test.js.)
   for (const search of ['MIT 2025', 'x^2', 'aves 2025 photosynthesis', 'chloride  sodium', 'schrodinger', "hooke's law", 'p waves', 'ksp']) {
     const words = fold(search.trim()).split(/\s+/);
-    const expected = questions.filter((q) => words.every((w) => forms(w).some((v) => [...folded.get(q), ...joined.get(q)].some((f) => f.includes(v))))).map((q) => q.id);
+    const expected = questions.filter((q) => words.every((w) => folded.get(q).some((f) => f.includes(w)))).map((q) => q.id);
     assert.deepStrictEqual(SBData.filterQuestions({ search }).map((q) => q.id), expected, search);
-    const res = words.map((w) => forms(w).map(wordRe));
-    const exact = questions.filter((q) => res.every((re) => re.some((r) => [...folded.get(q), ...joined.get(q)].some((f) => r.test(f))))).map((q) => q.id);
+    const res = words.map(wordRe);
+    const exact = questions.filter((q) => res.every((re) => folded.get(q).some((f) => re.test(f)))).map((q) => q.id);
     assert.deepStrictEqual(SBData.filterQuestions({ search, exactWords: true }).map((q) => q.id), exact, `${search} (exact words)`);
     assert.ok(exact.length <= expected.length);
   }
@@ -384,11 +380,9 @@ test('a practice set holds no word-for-word copy of a tournament question or of 
   const { questions, meta } = loadCorpus();
   const practice = new Set(meta.tournaments.filter((t) => t.kind === 'practice').map((t) => t.slug));
   assert.ok(practice.size >= 10);
-  // Case, spacing and punctuation aside ("4M" and "4M.", "20^(th)" and "20th": since December 30, 2026);
-  // never a math sign or a number; choices included.
+  // Case, spacing and punctuation aside; never a math sign or a number; choices included.
   const key = (q) => (q.question + ' | ' + ['W', 'X', 'Y', 'Z'].map((L) => (q.choices || {})[L] || '').join(' | ')).toLowerCase()
-    .replace(/[\u2212\u2013]/g, '-').replace(/\^\((st|nd|rd|th)\)/g, '$1').replace(/([a-z])-(?=[a-z])/g, '$1')
-    .replace(/\.(?!\d)/g, '').replace(/[^a-z0-9+\-=<>^/*.%\u221a\u221b\u03c0|]+/g, '');
+    .replace(/[\u2212\u2013]/g, '-').replace(/[^a-z0-9+\-=<>^/*.%\u221a\u03c0 ]+/g, ' ').replace(/\s+/g, ' ').trim();
   const seen = new Map();
   for (const q of questions) { const k = key(q); if (k.length < 20) continue; if (!seen.has(k)) seen.set(k, []); seen.get(k).push(q); }
   const copies = [];

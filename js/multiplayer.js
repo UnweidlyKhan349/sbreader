@@ -600,7 +600,11 @@
           if (!b) return;
           b.addEventListener('click', (e) => {
             e.stopPropagation();
-            item.querySelector('.dropdown-menu').classList.remove('show');
+            // The arrow loses its outline with the menu (until December 31,
+            // 2026 it kept it, seen once a pop-up opened from here closed).
+            ddMenu.classList.remove('show');
+            toggle.classList.remove('show');
+            toggle.setAttribute('aria-expanded', 'false');
             fn();
           });
         };

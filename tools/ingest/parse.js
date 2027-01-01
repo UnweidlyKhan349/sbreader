@@ -190,29 +190,19 @@ function parsePacketText(text, opts = {}) {
 
 // isobowl's round records (fetch.js: isobowl-<slug>.json) -> { round number: records }.
 function latexToText(s) {
-  let t = String(s || '')
+  return String(s || '')
     .replace(/\$\$?([^$]*)\$\$?/g, '$1')
-    // a function in pieces: "\begin{cases} a & if x<1 \\ b & if x\geq 1 \end{cases}"
-    .replace(/\\begin\{cases\}([\s\S]*?)\\end\{cases\}/g, (_, rows) => rows.split(/\\\\/).map((r) => r.replace(/&/g, ' ').replace(/\s+/g, ' ').trim()).filter(Boolean).join('; '))
     .replace(/\\(?:mathrm|text|operatorname)\{([^{}]*)\}/g, '$1')
-    // an exponent of several characters first, so a fraction or root holding
-    // one has no braces left inside it: \frac{4^{19}-1}{19}
     .replace(/\\frac\{(\w+)\}\{(\w+)\}/g, '$1/$2')
     .replace(/\\sqrt\{(\w+)\}/g, '√$1')
-    .replace(/\^([+-])/g, '^($1)');
-  for (let last = null; last !== t;) {
-    last = t;
-    t = t.replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g, '($1)/($2)')
-      .replace(/\\sqrt\{([^{}]*)\}/g, '√($1)')
-      .replace(/\^\{([^{}]*)\}/g, '^($1)').replace(/_\{([^{}]*)\}/g, '_($1)');
-  }
-  return t
+    .replace(/\^([+-])/g, '^($1)')
+    .replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g, '($1)/($2)')
+    .replace(/\\sqrt\{([^{}]*)\}/g, '√($1)')
     .replace(/\\(alpha|beta|gamma|delta|theta|lambda|mu|pi|sigma|omega|Delta|Omega|phi|rho|tau|epsilon)/g, (_, g) => ({ alpha: 'α', beta: 'β', gamma: 'γ', delta: 'δ', theta: 'θ', lambda: 'λ', mu: 'μ', pi: 'π', sigma: 'σ', omega: 'ω', Delta: 'Δ', Omega: 'Ω', phi: 'φ', rho: 'ρ', tau: 'τ', epsilon: 'ε' }[g]))
-    .replace(/\\(arcsin|arccos|arctan|sin|cos|tan|ln|log|exp)\b\s*/g, '$1 ')
+    .replace(/\\(sin|cos|tan|ln|log|exp)\b\s*/g, '$1 ')
     .replace(/\\(cdot|times)/g, (_, x) => (x === 'cdot' ? '·' : '×'))
-    .replace(/\\(?:rightleftharpoons|leftrightarrow)\b/g, '⇌').replace(/\\(?:rightarrow|to)\b/g, '→')
-    .replace(/\\langle\s*/g, '⟨').replace(/\s*\\rangle/g, '⟩')
-    .replace(/\\(?:leq|le)\b/g, '≤').replace(/\\(?:geq|ge)\b/g, '≥').replace(/\\infty/g, '∞')
+    .replace(/\\(le|leq)/g, '≤').replace(/\\(ge|geq)/g, '≥').replace(/\\infty/g, '∞')
+    .replace(/\^\{([^{}]*)\}/g, '^($1)').replace(/_\{([^{}]*)\}/g, '_($1)')
     .replace(/\\(left|right|,|;|!|text|mathrm)/g, '').replace(/[{}]/g, '');
 }
 function parseIsobowl(data) {
@@ -235,7 +225,8 @@ function parseIsobowl(data) {
       }
       if (x.accept) rec.a.ac = String(x.accept).split(/\s*;\s*/).map((y) => clean(latexToText(y))).filter(Boolean);
       if (x.subject) rec.ps = String(x.subject).replace(/_/g, ' ');
-      rec.raw = { q: asPrinted(latexToText(x.questionText)), a: asPrinted(latexToText(x.answerText)), items: x.possibleChoices ? asPrinted(latexToText(x.possibleChoices)) : '', accept: asPrinted(latexToText(x.accept)), reject: asPrinted(latexToText(x.doNotAccept)), note: '' };
+      // (isobowl keeps the letter in a field of its own; its packets print it: "ANSWER: Y) PARASITIC PLANT")
+      rec.raw = { q: asPrinted(latexToText(x.questionText)), a: (mc && x.correctChoice && !/^\(?[WXYZ]\s*[).:]/i.test(String(x.answerText || '').trim()) ? x.correctChoice + ') ' : '') + asPrinted(latexToText(x.answerText)), items: x.possibleChoices ? asPrinted(latexToText(x.possibleChoices)) : '', accept: asPrinted(latexToText(x.accept)), reject: asPrinted(latexToText(x.doNotAccept)), note: '' };
       if (mc) rec.raw.c = { W: asPrinted(latexToText(x.choiceW)), X: asPrinted(latexToText(x.choiceX)), Y: asPrinted(latexToText(x.choiceY)), Z: asPrinted(latexToText(x.choiceZ)) };
       if (x.doNotAccept) rec.a.rj = String(x.doNotAccept).split(/\s*;\s*/).map((y) => clean(latexToText(y))).filter(Boolean);
       return rec;

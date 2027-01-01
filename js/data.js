@@ -287,9 +287,10 @@
   // (case, hyphens and spacing ignored). Number-only and "identify all"
   // answers ("2", "1 AND 3", "ALL", "NONE"), and numbers with a unit, get
   // no key: they'd top every
-  // list without saying anything.
+  // list without saying anything. A root a packet types as "sqrt(3)" is √3
+  // here, or "Sqrt" would be math's most frequent answer.
   function answerHead(q) {
-    const t = String(answerDisplayText(q) || '').split(/[([]/)[0];
+    const t = String(answerDisplayText(q) || '').replace(/sqrt\s*\(\s*(\d+|[a-z])\s*\)/gi, '√$1').replace(/\s?sqrt\s*(?=[\d([])/gi, '√').split(/[([]/)[0];
     return t.replace(/\s+/g, ' ').trim().replace(/[.;,:]+$/, '').trim();
   }
   function answerKey(q) {
@@ -1558,231 +1559,15 @@
   SBData.SEARCH_TYPES = ['all', 'question', 'answer'];
   SBData.searchMatcher = function (search, ignoreWordOrder, searchType, exactWords) {
     const type = SBData.SEARCH_TYPES.includes(searchType) ? searchType : 'all';
-    const parts = SBData.searchParts(search, ignoreWordOrder);
-    return parts.length ? (q) => { const text = searchText(q, type); return parts.every((p) => partFound(text, p, exactWords)); } : null;
-  };
-
-  // What a search looks for: each word on its own and each "quoted phrase"
-  // as a whole; with ignoreWordOrder false, all of it as one phrase.
-  SBData.searchParts = function (search, ignoreWordOrder) {
-    const all = SBData.searchPhrase(search);
-    if (!all) return [];
-    const parts = [];
-    const add = (text, phrase) => {
-      const t = text.trim();
-      if (t && !parts.some((p) => p.text === t)) parts.push(searchPart(t, phrase));
-    };
+    const hasOne = exactWords ? (text, term) => SBData.wholeWordIndex(text, term, 0) !== -1 : (text, term) => text.includes(term);
+    const has = (text, forms) => forms.some((f) => hasOne(text, f));
     if (ignoreWordOrder === false) {
-      // (the quotation marks of a phrase inside it are only marks)
-      add(/^"[^"]*"?$/.test(all) && all.length > 1 ? all.replace(/"/g, '') : all, true);
-      return parts;
+      const phrase = SBData.searchPhrase(search);
+      const forms = SBData.rootForms(phrase);
+      return phrase ? (q) => has(searchText(q, type), forms) : null;
     }
-    // A mark that opens a word opens a phrase, closed or not yet closed; one
-    // after a digit (5") or inside a word is only a character.
-    const rest = all.replace(/(^| )"([^"]+)("(?= |$)|$)/g, (m, space, phrase) => { add(phrase, true); return ' '; });
-    rest.split(' ').forEach((w) => { if (w !== '"' && w !== '""') add(w, false); });
-    return parts;
-  };
-
-  // The ways of writing one word that count as the same (since December 31,
-  // 2026). An apostrophe may be left out ("newtons" is "newton's"), a hyphen
-  // may be a space or nothing ("x-ray", "x ray", "xray"), and British and
-  // American spellings are one ("sulphur", "sulfur"). A word that has none of
-  // these is only itself. (The forms a text's own hyphens and apostrophes
-  // give are added to its search text: see searchText.)
-  const SPELLINGS = [['sulph', 'sulf'], ['aluminium', 'aluminum'], ['caesium', 'cesium'], ['haem', 'hem'], ['oestr', 'estr'], ['oesoph', 'esoph'],
-    ['oedema', 'edema'], ['palaeo', 'paleo'], ['faec', 'fec'], ['foet', 'fet'], ['paed', 'ped'], ['coeliac', 'celiac'], ['rrhoea', 'rrhea'], ['aetiolog', 'etiolog'],
-    ['anaesth', 'anesth'], ['leukaemia', 'leukemia'], ['anaemi', 'anemi'], ['fibre', 'fiber'], ['centre', 'center'], ['metre', 'meter'], ['litre', 'liter'],
-    ['theatre', 'theater'], ['mould', 'mold'], ['moult', 'molt'], ['plough', 'plow'], ['grey', 'gray'], ['artefact', 'artifact'], ['analogue', 'analog'],
-    ['colour', 'color'], ['tumour', 'tumor'], ['vapour', 'vapor'], ['behaviour', 'behavior'], ['odour', 'odor'], ['favour', 'favor'], ['harbour', 'harbor'],
-    ['flavour', 'flavor'], ['labour', 'labor'], ['neighbour', 'neighbor'], ['humour', 'humor'], ['polymeris', 'polymeriz'], ['ionis', 'ioniz'], ['oxidis', 'oxidiz'],
-    ['crystallis', 'crystalliz'], ['fertilis', 'fertiliz'], ['organis', 'organiz'], ['hybridis', 'hybridiz'], ['polaris', 'polariz'], ['magnetis', 'magnetiz'],
-    ['vaporis', 'vaporiz'], ['neutralis', 'neutraliz'], ['catalys', 'catalyz'], ['hydrolys', 'hydrolyz'], ['analyse', 'analyze'], ['tunnell', 'tunnel'], ['modell', 'model'],
-    ['labell', 'label'], ['travell', 'travel']];
-  // Only at the start of a word where the American form is a piece of many
-  // others ("hem" is in "them", "fet" in "safety").
-  const SPELLING_AT_START = new Set(['haem', 'oestr', 'oesoph', 'faec', 'foet', 'paed', 'aetiolog', 'grey', 'ionis', 'labour', 'mould', 'organis', 'polaris']);
-  // "-is" words that aren't the British -ise ("polaris" the star, "organism",
-  // "hydrolysis") are left alone, and so are "gray" the unit's plurals.
-  const NOT_BRITISH = /^(?:polaris|organisms?|analysis|\w*(?:lysis|lyst|lysts|lytic|isms?|ists?))$/;
-  function spellingsOf(w) {
-    if (w.length < 4 || NOT_BRITISH.test(w)) return [w];
-    const out = [w];
-    for (const [uk, us] of SPELLINGS) {
-      const start = SPELLING_AT_START.has(uk);
-      for (const [from, to] of [[uk, us], [us, uk]]) {
-        const at = w.indexOf(from);
-        if (at === -1 || (start && at > 0) || (to.startsWith(from) && w.startsWith(to, at))) continue;
-        const v = w.slice(0, at) + to + w.slice(at + from.length);
-        if (!NOT_BRITISH.test(v) && !out.includes(v)) out.push(v);
-      }
-    }
-    return out;
-  }
-  // A hyphen between two words (or a word and a number), not a minus sign:
-  // one side has three letters or more ("x-ray", "carbon-14", not "x-y").
-  const COMPOUND = /[\p{L}\p{N}]+(?:[-'][\p{L}\p{N}]+)+/gu;
-  const compound = (w) => /^[\p{L}\p{N}]+(?:[-'][\p{L}\p{N}]+)*'?$/u.test(w) && /\p{L}{3}/u.test(w);
-  const quoteRe = (t) => t.replace(/[.*+?^${}()|[\]\\\/]/g, '\\$&');
-  // A root's ways of being typed: "4/√3", "4/sqrt(3)", "4/sqrt3" (since
-  // January 1, 2027; each question shows the one its packet uses).
-  function rootForms(w) {
-    if (!/√|sqrt(?![a-z])/.test(w)) return [w];
-    const sign = w.replace(/sqrt\((\d+(?:\.\d+)?|[a-zα-ω])\)/g, '√$1').replace(/sqrt(?![a-z])/g, '√');
-    return [...new Set([w, sign, sign.replace(/√(\d+(?:\.\d+)?|[a-zα-ω])/g, 'sqrt($1)').replace(/√/g, 'sqrt'), sign.replace(/√/g, 'sqrt')])];
-  }
-  function wordPattern(w) {
-    const roots = rootForms(w);
-    if (roots.length > 1) return `(?:${roots.sort((a, b) => b.length - a.length).map(quoteRe).join('|')})`;
-    if (!compound(w)) return quoteRe(w);
-    return w.split('-').map((piece) => {
-      const bare = piece.replace(/'/g, '');
-      // a hyphen or an apostrophe the player left out may stand anywhere in
-      // it: "xray" for "X-ray", "newtons" for "Newton's"
-      const forms = spellingsOf(bare).map((f) => (f.length >= 4 ? f.split('').join("[-']?") : f));
-      return forms.length > 1 ? `(?:${forms.join('|')})` : forms[0];
-    }).join('[- ]?');
-  }
-  // The spellings of `w` that count only where a word starts: "hem" for
-  // "haem", or "haem" would find every "them".
-  const startSpellings = (w) => (SPELLINGS.some(([uk]) => SPELLING_AT_START.has(uk) && w.startsWith(uk)) ? spellingsOf(w).filter((v) => v !== w) : []);
-  function searchPart(text, phrase) {
-    // (the one compound as often written apart as with its hyphen)
-    const words = text.split(' ').map((w) => w.replace(/^xray(?=s?$)/, 'x-ray'));
-    const part = { text, phrase: phrase && words.length > 1, words: words.map((w) => {
-      if (/√|sqrt/.test(w) || !compound(w)) return rootForms(w);
-      const bare = w.replace(/'/g, '');
-      const forms = new Set([w, ...spellingsOf(bare)]);
-      if (w.includes('-')) { forms.add(bare.replace(/-/g, '')); forms.add(bare.replace(/-/g, ' ')); }
-      return [...forms];
-    }) };
-    part.atStart = new Set(words.flatMap(startSpellings));
-    // Between two words of a phrase: a space or a hyphen, and the 's or the
-    // apostrophe the first may have been typed without ("newton second law").
-    const pattern = words.map(wordPattern).join("(?:'s?)?[- ]\"?");
-    // Only a word with other ways to write it needs a pattern; the rest are
-    // looked for as they are.
-    part.pattern = part.phrase || part.words[0].length > 1 || /^\p{L}{4,}$/u.test(text) ? pattern : null;
-    return part;
-  }
-  // A short first piece ("x ray") has to start its word, or "matrix ray"
-  // would have it.
-  const shortStart = (term) => /^[\p{L}\p{N}]{1,2} /u.test(term);
-  function partFound(text, part, exactWords) {
-    const has = (term) => (exactWords ? SBData.wholeWordIndex(text, term, 0) !== -1 : shortStart(term) || part.atStart.has(term) ? SBData.wholeWordIndex(text, term, 0, true) !== -1 : text.includes(term));
-    if (!part.words.every((forms) => forms.some(has))) return false;
-    return !part.phrase || nextMatch(text, part, 0, exactWords) !== null;
-  }
-  // Where `part` next stands in folded `text`, at or after `from`:
-  // [start, end], or null. (The highlighter's and a phrase's search.)
-  function nextMatch(text, part, from, exactWords) {
-    if (!part.pattern) {
-      const i = exactWords ? SBData.wholeWordIndex(text, part.text, from) : text.indexOf(part.text, from);
-      return i === -1 ? null : [i, i + part.text.length];
-    }
-    if (!part.re) part.re = new RegExp(part.pattern, 'gu');
-    const re = part.re;
-    re.lastIndex = from;
-    for (let m = re.exec(text); m; re.lastIndex = m.index + 1, m = re.exec(text)) {
-      const end = m.index + m[0].length;
-      const startOk = !(exactWords || shortStart(m[0]) || part.atStart.has(m[0])) || !WORD_CHAR.test(m[0][0]) || !WORD_CHAR.test(text[m.index - 1] || '');
-      const endOk = !exactWords || !WORD_CHAR.test(m[0][m[0].length - 1]) || !WORD_CHAR.test(text[end] || '');
-      if (startOk && endOk && m[0]) return [m.index, end];
-    }
-    return null;
-  }
-  // "Did you mean": the search with each word that is nowhere in the bank
-  // put as the nearest word that is ("photosythesis" as "photosynthesis",
-  // "sodiumchloride" as "sodium chloride"). Resolves to the new search, or
-  // null when every word is a word of the bank or one has nothing near it. The
-  // bank's words are counted the first time, in short slices as
-  // searchReady does, and only once somebody's search has found nothing.
-  let vocabulary = null;
-  function countWords() {
-    vocabulary = vocabulary || new Promise((resolve) => {
-      const qs = SBData.questions || [];
-      const counts = new Map();
-      let i = 0;
-      const step = () => {
-        const until = performance.now() + 30;
-        while (i < qs.length && performance.now() < until) {
-          for (const end = Math.min(qs.length, i + 50); i < end; i++) {
-            for (const w of new Set(SBData.searchFold(`${qs[i].question} ${qs[i].choices ? Object.values(qs[i].choices).join(' ') : ''} ${qs[i].answer.text}`).match(/[a-z]{3,}/g) || [])) counts.set(w, (counts.get(w) || 0) + 1);
-          }
-        }
-        if (i < qs.length) setTimeout(step); else resolve(counts);
-      };
-      step();
-    });
-    return vocabulary;
-  }
-  // Letters added, left out, changed or two swapped, up to `most`; more is
-  // most + 1.
-  function slips(a, b, most) {
-    if (Math.abs(a.length - b.length) > most) return most + 1;
-    let before = [], last = Array.from({ length: b.length + 1 }, (_, j) => j);
-    for (let i = 1; i <= a.length; i++) {
-      const row = [i];
-      let least = i;
-      for (let j = 1; j <= b.length; j++) {
-        let d = Math.min(last[j] + 1, row[j - 1] + 1, last[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
-        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d = Math.min(d, before[j - 2] + 1);
-        row.push(d);
-        if (d < least) least = d;
-      }
-      if (least > most) return most + 1;
-      before = last; last = row;
-    }
-    return last[b.length];
-  }
-  SBData.nearestWord = function (word, counts) {
-    const most = word.length < 7 ? 1 : word.length < 12 ? 2 : 3;
-    let best = null;
-    counts.forEach((n, w) => {
-      // (a word the bank has once or twice may be a slip itself)
-      if (n < 3 || w.length < 4) return;
-      const d = slips(word, w, best ? Math.min(most, best.d) : most);
-      if (d > most) return;
-      const first = w[0] === word[0] ? 0 : 1;
-      if (!best || d < best.d || (d === best.d && (first < best.first || (first === best.first && n > best.n)))) best = { w, d, first, n };
-    });
-    if (best) return best.w;
-    let split = null;
-    for (let i = 3; i <= word.length - 3; i++) {
-      const n = Math.min(counts.get(word.slice(0, i)) || 0, counts.get(word.slice(i)) || 0);
-      if (n >= 3 && (!split || n > split.n)) split = { w: `${word.slice(0, i)} ${word.slice(i)}`, n };
-    }
-    return split && split.w;
-  };
-  SBData.searchSuggestion = function (search) {
-    const qs = SBData.questions || [];
-    const words = [...new Set(SBData.searchPhrase(search).match(/[a-z']{4,}/g) || [])];
-    let missing = words.filter((w) => {
-      const part = searchPart(w.replace(/^'+|'+$/g, '') || w, false);
-      return !qs.some((q) => partFound(searchText(q, 'all'), part, false));
-    });
-    if (!words.length) return Promise.resolve(null);
-    return countWords().then((counts) => {
-      // Every word is somewhere, but one only inside others ("gass" in
-      // "degassing"): that one is the slip.
-      if (!missing.length) missing = words.filter((w) => !((counts.get(w.replace(/'/g, '')) || counts.get(w.replace(/(?:'|([^s]))s$/, '$1').replace(/'/g, '')) || 0) >= 3));
-      if (!missing.length) return null;
-      let out = SBData.searchPhrase(search);
-      for (const w of missing) {
-        const near = SBData.nearestWord(w.replace(/'s?$/, '').replace(/'/g, ''), counts);
-        if (!near) return null;
-        out = out.split(w).join(near);
-      }
-      return out;
-    });
-  };
-
-  // Every place a search's parts stand in `text`, for marking them.
-  SBData.searchHits = function (text, parts, exactWords) {
-    const folded = SBData.searchFold(text);
-    const hits = [];
-    parts.forEach((p) => { for (let m = nextMatch(folded, p, 0, exactWords); m; m = nextMatch(folded, p, m[0] + 1, exactWords)) hits.push(m); });
-    return hits.sort((a, b) => a[0] - b[0]);
+    const words = SBData.searchWords(search).map(SBData.rootForms);
+    return words.length ? (q) => { const text = searchText(q, type); return words.every((w) => has(text, w)); } : null;
   };
 
   // Text as a search compares it: lowercased, with what a keyboard doesn't
@@ -1822,16 +1607,31 @@
     return searchKey(search || '').trim();
   };
 
+  // A search is a list of words, each of which must appear somewhere in the
+  // searched text; they needn't be next to each other or in the typed
+  // order. Folded, with repeats dropped.
+  SBData.searchWords = function (search) {
+    return Array.from(new Set(searchKey(search || '').split(' ').filter(Boolean)));
+  };
+
+  // A root's ways of being typed: "4/√3", "4/sqrt(3)", "4/sqrt3" (since
+  // January 1, 2027; each question shows the one its packet uses).
+  SBData.rootForms = function (w) {
+    if (!/√|sqrt(?![a-z])/.test(w)) return [w];
+    const sign = w.replace(/sqrt\((\d+(?:\.\d+)?|[a-zα-ω])\)/g, '√$1').replace(/sqrt(?![a-z])/g, '√');
+    return [...new Set([w, sign, sign.replace(/√(\d+(?:\.\d+)?|[a-zα-ω])/g, 'sqrt($1)').replace(/√/g, 'sqrt'), sign.replace(/√/g, 'sqrt')])];
+  };
+
   // Where `term` next stands in `text` as a whole word (or run of words), at
   // or after `from`: the character before it and the one after it aren't a
   // letter or a digit. -1 when it doesn't. An end of the term that isn't a
   // letter or digit itself ("(a)", "x^2 +") has nothing to check. Both are
-  // already folded. With startOnly, only its beginning has to be a word's.
+  // already folded.
   const WORD_CHAR = /[\p{L}\p{N}]/u;
-  SBData.wholeWordIndex = function (text, term, from, startOnly) {
+  SBData.wholeWordIndex = function (text, term, from) {
     if (!term) return -1;
     const startsWord = WORD_CHAR.test(term[0]);
-    const endsWord = !startOnly && WORD_CHAR.test(term[term.length - 1]);
+    const endsWord = WORD_CHAR.test(term[term.length - 1]);
     for (let i = text.indexOf(term, from || 0); i !== -1; i = text.indexOf(term, i + 1)) {
       const before = i > 0 ? text[i - 1] : '';
       const after = text[i + term.length] || '';
@@ -1866,18 +1666,6 @@
       text = fields.join('\0');
       const plain = fields.map(unmarkExponents).join('\0');
       if (plain !== text) text += '\0' + plain;
-      // Its hyphenated words and possessives also as one word, and without the
-      // 's: "xray", "newtons", "gaylussac" for "X-ray", "Newton's",
-      // "Gay-Lussac's".
-      if (/[-']/.test(text)) {
-        const joined = new Set();
-        for (const w of text.match(COMPOUND) || []) {
-          if (!/\p{L}{3}/u.test(w)) continue;
-          joined.add(w.replace(/[-']/g, ''));
-          if (w.includes('-') && /'s?$/.test(w)) joined.add(w.replace(/'s$/, '').replace(/[-']/g, ''));
-        }
-        if (joined.size) text += '\0' + [...joined].join('\0');
-      }
       texts[type] = text;
     }
     return text;
