@@ -1,14 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (Google Analytics, through Tag Manager): first thing in <head>, on every page. Not for a bot that claims to come from aocr.org (README, Google Analytics). -->
+<!-- Google tag (Google Analytics, through Tag Manager): first thing in <head>, on every page. -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MHDN9VXB"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  if (!/^https?:\/\/([^/]+\.)?aocr\.org(\/|$)/i.test(document.referrer)) {
-    document.head.appendChild(Object.assign(document.createElement('script'), { async: true, src: 'https://www.googletagmanager.com/gtm.js?id=GTM-MHDN9VXB' }));
-  }
 </script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -137,7 +135,7 @@
   <h4>How are answers graded?</h4>
   <p>Automatically, following Science Bowl conventions. If the grader gets one wrong, use <b>Toggle Correct</b> beside your answer (or q) to flip it.</p>
   <ul>
-    <li>Multiple choice: give the letter (W, X, Y or Z) or the exact text of the choice (a missing hyphen or 's is fine).</li>
+    <li>Multiple choice: give the letter (W, X, Y or Z) or the exact text of the choice.</li>
     <li>Short answer: capitalisation, punctuation and spacing don't matter, and the packet's "accept" and "do not accept" notes are followed.</li>
     <li>Numbers are compared whole, with their sign. Scientific notation can be typed as <code>3.2 x 10^23</code>, <code>3.2*10^23</code> or <code>3.2e23</code>; a decimal matches a fraction in lowest terms with the same value (<code>0.5</code> = <code>1/2</code>); units may be written out or abbreviated (<code>10 joules</code> = <code>10 J</code>).</li>
     <li>Before an answer is marked wrong, it gets a second look: <code>1.5</code> passes for <code>1.50</code> unless the question asks for significant figures or decimal places, <code>50%</code> for <code>1/2</code>, <code>1.2 kPa</code> for <code>1200</code> pascals, <code>co2</code> for carbon dioxide, a scientist's last name, and <code>+ C</code> on an integral. An unreduced fraction (<code>3/6</code> for <code>1/2</code>) is Close.</li>

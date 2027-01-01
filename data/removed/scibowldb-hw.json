@@ -29,9 +29,6 @@
 {"rl": "Energy", "r": null, "u": "https://scibowldb.com/tossup/6453","q":[
 {"i":96297,"s":"phys","f":"MC","qt":"tossup","n":5,"q":"What is the theoretical limit of the efficiency of a single-crystal single-junction cell in a photovoltaic system?","c":{"W":"9 percent","X":"29 percent","Y":"79 percent","Z":"99 percent"},"a":{"t":"29 percent","l":"X"},"x":"Also asked in NESB, where it is played (question 19620)"}
 ]},
-{"rl": "Energy", "r": null, "u": "https://scibowldb.com/tossup/6454","q":[
-{"i":96298,"s":"energy","f":"MC","qt":"tossup","n":6,"q":"Electric power is less expensive at night because:","c":{"W":"more hydroelectric generation is brought on line at night","X":"there is less demand at night","Y":"pollution control is less stringent at night","Z":"power plants are more efficient at night"},"a":{"t":"there is less demand at night","l":"X"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played"}
-]},
 {"rl": "Energy", "r": null, "u": "https://scibowldb.com/tossup/6455","q":[
 {"i":96299,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"What state in the United States has the most nuclear power plants?","c":{"W":"New York","X":"Illinois","Y":"Pennsylvania","Z":"South Carolina"},"a":{"t":"Illinois","l":"X"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 91999)"}
 ]},
@@ -56,20 +53,8 @@
 {"rl": "Math", "r": null, "u": "https://scibowldb.com/tossup/6575","q":[
 {"i":93236,"s":"math","f":"MC","qt":"tossup","n":31,"q":"Which of the following is the expression that defines the hyperbolic sine function:","c":{"W":"(e^x - e^(-x)) / 2","X":"(e^x + e^(-x)) / 2","Y":"2 / (e^x + e^(-x))","Z":"2 / (e^x - e^(-x))"},"a":{"t":"(e^x - e^(-x)) / 2","l":"W"},"x":"Also asked in NSB Regionals 2002 Set B, where it is played"}
 ]},
-{"rl": "Math", "r": null, "u": "https://scibowldb.com/tossup/6655","q":[
-{"i":93258,"s":"math","f":"SA","qt":"tossup","n":60,"q":"Add the following rational expressions and give your answer in fully factored form: x/(x+2) + 4x/(x-6)","a":{"t":"x(5x + 2)/((x - 6)(x + 2))"},"x":"Also asked in NSB Regs, where it is played"}
-]},
-{"rl": "Math", "r": null, "u": "https://scibowldb.com/bonus/6664","q":[
-{"i":93260,"s":"math","f":"SA","qt":"bonus","n":62,"q":"Solve the following inequality for x: |x+5| > -7","a":{"t":"ALL REAL NUMBERS","ax":["ALL x","(-∞, ∞)","any real number","all reals","x is any real number"]},"x":"Also asked in NSB Regs, where it is played"}
-]},
-{"rl": "Math", "r": null, "u": "https://scibowldb.com/bonus/6702","q":[
-{"i":93278,"s":"math","f":"SA","qt":"bonus","n":81,"q":"Find the following indefinite integral: ∫ xe^x dx","a":{"t":"xe^x - e^x + C","ac":["e^x(x-1) + C"]},"x":"Also asked in NSB Regs, where it is played"}
-]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/6791","q":[
 {"i":93397,"s":"energy","f":"MC","qt":"bonus","n":119,"q":"Johannes Stark won a nobel prize for his discovery in which year?","c":{"W":"1914","X":"1919","Y":"1929","Z":"1942"},"a":{"t":"1919","l":"X"},"x":"Energy trivia left out on December 13, 2026 (owner rule): what year Nobel prize"}
-]},
-{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/6849","q":[
-{"i":96329,"s":"phys","f":"MC","qt":"tossup","n":229,"q":"The reduced Planck’s constant can also be referred to as the","c":{"W":"Fermi constant","X":"Faraday constant","Y":"Zeeman constant","Z":"Dirac constant"},"a":{"t":"Dirac constant","l":"Z"},"x":"Also asked in WSBT, where it is played"}
 ]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/6967","q":[
 {"i":93724,"s":"phys","f":"SA","qt":"bonus","n":459,"q":"Why does the Sun appear red as it grows closer to the horizon?","a":{"t":"ITS LIGHT CROSSES MORE AIR, SO MORE OF THE SHORTER WAVELENGTHS ARE SCATTERED AWAY","ac":["RAYLEIGH SCATTERING THROUGH MORE AIR","RAYLEIGH SCATTERING","MORE RAYLEIGH SCATTERING","MORE ATMOSPHERE SCATTERS THE SHORTER WAVELENGTHS"],"ax":["MORE ATMOSPHERE SCATTERS AWAY BLUE LIGHT","LIGHT PASSES THROUGH MORE ATMOSPHERE","MORE SCATTERING OF SHORT WAVELENGTHS","SCATTERING","more scattering of blue light"]},"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): why: mechanism"}
@@ -78,7 +63,7 @@
 {"i":93772,"s":"phys","f":"SA","qt":"tossup","n":508,"q":"Time travel to the past is believed to be impossible because of the existence of temporal paradoxes. Describe the most famous of these paradoxes, the grandfather paradox.","a":{"t":"A TIME TRAVELER KILLS HIS GRANDFATHER, SO HE IS NEVER BORN AND COULD NOT GO BACK","ac":["IF A MAN WENT BACK IN TIME AND ACCIDENTALLY (OR NOT) KILLED HIS GRANDFATHER BEFORE MEETING HIS GRANDMOTHER, THEN HE WOULD HAVE NEVER BEEN CONCEIVED AND WOULD HAVE NEVER BEEN ABLE TO GO BACK IN TIME AND KILL HIS GRANDFATHER","A TIME TRAVELER WHO KILLS HIS GRANDFATHER WOULD NEVER BE BORN, SO COULD NOT GO BACK TO KILL HIM"],"ax":["GRANDFATHER PARADOX","KILLING YOUR GRANDFATHER IN THE PAST PREVENTS YOUR OWN BIRTH","IF YOU KILL YOUR GRANDFATHER BEFORE YOUR PARENT IS CONCEIVED YOU COULD NEVER EXIST TO TRAVEL BACK"]},"x":"Asks the player to explain a process or phenomenon (owner, December 17, 2026): Player must narrate a cause-and-effect chain to describe the paradox."}
 ]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7088","q":[
-{"i":96349,"s":"phys","f":"MC","qt":"bonus","n":693,"q":"If materials become superconducting when cooled, any magnetic field will be expelled. This is called:","c":{"W":"diamagnetism","X":"repulsion","Y":"the Landau Effect","Z":"the Meissner effect"},"a":{"t":"the Meissner effect","l":"Z"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 92998)"}
+{"i":96349,"s":"phys","f":"MC","qt":"bonus","n":693,"q":"If materials become superconducting when cooled, any magnetic field will be expelled. This is called:","c":{"W":"diamagnetism","X":"repulsion","Y":"the Landow Effect","Z":"the Meissner effect"},"a":{"t":"the Meissner effect","l":"Z"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 92998)"}
 ]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7169","q":[
 {"i":96355,"s":"phys","f":"SA","qt":"bonus","n":847,"q":"State the Zeroth Law of Thermodynamics.","a":{"t":"IF TWO SYSTEMS ARE EACH IN THERMAL EQUILIBRIUM WITH A THIRD, THEY ARE IN THERMAL EQUILIBRIUM WITH EACH OTHER","ac":["SYSTEMS IN THERMAL EQUILIBRIUM WITH A THIRD SYSTEM ARE IN THERMAL EQUILIBRIUM WITH EACH OTHER"],"ax":["IF A AND B ARE EACH IN THERMAL EQUILIBRIUM WITH C, A AND B ARE IN THERMAL EQUILIBRIUM","THERMAL EQUILIBRIUM IS TRANSITIVE","two systems in thermal equilibrium with a third are in thermal equilibrium with each other","if a and c are in thermal equilibrium and b and c are, then a and b are"]},"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): long law statement; varied wording"}
@@ -91,12 +76,6 @@
 ]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7458","q":[
 {"i":96381,"s":"phys","f":"MC","qt":"bonus","n":1393,"q":"The area under the velocity-time curve between two time intervals","c":{"W":"is the displacement","X":"is the velocity","Y":"is the acceleration","Z":"has no physical significance"},"a":{"t":"is the displacement","l":"W"},"x":"Also asked in CSUB, where it is played (question 50218)"}
-]},
-{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/7541","q":[
-{"i":96393,"s":"phys","f":"MC","qt":"tossup","n":1541,"q":"To create an enlarged real image using a concave mirror, the object must be placed?","c":{"W":"beyond the center of curvature","X":"between the center and the focus","Y":"at the focus","Z":"closer than the focus"},"a":{"t":"between the center and the focus","l":"X"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played"}
-]},
-{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/7544","q":[
-{"i":96397,"s":"phys","f":"MC","qt":"tossup","n":1547,"q":"A Newton is equal to which of the following","c":{"W":"Kilogram meter per second","X":"meter per second squared","Y":"Kilogram meter per second squared","Z":"Kilogram per meter second"},"a":{"t":"Kilogram meter per second squared","l":"Y"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played"}
 ]},
 {"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7552","q":[
 {"i":96399,"s":"phys","f":"MC","qt":"bonus","n":1562,"q":"The wave nature of electrons was EXPERIMENTALLY verified by:","c":{"W":"Einstein","X":"Davisson and Germer","Y":"Balmer","Z":"Bohr"},"a":{"t":"Davisson and Germer","l":"X"},"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 92733)"}

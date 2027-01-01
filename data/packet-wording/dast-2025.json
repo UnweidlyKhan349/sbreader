@@ -141,7 +141,7 @@
 "32849":{"c":{"W":"xy-plane","X":"yz-plane","Y":"zx-plane","Z":"No magnetic force occurs"}},
 "32851":{"q":"Suppose n is a positive integer less than 81 such that n squared minus two is a multiple of seven. How many possible values of n are there?"},
 "32858":{"al":"Y) NERVOUS"},
-"32860":{"q":"Which of the following greenhouse gases traps the greatest amount of heat?","al":"Y) SULFUR HEXAFLUORIDE [SP]"},
+"32860":{"q":"Which of the following greenhouse gasses traps the greatest amount of heat?","al":"Y) SULFUR HEXAFLUORIDE [SP]"},
 "32861":{"q":"Which of the following represents a gap in the rock records caused by a period of nondeposition and erosion?","al":"Z) DISCONFORMITY [SP]"},
 "32864":{"q":"Identify all of the following four integers that are congruent to 5 modulo 14: 1) -23 2) 90 3) -9 4) 50"},
 "32866":{"al":"Bending moment or Bend"},
@@ -188,7 +188,7 @@
 "32953":{"al":"Z) ECCENTRICITY [SP]"},
 "32954":{"al":"ABSOLUTE INSTABILITY [SP]"},
 "32956":{"al":"0.16, 0.16 seconds"},
-"32959":{"c":{"W":"Thalassemia, which is caused by body not producing sufficient hemoglobin","X":"Hirschsprung disease, which is caused by missing enterochromaffin cells in the gut","Y":"Spina bifida, which is caused by incomplete closure of the neural tube","Z":"Cerebral palsy, which is caused by abnormal brain development, often before birth"},"al":"X) HIRSCHSPRUNG DISEASE, WHICH IS CAUSED BY MISSING ENTEROCHROMAFFIN CELLS IN THE GUT"},
+"32959":{"c":{"W":"Thalassemia, which is caused by body not producing sufficient hemoglobin","X":"Hirschsprung disease, which is caused by missing enterochromaffin cells in the gut","Y":"Spina bifida, which is caused by incomplete closure of the neural tube","Z":"Cerebral palsy, which is cause by abnormal brain development, often before birth"},"al":"X) HIRSCHSPRUNG DISEASE, WHICH IS CAUSED BY MISSING ENTEROCHROMAFFIN CELLS IN THE GUT"},
 "32962":{"al":"Y) ABOUT A MONTH BEFORE or AFTER INFERIOR CONJUNCTION [SP]"},
 "32963":{"al":"Y) ENCELADUS [SP]"},
 "32964":{"al":"Y) Two-tailed with 90% equivalent confidence"},
@@ -273,5 +273,5 @@
 "70440":{"al":"1/(M*s) (read as: 1 over molar seconds, or inverse molar times inverse seconds, etc) (Accept: Hz/M or any other equivalent unit)"},
 "70441":{"al":"Rate-determining Step"},
 "123406":{"q":"The Tolman–Oppenheimer–Volkoff limit, or TOV limit, denotes the maximum mass a cold, non-rotating neutron star can have. One of the steps in calculating the TOV limit is finding the pressure needed to resist gravity. What theorem relates the average total kinetic energy of a system of particles bound by gravity to its potential energy, which finds the pressure needed to resist gravity?","al":"VIRIAL THEOREM [SP]"},
-"125033":{"c":{"W":"Flame cells – freshwater flatworm","X":"Malpighian Tubules – black widow","Y":"Nephridia – earthworms","Z":"Antennal gland – grass shrimp"},"t":"Malpighian Tubules – black widow"}
+"125033":{"c":{"W":"Flame cells - freshwater flatworm","X":"Malpighian Tubules - black widow","Y":"Nephridia - earthworms","Z":"Antennal gland - grass shrimp"},"t":"Malpighian Tubules - black widow"}
 }

@@ -12,7 +12,7 @@
       const set = params.get('set');
       const n = parseInt(params.get('packet'), 10);
       try { sessionStorage.setItem(KEY, document.referrer); } catch (e) { /* not passed on */ }
-      window.sbMoved = true;
+      window.stop(); // nothing below loads, the Google tag included
       location.replace(!set ? '/set-list' : '/sets/' + encodeURIComponent(set) + '/' + (/\/packet(\.html)?$/.test(location.pathname) && n > 0 ? n : ''));
       return;
     }
@@ -24,14 +24,12 @@
     } catch (e) { /* opened directly, or no storage */ }
   })();
 </script>
-<!-- Google tag (Google Analytics, through Tag Manager), on every page. Not for a bot that claims to come from aocr.org (README, Google Analytics). -->
+<!-- Google tag (Google Analytics, through Tag Manager): on every page. -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MHDN9VXB"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  if (!window.sbMoved && !/^https?:\/\/([^/]+\.)?aocr\.org(\/|$)/i.test(document.referrer)) {
-    document.head.appendChild(Object.assign(document.createElement('script'), { async: true, src: 'https://www.googletagmanager.com/gtm.js?id=GTM-MHDN9VXB' }));
-  }
 </script>
 <!-- Served at /sets/<slug>/ and /sets/<slug>/<n> too (offline, and by the test server), so its links start from the site root. -->
 <base href="/" />
@@ -48,7 +46,7 @@
 <meta name="apple-mobile-web-app-title" content="SBReader" />
 <meta name="theme-color" content="#dfebfb" media="(prefers-color-scheme: light)" />
 <meta name="theme-color" content="#333333" media="(prefers-color-scheme: dark)" />
-<script src="js/data.js?v=e80d3df32b"></script>
+<script src="js/data.js?v=e4df46bedb"></script>
 </head>
 <body data-page="set">
 <nav class="navbar navbar-expand-lg" id="navbar">

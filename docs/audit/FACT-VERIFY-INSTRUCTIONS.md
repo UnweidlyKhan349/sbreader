@@ -23,6 +23,6 @@ id|drop|                               nothing needs changing, or you can't tell
 - Prefer a repair to `rm`. A small change of the words that makes the key right, or the key corrected, keeps the question.
 - **Drop** what a Science Bowl player and moderator would never trip over: an ordinary high-school simplification, a definition that is usual if not the subtlest, awkward style, g as 10 or 9.8, an unstated standard assumption (ideal gas, no friction, room temperature), a rounding within what is asked, a name for a thing that is in common use. The key usually has a source behind it: change it only when it is really wrong.
 - When two sources or conventions give different answers and neither is clearly the question's, use `both` if a short answer could take either, otherwise `drop`.
-- Questions from MIT, Stanford, ISOBowl, HSBT and the DOE are usually right, but judge the finding, not the name: 11 HSBT 2026 questions had real faults, and two of them had been raised and dropped (December 28, 2026).
+- Questions from MIT, Stanford, ISOBowl, HSBT and the DOE are usually right.
 
 Don't put `|` inside a field. Nothing else in the file. Don't modify any other file or touch the git repository. Your final reply must be only the word DONE.

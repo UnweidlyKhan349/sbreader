@@ -214,7 +214,7 @@
 [
 {"i":93172,"m":0,"set":{"n":46},"sub":{"a":["t","l"]}}],
 [
-{"i":93173,"m":0,"set":{"n":47,"c.X":"ubiquitination"},"sub":{"a":["t","l"]}}],
+{"i":93173,"m":0,"set":{"n":47},"sub":{"a":["t","l"]}}],
 [
 {"i":96282,"m":0,"set":{"n":48,"c.X":"pheromones","a.t":"pheromones"},"sub":{"a":["t","l"]}}],
 [
@@ -258,7 +258,7 @@
 [
 {"i":96291,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
-{"i":96292,"m":0,"set":{"n":11,"a.ac":["kaolin","china clay"]}}],
+{"i":96292,"m":0,"set":{"n":11}}],
 [
 {"i":96293,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
@@ -289,6 +289,8 @@
 {"i":93199,"m":0,"set":{"n":2,"q":"The Thanet offshore wind farm, the world's largest when it opened in 2010, is located in the North Sea off the coast of what country?"},"sub":{"a":["t","l"]}}],
 [
 {"i":93202,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
+[
+{"i":96298,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
 {"i":93203,"m":0,"set":{"s":"chem","n":12},"sub":{"a":["t","l"]}}],
 [
@@ -342,7 +344,7 @@
 [
 {"i":93227,"m":0,"set":{"n":20}}],
 [
-{"i":93228,"m":0,"set":{"n":21,"a.ax":["gamma"]}}],
+{"i":93228,"m":0,"set":{"n":21}}],
 [
 {"i":93229,"m":0,"set":{"n":22,"q":"Evaluate 100!/98!."}}],
 [
@@ -416,7 +418,11 @@
 [
 {"i":96317,"m":0,"set":{"n":59,"q":"If the cos A = 1/2 and terminates in Quadrant I of the Cartesian coordinate system, in a unit circle find sin A:","c.W":"√3 / (2*√2)","c.X":"2 / √3","c.Y":"√3 / 2","c.Z":"2√3","a.t":"√3 / 2"},"sub":{"a":["t","l"]}}],
 [
+{"i":93258,"m":0,"set":{"n":60,"q":"Add the following rational expressions and give your answer in fully factored form: x/(x+2) + 4x/(x-6)","a.t":"x(5x + 2)/((x - 6)(x + 2))"}}],
+[
 {"i":93259,"m":0,"set":{"n":61,"q":"To the nearest integer, approximate the following radical expression: 5√3 - 7√5"}}],
+[
+{"i":93260,"m":0,"set":{"n":62,"q":"Solve the following inequality for x: |x+5| > -7","a.t":"ALL REAL NUMBERS","a.ax":["ALL x","(-∞, ∞)","any real number","all reals","x is any real number"]},"del":["a.ac"]}],
 [
 {"i":96318,"m":0,"set":{"n":63,"q":"Find the derivative of the function f(x)=x^2","c.W":"x^2","c.X":"2x","c.Y":"2","a.t":"2x"},"sub":{"a":["t","l"]}}],
 [
@@ -453,6 +459,8 @@
 {"i":93276,"m":0,"set":{"n":79},"sub":{"a":["t","l"]}}],
 [
 {"i":93277,"m":0,"set":{"n":80}}],
+[
+{"i":93278,"m":0,"set":{"n":81,"q":"Find the following indefinite integral: ∫ xe^x dx","a.t":"xe^x - e^x + C"}}],
 [
 {"i":93279,"m":0,"set":{"s":"bio","n":82},"sub":{"a":["t","l"]}}],
 [
@@ -556,7 +564,7 @@
 [
 {"i":93328,"m":0,"set":{"n":46,"a.t":"0.5 NEWTONS","a.ax":["0.5 N","0.5"]}}],
 [
-{"i":93329,"m":0,"set":{"n":47,"a.ac":["jolt"]}}],
+{"i":93329,"m":0,"set":{"n":47}}],
 [
 {"i":93330,"m":0,"set":{"n":48},"sub":{"a":["t","l"]}}],
 [
@@ -570,7 +578,7 @@
 [
 {"i":93335,"m":0,"set":{"n":53,"q":"BCS theory, which explains superconductivity in type-I superconductors, is named after the three physicists who developed it. Who are they?","a.ax":["BARDEEN, COOPER, SCHRIEFFER"]}}],
 [
-{"i":93336,"m":0,"set":{"n":54,"c.X":"phosphorus"},"sub":{"a":["t","l"]}}],
+{"i":93336,"m":0,"set":{"n":54},"sub":{"a":["t","l"]}}],
 [
 {"i":93337,"m":0,"set":{"n":55}}],
 [
@@ -858,7 +866,7 @@
 [
 {"i":93476,"m":0,"set":{"n":198,"a.t":"0, negative","a.l":"Y"},"sub":{"a":["t","l"]}}],
 [
-{"i":96325,"m":0,"set":{"n":199,"c.Y":"the square root of the average speed of particles"},"sub":{"a":["t","l"]}}],
+{"i":96325,"m":0,"set":{"n":199},"sub":{"a":["t","l"]}}],
 [
 {"i":93477,"m":0,"set":{"n":200}}],
 [
@@ -917,6 +925,8 @@
 {"i":93501,"m":0,"set":{"n":227},"sub":{"a":["t","l"]}}],
 [
 {"i":93502,"m":0,"set":{"n":228}}],
+[
+{"i":96329,"m":0,"set":{"n":229,"q":"The reduced Planck’s constant can also be referred to as the"},"sub":{"a":["t","l"]}}],
 [
 {"i":93503,"m":0,"set":{"n":230,"q":"Give Planck’s constant in Joule seconds to two significant figures.","a.t":"6.6 × 10^-34 J·s","a.ax":["6.6 × 10^-34"]}}],
 [
@@ -1000,7 +1010,7 @@
 [
 {"i":93543,"m":0,"set":{"n":270,"a.ax":["diffuse","irregular reflection"]}}],
 [
-{"i":93544,"m":0,"set":{"n":271,"q":"A laser emits light at a power of 105 mW. If shined at a perfectly absorbing body with a heat capacity of 1.05 J/K, how long does it take for the blackbody to rise in temperature by 2 degrees Celsius?","c.W":"1 second"},"sub":{"a":["t","l"]}}],
+{"i":93544,"m":0,"set":{"n":271,"q":"A laser emits light at a power of 105 mW. If shined at a perfectly absorbing body with a heat capacity of 1.05 J/K, how long does it take for the blackbody to raise in temperature by 2 degrees Celsius?","c.W":"1 second"},"sub":{"a":["t","l"]}}],
 [
 {"i":93545,"m":0,"set":{"n":272,"a.ax":["CHWOLSON RING","EINSTEIN-CHWOLSON RING"]}}],
 [
@@ -1108,7 +1118,7 @@
 [
 {"i":93597,"m":0,"set":{"n":324,"a.ax":["CROWN AND FLINT"],"a.rj":["flint and crown"]}}],
 [
-{"i":93598,"m":0,"set":{"n":325,"a.t":"ERNEST RUTHERFORD","a.ax":["RUTHERFORD","E. Rutherford"],"a.ac":["Lord Rutherford","Sir Ernest Rutherford"]}}],
+{"i":93598,"m":0,"set":{"n":325,"a.t":"ERNEST RUTHERFORD","a.ax":["RUTHERFORD","E. Rutherford"]}}],
 [
 {"i":93599,"m":0,"set":{"n":326,"c.Z":"Leó Szilárd","a.t":"Leó Szilárd"},"sub":{"a":["t","l"]}}],
 [
@@ -1172,9 +1182,9 @@
 [
 {"i":93629,"m":0,"set":{"n":356,"a.ax":["cdm"]}}],
 [
-{"i":96330,"m":0,"set":{"n":357,"a.t":"PROTON + DEUTERON → HELIUM-3 + GAMMA RAY","a.ax":["p + d → he-3 + gamma","deuteron + proton -> helium-3 + gamma","p + 2h -> 3he + gamma","proton + deuterium -> helium-3 + gamma ray","deuterium + proton -> helium-3 + gamma ray","proton + deuterium -> helium-3 + gamma","deuterium + proton -> helium-3 + gamma"]}}],
+{"i":96330,"m":0,"set":{"n":357,"a.t":"PROTON + DEUTERON → HELIUM-3 + GAMMA RAY","a.ax":["p + d → he-3 + gamma","deuteron + proton -> helium-3 + gamma","p + 2h -> 3he + gamma"]}}],
 [
-{"i":93630,"m":0,"set":{"n":358,"a.t":"HUYGENS' PRINCIPLE","a.ac":["HUYGENS’ PRINCIPLE","HUYGEN'S PRINCIPLE"],"a.ax":["Huygens' wave principle","Huygens-Fresnel principle","HUYGENS-FRESNEL","Huygens Fresnel"]}}],
+{"i":93630,"m":0,"set":{"n":358,"a.t":"HUYGENS' PRINCIPLE","a.ac":["HUYGENS PRINCIPLE","HUYGEN'S PRINCIPLE"],"a.ax":["Huygens' wave principle","Huygens-Fresnel principle","HUYGENS-FRESNEL","Huygens Fresnel"]}}],
 [
 {"i":93631,"m":0,"set":{"n":359},"sub":{"a":["t","l"]}}],
 [
@@ -1202,7 +1212,7 @@
 [
 {"i":93642,"m":0,"set":{"n":371},"sub":{"a":["t","l"]}}],
 [
-{"i":93643,"m":0,"set":{"n":372,"c.Y":"proportional to the container’s rotation"},"sub":{"a":["t","l"]}}],
+{"i":93643,"m":0,"set":{"n":372},"sub":{"a":["t","l"]}}],
 [
 {"i":93644,"m":0,"set":{"n":373},"sub":{"a":["t","l"]}}],
 [
@@ -1310,7 +1320,7 @@
 [
 {"i":93691,"m":0,"set":{"n":425},"sub":{"a":["t","l"]}}],
 [
-{"i":93692,"m":0,"set":{"n":426,"q":"Which of the following gauge bosons are electrically neutral: photon, gluon, z boson, w-boson, w+ boson.","a.t":"PHOTON, GLUON, AND Z BOSON","a.ac":["PHOTON, GLUON, Z BOSON","FIRST, SECOND, THIRD"]}}],
+{"i":93692,"m":0,"set":{"n":426,"q":"Which of following gauge bosons are electrically neutral: photon, gluon, z boson, w-boson, w+ boson.","a.t":"PHOTON, GLUON, AND Z BOSON","a.ac":["PHOTON, GLUON, Z BOSON","FIRST, SECOND, THIRD"]}}],
 [
 {"i":93693,"m":0,"set":{"n":427}}],
 [
@@ -1372,7 +1382,7 @@
 [
 {"i":93721,"m":0,"set":{"n":456,"a.ax":["KIRCHHOFF","gustav robert kirchhoff"]}}],
 [
-{"i":93722,"m":0,"set":{"n":457,"a.ac":["CONSERVATION OF CHARGE","electric charge"],"a.ax":["THE LAW OF CONSERVATION OF ELECTRIC CHARGE","CHARGE CONSERVATION"]}}],
+{"i":93722,"m":0,"set":{"n":457,"a.ac":["CONSERVATION OF CHARGE"],"a.ax":["THE LAW OF CONSERVATION OF ELECTRIC CHARGE","CHARGE CONSERVATION"]}}],
 [
 {"i":93723,"m":0,"set":{"f":"SA","n":458,"q":"The Sun is a white star. Why does it appear yellow when seen from the Earth?","a.t":"RAYLEIGH SCATTERING REMOVES THE SHORTER (BLUE) WAVELENGTHS FROM ITS DIRECT LIGHT","a.ac":["RAYLEIGH SCATTERING","BLUE LIGHT IS SCATTERED"],"a.ax":["BLUE LIGHT IS SCATTERED AWAY","SCATTERING OF BLUE LIGHT","THE ATMOSPHERE SCATTERS BLUE LIGHT"]},"del":["c","c.W","c.X","c.Y","c.Z"]}],
 [
@@ -1482,7 +1492,7 @@
 [
 {"i":93777,"m":0,"set":{"n":513,"a.ax":["josephson tunneling"]}}],
 [
-{"i":93778,"m":0,"set":{"n":514,"c.Z":"van de Graaff conductor","a.t":"photoconductor","a.l":"X"},"sub":{"a":["t","l"]}}],
+{"i":93778,"m":0,"set":{"n":514,"a.t":"photoconductor","a.l":"X"},"sub":{"a":["t","l"]}}],
 [
 {"i":93779,"m":0,"set":{"n":515,"a.ax":["electrophotography"]}}],
 [
@@ -1914,7 +1924,7 @@
 [
 {"i":93982,"m":0,"set":{"n":730},"sub":{"a":["t","l"]}}],
 [
-{"i":93983,"m":0,"set":{"n":731,"q":"Bremsstrahlung is common in this phase of matter, due to the presence of free electrons that constantly collide with ions. What phase is it?","a.ac":["plasma state"]}}],
+{"i":93983,"m":0,"set":{"n":731,"q":"Bremsstrahlung is common in this phase of matter, due to the presence of free electrons that constantly collide with ions. What phase is it?"}}],
 [
 {"i":93984,"m":0,"set":{"n":732,"q":"Although plasmas were named by Irving Langmuir, they were first identified in 1879 by this scientist, in an eponymous cathode ray tube. Who was he?","a.ac":["WILLIAM CROOKES"],"a.ax":["CROOKES"]}}],
 [
@@ -2002,7 +2012,7 @@
 [
 {"i":94025,"m":0,"set":{"n":775},"sub":{"a":["t","l"]}}],
 [
-{"i":94026,"m":0,"set":{"n":776,"q":"This British physicist demonstrated the equivalence between heat and other forms of energy with an experiment involving a thermal insulator in which water was spun by a paddle connected to weights on a pulley system. Who was he?","a.ac":["JAMES PRESCOTT JOULE","James Joule"]}}],
+{"i":94026,"m":0,"set":{"n":776,"q":"This British physicist demonstrated the equivalence between heat and other forms of energy with an experiment involving a thermal insulator in which water was spun by a paddle connected to weights on a pulley system. Who was he?","a.ac":["JAMES PRESCOTT JOULE"]}}],
 [
 {"i":94027,"m":0,"set":{"n":777},"sub":{"a":["t","l"]}}],
 [
@@ -2096,7 +2106,7 @@
 [
 {"i":94070,"m":0,"set":{"n":822},"sub":{"a":["t","l"]}}],
 [
-{"i":94071,"m":0,"set":{"n":823,"a.ax":["ELECTROMAGNETISM AND THE WEAK FORCE; THE ELECTROWEAK FORCE","electromagnetism and weak, electroweak"],"a.rj":["electroweak","electroweak force"]}}],
+{"i":94071,"m":0,"set":{"n":823,"a.ax":["ELECTROMAGNETISM AND THE WEAK FORCE; THE ELECTROWEAK FORCE","electromagnetism and weak, electroweak","electroweak force"]}}],
 [
 {"i":94072,"m":0,"set":{"n":824},"sub":{"a":["t","l"]}}],
 [
@@ -2120,7 +2130,7 @@
 [
 {"i":94082,"m":0,"set":{"n":834},"sub":{"a":["t","l"]}}],
 [
-{"i":94083,"m":0,"set":{"n":835,"c.X":"van de Graaff sphere"},"sub":{"a":["t","l"]}}],
+{"i":94083,"m":0,"set":{"n":835},"sub":{"a":["t","l"]}}],
 [
 {"i":94084,"m":0,"set":{"n":836},"sub":{"a":["t","l"]}}],
 [
@@ -2228,7 +2238,7 @@
 [
 {"i":94135,"m":0,"set":{"n":889},"sub":{"a":["t","l"]}}],
 [
-{"i":94136,"m":0,"set":{"n":890,"q":"According to this theory, the laws of physics have the same form in all inertial reference frames and light propagates through empty space with a definite speed independent of the speed of the source or observer. What is the theory?","a.ac":["SPECIAL RELATIVITY","Einstein's special relativity"],"a.ax":["SPECIAL THEORY OF RELATIVITY"]}}],
+{"i":94136,"m":0,"set":{"n":890,"q":"According to this theory, the laws of physics have the same form in all inertial reference frames and light propagates through empty space with a definite speed independent of the speed of the source or observer. What is the theory?","a.ac":["SPECIAL RELATIVITY"],"a.ax":["SPECIAL THEORY OF RELATIVITY"]}}],
 [
 {"i":94137,"m":0,"set":{"n":891},"sub":{"a":["t","l"]}}],
 [
@@ -2414,7 +2424,7 @@
 [
 {"i":94225,"m":0,"set":{"n":983,"a.t":"ARNO PENZIAS AND ROBERT WILSON, AT BELL LABS","a.ax":["PENZIAS AND WILSON AT BELL LABS","penzias and wilson at bell laboratories"]}}],
 [
-{"i":94226,"m":0,"set":{"n":984,"q":"An 875 kg car drives through a vertical frictionless loop with a radius of 32.4 meters. What minimum velocity must the car have at the top to round the loop without falling off? Take g to be 10 meters per second squared."},"sub":{"a":["t","l"]}}],
+{"i":94226,"m":0,"set":{"n":984,"q":"A 875 kg car drives through a vertical frictionless loop with a radius of 32.4 meters. What minimum velocity must the car have at the top to round the loop without falling off? Take g to be 10 meters per second squared."},"sub":{"a":["t","l"]}}],
 [
 {"i":94227,"m":0,"set":{"n":985},"sub":{"a":["t","l"]}}],
 [
@@ -2942,7 +2952,7 @@
 [
 {"i":94481,"m":0,"set":{"n":1249,"q":"A .02kg bullet is fired at 300m/s into a stationary 4kg chunk of ballistics gel, and exits at 100m/s, if the gel is on a frictionless horizontal surface, what is its speed?","a.t":"1 M/S","a.ax":["1"]}}],
 [
-{"i":94482,"m":0,"set":{"n":1250,"q":"A 2kg object with velocity 10m/s collides with an 8kg, initially stationary object, and the 2kg object bounces back at -2m/s, how much energy has been dissipated in the collision?"},"sub":{"a":["t","l"]}}],
+{"i":94482,"m":0,"set":{"n":1250},"sub":{"a":["t","l"]}}],
 [
 {"i":94483,"m":0,"set":{"n":1251},"sub":{"a":["t","l"]}}],
 [
@@ -3126,7 +3136,7 @@
 [
 {"i":96376,"m":0,"set":{"n":1342,"a.ax":["electron, muon, tau","electron, muon and tau neutrinos"]}}],
 [
-{"i":94569,"m":0,"set":{"n":1343,"a.t":"ARCHIMEDES","a.ac":["Archimedes of Syracuse"]}}],
+{"i":94569,"m":0,"set":{"n":1343,"a.t":"ARCHIMEDES"}}],
 [
 {"i":94570,"m":0,"set":{"n":1344,"a.ac":["GRAVITY, ELECTROMAGNETISM, STRONG FORCE, AND WEAK FORCE"],"a.ax":["gravitational, electromagnetic, strong nuclear, weak nuclear","strong, weak, electromagnetic, gravity","strong, weak, electromagnetic, gravitational"]}}],
 [
@@ -3450,7 +3460,7 @@
 [
 {"i":94718,"m":0,"set":{"n":1505,"q":"The maximum height of a projectile with an initial speed of 20.0m/s and a launch angle of 30.0 degrees is how many meters, in terms of g?"},"sub":{"a":["t","l"]}}],
 [
-{"i":94720,"m":0,"set":{"n":1507,"q":"A metal ball on an insulated stand is touched by a positively charged glass rod. Which of the following is correct?","c.W":"the ball loses electrons and the rod gains electrons","a.t":"the ball loses electrons and the rod gains electrons"},"sub":{"a":["t","l"]}}],
+{"i":94720,"m":0,"set":{"n":1507,"q":"A metal ball on an insulated stand is touched by a positively charged glass rod. Which of the following is correct?","a.t":"the ball loses electrons and the rod gains electron"},"sub":{"a":["t","l"]}}],
 [
 {"i":94721,"m":0,"set":{"n":1508,"q":"If a 0.44m long guitar string is tuned to an A note at 440Hz above middle C, what is the wavelength in cm of the fundamental, to 2 significant figures?","a.t":"88 CENTIMETERS","a.ax":["88"]}}],
 [
@@ -3490,7 +3500,7 @@
 [
 {"i":94737,"m":0,"set":{"n":1526,"q":"White light enters a prism and is split up into the various colors of the rainbow. Which of the following colors would be deflected most from the original beam?"},"sub":{"a":["t","l"]}}],
 [
-{"i":94738,"m":0,"set":{"n":1527,"q":"Which principle states that all points on a wave front are taken as point sources for the production of spherical secondary waves?","a.t":"HUYGENS' PRINCIPLE","a.ac":["HUYGEN'S PRINCIPLE","HUYGENS’ PRINCIPLE"],"a.ax":["Huygens' wave principle","Huygens-Fresnel principle","HUYGENS-FRESNEL","Huygens Fresnel"]}}],
+{"i":94738,"m":0,"set":{"n":1527,"q":"Which principle states that all points on a wave front are taken as point sources for the production of spherical secondary waves?","a.t":"HUYGENS' PRINCIPLE","a.ac":["HUYGEN'S PRINCIPLE","HUYGENS PRINCIPLE"],"a.ax":["Huygens' wave principle","Huygens-Fresnel principle","HUYGENS-FRESNEL","Huygens Fresnel"]}}],
 [
 {"i":94739,"m":0,"set":{"n":1528}}],
 [
@@ -3518,6 +3528,8 @@
 [
 {"i":94750,"m":0,"set":{"n":1540,"q":"The Leyden jar consisted of two conducting layers, usually metal foil, separated by glass or plastic. What is the glass or plastic insulator called?","a.ax":["dielectric material"]}}],
 [
+{"i":96393,"m":0,"set":{"n":1541,"a.t":"between the center and the focus"},"sub":{"a":["t","l"]}}],
+[
 {"i":94751,"m":0,"set":{"n":1542},"sub":{"a":["t","l"]}}],
 [
 {"i":94752,"m":0,"set":{"n":1543,"q":"What is the momentum of a ball thrown vertically upward when it reaches its highest point?","a.ax":["0","0 kg m/s","0 kg*m/s"]}}],
@@ -3528,11 +3540,13 @@
 [
 {"i":96396,"m":0,"set":{"n":1546}}],
 [
+{"i":96397,"m":0,"set":{"n":1547},"sub":{"a":["t","l"]}}],
+[
 {"i":94753,"m":0,"set":{"n":1548,"q":"A car is traveling at 20 meters per second in a straight line. If the car stops in 4.0 seconds, what is its rate of deceleration?","a.t":"5.0 M/S^2","a.ax":["5","5 METERS PER SECOND SQUARED"]}}],
 [
 {"i":94754,"m":0,"set":{"n":1549},"sub":{"a":["t","l"]}}],
 [
-{"i":94755,"m":0,"set":{"n":1550,"q":"Who is given credit for being first to detect the Neutrino?","c.W":"Wolfgang Pauli","c.Y":"Clyde Cowan Jr. and Frederick Reines","a.t":"Clyde Cowan Jr. and Frederick Reines"},"sub":{"a":["t","l"]}}],
+{"i":94755,"m":0,"set":{"n":1550,"q":"Who is given credit for being first to detect the Neutrino?"},"sub":{"a":["t","l"]}}],
 [
 {"i":94756,"m":0,"set":{"n":1551,"q":"The neutrino detector at the Homestake Gold Mine near Lead, South Dakota, functions on the basis that neutrinos interact with Chlorine-37 atoms to produce what?","a.t":"ARGON-37","a.ac":["RADIOACTIVE ARGON-37"],"a.ax":["ARGON","ar-37"]}}],
 [
@@ -3576,7 +3590,7 @@
 [
 {"i":94775,"m":0,"set":{"n":1572,"a.t":"20 Joules"},"sub":{"a":["t","l"]}}],
 [
-{"i":94776,"m":0,"set":{"n":1573,"q":"An object’s angular momentum can be described as a function of time as follows: L(t) = 100 + 4t^2. What is the external torque on the object at t = 3?"},"sub":{"a":["t","l"]}}],
+{"i":94776,"m":0,"set":{"n":1573},"sub":{"a":["t","l"]}}],
 [
 {"i":94777,"m":0,"set":{"n":1574,"a.ax":["12.5","12.5 s^-1"]}}],
 [
@@ -3752,7 +3766,7 @@
 [
 {"i":96405,"m":0,"set":{"n":1663,"q":"Which of the following is not a consequence of general relativity?","c.Y":"Rays of light always move in a straight line regardless of a gravitational field.","a.t":"Rays of light always move in a straight line regardless of a gravitational field."},"sub":{"a":["t","l"]}}],
 [
-{"i":94861,"m":0,"set":{"n":1664,"q":"An object has a density of 0.50Kg/m^3 and a mass of 10.0Kg. Assuming g=10.0m/s^2, what is the buoyant force in newtons when it is placed in water?","c.Y":"0.5","a.t":"100"},"sub":{"a":["t","l"]}}],
+{"i":94861,"m":0,"set":{"n":1664,"q":"An object has a density of 0.50Kg/m^3 and a mass of 10.0Kg . Assuming g=10.0m/s^2 What is the buoyant force in newtons when it is placed in water?","c.Y":"0.5","a.t":"100"},"sub":{"a":["t","l"]}}],
 [
 {"i":94862,"m":0,"set":{"n":1665,"q":"If a balloon is inflated to the size of two cubic meters on the surface of a lake, what volume will the balloon be at a depth of 99 feet of water?","a.t":"0.5 CUBIC METERS","a.ax":["0.5 M^3","0.5","half a cubic meter","0.5 cubic metres"]}}],
 [
@@ -4088,7 +4102,7 @@
 [
 {"i":93990,"m":0,"set":{"n":739,"q":"Bob is tumbling at 4 m/s when he starts down a frictionless ramp with a height of 2.4 meters. Using g = 10 m/s^2, what is his final speed at the bottom of the ramp?"},"sub":{"a":["t","l"]}}],
 [
-{"i":94473,"m":0,"set":{"n":1240,"q":"A 10 m plank is moving lengthwise at 0.8 times the speed of light past a stationary observer. What is the Planck length according to the observer?"},"sub":{"a":["t","l"]}}],
+{"i":94473,"m":0,"set":{"n":1240,"q":"A 10 m plank is moving lengthwise at 0.8 times the speed of light past a stationary observer. What is the plank’s length according to the observer?"},"sub":{"a":["t","l"]}}],
 [
 {"i":94719,"m":0,"set":{"n":1506,"q":"A projectile is launched from level ground at 20 meters per second, at an angle of 30 degrees above the horizontal. In seconds and to 1 decimal place, how long is it in the air (taking g = 10 m/s^2)?","a.t":"2.0","a.ax":["2"]}}]
 ]

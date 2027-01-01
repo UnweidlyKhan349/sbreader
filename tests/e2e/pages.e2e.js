@@ -165,40 +165,41 @@ test('sets and packets have their own addresses, and the old set? and packet? ad
   await ctx.close();
 });
 
-// Analytics isn't loaded for the bot that claims to come from aocr.org
-// (December 24, 2026); every other visit loads it.
-test('the Google tag is left out only for visits from aocr.org', async () => {
+// The Google tag is Google's own, the same for every visit (from December
+// 24 to 31, 2026 it was left out for a bot from aocr.org).
+test('the Google tag loads once on every visit', async () => {
   const ctx = await newContext(browser);
   const page = await ctx.newPage();
   let tags = 0;
   page.on('request', (r) => { if (r.url().includes('googletagmanager.com/gtm.js?id=GTM-MHDN9VXB')) tags++; });
-  for (const [referer, want] of [['https://www.aocr.org/', 0], ['https://aocr.org/', 0], [undefined, 1], ['https://www.google.com/', 1], ['https://notaocr.org/', 1]]) {
+  for (const referer of ['https://www.aocr.org/', undefined, 'https://www.google.com/']) {
     tags = 0;
     await page.goto(server.url + 'about', { waitUntil: 'load', referer });
-    assert.strictEqual(tags, want, String(referer));
+    assert.strictEqual(tags, 1, String(referer));
   }
   await ctx.close();
 });
 
 // An old set? or packet? address goes on before anything is counted
 // (December 24, 2026): the tag loads once, on the page's own address, which
-// is told where the visitor came from; the aocr.org bot still isn't counted.
+// is told where the visitor came from.
 test('an old packet address counts as one visit, from where the visitor came', async () => {
   const ctx = await newContext(browser);
   const page = await ctx.newPage();
   const tags = [];
-  page.on('request', (r) => { if (r.url().includes('googletagmanager.com/gtm.js')) tags.push(new URL(r.frame().url()).pathname); });
-  for (const [from, referer, to, want] of [
-    ['packet?set=lost-3-ms&packet=10', 'https://www.google.com/', '/sets/lost-3-ms/10', 1],
-    ['set?set=lost-3-hs', 'https://www.google.com/', '/sets/lost-3-hs/', 1],
-    ['packet?set=lost-3-ms&packet=10', undefined, '/sets/lost-3-ms/10', 1],
-    ['packet?set=lost-3-ms&packet=10', 'https://www.aocr.org/', '/sets/lost-3-ms/10', 0],
+  // A visit is counted when the tag runs (the browser may fetch its file early).
+  await page.route(/googletagmanager\.com\/gtm\.js/, (route) => route.fulfill({ contentType: 'text/javascript', body: "console.log('tag ran at ' + location.pathname)" }));
+  page.on('console', (m) => { const at = /^tag ran at (.*)/.exec(m.text()); if (at) tags.push(at[1]); });
+  for (const [from, referer, to] of [
+    ['packet?set=lost-3-ms&packet=10', 'https://www.google.com/', '/sets/lost-3-ms/10'],
+    ['set?set=lost-3-hs', 'https://www.google.com/', '/sets/lost-3-hs/'],
+    ['packet?set=lost-3-ms&packet=10', undefined, '/sets/lost-3-ms/10'],
   ]) {
     tags.length = 0;
     await page.goto(server.url + from, { referer }).catch(() => {});
     await page.waitForURL((u) => u.pathname === to);
     await page.waitForLoadState('load');
-    assert.deepStrictEqual(tags, want ? [to] : [], `${from} from ${referer}`);
+    assert.deepStrictEqual(tags, [to], `${from} from ${referer}`);
     assert.strictEqual(await page.evaluate(() => document.referrer), referer || '', `${from} from ${referer}`);
   }
   await ctx.close();
