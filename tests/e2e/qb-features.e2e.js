@@ -205,9 +205,9 @@ test('Database: search finds and shows the edited question Play uses, not the pa
     await page.close();
     return cards;
   };
-  const edited = await find('theorized for decades but not detected until 2012');
+  const edited = await find('had not yet been detected in 2002 but was generally theorized');
   assert.strictEqual(edited.length, 1);
-  assert.match(edited[0], /theorized for decades but not detected until 2012/);
+  assert.match(edited[0], /had not yet been detected in 2002 but was generally theorized/);
   assert.deepStrictEqual(await find('not yet been detected but is generally theorized'), []);
   await ctx.close();
 });

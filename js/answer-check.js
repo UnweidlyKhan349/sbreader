@@ -3809,8 +3809,8 @@
       const k = plain(key);
       if (!/[-']/.test(k)) continue;
       {
-        // (in an equation or a product a short one is a minus sign: "x^2-xy")
-        const math = /[=^*√]|\)\s*\//.test(k);
+        // (in an equation or a product a short one is a minus sign: "x^2-xy", "8xy-4x")
+        const math = /[=^*√+]|\)\s*\/|\d[a-z]{1,3}-|-\d+[a-z]\b/.test(k);
         for (const m of k.match(/(?:[A-Za-z]+|\d+)(?:-(?:[A-Za-z]+|\d+))+/g) || []) {
           const parts = m.split('-');
           const name = parts.every((x, i) => {
@@ -3826,6 +3826,10 @@
           const end = /\d$/.test(m) ? '(?!\\d)' : '(?![A-Za-z])';
           out = out.replace(new RegExp(edge + parts.map(reEscape).join('\\s*-?\\s*') + end, 'gi'), (w, before) => before + m);
         }
+      }
+      // ("hesss law" for HESS'S LAW)
+      for (const m of k.match(/[A-Za-z]{2,}s's(?![A-Za-z])/gi) || []) {
+        out = out.replace(new RegExp(`(^|[^A-Za-z])${m.slice(0, -2)}s(?![A-Za-z'])`, 'gi'), `$1${m}`);
       }
       // the ends of a strand, and a primed place in a compound's name
       if (/[A-Za-z]{2}/.test(k) && !/=/.test(k)) {

@@ -1475,4 +1475,10 @@ test('short answer: a dash or an apostrophe left out is right, a misspelling is 
   }
   assert.strictEqual(verdict('SULFATE', 'sulfite'), 'wrong');
   assert.strictEqual(verdict('MITOSIS', 'mitoses'), 'right');
+  assert.strictEqual(verdict("HESS'S LAW", 'hesss law'), 'right');
+  assert.strictEqual(verdict('CHARLES’S LAW', 'charless law'), 'right');
+  // a minus sign between two-letter products isn't a dash
+  assert.notStrictEqual(verdict('-8xy-4x + 6y', '-8xy4x + 6y'), 'right');
+  assert.notStrictEqual(verdict('(mn-p)(mn+p)', '(mnp)(mn+p)'), 'right');
+  assert.notStrictEqual(verdict('2xy-3z', '2xy3z'), 'right');
 });
