@@ -47,7 +47,7 @@ const [kind, minutes, ...dirs] = process.argv.slice(2);
   for (let i = 0; Date.now() < end; i++) {
     const order = arms.map((a) => [Math.random(), a]).sort((x, y) => x[0] - y[0]).map((x) => x[1]);
     for (const [what, fn] of [['zoom', zoom], ['room', room]]) for (const a of order) {
-      if (what === 'room' && a.name === 'fix') continue;
+      if (what === 'room' ? /^z/.test(a.name) : a.name === 'new') continue; // (z…: tries at the zoom; new: at the room)
       await fn(a, i).catch((e) => console.log(`${a.name} ${what} broke: ${e.message.slice(0, 160)}`));
     }
   }

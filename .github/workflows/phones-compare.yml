@@ -1,8 +1,8 @@
 name: Phones, two versions compared
 
-# Temporary (January 1, 2027): the version before PR 101 and the one after,
-# in turn on the same iOS 26 simulator, to see whether the zoom on a double
-# tap and the room that doesn't open came with it. Not for main.
+# Temporary (January 1, 2027): the live version against a fix for the room
+# that doesn't open and three tries at the zoom on a double tap, in turn on
+# the same iOS 26 simulator. Not for main.
 on:
   push:
     paths: ['.github/workflows/phones-compare.yml']
@@ -26,12 +26,12 @@ jobs:
       - run: npm install --no-save playwright@1.63.0 peer@1.0.2 && npx playwright install chromium
       - name: The two versions
         run: |
-          mkdir -p "$RUNNER_TEMP/before" "$RUNNER_TEMP/after"
-          git archive 867b09d | tar x -C "$RUNNER_TEMP/before"
-          git archive 81c31d1 | tar x -C "$RUNNER_TEMP/after"
-          # (a third: no zoom on a double tap anywhere on the page)
-          cp -R "$RUNNER_TEMP/after" "$RUNNER_TEMP/fix"
-          echo 'html { touch-action: manipulation; }' >> "$RUNNER_TEMP/fix/css/style.css"
+          cd "$RUNNER_TEMP"; mkdir old
+          git -C "$GITHUB_WORKSPACE" archive 81c31d1 | tar x -C old
+          for z in znone ztouch zguard; do cp -R old $z; done
+          echo 'button, .btn { touch-action: none; }' >> znone/css/style.css
+          echo "document.addEventListener('touchstart', function () {}, { passive: false });" >> ztouch/js/play-common.js
+          echo "(function () { var last = 0, el = null; document.addEventListener('touchstart', function (e) { var b = e.touches.length > 1 ? null : e.target.closest('button, .btn'), t = Date.now(); if (b && b === el && t - last < 400) { e.preventDefault(); b.click(); } last = t; el = b; }, { passive: false }); })();" >> zguard/js/play-common.js
       - name: Start the iPhone
         run: |
           defaults write com.apple.iphonesimulator ConnectHardwareKeyboard -bool false
@@ -44,4 +44,4 @@ jobs:
           xcrun simctl bootstatus "$udid"
       - run: npm install -g appium@4.1.0 && appium driver install xcuitest@13.13.0
       - name: Before and after, in turn
-        run: SB_APPIUM_LOG="$RUNNER_TEMP/appium.log" node tests/phones/compare.js iphone 40 before="$RUNNER_TEMP/before" after="$RUNNER_TEMP/after" fix="$RUNNER_TEMP/fix"
+        run: SB_APPIUM_LOG="$RUNNER_TEMP/appium.log" node tests/phones/compare.js iphone 40 old="$RUNNER_TEMP/old" new="$GITHUB_WORKSPACE" znone="$RUNNER_TEMP/znone" ztouch="$RUNNER_TEMP/ztouch" zguard="$RUNNER_TEMP/zguard"
