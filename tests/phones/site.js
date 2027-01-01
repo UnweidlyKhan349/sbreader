@@ -54,7 +54,7 @@ const BRIDGE = () => (process.env.SB_BRIDGE ? `
 })();
 ` : '');
 
-function copySite(ROOT) {
+function copySite() {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sbreader-phones-'));
   for (const f of fs.readdirSync(ROOT)) {
     if (/^(?:\.|node_modules|docs|tests|tools|supabase)/.test(f)) continue;
@@ -97,8 +97,8 @@ async function startSite() {
   peers.on('disconnect', (c) => log(`${c.getId()} went`));
   peers.on('error', (e) => log(`error: ${e.message}`));
   peers.on('message', (c, m) => { if (!/HEARTBEAT|CANDIDATE/.test(m.type)) log(`${m.type} from ${c.getId()} to ${m.dst}`); });
-  const server = await startServer(copySite(ROOT));
+  const server = await startServer(copySite());
   return { url: server.url, port: Number(new URL(server.url).port), peerPort: PEER_PORT, peerLog };
 }
 
-module.exports = { startSite, copySite, PEER_PORT, REPORT_PORT, BRIDGE_PORT };
+module.exports = { startSite, PEER_PORT, REPORT_PORT, BRIDGE_PORT };
