@@ -1,24 +1,18 @@
 [
-{"rl": "Round 2", "r": 2, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round2a1.pdf","q":[
-{"i":88272,"s":"energy","f":"SA","qt":"bonus","n":15,"q":"How many yards are in 1 rod?","a":{"t":"5.5"},"pg":8,"x":"Energy trivia left out on December 13, 2026 (owner rule): how many yards in a rod, nobody-cares unit fact"}
-]},
-{"rl": "Round 3", "r": 3, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round3a.pdf","q":[
-{"i":125630,"qt":"bonus","n":16,"s":"energy","f":"MC","q":"What is the minimum amount of RAM required for the proper execution of Windows 2000 Professional:","c":{"W":"80 MB","X":"64 MB","Y":"40 MB","Z":"32 MB"},"a":{"t":"64 MB","l":"X"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":8}
-]},
-{"rl": "Round 7", "r": 7, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round7a2.pdf","q":[
-{"i":88515,"s":"energy","f":"MC","qt":"tossup","n":15,"q":"Which of the following woods is most desirable for fence posts in wet environments:","c":{"W":"locust","X":"oak","Y":"alder","Z":"hickory"},"a":{"t":"locust","l":"W"},"pg":8,"x":"Energy trivia left out on December 13, 2026 (owner rule): best wood for fence posts, random trivia"}
-]},
-{"rl": "Round 10", "r": 10, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round10a.pdf","q":[
+{"rl":"Round 2","r":2,"u":"https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round2a1.pdf","q":[
+{"i":88272,"s":"energy","f":"SA","qt":"bonus","n":15,"q":"How many yards are in 1 rod?","a":{"t":"5.5"},"pg":8,"x":"Energy trivia left out on December 13, 2026 (owner rule): how many yards in a rod, nobody-cares unit fact"},
+{"i":128555,"s":"chem","f":"MC","qt":"tossup","n":23,"q":"Of the following, which is the strongest base:","pg":12,"c":{"W":"potassium hydroxide","X":"barium hydroxide","Y":"calcium hydroxide","Z":"sodium hydroxide"},"a":{"t":"sodium hydroxide","l":"Z"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}]},
+{"rl":"Round 3","r":3,"u":"https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round3a.pdf","q":[
+{"i":125630,"qt":"bonus","n":16,"s":"energy","f":"MC","q":"What is the minimum amount of RAM required for the proper execution of Windows 2000 Professional:","c":{"W":"80 MB","X":"64 MB","Y":"40 MB","Z":"32 MB"},"a":{"t":"64 MB","l":"X"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":8}]},
+{"rl":"Round 7","r":7,"u":"https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round7a2.pdf","q":[
+{"i":88515,"s":"energy","f":"MC","qt":"tossup","n":15,"q":"Which of the following woods is most desirable for fence posts in wet environments:","c":{"W":"locust","X":"oak","Y":"alder","Z":"hickory"},"a":{"t":"locust","l":"W"},"pg":8,"x":"Energy trivia left out on December 13, 2026 (owner rule): best wood for fence posts, random trivia"}]},
+{"rl":"Round 10","r":10,"u":"https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round10a.pdf","q":[
 {"i":125635,"qt":"bonus","n":8,"s":"energy","f":"MC","q":"Which of the following best represents the data transmission speed of a USB port:","c":{"W":"128 kilobits per second","X":"480 megabits per second","Y":"650 megabits per second","Z":"12 megabits per second"},"a":{"t":"480 megabits per second","l":"X"},"x":"Dated: the answer has changed or may change","pg":4},
-{"i":125636,"qt":"bonus","n":16,"s":"energy","f":"MC","q":"When working optimally, which broadband connection to the internet provides the fastest download speeds:","c":{"W":"cable","X":"DSL","Y":"wireless satellite","Z":"MMDS"},"a":{"t":"MMDS","l":"Z"},"x":"Dated: the answer has changed or may change","pg":8}
-]},
-{"rl": "Round 11", "r": 11, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round11a.pdf","q":[
-{"i":88711,"s":"energy","f":"MC","qt":"bonus","n":15,"q":"The mass of a new 2002 USA quarter is about how many grams:","c":{"W":"3.0","X":"4.5","Y":"5.5","Z":"7.0"},"a":{"t":"5.5","l":"Y"},"pg":8,"x":"Energy trivia left out on December 13, 2026 (owner rule): mass of a 2002 quarter, same kind as the nickel weight"}
-]},
-{"rl": "Round 15", "r": 15, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round15a.pdf","q":[
-{"i":125640,"qt":"bonus","n":22,"s":"energy","f":"SA","q":"What are the five countries that currently produce the greatest amount of nuclear electric energy?","a":{"t":"USA, FRANCE, JAPAN, GERMANY AND RUSSIA"},"x":"Dated: the answer has changed or may change","pg":11}
-]},
-{"rl": "Round 17", "r": 17, "u": "https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round17a.pdf","q":[
-{"i":125644,"qt":"bonus","n":15,"s":"energy","f":"SA","q":"Order the following 4 countries from the lowest to the highest in energy consumption per capita in 1999: Russia, China, Japan, Germany","a":{"t":"CHINA, GERMANY, JAPAN, RUSSIA"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":8}
-]}
+{"i":125636,"qt":"bonus","n":16,"s":"energy","f":"MC","q":"When working optimally, which broadband connection to the internet provides the fastest download speeds:","c":{"W":"cable","X":"DSL","Y":"wireless satellite","Z":"MMDS"},"a":{"t":"MMDS","l":"Z"},"x":"Dated: the answer has changed or may change","pg":8}]},
+{"rl":"Round 11","r":11,"u":"https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round11a.pdf","q":[
+{"i":88711,"s":"energy","f":"MC","qt":"bonus","n":15,"q":"The mass of a new 2002 USA quarter is about how many grams:","c":{"W":"3.0","X":"4.5","Y":"5.5","Z":"7.0"},"a":{"t":"5.5","l":"Y"},"pg":8,"x":"Energy trivia left out on December 13, 2026 (owner rule): mass of a 2002 quarter, same kind as the nickel weight"}]},
+{"rl":"Round 15","r":15,"u":"https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round15a.pdf","q":[
+{"i":125640,"qt":"bonus","n":22,"s":"energy","f":"SA","q":"What are the five countries that currently produce the greatest amount of nuclear electric energy?","a":{"t":"USA, FRANCE, JAPAN, GERMANY AND RUSSIA"},"x":"Dated: the answer has changed or may change","pg":11}]},
+{"rl":"Round 17","r":17,"u":"https://sciencebowlquizbowl.wordpress.com/wp-content/uploads/2010/01/round17a.pdf","q":[
+{"i":125644,"qt":"bonus","n":15,"s":"energy","f":"SA","q":"Order the following 4 countries from the lowest to the highest in energy consumption per capita in 1999: Russia, China, Japan, Germany","a":{"t":"CHINA, GERMANY, JAPAN, RUSSIA"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":8}]}
 ]

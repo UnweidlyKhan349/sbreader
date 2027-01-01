@@ -78,7 +78,8 @@
 {"rl":"Astronomy","r":null,"u":"https://scibowldb.com/bonus/5667","q":[
 {"i":93111,"s":"ess","f":"MC","qt":"bonus","n":39,"q":"Which of the following is a large instrument designed to detect radiation from space at radio wavelengths?","c":{"W":"Cassegrain Telescope","X":"Ultraviolet Telescope","Y":"Spectroscope","Z":"Radio Telescope"},"a":{"t":"Radio Telescope","l":"Z"}}]},
 {"rl":"Astronomy","r":null,"u":"https://scibowldb.com/tossup/5674","q":[
-{"i":93112,"s":"ess","f":"MC","qt":"tossup","n":40,"q":"The \"Great Dark Spot\" seen by Voyager 2 in 1989 was located on","c":{"W":"Neptune","X":"the sun","Y":"Jupiter","Z":"Saturn"},"a":{"t":"Neptune","l":"W"}}]},
+{"i":93112,"s":"ess","f":"MC","qt":"tossup","n":40,"q":"The \"Great Dark Spot\" is located on","c":{"W":"Neptune","X":"the sun","Y":"Jupiter","Z":"Saturn"},"a":{"t":"Neptune","l":"W"}},
+{"i":124915,"qt":"tossup","n":65,"s":"ess","f":"SA","q":"Where is the Great Dark Spot located?","a":{"t":"Neptune"}}]},
 {"rl":"Astronomy","r":null,"u":"https://scibowldb.com/tossup/5675","q":[
 {"i":93113,"s":"ess","f":"MC","qt":"tossup","n":41,"q":"Which of these is NOT a reason on why the Martian water is gone?","c":{"W":"It evaporated due to high temperature","X":"It escaped into space","Y":"It exists as permafrost","Z":"It is contained in the Martian Polar Caps"},"a":{"t":"It evaporated due to high temperature","l":"W"}}]},
 {"rl":"Astronomy","r":null,"u":"https://scibowldb.com/bonus/5679","q":[
@@ -162,7 +163,7 @@
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/bonus/5810","q":[
 {"i":93150,"s":"ess","f":"SA","qt":"bonus","n":17,"q":"What message, first sent to globular cluster M13, is now a common symbol used by humans to attempt to contact intelligent civilizations?","a":{"t":"Arecibo message"}}]},
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/bonus/5811","q":[
-{"i":93151,"s":"bio","f":"MC","qt":"bonus","n":18,"q":"The green sea slug Elysia chlorotica photosynthesizes with chloroplasts it takes from the algae it eats. In what phylum is Elysia chlorotica classified?","c":{"W":"Porifera","X":"Nematoda","Y":"Annelida","Z":"Mollusca"},"a":{"t":"Mollusca","l":"Z"}}]},
+{"i":93151,"s":"bio","f":"MC","qt":"bonus","n":18,"q":"The Elysia chlorotica, a green sea slug, is the only known animal that eats chlorophyll and photosynthesizes from the chlorophyll it eats. In what phylum is the Elysia chlorotica classified?","c":{"W":"Porifera","X":"Nematoda","Y":"Annelida","Z":"Mollusca"},"a":{"t":"Mollusca","l":"Z"}}]},
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/tossup/5812","q":[
 {"i":93152,"s":"bio","f":"SA","qt":"tossup","n":19,"q":"What laboratory technique would be most appropriate for separating different chlorophyll pigments from each other?","a":{"t":"Paper chromatography","ax":["CHROMATOGRAPHY"]}}]},
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/bonus/5812","q":[
@@ -214,9 +215,15 @@
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/tossup/5955","q":[
 {"i":93172,"s":"bio","f":"MC","qt":"tossup","n":46,"q":"Photosynthesis is the result of which two of these processes?","c":{"W":"Dark Reactions and the Calvin Cycle","X":"Light Independent reactions and the Calvin Cycle","Y":"Chemiosmosis and Respiration","Z":"Light Reactions and the Calvin Cycle"},"a":{"t":"Light Reactions and the Calvin Cycle","l":"Z"}}]},
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/tossup/5957","q":[
-{"i":93173,"s":"bio","f":"MC","qt":"tossup","n":47,"q":"What job do kinases carry out?","c":{"W":"dephosphorylation","X":"ubiquination","Y":"phosphorylation","Z":"oxidation/reduction"},"a":{"t":"phosphorylation","l":"Y"}}]},
+{"i":93173,"s":"bio","f":"MC","qt":"tossup","n":47,"q":"What job do kinases carry out?","c":{"W":"dephosphorylation","X":"ubiquitination","Y":"phosphorylation","Z":"oxidation/reduction"},"a":{"t":"phosphorylation","l":"Y"}}]},
 {"rl":"Biology","r":null,"u":"https://scibowldb.com/bonus/5963","q":[
 {"i":96282,"s":"bio","f":"MC","qt":"bonus","n":48,"q":"Hormones which function in sending chemical signal between two or more individuals are known as:","c":{"W":"leucomones","X":"pheromones","Y":"comones","Z":"no choice"},"a":{"t":"pheromones","l":"X"}}]},
+{"rl":"Biology","r":null,"u":"https://scibowldb.com/tossup/5892","q":[
+{"i":93165,"s":"bio","f":"SA","qt":"tossup","n":37,"q":"This organ is a thick multi-layered structure which is richly endowed with blood vessels. It is also the largest organ of the body","a":{"t":"SKIN"}}]},
+{"rl":"Biology","r":null,"u":"https://scibowldb.com/bonus/5913","q":[
+{"i":93166,"s":"bio","f":"MC","qt":"bonus","n":40,"q":"What is the name of the blood vessels to the legs?","c":{"W":"mesenteric","X":"coronary","Y":"renal","Z":"iliac"},"a":{"t":"iliac","l":"Z"}}]},
+{"rl":"Biology","r":null,"u":"https://scibowldb.com/bonus/5951","q":[
+{"i":93167,"s":"bio","f":"MC","qt":"bonus","n":41,"q":"Diatoms are:","c":{"W":"bacteria","X":"twinned crystals","Y":"seaweed","Z":"algae"},"a":{"t":"algae","l":"Z"}}]},
 {"rl":"Chemistry","r":null,"u":"https://scibowldb.com/bonus/6024","q":[
 {"i":93174,"s":"chem","f":"MC","qt":"bonus","n":1,"q":"Which of the following tend to be the least acidic?","c":{"W":"Alkanes","X":"Alkenes","Y":"Alkynes","Z":"Alcohols"},"a":{"t":"Alkanes","l":"W"}}]},
 {"rl":"Chemistry","r":null,"u":"https://scibowldb.com/tossup/6034","q":[
@@ -239,6 +246,10 @@
 {"i":96286,"s":"chem","f":"MC","qt":"tossup","n":12,"q":"What scientist is credited with the discovery of the electron?","c":{"W":"Max Planck","X":"Robert Millikan","Y":"J.J. Thomson","Z":"Ernest Rutherford"},"a":{"t":"J.J. Thomson","l":"Y"}}]},
 {"rl":"Chemistry","r":null,"u":"https://scibowldb.com/bonus/6170","q":[
 {"i":93182,"s":"chem","f":"MC","qt":"bonus","n":13,"q":"Which of the following ions would exhibit a violet color in solution?","c":{"W":"Vanadium (II)","X":"Nickel (II)","Y":"Fe (III)","Z":"Co (II)"},"a":{"t":"Vanadium (II)","l":"W"}}]},
+{"rl":"Chemistry","r":null,"u":"https://scibowldb.com/bonus/6026","q":[
+{"i":93175,"s":"chem","f":"MC","qt":"bonus","n":2,"q":"The IUPAC name for formaldehyde is","c":{"W":"methanone.","X":"acetal.","Y":"methanal.","Z":"propanone."},"a":{"t":"methanal.","l":"Y"}}]},
+{"rl":"Chemistry","r":null,"u":"https://scibowldb.com/tossup/6066","q":[
+{"i":93177,"s":"chem","f":"SA","qt":"tossup","n":5,"q":"Arrange the following 4 bonds in order of INCREASING bond lengths: C−C; C=C; C≡C; C–H","a":{"t":"C–H; C≡C; C=C; C−C","ax":["C-H, triple, double, single"],"rj":["C-H; C=C; C≡C; C−C"]}}]},
 {"rl":"Earth Science","r":null,"u":"https://scibowldb.com/tossup/6322","q":[
 {"i":93183,"s":"energy","f":"MC","qt":"tossup","n":1,"q":"Lake Baikal, the world’s second most voluminous lake, contains this much of the world’s surface fresh water.","c":{"W":"10%","X":"20%","Y":"30%","Z":"50%"},"a":{"t":"20%","l":"X"}}]},
 {"rl":"Earth Science","r":null,"u":"https://scibowldb.com/tossup/6334","q":[
@@ -286,11 +297,9 @@
 {"rl":"Energy","r":null,"u":"https://scibowldb.com/tossup/6450","q":[
 {"i":93198,"s":"bio","f":"MC","qt":"tossup","n":1,"q":"Approximately what percent of energy is lost as heat going up the energy pyramid?","c":{"W":"Ten","X":"Eighty","Y":"Thirty","Z":"Ninety"},"a":{"t":"Ninety","l":"Z"}}]},
 {"rl":"Energy","r":null,"u":"https://scibowldb.com/bonus/6450","q":[
-{"i":93199,"s":"energy","f":"MC","qt":"bonus","n":2,"q":"The Thanet offshore wind farm, the world's largest when it opened in 2010, is located in the North Sea off the coast of what country?","c":{"W":"France","X":"UK","Y":"China","Z":"Denmark"},"a":{"t":"UK","l":"X"}}]},
+{"i":93199,"s":"energy","f":"MC","qt":"bonus","n":2,"q":"The world's largest offshore wind farm at Thanet is located in the North Sea off the coast of what country?","c":{"W":"France","X":"UK","Y":"China","Z":"Denmark"},"a":{"t":"UK","l":"X"}}]},
 {"rl":"Energy","r":null,"u":"https://scibowldb.com/tossup/6457","q":[
 {"i":93202,"s":"energy","f":"MC","qt":"tossup","n":11,"q":"Which of the following countries has not ratified the NPT (Nuclear non proliferation treaty)?","c":{"W":"Iran","X":"India","Y":"China","Z":"Russia"},"a":{"t":"India","l":"X"}}]},
-{"rl":"Energy","r":null,"u":"https://scibowldb.com/tossup/6454","q":[
-{"i":96298,"s":"energy","f":"MC","qt":"tossup","n":6,"q":"Electric power is less expensive at night because:","c":{"W":"more hydroelectric generation is brought on line at night","X":"there is less demand at night","Y":"pollution control is less stringent at night","Z":"power plants are more efficient at night"},"a":{"t":"there is less demand at night","l":"X"}}]},
 {"rl":"Energy","r":null,"u":"https://scibowldb.com/tossup/6458","q":[
 {"i":93203,"s":"chem","f":"MC","qt":"tossup","n":12,"q":"Yellowcake refers to which of the following substances?","c":{"W":"U2O5","X":"U3O8","Y":"Np2O5","Z":"Pu3O7"},"a":{"t":"U3O8","l":"X"}}]},
 {"rl":"Energy","r":null,"u":"https://scibowldb.com/bonus/6458","q":[
@@ -417,12 +426,8 @@
 {"i":93257,"s":"math","f":"SA","qt":"bonus","n":58,"q":"Find the integral of 3sin(x) + 5cos(x) dx","a":{"t":"-3cos(x) + 5sin(x) + C"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6652","q":[
 {"i":96317,"s":"math","f":"MC","qt":"tossup","n":59,"q":"If the cos A = 1/2 and terminates in Quadrant I of the Cartesian coordinate system, in a unit circle find sin A:","c":{"W":"√3 / (2*√2)","X":"2 / √3","Y":"√3 / 2","Z":"2√3"},"a":{"t":"√3 / 2","l":"Y"}}]},
-{"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6655","q":[
-{"i":93258,"s":"math","f":"SA","qt":"tossup","n":60,"q":"Add the following rational expressions and give your answer in fully factored form: x/(x+2) + 4x/(x-6)","a":{"t":"x(5x + 2)/((x - 6)(x + 2))"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6659","q":[
 {"i":93259,"s":"math","f":"SA","qt":"bonus","n":61,"q":"To the nearest integer, approximate the following radical expression: 5√3 - 7√5","a":{"t":"-7"}}]},
-{"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6664","q":[
-{"i":93260,"s":"math","f":"SA","qt":"bonus","n":62,"q":"Solve the following inequality for x: |x+5| > -7","a":{"t":"ALL REAL NUMBERS","ax":["ALL x","(-∞, ∞)","any real number","all reals","x is any real number"]}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6670","q":[
 {"i":96318,"s":"math","f":"MC","qt":"tossup","n":63,"q":"Find the derivative of the function f(x)=x^2","c":{"W":"x^2","X":"2x","Y":"2","Z":"none of the above"},"a":{"t":"2x","l":"X"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6670","q":[
@@ -459,8 +464,6 @@
 {"i":93276,"s":"math","f":"MC","qt":"tossup","n":79,"q":"Oha is trying to solve math problems with Wolfram Alpha. For any given question, there is a 2/5 chance that he'll get it wrong. If he tries to solve 4 problems, what is the probability that he gets exactly 1 right?","c":{"W":"4/25","X":"24/625","Y":"96/625","Z":"216/625"},"a":{"t":"96/625","l":"Y"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6679","q":[
 {"i":93277,"s":"math","f":"SA","qt":"bonus","n":80,"q":"In linear algebra, an operation is defined on two vector spaces over the same field to construct a vector space whose dimension is the product of the dimensions of the original spaces. What is this product called?","a":{"t":"Tensor product"}}]},
-{"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6702","q":[
-{"i":93278,"s":"math","f":"SA","qt":"bonus","n":81,"q":"Find the following indefinite integral: ∫ xe^x dx","a":{"t":"xe^x - e^x + C"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6718","q":[
 {"i":93279,"s":"bio","f":"MC","qt":"tossup","n":82,"q":"The molecule Acetyl Coenzyme A is most likely used in which of the following cycles:","c":{"W":"Calvin Cycle","X":"Water Cycle","Y":"Citric Acid Cycle","Z":"Nitrogen Cycle"},"a":{"t":"Citric Acid Cycle","l":"Y"}}]},
 {"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6718","q":[
@@ -554,7 +557,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6751","q":[
 {"i":93323,"s":"phys","f":"SA","qt":"tossup","n":41,"q":"Every mass has a radius of a sphere that if compressed to within the radius, would turn into a black hole. What is this radius called?","a":{"t":"SCHWARZSCHILD RADIUS"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6751","q":[
-{"i":93324,"s":"phys","f":"SA","qt":"bonus","n":42,"q":"What is the name of the radiation black holes are predicted to emit, which lets them evaporate through mass loss?","a":{"t":"HAWKING RADIATION","ax":["bekenstein-hawking radiation"]}}]},
+{"i":93324,"s":"phys","f":"SA","qt":"bonus","n":42,"q":"The theory that black holes emit gamma ray bursts and can evaporate from mass loss is called?","a":{"t":"HAWKING RADIATION","ax":["bekenstein-hawking radiation"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6752","q":[
 {"i":93325,"s":"phys","f":"MC","qt":"tossup","n":43,"q":"If light in one material is incident upon another material at the critical angle,","c":{"W":"the light enters the second material along the normal to the border","X":"the light is refracted as it enters the second material","Y":"the light reflects at an angle back into the first material","Z":"the light is refracted along the border between the surfaces"},"a":{"t":"the light is refracted along the border between the surfaces","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6752","q":[
@@ -574,11 +577,11 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6756","q":[
 {"i":93333,"s":"phys","f":"MC","qt":"tossup","n":51,"q":"In physics, CP violation attempts to explain","c":{"W":"the existence of dark energy","X":"why there is more matter than antimatter","Y":"the expansion of the universe","Z":"the function of the Higgs boson"},"a":{"t":"why there is more matter than antimatter","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6756","q":[
-{"i":93334,"s":"phys","f":"SA","qt":"bonus","n":52,"q":"What two quarks make up a pion+?","a":{"t":"UP AND ANTI-DOWN","ac":["UP QUARK AND ANTIDOWN QUARK"],"ax":["UP AND ANTIDOWN","u and anti-d","up and antidown quark","u and d-bar"],"rj":["down and anti-up"]}}]},
+{"i":93334,"s":"phys","f":"SA","qt":"bonus","n":52,"q":"What two quarks make up a pion+?","a":{"t":"UP AND ANTI-DOWN","ac":["UP QUARK AND ANTIDOWN QUARK"],"rj":["down and anti-up"],"ax":["UP AND ANTIDOWN","u and anti-d","up and antidown quark","u and d-bar"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6757","q":[
-{"i":93335,"s":"phys","f":"SA","qt":"bonus","n":53,"q":"BCS theory, which explains superconductivity in type-I superconductors, is named after the three physicists who developed it. Who are they?","a":{"t":"BARDEEN, COOPER, AND SCHRIEFFER","ax":["BARDEEN, COOPER, SCHRIEFFER"]}}]},
+{"i":93335,"s":"phys","f":"SA","qt":"bonus","n":53,"q":"BCS Theory, which explains how superconducting works in type-I superconductor, is named after the three recognized discoverers of superconductivity. What three people are thus credited?","a":{"t":"BARDEEN, COOPER, AND SCHRIEFFER","ax":["BARDEEN, COOPER, SCHRIEFFER"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6758","q":[
-{"i":93336,"s":"phys","f":"MC","qt":"bonus","n":54,"q":"The most desirable material used to p-dope silicon for integrated circuits is","c":{"W":"arsenic","X":"phosphorous","Y":"boron","Z":"gallium"},"a":{"t":"boron","l":"Y"}}]},
+{"i":93336,"s":"phys","f":"MC","qt":"bonus","n":54,"q":"The most desirable material used to p-dope silicon for integrated circuits is","c":{"W":"arsenic","X":"phosphorus","Y":"boron","Z":"gallium"},"a":{"t":"boron","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6759","q":[
 {"i":93337,"s":"phys","f":"SA","qt":"tossup","n":55,"q":"What are the two types of elementary fermions?","a":{"t":"QUARKS AND LEPTONS"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6759","q":[
@@ -866,7 +869,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6832","q":[
 {"i":93476,"s":"phys","f":"MC","qt":"bonus","n":198,"q":"Which of the following give the first and second derivatives of potential energy of a system in unstable equilibrium?","c":{"W":"0, 0","X":"0, positive","Y":"0, negative","Z":"positive, 0"},"a":{"t":"0, negative","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6833","q":[
-{"i":96325,"s":"phys","f":"MC","qt":"tossup","n":199,"q":"Temperature is proportional to?","c":{"W":"the inverse of the average speed of particles","X":"the average speed of particles","Y":"the squareroot of the average speed of particles","Z":"the square of the average speed of particles"},"a":{"t":"the square of the average speed of particles","l":"Z"}}]},
+{"i":96325,"s":"phys","f":"MC","qt":"tossup","n":199,"q":"Temperature is proportional to?","c":{"W":"the inverse of the average speed of particles","X":"the average speed of particles","Y":"the square root of the average speed of particles","Z":"the square of the average speed of particles"},"a":{"t":"the square of the average speed of particles","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6833","q":[
 {"i":93477,"s":"phys","f":"SA","qt":"bonus","n":200,"q":"What is the name for the transition from solid phase directly to gas?","a":{"t":"SUBLIMATION"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6834","q":[
@@ -894,7 +897,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6840","q":[
 {"i":93488,"s":"phys","f":"MC","qt":"tossup","n":212,"q":"An ideal voltage source is connected across a resistor of resistance R, and current flows. If another resistor of resistance R is attached in parallel to the first one, by what factor does the current flowing through the original resistor change?","c":{"W":"1/2","X":"1","Y":"2","Z":"4"},"a":{"t":"1","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6840","q":[
-{"i":93489,"s":"phys","f":"SA","qt":"bonus","n":213,"q":"Which of Maxwell’s equations is directly based on the universal absence of magnetic monopoles?","a":{"t":"GAUSS'S LAW FOR MAGNETISM","ax":["GAUSS LAW FOR MAGNETISM","gauss's law for magnetic fields","gauss's law for B"]}}]},
+{"i":93489,"s":"phys","f":"SA","qt":"bonus","n":213,"q":"Which of Maxwell’s laws is directly based on the universal absence of magnetic monopoles?","a":{"t":"GAUSS'S LAW FOR MAGNETISM","ax":["GAUSS LAW FOR MAGNETISM","gauss's law for magnetic fields","gauss's law for B","gauss law of magnetism"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6841","q":[
 {"i":93490,"s":"phys","f":"MC","qt":"tossup","n":214,"q":"Which of the following is NOT true about capacitors in series?","c":{"W":"their equivalent capacitance is smaller than that of any of the individual elements","X":"smaller capacitors store more energy","Y":"the voltage drop across each capacitor is equal","Z":"the charge separation across each capacitor is equal"},"a":{"t":"the voltage drop across each capacitor is equal","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6841","q":[
@@ -925,8 +928,6 @@
 {"i":93501,"s":"phys","f":"MC","qt":"tossup","n":227,"q":"The current through the primary winding of a transformer with 100 turns is 2 Amps. The secondary winding has 400 turns, and the transformer is perfectly efficient. What current flows through the secondary winding?","c":{"W":"0.5 Amps","X":"1 Amp","Y":"4 Amps","Z":"8 Amps"},"a":{"t":"0.5 Amps","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6848","q":[
 {"i":93502,"s":"phys","f":"SA","qt":"bonus","n":228,"q":"The current through the primary winding of a transformer with 100 turns is 4 Amps. The secondary winding has 200 turns, and the current through the secondary winding is found to be 0.3 Amps. What is the efficiency of this transformer?","a":{"t":"15%"}}]},
-{"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6849","q":[
-{"i":96329,"s":"phys","f":"MC","qt":"tossup","n":229,"q":"The reduced Planck’s constant can also be referred to as the","c":{"W":"Fermi constant","X":"Faraday constant","Y":"Zeeman constant","Z":"Dirac constant"},"a":{"t":"Dirac constant","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6849","q":[
 {"i":93503,"s":"phys","f":"SA","qt":"bonus","n":230,"q":"Give Planck’s constant in Joule seconds to two significant figures.","a":{"t":"6.6 × 10^-34 J·s","ax":["6.6 × 10^-34"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6850","q":[
@@ -1010,7 +1011,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6869","q":[
 {"i":93543,"s":"phys","f":"SA","qt":"bonus","n":270,"q":"Most objects that are visible to us reflect visible light. This non-uniform and scattered reflection is called what?","a":{"t":"DIFFUSE REFLECTION","ax":["diffuse","irregular reflection"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6870","q":[
-{"i":93544,"s":"phys","f":"MC","qt":"tossup","n":271,"q":"A laser emits light at a power of 105 mW. If shined at a perfectly absorbing body with a heat capacity of 1.05 J/K, how long does it take for the blackbody to raise in temperature by 2 degrees Celsius?","c":{"W":"1 second","X":"10 seconds","Y":"20 seconds","Z":"200 seconds"},"a":{"t":"20 seconds","l":"Y"}}]},
+{"i":93544,"s":"phys","f":"MC","qt":"tossup","n":271,"q":"A laser emits light at a power of 105 mW. If shined at a perfectly absorbing body with a heat capacity of 1.05 J/K, how long does it take for the blackbody to rise in temperature by 2 degrees Celsius?","c":{"W":"1 second","X":"10 seconds","Y":"20 seconds","Z":"200 seconds"},"a":{"t":"20 seconds","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6870","q":[
 {"i":93545,"s":"phys","f":"SA","qt":"bonus","n":272,"q":"What is the name for the circular appearance of celestial bodies when they are behind a large mass but their light uniformly curves around it?","a":{"t":"EINSTEIN RING","ax":["CHWOLSON RING","EINSTEIN-CHWOLSON RING"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6871","q":[
@@ -1108,7 +1109,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6894","q":[
 {"i":93592,"s":"phys","f":"MC","qt":"tossup","n":319,"q":"A blackbody is classified as such because it","c":{"W":"absorbs all incoming radiation","X":"absorbs all incoming visible light","Y":"reflects all incoming visible light","Z":"reflects all incoming radiation"},"a":{"t":"absorbs all incoming radiation","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6894","q":[
-{"i":93593,"s":"phys","f":"SA","qt":"bonus","n":320,"q":"What law fully describes the spectrum of radiation from a blackbody as a function of its temperature?","a":{"t":"PLANCK'S LAW","ax":["planck's radiation law","Planck distribution","Planck's law of blackbody radiation"],"rj":["WIEN'S LAW","THE STEFAN-BOLTZMANN LAW"]}}]},
+{"i":93593,"s":"phys","f":"SA","qt":"bonus","n":320,"q":"What law fully describes the spectrum of radiation from a blackbody as a function of its temperature?","a":{"t":"PLANCK'S LAW","rj":["WIEN'S LAW","THE STEFAN-BOLTZMANN LAW"],"ax":["planck's radiation law","Planck distribution","Planck's law of blackbody radiation"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6895","q":[
 {"i":93594,"s":"phys","f":"SA","qt":"tossup","n":321,"q":"What type of laser cooling involves shining two oppositely aimed lasers at an atom with the emitted light just below the frequency of an electron transition?","a":{"t":"DOPPLER COOLING"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6895","q":[
@@ -1116,7 +1117,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6896","q":[
 {"i":93596,"s":"phys","f":"MC","qt":"tossup","n":323,"q":"An object is placed 40 centimeters from a concave mirror with focal length 2 meters. What is the magnification of the object?","c":{"W":"-1.25","X":"-0.4","Y":"0.5","Z":"1.25"},"a":{"t":"1.25","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6896","q":[
-{"i":93597,"s":"phys","f":"SA","qt":"bonus","n":324,"q":"Name, in order, the two kinds of glass commonly used to produce an achromatic doublet by combining a biconvex lens of the first with a biconcave lens of the second.","a":{"t":"CROWN GLASS AND FLINT GLASS","ax":["CROWN AND FLINT"],"rj":["flint and crown"]}}]},
+{"i":93597,"s":"phys","f":"SA","qt":"bonus","n":324,"q":"Name, in order, the two kinds of glass commonly used to produce an achromatic doublet by combining a biconvex lens of the first with a biconcave lens of the second.","a":{"t":"CROWN GLASS AND FLINT GLASS","rj":["flint and crown"],"ax":["CROWN AND FLINT"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6897","q":[
 {"i":93598,"s":"phys","f":"SA","qt":"tossup","n":325,"q":"Who began using the terms \"alpha\", \"beta\", and \"gamma\" when referring to radiation?","a":{"t":"ERNEST RUTHERFORD","ax":["RUTHERFORD","E. Rutherford"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6897","q":[
@@ -1212,7 +1213,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6922","q":[
 {"i":93642,"s":"phys","f":"MC","qt":"tossup","n":371,"q":"The thermal conductivity of a superfluid is","c":{"W":"zero","X":"dependent upon the composition of the superfluid","Y":"negative","Z":"infinite"},"a":{"t":"infinite","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6922","q":[
-{"i":93643,"s":"phys","f":"MC","qt":"bonus","n":372,"q":"When a superfluid is in a rotating container, the fluid's rotation is","c":{"W":"always zero","X":"always equal to the container’s rotation","Y":"proportional the container’s rotation","Z":"quantized"},"a":{"t":"quantized","l":"Z"}}]},
+{"i":93643,"s":"phys","f":"MC","qt":"bonus","n":372,"q":"When a superfluid is in a rotating container, the fluid's rotation is","c":{"W":"always zero","X":"always equal to the container’s rotation","Y":"proportional to the container’s rotation","Z":"quantized"},"a":{"t":"quantized","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6923","q":[
 {"i":93644,"s":"phys","f":"MC","qt":"tossup","n":373,"q":"In a neutral hydrogen atom, the maximum energy is contained if the electron’s spin is","c":{"W":"parallel to the proton’s spin","X":"antiparallel to the proton’s spin","Y":"perpendicular to the proton’s spin","Z":"zero"},"a":{"t":"parallel to the proton’s spin","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6923","q":[
@@ -1320,7 +1321,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6950","q":[
 {"i":93691,"s":"phys","f":"MC","qt":"tossup","n":425,"q":"For which of the fundamental forces has a force carrier boson not been found?","c":{"W":"gravitational force","X":"electromagnetic force","Y":"strong nuclear force","Z":"weak nuclear force"},"a":{"t":"gravitational force","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6950","q":[
-{"i":93692,"s":"phys","f":"SA","qt":"bonus","n":426,"q":"Which of following gauge bosons are electrically neutral: photon, gluon, z boson, w-boson, w+ boson.","a":{"t":"PHOTON, GLUON, AND Z BOSON","ac":["PHOTON, GLUON, Z BOSON","FIRST, SECOND, THIRD"]}}]},
+{"i":93692,"s":"phys","f":"SA","qt":"bonus","n":426,"q":"Which of the following gauge bosons are electrically neutral: photon, gluon, z boson, w-boson, w+ boson.","a":{"t":"PHOTON, GLUON, AND Z BOSON","ac":["PHOTON, GLUON, Z BOSON","FIRST, SECOND, THIRD"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6951","q":[
 {"i":93693,"s":"phys","f":"SA","qt":"tossup","n":427,"q":"List the following series for Hydrogen energy levels in order of decreasing final energy levels: Brackett, Paschen, Pfund, Lyman, Balmer.","a":{"t":"PFUND, BRACKETT, PASCHEN, BALMER, LYMAN"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6951","q":[
@@ -1386,7 +1387,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6967","q":[
 {"i":93723,"s":"phys","f":"SA","qt":"tossup","n":458,"q":"The Sun is a white star. Why does it appear yellow when seen from the Earth?","a":{"t":"RAYLEIGH SCATTERING REMOVES THE SHORTER (BLUE) WAVELENGTHS FROM ITS DIRECT LIGHT","ac":["RAYLEIGH SCATTERING","BLUE LIGHT IS SCATTERED"],"ax":["BLUE LIGHT IS SCATTERED AWAY","SCATTERING OF BLUE LIGHT","THE ATMOSPHERE SCATTERS BLUE LIGHT"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6968","q":[
-{"i":93725,"s":"phys","f":"SA","qt":"tossup","n":460,"q":"Who was awarded the first Nobel Prize in Physics, for his discovery of X-rays?","a":{"t":"WILHELM CONRAD RÖNTGEN","ac":["WILHELM RÖNTGEN"],"ax":["ROENTGEN","RÖNTGEN","WILHELM CONRAD ROENTGEN","wilhelm roentgen"]}}]},
+{"i":93725,"s":"phys","f":"SA","qt":"tossup","n":460,"q":"He was awarded the first ever Nobel Prize in Physics for his production of X-Rays.","a":{"t":"WILHELM CONRAD RÖNTGEN","ac":["WILHELM RÖNTGEN"],"ax":["ROENTGEN","RÖNTGEN","WILHELM CONRAD ROENTGEN","wilhelm roentgen"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6968","q":[
 {"i":93726,"s":"phys","f":"SA","qt":"bonus","n":461,"q":"X-rays from the range of 10 to 0.10 nanometers and 0.10 to 0.01 nanometers are known respectively as?","a":{"t":"SOFT AND HARD X-RAYS","ax":["SOFT, HARD","soft x-rays and hard x-rays"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6969","q":[
@@ -1492,7 +1493,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6996","q":[
 {"i":93777,"s":"phys","f":"SA","qt":"bonus","n":513,"q":"Name the phenomenon of current flow across two superconductors separated by a very thin insulating barrier.","a":{"t":"JOSEPHSON EFFECT","ax":["josephson tunneling"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6997","q":[
-{"i":93778,"s":"phys","f":"MC","qt":"tossup","n":514,"q":"What type of object is a poor conductor in the dark but becomes a good electrical conductor when exposed to light?","c":{"W":"chromoconductor","X":"photoconductor","Y":"leviconductor","Z":"van de Graaf conductor"},"a":{"t":"photoconductor","l":"X"}}]},
+{"i":93778,"s":"phys","f":"MC","qt":"tossup","n":514,"q":"What type of object is a poor conductor in the dark but becomes a good electrical conductor when exposed to light?","c":{"W":"chromoconductor","X":"photoconductor","Y":"leviconductor","Z":"van de Graaff conductor"},"a":{"t":"photoconductor","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6997","q":[
 {"i":93779,"s":"phys","f":"SA","qt":"bonus","n":515,"q":"Name the technological process invented by Chester Carlson that makes use of photoconducting materials.","a":{"t":"XEROGRAPHY","ax":["electrophotography"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6998","q":[
@@ -1742,7 +1743,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7060","q":[
 {"i":93896,"s":"phys","f":"SA","qt":"bonus","n":638,"q":"If a 1-kg ball is dropped from a height of 45 meters, what is the velocity of the ball at the instant it reaches the ground? Neglect air resistance and assume that g = 10 m/s^2.","a":{"t":"30 METERS PER SECOND","ax":["30"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7061","q":[
-{"i":93897,"s":"phys","f":"SA","qt":"tossup","n":639,"q":"This theory, which proposes that every fermion has a boson partner and every boson a fermion partner, is abbreviated SUSY. What is it?","a":{"t":"SUPERSYMMETRY","ax":["supersymmetric theory"]}}]},
+{"i":93897,"s":"phys","f":"SA","qt":"tossup","n":639,"q":"This theory, which proposes that every fermion has a partner boson, or a particle of 1/2 spin, unifies the weak, strong, and electromagnetic fundamental forces. It is abbreviated SUSY.","a":{"t":"SUPERSYMMETRY","ax":["supersymmetric theory"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7061","q":[
 {"i":93898,"s":"phys","f":"MC","qt":"bonus","n":640,"q":"Which of the following does not match each boson with its theorized supersymmetric partner?","c":{"W":"W boson – wino","X":"photon – photino","Y":"Z boson – zitino","Z":"all of the above are correctly matched"},"a":{"t":"Z boson – zitino","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7062","q":[
@@ -1756,7 +1757,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7064","q":[
 {"i":96345,"s":"phys","f":"MC","qt":"bonus","n":645,"q":"Which of the following is NOT true?","c":{"W":"hadrons are classified into two groups: mesons and baryons","X":"mesons all have zero or integral spins","Y":"baryon means 'heavy' in Greek","Z":"the pion is the lightest baryon"},"a":{"t":"the pion is the lightest baryon","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7065","q":[
-{"i":93903,"s":"phys","f":"MC","qt":"tossup","n":646,"q":"This device, described in the first century AD, consists of a flask with two twisted protruding tubes. When water in the flask is boiled, the steam exits through the two tubes, creating torque that rotates the flask.","c":{"W":"torque heater","X":"Hero's engine","Y":"thermal carafe","Z":"phase steamer"},"a":{"t":"Hero's engine","l":"X"}}]},
+{"i":93903,"s":"phys","f":"MC","qt":"tossup","n":646,"q":"This device, invented around 150 BC, consists of a flask with two twisted protruding tubes. When water in the flask is boiled, the steam exits through the two tubes, creating torque that rotates the flask.","c":{"W":"torque heater","X":"Hero's engine","Y":"thermal carafe","Z":"phase steamer"},"a":{"t":"Hero's engine","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7065","q":[
 {"i":93904,"s":"phys","f":"SA","qt":"bonus","n":647,"q":"If 1.00 × 10^2 calories of heat are added to a system, how many joules of heat are added?","a":{"t":"419 JOULES","ax":["419","418.6"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7066","q":[
@@ -1864,9 +1865,9 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7092","q":[
 {"i":96350,"s":"phys","f":"MC","qt":"tossup","n":700,"q":"Which of the following is an example of exponential decay?","c":{"W":"current in a charging L-R circuit","X":"current in an L-C circuit","Y":"current in a charging R-C circuit","Z":"current in an AC circuit"},"a":{"t":"current in a charging R-C circuit","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7093","q":[
-{"i":93953,"s":"phys","f":"SA","qt":"tossup","n":701,"q":"This New York physicist, introduced weather forecasting systems based on meteorological information and experimented with electromagnetism. He built one of the first electromagnets and independently discovered mutual induction, although he is not formally credited with its discovery. The SI unit of inductance is named after him.","a":{"t":"JOSEPH HENRY","ax":["HENRY"]}}]},
+{"i":93953,"s":"phys","f":"SA","qt":"tossup","n":701,"q":"This New York physicist, the first president of the Academy of Natural Sciences, introduced weather forecasting systems based on meteorological information and experimented with electromagnetism. He built one of the first electromagnets and independently discovered self-induction, although he is not formally credited with its discovery. The SI unit of inductance is named after him.","a":{"t":"JOSEPH HENRY","ax":["HENRY"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7093","q":[
-{"i":93954,"s":"phys","f":"SA","qt":"bonus","n":702,"q":"Joseph Henry was not formally credited with the discovery of mutual induction because another scientist published his results first. Name this British physicist, who first discovered both benzene and electromagnetic induction, and whose inventions include the electric motor, the generator, and the transformer.","a":{"t":"MICHAEL FARADAY","ax":["FARADAY"]}}]},
+{"i":93954,"s":"phys","f":"SA","qt":"bonus","n":702,"q":"Joseph Henry was not formally credited with the discovery of self-induction because another scientist published his results first. Name this British physicist, who first discovered both benzene and electromagnetic induction, and whose inventions include the electric motor, the generator, and the transformer.","a":{"t":"MICHAEL FARADAY","ax":["FARADAY"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7094","q":[
 {"i":93955,"s":"phys","f":"SA","qt":"tossup","n":703,"q":"If light travels from a crystal in which the index of refraction is 2.2 into a liquid in which the index of refraction is 1.1, what is the critical angle in degrees?","a":{"t":"30 DEGREES","ax":["30","30°"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7094","q":[
@@ -1910,7 +1911,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7104","q":[
 {"i":93975,"s":"phys","f":"MC","qt":"tossup","n":723,"q":"Electromagnetic radiation produced by the acceleration of a charged particle, usually when it is deflected by another charged particle, is called what kind of radiation?","c":{"W":"Hall","X":"Bremsstrahlung","Y":"Lawrence","Z":"Livingston"},"a":{"t":"Bremsstrahlung","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7104","q":[
-{"i":93976,"s":"phys","f":"SA","qt":"bonus","n":724,"q":"Invented by M.S. Livingston and E.O. Lawrence in the early 1930s, this machine accelerates charged particles to very high speeds. What is it?","a":{"t":"CYCLOTRON","ax":["cyclotron accelerator"]}}]},
+{"i":93976,"s":"phys","f":"SA","qt":"bonus","n":724,"q":"Invented by M.S. Livingston and E.O. Lawrence in 1934, this machine accelerates charged particles to very high speeds.","a":{"t":"CYCLOTRON","ax":["cyclotron accelerator"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7105","q":[
 {"i":93977,"s":"phys","f":"MC","qt":"tossup","n":725,"q":"An ice skater performs a pirouette by pulling in her outstretched arms close to her body. What happens to her angular momentum about the axis of rotation?","c":{"W":"it increases","X":"it decreases","Y":"it remains constant","Z":"it decreases and then increases"},"a":{"t":"it remains constant","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7105","q":[
@@ -2038,7 +2039,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7137","q":[
 {"i":94038,"s":"phys","f":"MC","qt":"bonus","n":788,"q":"An object of unknown mass falls from a height of 20 meters. Neglecting air resistance, what is its velocity at impact with the ground?","c":{"W":"15 m/s","X":"20 m/s","Y":"14 m/s","Z":"22 m/s"},"a":{"t":"20 m/s","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7138","q":[
-{"i":94039,"s":"phys","f":"SA","qt":"tossup","n":789,"q":"The 'magic numbers' for proton and neutron numbers are 20, 28, 50, 82, 126, and what two other values less than 10?","a":{"t":"2 AND 8"}}]},
+{"i":94039,"s":"phys","f":"SA","qt":"tossup","n":789,"q":"The 'magic numbers' for atomic number and atomic mass number are 20, 28, 50, 82, 126, and what two other values less than 10?","a":{"t":"2 AND 8"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7138","q":[
 {"i":94040,"s":"phys","f":"MC","qt":"bonus","n":790,"q":"What unit of activity is the approximate activity of one gram of radium and is equal to about 37 billion becquerels?","c":{"W":"Curie","X":"Decay-second","Y":"Fermi","Z":"Condon"},"a":{"t":"Curie","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7139","q":[
@@ -2050,9 +2051,9 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7140","q":[
 {"i":94043,"s":"phys","f":"SA","qt":"bonus","n":794,"q":"A solid disk with a mass of 2 kilograms and radius 1 meter is mounted on a frictionless axle through its center, perpendicular to its radius. The disk is spun from rest, accelerated by a constant torque of 4 N-m for 3 seconds. What is the kinetic energy of the disk at the end of the 3 seconds?","a":{"t":"72 JOULES","ax":["72"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7141","q":[
-{"i":94044,"s":"phys","f":"MC","qt":"tossup","n":795,"q":"An organ pipe 6 meters long and open at both ends has a second overtone of what wavelength?","c":{"W":"2 meters","X":"4 meters","Y":"6 meters","Z":"9 meters"},"a":{"t":"4 meters","l":"X"}}]},
+{"i":94044,"s":"phys","f":"MC","qt":"tossup","n":795,"q":"An organ pipe 6 meters long has a second overtone of what length?","c":{"W":"2 meters","X":"4 meters","Y":"6 meters","Z":"9 meters"},"a":{"t":"4 meters","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7141","q":[
-{"i":94045,"s":"phys","f":"MC","qt":"bonus","n":796,"q":"Also called the folding frequency, what is half the sampling rate of a discrete signal processing system?","c":{"W":"filter frequency","X":"ceiling frequency","Y":"Nyquist frequency","Z":"discrete frequency"},"a":{"t":"Nyquist frequency","l":"Y"}}]},
+{"i":94045,"s":"phys","f":"MC","qt":"bonus","n":796,"q":"Also called the folding frequency, what is half the sampling capacity of a discrete signal processing system?","c":{"W":"filter frequency","X":"ceiling frequency","Y":"Nyquist frequency","Z":"discrete frequency"},"a":{"t":"Nyquist frequency","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7142","q":[
 {"i":94046,"s":"phys","f":"SA","qt":"tossup","n":797,"q":"For a typical metal under tension, after the elongation surpasses the elastic limit, what term describes the strain the metal undergoes?","a":{"t":"PLASTIC DEFORMATION","ax":["PLASTIC STRAIN","PLASTIC"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7142","q":[
@@ -2130,7 +2131,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7161","q":[
 {"i":94082,"s":"phys","f":"MC","qt":"tossup","n":834,"q":"The electric field of an infinite plane sheet of charge is proportional to charge per unit area and:","c":{"W":"distance","X":"inverse of the distance","Y":"inverse of the distance squared","Z":"nothing except for constants"},"a":{"t":"nothing except for constants","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7162","q":[
-{"i":94083,"s":"phys","f":"MC","qt":"bonus","n":835,"q":"If two iron hemispheres are joined and then air is pumped from the chamber inside, air pressure creates a seal that is nearly impossible to break. What is the name of this famous device?","c":{"W":"Magdeburg hemispheres","X":"van de Graaf sphere","Y":"Meissner ball","Z":"Torricelli chamber"},"a":{"t":"Magdeburg hemispheres","l":"W"}}]},
+{"i":94083,"s":"phys","f":"MC","qt":"bonus","n":835,"q":"If two iron hemispheres are joined and then air is pumped from the chamber inside, air pressure creates a seal that is nearly impossible to break. What is the name of this famous device?","c":{"W":"Magdeburg hemispheres","X":"van de Graaff sphere","Y":"Meissner ball","Z":"Torricelli chamber"},"a":{"t":"Magdeburg hemispheres","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7163","q":[
 {"i":94084,"s":"phys","f":"MC","qt":"tossup","n":836,"q":"Which of the following properties of a star can be determined from knowledge of the peak wavelength in its spectrum?","c":{"W":"size","X":"age","Y":"temperature","Z":"luminosity"},"a":{"t":"temperature","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7163","q":[
@@ -2364,7 +2365,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7225","q":[
 {"i":94198,"s":"phys","f":"MC","qt":"bonus","n":953,"q":"In which of the following examples is kinetic energy conserved?","c":{"W":"a falling object","X":"an object orbiting the sun in an elliptical orbit","Y":"an inelastic collision","Z":"an elastic collision"},"a":{"t":"an elastic collision","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7226","q":[
-{"i":94199,"s":"phys","f":"SA","qt":"tossup","n":954,"q":"This model of nuclear structure treats the nucleons as molecules in a drop of liquid which constantly interact and collide. Bohr developed it in the 1930s. What is it?","a":{"t":"LIQUID-DROP MODEL","ax":["LIQUID DROP MODEL"]}}]},
+{"i":94199,"s":"phys","f":"SA","qt":"tossup","n":954,"q":"This model of nuclear structure treats the nucleons as molecules in a drop of liquid which constantly interact and collide. It was proposed in 1936 by Bohr.","a":{"t":"LIQUID-DROP MODEL","ax":["LIQUID DROP MODEL"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7226","q":[
 {"i":94200,"s":"phys","f":"MC","qt":"bonus","n":955,"q":"Which of the following is NOT a major effect that influences the binding energy of a nucleus in the liquid-drop model?","c":{"W":"volume effect","X":"Compton repulsion effect","Y":"surface effect","Z":"none of the above"},"a":{"t":"Compton repulsion effect","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7227","q":[
@@ -2376,7 +2377,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7228","q":[
 {"i":94204,"s":"phys","f":"SA","qt":"bonus","n":959,"q":"A 7-ohm resistor is attached in parallel to an 8-ohm resistor. What is the power dissipation in the 8-ohm resistor if the voltage drop across the combined circuit is 56 volts?","a":{"t":"392 WATTS","ax":["392"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7229","q":[
-{"i":94205,"s":"phys","f":"SA","qt":"tossup","n":960,"q":"Coming from the Greek word meaning 'transformation', this state function quantifies the unavailability of a system's energy to do useful work. In statistical thermodynamics, it is tied to the number of microstates of a system. What is it?","a":{"t":"ENTROPY","ax":["delta S","change in entropy"]}}]},
+{"i":94205,"s":"phys","f":"SA","qt":"tossup","n":960,"q":"Coming from the Greek word meaning 'transformation', this state function quantifies the unavailability of a system's energy to do useful work. In statistical thermodynamics, it denotes the number of microstates of a system.","a":{"t":"ENTROPY","ax":["delta S","change in entropy"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7229","q":[
 {"i":94206,"s":"phys","f":"MC","qt":"bonus","n":961,"q":"This is a 45 degree - 45 degree - 90 degree prism, in which light enters and leaves at right angles to the hypotenuse, and is totally reflected at each shorter face.","c":{"W":"endoprism","X":"Porro prism","Y":"pipe prism","Z":"Snell prism"},"a":{"t":"Porro prism","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7230","q":[
@@ -2424,7 +2425,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7240","q":[
 {"i":94225,"s":"phys","f":"SA","qt":"bonus","n":983,"q":"Name the two physicists that discovered the cosmic microwave background radiation, and indicate where they were working at the time.","a":{"t":"ARNO PENZIAS AND ROBERT WILSON, AT BELL LABS","ax":["PENZIAS AND WILSON AT BELL LABS","penzias and wilson at bell laboratories"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7241","q":[
-{"i":94226,"s":"phys","f":"MC","qt":"tossup","n":984,"q":"A 875 kg car drives through a vertical frictionless loop with a radius of 32.4 meters. What minimum velocity must the car have at the top to round the loop without falling off? Take g to be 10 meters per second squared.","c":{"W":"10.5 m/s","X":"15 m/s","Y":"18 m/s","Z":"22 m/s"},"a":{"t":"18 m/s","l":"Y"}}]},
+{"i":94226,"s":"phys","f":"MC","qt":"tossup","n":984,"q":"An 875 kg car drives through a vertical frictionless loop with a radius of 32.4 meters. What minimum velocity must the car have at the top to round the loop without falling off? Take g to be 10 meters per second squared.","c":{"W":"10.5 m/s","X":"15 m/s","Y":"18 m/s","Z":"22 m/s"},"a":{"t":"18 m/s","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7242","q":[
 {"i":94227,"s":"phys","f":"MC","qt":"tossup","n":985,"q":"What is the voltage difference induced in a conducting bar with a length of 5 meters travelling at 15 meters per second through a perpendicular magnetic field of 0.3 teslas, if the axis of the bar is perpendicular to the direction of motion?","c":{"W":"15 V","X":"22.5 V","Y":"37.5 V","Z":"40 V"},"a":{"t":"22.5 V","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7242","q":[
@@ -2556,7 +2557,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7275","q":[
 {"i":94290,"s":"phys","f":"MC","qt":"bonus","n":1050,"q":"Isospin is a quantity that describes","c":{"W":"the charge independence of the strong nuclear force","X":"the spin independence of the electromagnetic force","Y":"the mass independence of the weak nuclear force","Z":"the density independence of the gravitational force"},"a":{"t":"the charge independence of the strong nuclear force","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7276","q":[
-{"i":94291,"s":"phys","f":"SA","qt":"tossup","n":1051,"q":"What is the name for the energy gap between the valence band and the conduction band of a material?","a":{"t":"BAND GAP","ax":["forbidden gap","band gap energy"]}}]},
+{"i":94291,"s":"phys","f":"SA","qt":"tossup","n":1051,"q":"What is the name for the energy gap between the valence shell and the conduction shell in a species?","a":{"t":"BAND GAP","ax":["forbidden gap","band gap energy"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7276","q":[
 {"i":94292,"s":"phys","f":"MC","qt":"bonus","n":1052,"q":"A species with a large band gap would be a","c":{"W":"conductor","X":"semiconductor","Y":"insulator","Z":"metamaterial"},"a":{"t":"insulator","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7277","q":[
@@ -2588,7 +2589,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7284","q":[
 {"i":94306,"s":"phys","f":"SA","qt":"tossup","n":1066,"q":"For an RLC circuit, what type of diagram is used to graphically depict the inductive reactance, capacitive reactance, and resistance?","a":{"t":"PHASOR DIAGRAM","ax":["IMPEDANCE DIAGRAM"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7284","q":[
-{"i":94307,"s":"phys","f":"MC","qt":"bonus","n":1067,"q":"An RLC circuit contains a resistor of 200 ohms, an inductor of 4 millihenries, and a 10 microfarad capacitor. The circuit is driven by an alternating current with angular frequency 5000 radians per second. Which of the following is true?","c":{"W":"current leads voltage by 30°","X":"current is in phase with voltage","Y":"current lags voltage by 30°","Z":"current lags voltage by 90°"},"a":{"t":"current is in phase with voltage","l":"X"}}]},
+{"i":94307,"s":"phys","f":"MC","qt":"bonus","n":1067,"q":"An RLC circuit contains a resistor of 200 ohms, an inductor of 4 millihenries, and a 10 microfarad capacitor. The circuit is driven by an alternating current with angular frequency 5000 Hz. Which of the following is true?","c":{"W":"current leads voltage by 30°","X":"current is in phase with voltage","Y":"current lags voltage by 30°","Z":"current lags voltage by 90°"},"a":{"t":"current is in phase with voltage","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7285","q":[
 {"i":94308,"s":"phys","f":"MC","qt":"tossup","n":1068,"q":"A becquerel is defined as","c":{"W":"one decay per second","X":"the amount of decay needed to deliver one joule per kilogram of material","Y":"the amount of decay needed to deliver one erg per gram of material","Z":"the product of the radiation absorbed dose in rads and the quality factor Q"},"a":{"t":"one decay per second","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7285","q":[
@@ -2642,7 +2643,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7298","q":[
 {"i":94332,"s":"phys","f":"SA","qt":"tossup","n":1093,"q":"The LIGO facility is designed to study what phenomenon?","a":{"t":"GRAVITATIONAL WAVES","ac":["GRAVITY WAVES"],"ax":["gravitational radiation"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7298","q":[
-{"i":94333,"s":"phys","f":"SA","qt":"bonus","n":1094,"q":"The LIGO is designed to detect the very minute physical strains produced by passing gravitational waves. What does LIGO stand for?","a":{"t":"LASER INTERFEROMETER GRAVITATIONAL-WAVE OBSERVATORY"}}]},
+{"i":94333,"s":"phys","f":"SA","qt":"bonus","n":1094,"q":"The LIGO is designed to detect the very minute physical strains that are theorized to be produced by gravity waves. What does LIGO stand for?","a":{"t":"LASER INTERFEROMETER GRAVITATIONAL-WAVE OBSERVATORY"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7299","q":[
 {"i":94334,"s":"phys","f":"MC","qt":"tossup","n":1095,"q":"If a substance has specific heat c and molar mass M, its molar heat capacity is best given by","c":{"W":"c / M","X":"M / c","Y":"c * M","Z":"1/(c * M)"},"a":{"t":"c * M","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7299","q":[
@@ -2734,7 +2735,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7322","q":[
 {"i":94376,"s":"phys","f":"MC","qt":"bonus","n":1139,"q":"The Poisson ratio of perfectly incompressible object at small strains is?","c":{"W":"-1","X":"0","Y":"0.5","Z":"1"},"a":{"t":"0.5","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7323","q":[
-{"i":94377,"s":"phys","f":"MC","qt":"tossup","n":1140,"q":"Stimulated emission, which is a key part of laser operation, occurs when a photon of the right wavelength encounters an already excited electron, such that the electron drops to a lower state and releases a second photon. The distinctive part of this process that allows for successful laser operation is that","c":{"W":"the two photons are in phase and coherent","X":"the two photons have the same wavelength","Y":"the two photons are released with equal energies","Z":"the two photons are released towards the aperture of the laser"},"a":{"t":"the two photons are in phase and coherent","l":"W"}}]},
+{"i":94377,"s":"phys","f":"MC","qt":"tossup","n":1140,"q":"Stimulated emission, which is a key part of laser operation, occurs when a photon of the right wavelength encounters an already excited electron, such that the electron drops down to a ground state and releases two new photons. The distinctive part of this process that allows for successful laser operation is that","c":{"W":"the two photons are in phase and coherent","X":"the two photons have the same wavelength","Y":"the two photons are released with equal energies","Z":"the two photons are released towards the aperture of the laser"},"a":{"t":"the two photons are in phase and coherent","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7323","q":[
 {"i":94378,"s":"phys","f":"MC","qt":"bonus","n":1141,"q":"In a gas laser, the situation in which at least half of the particles in the gain medium are in excited states is known as","c":{"W":"confinement phase","X":"gain state","Y":"population inversion","Z":"stimulated ignition"},"a":{"t":"population inversion","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7324","q":[
@@ -2768,7 +2769,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7331","q":[
 {"i":94392,"s":"phys","f":"MC","qt":"tossup","n":1156,"q":"Para-positronium is a form of positronium in which the spins of the electron and the positron are antiparallel such that they form a singlet state. The expected lifetime of the ground state form of this positronium is about","c":{"W":"100 picoseconds","X":"1 microsecond","Y":"10 milliseconds","Z":"100 seconds"},"a":{"t":"100 picoseconds","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7331","q":[
-{"i":94393,"s":"phys","f":"SA","qt":"bonus","n":1157,"q":"The ground state energy level in a simple atom of protium has an energy of -13.6 electron volts. Approximately what is the ground state energy of positronium?","a":{"t":"-6.8 ELECTRON VOLTS","ax":["-6.8 EV","-6.8"]}}]},
+{"i":94393,"s":"phys","f":"SA","qt":"bonus","n":1157,"q":"The ground state energy level in a simple atom of protium has a potential energy of -13.6 electron volts. Approximately what is the potential energy of the ground state of positronium?","a":{"t":"-6.8 ELECTRON VOLTS","ax":["-6.8 EV","-6.8"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7332","q":[
 {"i":94394,"s":"phys","f":"SA","qt":"tossup","n":1158,"q":"A sound wave is forming a fundamental standing wave inside a hollow tube that is open at one end and closed at the other. If the tube is 2 meters long and you discount end effects, what is the wavelength of the wave?","a":{"t":"8 METERS","ax":["8"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7332","q":[
@@ -2782,7 +2783,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7334","q":[
 {"i":94399,"s":"phys","f":"SA","qt":"bonus","n":1163,"q":"What nickel steel alloy, invented by Charles Guillaume, is particularly notable for its minuscule coefficient of thermal expansion, and finds its most frequent use in measuring very precise lengths?","a":{"t":"INVAR"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7335","q":[
-{"i":94400,"s":"phys","f":"SA","qt":"tossup","n":1164,"q":"When referring to a graph of flux versus wavelength for a spectrum, FWHM is a measure of the width of a spectral line and stands for what?","a":{"t":"FULL WIDTH AT HALF MAXIMUM","ax":["full width half maximum","full width at half max","full-width half-maximum"]}}]},
+{"i":94400,"s":"phys","f":"SA","qt":"tossup","n":1164,"q":"When referring to a graph of flux versus wavelength for a spectrum, FWHM is a measure of the intensity of a particular wavelength and stands for what?","a":{"t":"FULL WIDTH AT HALF MAXIMUM","ax":["full width half maximum","full width at half max","full-width half-maximum"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7335","q":[
 {"i":94401,"s":"phys","f":"MC","qt":"bonus","n":1165,"q":"Which of the following is not a common source of spectral line broadening?","c":{"W":"gravitational broadening","X":"thermal broadening","Y":"collisional broadening","Z":"natural broadening"},"a":{"t":"gravitational broadening","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7336","q":[
@@ -2896,7 +2897,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7366","q":[
 {"i":94455,"s":"phys","f":"MC","qt":"tossup","n":1220,"q":"A pendulum swings with an amplitude of theta. If the pendulum is released from a greater angle and the amplitude is increased, which of the following will occur?","c":{"W":"The period will decrease.","X":"The period will not change.","Y":"The frequency will decrease.","Z":"The frequency will increase."},"a":{"t":"The frequency will decrease.","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7366","q":[
-{"i":94456,"s":"phys","f":"SA","qt":"bonus","n":1221,"q":"Name this Italian Scientist who is credited with inventing the thermoscope, a tool that is used to determine differences in temperature between two or more substances, and is also the predecessor to the modern thermometer. Who was he?","a":{"t":"GALILEO","ax":["GALILEO GALILEI"]}}]},
+{"i":94456,"s":"phys","f":"SA","qt":"bonus","n":1221,"q":"Name this Italian Scientist who is credited with inventing the thermoscope, a tool that is used to determine differences in temperature between two or more substances, and is also the predecessor to the modern thermometer.","a":{"t":"GALILEO","ax":["GALILEO GALILEI"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7367","q":[
 {"i":94457,"s":"phys","f":"SA","qt":"tossup","n":1222,"q":"Consider an idealized simple pendulum swinging with a small amplitude near the surface of the Earth. What is the only property of the pendulum that can be altered that will change its period?","a":{"t":"LENGTH"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7367","q":[
@@ -2904,7 +2905,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7368","q":[
 {"i":94458,"s":"phys","f":"MC","qt":"tossup","n":1224,"q":"In a photoelectric effect experiment, light of a particular frequency is shined onto a metal surface, which releases electrons. Taking which of the following actions would most likely force the metal to produce more electrons per second?","c":{"W":"Increase the intensity of the light.","X":"Decrease the intensity of the light.","Y":"Increase the wavelength of the light.","Z":"Decrease the wavelength of the light."},"a":{"t":"Increase the intensity of the light.","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7368","q":[
-{"i":94459,"s":"phys","f":"SA","qt":"bonus","n":1225,"q":"Some anisotropic crystals such as that of boron nitride or calcite show a distinctive feature when a light ray is passed through them- the light ray decomposes into two different light rays. Such anisotropic materials, known for having multiple indices of refraction, show what property?","a":{"t":"BIREFRINGENCE","ax":["BIREFRINGENT","DOUBLE REFRACTION"]}}]},
+{"i":94459,"s":"phys","f":"SA","qt":"bonus","n":1225,"q":"Some anisotropic crystals such as that of boron nitride or calcite show a distinctive feature when a light ray is passed through them- the light ray decomposes into two different light rays. Such anisotropic materials, known for having multiple indices of refraction, is best described as","a":{"t":"BIREFRINGENCE","ax":["BIREFRINGENT","DOUBLE REFRACTION"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7369","q":[
 {"i":94460,"s":"phys","f":"MC","qt":"tossup","n":1226,"q":"A constant net force F acts on a block of mass M which is initially at rest on a surface with no friction. The force acts for a time T while the block undergoes a displacement D parallel to F. Which of the following is equal to the change in the kinetic energy of the block?","c":{"W":"F / D","X":"FD","Y":"FT","Z":"FD / T"},"a":{"t":"FD","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7369","q":[
@@ -2924,7 +2925,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7373","q":[
 {"i":96369,"s":"phys","f":"MC","qt":"bonus","n":1234,"q":"In beta minus decay:","c":{"W":"an up quark in a proton becomes a down quark and a W- boson","X":"a down quark in a proton becomes an up quark and a W- boson","Y":"an up quark in a neutron becomes a down quark and a W- boson","Z":"a down quark in a neutron becomes an up quark and a W- boson"},"a":{"t":"a down quark in a neutron becomes an up quark and a W- boson","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7374","q":[
-{"i":94468,"s":"phys","f":"MC","qt":"tossup","n":1235,"q":"An object has a moment of inertia about an axis 1m away from its center of mass of 10 kg·m^2. If the object has a mass of 5 kg, what is its moment of inertia about a parallel axis through its center of mass?","c":{"W":"1 kg·m^2","X":"5 kg·m^2","Y":"10 kg·m^2","Z":"20 kg·m^2"},"a":{"t":"5 kg·m^2","l":"X"}}]},
+{"i":94468,"s":"phys","f":"MC","qt":"tossup","n":1235,"q":"An object has a moment of inertia about an axis 1m away from its center of mass of 10 kg·m^2. If the object weighs 5 kg, what is its moment of inertia about a parallel axis through its center of mass?","c":{"W":"1 kg·m^2","X":"5 kg·m^2","Y":"10 kg·m^2","Z":"20 kg·m^2"},"a":{"t":"5 kg·m^2","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7374","q":[
 {"i":94469,"s":"phys","f":"SA","qt":"bonus","n":1236,"q":"What can be done to increase an object’s angular velocity by 4 times without increasing or decreasing its total kinetic energy?","a":{"t":"DECREASE THE OBJECT’S RADIUS BY 4 TIMES","ax":["DECREASE ITS MOMENT OF INERTIA BY A FACTOR OF 16","decrease its radius by a factor of 4","decrease radius by 4"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7375","q":[
@@ -2952,7 +2953,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7381","q":[
 {"i":94481,"s":"phys","f":"SA","qt":"tossup","n":1249,"q":"A .02kg bullet is fired at 300m/s into a stationary 4kg chunk of ballistics gel, and exits at 100m/s, if the gel is on a frictionless horizontal surface, what is its speed?","a":{"t":"1 M/S","ax":["1"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7381","q":[
-{"i":94482,"s":"phys","f":"MC","qt":"bonus","n":1250,"q":"A 2kg object with velocity 10m/s collides with a 8kg, initially stationary object, and the 2kg object bounces back at -2m/s, how much energy has been dissipated in the collision?","c":{"W":"20J","X":"40J","Y":"60J","Z":"120J"},"a":{"t":"60J","l":"Y"}}]},
+{"i":94482,"s":"phys","f":"MC","qt":"bonus","n":1250,"q":"A 2kg object with velocity 10m/s collides with an 8kg, initially stationary object, and the 2kg object bounces back at -2m/s, how much energy has been dissipated in the collision?","c":{"W":"20J","X":"40J","Y":"60J","Z":"120J"},"a":{"t":"60J","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7382","q":[
 {"i":94483,"s":"phys","f":"MC","qt":"tossup","n":1251,"q":"In humans, what is the approximate lower limit of hearing in Watts per square meter?","c":{"W":"10^-15","X":"10^-12","Y":"10^-9","Z":"10^-6"},"a":{"t":"10^-12","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7382","q":[
@@ -3058,7 +3059,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7409","q":[
 {"i":94532,"s":"phys","f":"MC","qt":"bonus","n":1303,"q":"Which of the following is true about electric potential?","c":{"W":"Electric potential is proportional to the work done in an electric field.","X":"Electric potential is a vector quantity.","Y":"Electric potential is always equal to the electric field.","Z":"Electric potential is measured in Newtons per Coulomb."},"a":{"t":"Electric potential is proportional to the work done in an electric field.","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7410","q":[
-{"i":94533,"s":"phys","f":"SA","qt":"tossup","n":1304,"q":"Name this study or field which fuses lights and electronics for the purpose of the generation, emission, transmission, modulation, signal processing, switching, amplification, detection and sensing of light. What is it?","a":{"t":"PHOTONICS"}}]},
+{"i":94533,"s":"phys","f":"SA","qt":"tossup","n":1304,"q":"Name this study or field which fuses lights and electronics for the purpose of the generation, emission, transmission, modulation, signal processing, switching, amplification, detection and sensing of light.","a":{"t":"PHOTONICS"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7410","q":[
 {"i":94534,"s":"phys","f":"MC","qt":"bonus","n":1305,"q":"Fiber Optic Cables, transparent cables made of silica glass, often used in communication and transmission of signals, puts into application which of the following phenomena?","c":{"W":"Biefeld-Brown Effect","X":"total internal reflection","Y":"magnetic induction","Z":"refraction in birefringent materials"},"a":{"t":"total internal reflection","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7411","q":[
@@ -3158,7 +3159,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7436","q":[
 {"i":94578,"s":"bio","f":"SA","qt":"bonus","n":1353,"q":"What is the name for the ability in animals, such as birds, that allow them to detect the presence of a magnetic field, and possibly perceive its direction, altitude, or location?","a":{"t":"MAGNETOCEPTION","ax":["MAGNETORECEPTION"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7437","q":[
-{"i":94579,"s":"phys","f":"MC","qt":"tossup","n":1354,"q":"Doubling the cross-sectional area of a piece of wire has what effect on the current at the same voltage?","c":{"W":"It is halved","X":"It is doubled","Y":"It is squared","Z":"It is unaffected"},"a":{"t":"It is doubled","l":"X"}}]},
+{"i":94579,"s":"phys","f":"MC","qt":"tossup","n":1354,"q":"Doubling the cross-sectional area of a piece of wire has what effect on the current?","c":{"W":"It is halved","X":"It is doubled","Y":"It is squared","Z":"It is unaffected"},"a":{"t":"It is doubled","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7437","q":[
 {"i":94580,"s":"phys","f":"SA","qt":"bonus","n":1355,"q":"The charge on a capacitor is given by the function Q(t) = 0.016t^4 coulombs. What is the magnitude of the displacement current at t = 5 seconds?","a":{"t":"8 AMPERES","ax":["8"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7438","q":[
@@ -3166,7 +3167,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7438","q":[
 {"i":94582,"s":"phys","f":"SA","qt":"bonus","n":1357,"q":"What is the frequency of an LC circuit that has a capacitor of 10 Farads and an inductor with an inductance of 10 Henrys?","a":{"t":"1/(20π) HERTZ","ax":["1/20π","0.0159 HZ"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7439","q":[
-{"i":94583,"s":"phys","f":"SA","qt":"tossup","n":1358,"q":"The presence of what objects would cause there to be a net magnetic flux through a closed surface?","a":{"t":"MAGNETIC MONOPOLES","ax":["monopoles"]}}]},
+{"i":94583,"s":"phys","f":"SA","qt":"tossup","n":1358,"q":"The presence of what objects would cause there to be a magnetic flux through a closed surface?","a":{"t":"MAGNETIC MONOPOLES","ax":["monopoles"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7439","q":[
 {"i":94584,"s":"phys","f":"SA","qt":"bonus","n":1359,"q":"A magnetic field is caused by which two sources?","a":{"t":"MOVING ELECTRIC CHARGES AND PARTICLES WITH A NONZERO MAGNETIC MOMENT","ac":["MOVING ELECTRIC CHARGES AND PARTICLES WITH INTRINSIC MAGNETIC MOMENTS"],"ax":["MOVING CHARGES AND MAGNETIC MOMENTS","CURRENTS AND INTRINSIC MAGNETIC MOMENTS","moving charges and intrinsic magnetic moments"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7440","q":[
@@ -3174,7 +3175,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7441","q":[
 {"i":94586,"s":"ess","f":"SA","qt":"tossup","n":1361,"q":"From 1993 to 1995, The United States and the United Kingdom collaborated together to perform a series of tests concerning the nature of iron seeding near the Galapagos Islands. What were these tests, which surprisingly showed that iron seeding tripled phytoplankton production, called?","a":{"t":"IRONEX","ax":["ironex experiments"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7441","q":[
-{"i":94587,"s":"ess","f":"SA","qt":"bonus","n":1362,"q":"Relatively hotter hydrothermal vents that released water rich in metal oxides and sulfides and relatively cooler hydrothermal vents that released water rich in silicates are known by what respective colloquial terms?","a":{"t":"BLACK SMOKERS AND WHITE SMOKERS","ax":["BLACK SMOKERS, WHITE SMOKERS","black and white smokers"],"rj":["white smokers and black smokers"]}}]},
+{"i":94587,"s":"ess","f":"SA","qt":"bonus","n":1362,"q":"Relatively hotter hydrothermal vents that released water rich in metal oxides and sulfides and relatively cooler hydrothermal vents that released water rich in silicates are known by what respective colloquial terms?","a":{"t":"BLACK SMOKERS AND WHITE SMOKERS","rj":["white smokers and black smokers"],"ax":["BLACK SMOKERS, WHITE SMOKERS","black and white smokers"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7442","q":[
 {"i":94588,"s":"phys","f":"MC","qt":"tossup","n":1363,"q":"What object is formed when two conductors are insulated from each other?","c":{"W":"Insulator","X":"Galvanometer","Y":"Capacitor","Z":"Inductor"},"a":{"t":"Capacitor","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7442","q":[
@@ -3276,7 +3277,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7469","q":[
 {"i":94634,"s":"phys","f":"SA","qt":"bonus","n":1413,"q":"Five resistors of resistance 1, 2, 3, 4, and 5 kOhms are in parallel and are attached to a 9-volt battery. What is the steady state current running through the resistor with resistance 3 kOhms and through the entire circuit?","a":{"t":"3 MILLIAMPERES AND 20.55 MILLIAMPERES","ax":["3 mA AND 20.55 mA","0.003 A and 0.02055 A"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7470","q":[
-{"i":94635,"s":"phys","f":"SA","qt":"bonus","n":1414,"q":"Two wheels with moments of inertia I_1 and I_2 respectively are rotating on a pole with angular speeds of ω_1 and ω_2. An external force pushes both of the wheels together with a force that creates no torque. After a while, what is the new angular speed of both wheels?","a":{"t":"(I_1 ω_1 + I_2 ω_2)/(I_1 + I_2)","ax":["(I1*w1 + I2*w2)/(I1 + I2)","(i1w1+i2w2)/(i1+i2)"]}}]},
+{"i":94635,"s":"phys","f":"SA","qt":"bonus","n":1414,"q":"Two wheels with moments of inertia I_1 and I_2 respectively are rotating on a pole with angular speeds of ω_1 and ω_2. An external force pushes both of the wheels together with a force that creates no torque. After a while, what is the new speed of both wheels?","a":{"t":"(I_1 ω_1 + I_2 ω_2)/(I_1 + I_2)","ax":["(I1*w1 + I2*w2)/(I1 + I2)","(i1w1+i2w2)/(i1+i2)"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7471","q":[
 {"i":94636,"s":"phys","f":"MC","qt":"tossup","n":1415,"q":"A point on a wheel is rotating with an angular velocity of 25 radians per second through a diameter of 2 meters. What is the wheel’s centripetal acceleration?","c":{"W":"50 meters per second squared","X":"350 meters per second squared","Y":"625 meters per second squared","Z":"1250 meters per second squared"},"a":{"t":"625 meters per second squared","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7471","q":[
@@ -3286,7 +3287,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7472","q":[
 {"i":94639,"s":"phys","f":"MC","qt":"bonus","n":1418,"q":"The Earth’s magnetic field is approximately how many Gauss?","c":{"W":"0.04 - 0.06 Gauss","X":"0.3 - 0.7 Gauss","Y":"400 - 600 Gauss","Z":"40,000 - 60,000 Gauss"},"a":{"t":"0.3 - 0.7 Gauss","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7473","q":[
-{"i":94640,"s":"phys","f":"MC","qt":"tossup","n":1419,"q":"The magnetic field can be described by which SI units?","c":{"W":"Nm/As","X":"NAs/m","Y":"NAs^2/m","Z":"N/Am"},"a":{"t":"N/Am","l":"Z"}}]},
+{"i":94640,"s":"phys","f":"MC","qt":"tossup","n":1419,"q":"The magnetic field can be described by which fundamental SI units?","c":{"W":"Nm/As","X":"NAs/m","Y":"NAs^2/m","Z":"N/Am"},"a":{"t":"N/Am","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7473","q":[
 {"i":94641,"s":"phys","f":"SA","qt":"bonus","n":1420,"q":"A 10 kilogram block with a charge of +5 Coulombs is traveling in the +x direction with a speed of 12 meters per second. If the block moves through an 8 Gauss magnetic field located into the board, what is the particle’s acceleration and in what direction?","a":{"t":"0.0048 METERS PER SECOND SQUARED UPWARD","ax":["0.0048 M/S^2 UP","4.8e-3 m/s^2 up"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7474","q":[
@@ -3294,7 +3295,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7474","q":[
 {"i":96382,"s":"phys","f":"MC","qt":"bonus","n":1422,"q":"Which of the following statements is true about cameras?","c":{"W":"Reducing the aperture diameter decreases the depth of field.","X":"The f-number is determined by the product of focal length and aperture.","Y":"In a setting with low light, lower ISO settings are optimal for brighter and clearer pictures.","Z":"With each f-stop, from a lower f-stop to a higher f-stop, the light intensity that enters the camera is halved."},"a":{"t":"With each f-stop, from a lower f-stop to a higher f-stop, the light intensity that enters the camera is halved.","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7475","q":[
-{"i":94643,"s":"phys","f":"MC","qt":"tossup","n":1423,"q":"A ball is launched into the air with an initial velocity of 7 meters per second. What is the ball’s highest point in the air if it is launched straight up from the ground?","c":{"W":"1.7 meters","X":"2.5 meters","Y":"4 meters","Z":"7 meters"},"a":{"t":"2.5 meters","l":"X"}}]},
+{"i":94643,"s":"phys","f":"MC","qt":"tossup","n":1423,"q":"A ball is launched into the air with an initial velocity of 7 meters per second. What is the ball’s highest point in the air if it is launched from the ground?","c":{"W":"1.7 meters","X":"2.5 meters","Y":"4 meters","Z":"7 meters"},"a":{"t":"2.5 meters","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7475","q":[
 {"i":94644,"s":"phys","f":"SA","qt":"bonus","n":1424,"q":"What is the third time derivative of momentum, assuming mass is constant, divided by mass?","a":{"t":"SNAP","ax":["JOUNCE"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7476","q":[
@@ -3344,7 +3345,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7489","q":[
 {"i":94663,"s":"phys","f":"SA","qt":"tossup","n":1447,"q":"What is the electric flux through a panel with an area with two square meters, if the electric field is uniformly oriented at an angle of 60 degrees to the normal, with magnitude 100 volts per meter?","a":{"t":"100 VOLT-METERS","ax":["100 N·m^2/C","100","100 v*m"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7489","q":[
-{"i":94664,"s":"phys","f":"SA","qt":"bonus","n":1448,"q":"In amending Ampere’s law, Maxwell said that a changing electric field also produces a magnetic field. In the integral form of his equation, he added a term equal to the time derivative of the electric flux multiplied by the electric permittivity constant. What did Maxwell name this term?","a":{"t":"DISPLACEMENT CURRENT","ax":["maxwell's displacement current"]}}]},
+{"i":94664,"s":"phys","f":"SA","qt":"bonus","n":1448,"q":"In amending Ampere’s law, Maxwell said that a magnetic field also produces a changing electric field. In the integral form of his equation, he added a term equal to the time derivative of the electric flux multiplied by the electric permittivity constant. What did Maxwell name this term?","a":{"t":"DISPLACEMENT CURRENT","ax":["maxwell's displacement current"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7490","q":[
 {"i":94665,"s":"phys","f":"SA","qt":"tossup","n":1449,"q":"Name the only human organ that has an f-number.","a":{"t":"EYE"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7490","q":[
@@ -3354,7 +3355,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7491","q":[
 {"i":94667,"s":"phys","f":"MC","qt":"bonus","n":1452,"q":"A particle’s velocity, as described by its wave function, is given by","c":{"W":"ω/k","X":"f × wavelength","Y":"the partial derivative of ω with respect to k","Z":"A^2/m"},"a":{"t":"the partial derivative of ω with respect to k","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7492","q":[
-{"i":94668,"s":"phys","f":"MC","qt":"tossup","n":1453,"q":"The property of a solid that allows transverse waves to propagate through is?","c":{"W":"Young’s Modulus","X":"Shear Modulus","Y":"Bulk Modulus","Z":"Section Modulus"},"a":{"t":"Shear Modulus","l":"X"}}]},
+{"i":94668,"s":"phys","f":"MC","qt":"tossup","n":1453,"q":"The property of a solid that allows transverse waves to propagate through is?","c":{"W":"Young’s Modulus","X":"Shear Modulus","Y":"Bulk Modulus","Z":"Rawrg’s Modulus"},"a":{"t":"Shear Modulus","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7492","q":[
 {"i":94669,"s":"phys","f":"SA","qt":"bonus","n":1454,"q":"A fast neutron that is slowed down significantly is said to be what?","a":{"t":"THERMALIZED","ax":["thermalised"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7493","q":[
@@ -3460,7 +3461,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7520","q":[
 {"i":94718,"s":"phys","f":"MC","qt":"tossup","n":1505,"q":"The maximum height of a projectile with an initial speed of 20.0m/s and a launch angle of 30.0 degrees is how many meters, in terms of g?","c":{"W":"5/g","X":"100/g","Y":"50/g","Z":"5"},"a":{"t":"50/g","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7521","q":[
-{"i":94720,"s":"phys","f":"MC","qt":"tossup","n":1507,"q":"A metal ball on an insulated stand is touched by a positively charged glass rod. Which of the following is correct?","c":{"W":"the ball loses electrons and the rod gains electron","X":"the ball gains electrons and the rod loses electrons","Y":"both the rod and the ball lose electrons","Z":"both the rod and the ball gain protons"},"a":{"t":"the ball loses electrons and the rod gains electron","l":"W"}}]},
+{"i":94720,"s":"phys","f":"MC","qt":"tossup","n":1507,"q":"A metal ball on an insulated stand is touched by a positively charged glass rod. Which of the following is correct?","c":{"W":"the ball loses electrons and the rod gains electrons","X":"the ball gains electrons and the rod loses electrons","Y":"both the rod and the ball lose electrons","Z":"both the rod and the ball gain protons"},"a":{"t":"the ball loses electrons and the rod gains electrons","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7521","q":[
 {"i":94721,"s":"phys","f":"SA","qt":"bonus","n":1508,"q":"If a 0.44m long guitar string is tuned to an A note at 440Hz above middle C, what is the wavelength in cm of the fundamental, to 2 significant figures?","a":{"t":"88 CENTIMETERS","ax":["88"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7522","q":[
@@ -3514,7 +3515,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7535","q":[
 {"i":94743,"s":"phys","f":"SA","qt":"tossup","n":1533,"q":"The presence of which of the following bends spacetime? I. Mass II. Energy III. Pressure IV. Momentum","a":{"t":"ALL OF THEM"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7535","q":[
-{"i":94744,"s":"phys","f":"SA","qt":"bonus","n":1534,"q":"A person traveling close to the speed of light carries a meter stick parallel to her motion and travels through a 1-kilometer building. She observes the building to shrink to 10 meters. What would a stationary observer measure as the length of the meter stick?","a":{"t":"1 CENTIMETER","ax":["1 CM","0.01 METERS"],"rj":["1 meter"]}}]},
+{"i":94744,"s":"phys","f":"SA","qt":"bonus","n":1534,"q":"A person traveling close to the speed of light carries a meter stick parallel to her motion and travels through a 1-kilometer building. She observes the building to shrink to 10 meters. What would a stationary observer measure as the length of the meter stick?","a":{"t":"1 CENTIMETER","rj":["1 meter"],"ax":["1 CM","0.01 METERS"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7537","q":[
 {"i":94745,"s":"phys","f":"MC","qt":"tossup","n":1535,"q":"The torque around a line is","c":{"W":"a vector","X":"a scalar","Y":"a pseudovector","Z":"a pseudoscalar"},"a":{"t":"a pseudoscalar","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7537","q":[
@@ -3526,9 +3527,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7540","q":[
 {"i":94749,"s":"phys","f":"SA","qt":"tossup","n":1539,"q":"The Leyden jar became the basis for what modern-day device?","a":{"t":"CAPACITOR","ax":["condenser"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7540","q":[
-{"i":94750,"s":"phys","f":"SA","qt":"bonus","n":1540,"q":"The Leyden jar consisted of two conducting layers, usually metal foil, separated by glass or plastic. What is the glass or plastic insulator called?","a":{"t":"DIELECTRIC","ax":["dielectric material"]}}]},
-{"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7541","q":[
-{"i":96393,"s":"phys","f":"MC","qt":"tossup","n":1541,"q":"To create an enlarged real image using a concave mirror, the object must be placed?","c":{"W":"beyond the center of curvature","X":"between the center and the focus","Y":"at the focus","Z":"closer than the focus"},"a":{"t":"between the center and the focus","l":"X"}}]},
+{"i":94750,"s":"phys","f":"SA","qt":"bonus","n":1540,"q":"The Leyden jar consisted of two conducting plates, usually aluminum foil, separated by glass or plastic. What is the glass or plastic insulator called?","a":{"t":"DIELECTRIC","ax":["dielectric material"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7541","q":[
 {"i":94751,"s":"phys","f":"MC","qt":"bonus","n":1542,"q":"The mass in Kg of an object whose weight on earth is 490 Newtons is?","c":{"W":"50Kg","X":"100Kg","Y":"225 Kg","Z":"1,100 Kg"},"a":{"t":"50Kg","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7542","q":[
@@ -3539,14 +3538,12 @@
 {"i":96395,"s":"phys","f":"MC","qt":"tossup","n":1545,"q":"By which of the following can a real image be produced?","c":{"W":"a concave mirror","X":"a plane mirror","Y":"a diverging lens","Z":"a convex mirror"},"a":{"t":"a concave mirror","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7543","q":[
 {"i":96396,"s":"phys","f":"SA","qt":"bonus","n":1546,"q":"How much time is needed for a force of 20 Newtons to change the velocity of a 5.0Kg mass by 4 meter per second","a":{"t":"1 SECOND"}}]},
-{"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7544","q":[
-{"i":96397,"s":"phys","f":"MC","qt":"tossup","n":1547,"q":"A Newton is equal to which of the following","c":{"W":"Kilogram meter per second","X":"meter per second squared","Y":"Kilogram meter per second squared","Z":"Kilogram per meter second"},"a":{"t":"Kilogram meter per second squared","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7544","q":[
 {"i":94753,"s":"phys","f":"SA","qt":"bonus","n":1548,"q":"A car is traveling at 20 meters per second in a straight line. If the car stops in 4.0 seconds, what is its rate of deceleration?","a":{"t":"5.0 M/S^2","ax":["5","5 METERS PER SECOND SQUARED"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7545","q":[
 {"i":94754,"s":"phys","f":"MC","qt":"tossup","n":1549,"q":"A condensate under an intense magnetic field was observed to implode suddenly and then explode. This phenomenon is called","c":{"W":"Ferminova","X":"Bosenova","Y":"Cassanova","Z":"Quark nova"},"a":{"t":"Bosenova","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7546","q":[
-{"i":94755,"s":"phys","f":"MC","qt":"tossup","n":1550,"q":"Who is given credit for being first to detect the Neutrino?","c":{"W":"Wolgang Pauli","X":"Enrico Fermi","Y":"Clyde Cowan Jr. and Fredrick Reines","Z":"Jan Oort"},"a":{"t":"Clyde Cowan Jr. and Fredrick Reines","l":"Y"}}]},
+{"i":94755,"s":"phys","f":"MC","qt":"tossup","n":1550,"q":"Who is given credit for being first to detect the Neutrino?","c":{"W":"Wolfgang Pauli","X":"Enrico Fermi","Y":"Clyde Cowan Jr. and Frederick Reines","Z":"Jan Oort"},"a":{"t":"Clyde Cowan Jr. and Frederick Reines","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7546","q":[
 {"i":94756,"s":"phys","f":"SA","qt":"bonus","n":1551,"q":"The neutrino detector at the Homestake Gold Mine near Lead, South Dakota, functions on the basis that neutrinos interact with Chlorine-37 atoms to produce what?","a":{"t":"ARGON-37","ac":["RADIOACTIVE ARGON-37"],"ax":["ARGON","ar-37"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7547","q":[
@@ -3570,7 +3567,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7552","q":[
 {"i":94765,"s":"phys","f":"MC","qt":"tossup","n":1561,"q":"Two positive charges are located 2 meters apart and repel each other with a force of 2 newtons. When the distance is halved, the force between them is","c":{"W":"one fourth as great","X":"one half as great","Y":"twice as great","Z":"four times as great"},"a":{"t":"four times as great","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7553","q":[
-{"i":94766,"s":"phys","f":"MC","qt":"tossup","n":1563,"q":"An ideal pendulum of length 500 cm on a planet has a period of 2π seconds. What is the acceleration due to gravity on the planet?","c":{"W":"1.0 m/s^2","X":"2.0 m/s^2","Y":"5.0 m/s^2","Z":"10.0 m/s^2"},"a":{"t":"5.0 m/s^2","l":"Y"}}]},
+{"i":94766,"s":"phys","f":"MC","qt":"tossup","n":1563,"q":"an ideal pendulum of length 500 cm on a planet with a period of 2π seconds. What is the force of gravity on the planet?","c":{"W":"1.0 m/sec^2","X":"2.0 m/sec^2","Y":"5.0 m/sec^2","Z":"10.0 m/sec^2"},"a":{"t":"5.0 m/sec^2","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7553","q":[
 {"i":94767,"s":"phys","f":"MC","qt":"bonus","n":1564,"q":"What is the approximate diameter of the sun?","c":{"W":"2.2 × 10^5 km","X":"4.6 × 10^5 km","Y":"1.4 × 10^6 km","Z":"3.6 × 10^6 km"},"a":{"t":"1.4 × 10^6 km","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7554","q":[
@@ -3590,7 +3587,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7557","q":[
 {"i":94775,"s":"phys","f":"MC","qt":"bonus","n":1572,"q":"What is the rotational kinetic energy of a 5KG solid cylinder with a radius of 2 meters rotating at 2 radians/sec?","c":{"W":"10 Joules","X":"20 Joules","Y":"30 Joules","Z":"40 Joules"},"a":{"t":"20 Joules","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7558","q":[
-{"i":94776,"s":"phys","f":"MC","qt":"tossup","n":1573,"q":"An object’s angular momentum can be described as function of time as follows: L(t) = 100 + 4t^2. What is the external torque on the object at t = 3?","c":{"W":"36 Newton meters","X":"24 Newton meters","Y":"12 Newton meters","Z":"8 Newton meters"},"a":{"t":"24 Newton meters","l":"X"}}]},
+{"i":94776,"s":"phys","f":"MC","qt":"tossup","n":1573,"q":"An object’s angular momentum can be described as a function of time as follows: L(t) = 100 + 4t^2. What is the external torque on the object at t = 3?","c":{"W":"36 Newton meters","X":"24 Newton meters","Y":"12 Newton meters","Z":"8 Newton meters"},"a":{"t":"24 Newton meters","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7558","q":[
 {"i":94777,"s":"phys","f":"SA","qt":"bonus","n":1574,"q":"A torque varying with time is applied to an initially stationary solid disk with a radius of 2 meters and a mass of 5 kilograms. If the torque is described by the function S(t) = 10t, what is the angular speed of the disk after five seconds?","a":{"t":"12.5 RADIANS PER SECOND","ax":["12.5","12.5 s^-1"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7559","q":[
@@ -3606,7 +3603,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7562","q":[
 {"i":94784,"s":"phys","f":"MC","qt":"tossup","n":1581,"q":"When light rays from a common source are passed through two slits whose diameters are much greater than the light ray’s wavelength, what happens to the light rays?","c":{"W":"They interfere constructively","X":"They interfere destructively","Y":"They never interfere","Z":"The light rays almost interfere"},"a":{"t":"They never interfere","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7562","q":[
-{"i":94785,"s":"phys","f":"SA","qt":"bonus","n":1582,"q":"A water bed has a length and a width of 2.0 meters and a depth of 30.0 cm. What is the weight of the water in newtons?","a":{"t":"12,000 N","ax":["11,760 N","11,800 N","1.2 × 10^4 N"]}}]},
+{"i":94785,"s":"phys","f":"SA","qt":"bonus","n":1582,"q":"A water bed has a length and a width of 2.0 meters and a depth of 30.0 cm. What is its weight in newtons","a":{"t":"12,000 N","ax":["11,760 N","11,800 N","1.2 × 10^4 N"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7563","q":[
 {"i":94786,"s":"phys","f":"MC","qt":"tossup","n":1583,"q":"A battery with an EMF of 16 volts is hooked up to a 4 ohm resistor, a 4 farad capacitor, and a 4 henry inductor. After a long time, what is the current through the circuit?","c":{"W":"12 amperes","X":"8 amperes","Y":"4 amperes","Z":"0"},"a":{"t":"0","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7563","q":[
@@ -3638,7 +3635,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7571","q":[
 {"i":94800,"s":"phys","f":"MC","qt":"tossup","n":1598,"q":"What is gauge pressure?","c":{"W":"Another term for atmospheric pressure","X":"the ratio of atmospheric pressure to absolute pressure","Y":"the excess pressure above atmospheric pressure","Z":"the pressure of a gas at high altitude"},"a":{"t":"the excess pressure above atmospheric pressure","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7571","q":[
-{"i":94801,"s":"phys","f":"MC","qt":"bonus","n":1599,"q":"What is the simplest pressure measuring device where the pressure is proportional to the difference in height of the two columns of liquid?","c":{"W":"open tube manometer","X":"mercury barometer","Y":"sphygmomanometer","Z":"Bourdon pressure gauge"},"a":{"t":"open tube manometer","l":"W"}}]},
+{"i":94801,"s":"phys","f":"MC","qt":"bonus","n":1599,"q":"What is the simplest pressure measuring device where the pressure is proportional to the difference in height of the two columns of liquid?","c":{"W":"open tube manometer","X":"mercury barometer","Y":"sphygmomanometer","Z":"Bourdon pressure device"},"a":{"t":"open tube manometer","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7572","q":[
 {"i":94802,"s":"phys","f":"MC","qt":"tossup","n":1600,"q":"What is the centripetal acceleration of a body moving in a circular motion with a velocity of 30 m/s and a radius of 5 meters?","c":{"W":"1,800 m/s^2","X":"18,000 cm/s^2","Y":"1.8 m/s^2","Z":"180,000 cm/s^2"},"a":{"t":"18,000 cm/s^2","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7572","q":[
@@ -3706,15 +3703,15 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7589","q":[
 {"i":94832,"s":"phys","f":"MC","qt":"tossup","n":1633,"q":"Who coined the phrase \"theory of relativity\"?","c":{"W":"Rutherford","X":"Einstein","Y":"Planck","Z":"Bohr"},"a":{"t":"Planck","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7589","q":[
-{"i":94833,"s":"energy","f":"SA","qt":"bonus","n":1634,"q":"Who is given credit for inventing the superheterodyne receiver?","a":{"t":"US ARMY MAJOR EDWIN ARMSTRONG","ac":["EDWIN ARMSTRONG"],"ax":["ARMSTRONG","edwin howard armstrong"]}}]},
+{"i":94833,"s":"energy","f":"SA","qt":"bonus","n":1634,"q":"Who is given credit for inventing the superheterodyne receiver which makes FM transitions possible","a":{"t":"US ARMY MAJOR EDWIN ARMSTRONG","ac":["EDWIN ARMSTRONG"],"ax":["ARMSTRONG","edwin howard armstrong"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7590","q":[
 {"i":94834,"s":"energy","f":"SA","qt":"tossup","n":1635,"q":"Taser is an acronym for a fictional weapon. What does it stand for?","a":{"t":"THOMAS A. SWIFT'S ELECTRIC RIFLE"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7590","q":[
 {"i":94835,"s":"phys","f":"MC","qt":"bonus","n":1636,"q":"If you take the sum of all of the masses times their distances and divide by the sum of all the masses you will have found","c":{"W":"Volume","X":"surface area","Y":"moment of inertia","Z":"center of gravity"},"a":{"t":"center of gravity","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7591","q":[
-{"i":94836,"s":"phys","f":"SA","qt":"tossup","n":1637,"q":"A high-energy photon scatters off an electron and leaves in a new direction with a slightly different wavelength. What is this difference in wavelength called?","a":{"t":"COMPTON SHIFT","ax":["COMPTON EFFECT"]}}]},
+{"i":94836,"s":"phys","f":"SA","qt":"tossup","n":1637,"q":"A high-energy photon collides with an electron and is absorbed. The electron then emits a photon in a new direction with a slightly different wavelength. What is this difference in wavelength called?","a":{"t":"COMPTON SHIFT","ax":["COMPTON EFFECT"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7591","q":[
-{"i":94837,"s":"phys","f":"SA","qt":"bonus","n":1638,"q":"In the low-energy limit of Compton Scattering, if a 500 nm photon is scattered by an electron, approximately what wavelength will the scattered photon have?","a":{"t":"500 NM","ax":["500"]}}]},
+{"i":94837,"s":"phys","f":"SA","qt":"bonus","n":1638,"q":"In the low-energy limit of Compton Scattering, if a 500 nm photon is absorbed by an electron approximately what wavelength photon will be emitted?","a":{"t":"500 NM","ax":["500"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7592","q":[
 {"i":94838,"s":"phys","f":"MC","qt":"tossup","n":1639,"q":"The potential energy of a certain circular gravitational orbit is -200 Joules. What is the kinetic energy of this system?","c":{"W":"100 Joules","X":"200 Joules","Y":"300 Joules","Z":"400 Joules"},"a":{"t":"100 Joules","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7592","q":[
@@ -3752,7 +3749,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7602","q":[
 {"i":94854,"s":"phys","f":"MC","qt":"tossup","n":1656,"q":"Which type of electromagnetic radiation contains the most energy?","c":{"W":"Visible Light","X":"Microwaves","Y":"Gamma Rays","Z":"X-Rays"},"a":{"t":"Gamma Rays","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7602","q":[
-{"i":94855,"s":"phys","f":"SA","qt":"bonus","n":1657,"q":"Which of the following colors on the light spectrum move faster than green light in a vacuum? I. Red II. Blue III. Violet IV. Yellow","a":{"t":"NONE","ax":["nothing","all travel at the same speed"]}}]},
+{"i":94855,"s":"phys","f":"SA","qt":"bonus","n":1657,"q":"Which of the following colors on the light spectrum move faster than green light? I. Red II. Blue III. Violet IV. Yellow","a":{"t":"NONE","ax":["nothing","all travel at the same speed"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7603","q":[
 {"i":94856,"s":"phys","f":"SA","qt":"tossup","n":1658,"q":"Who solved the apparent problem between the Photoelectric Effect and Maxwell’s Equations by saying light came in discrete packets?","a":{"t":"ALBERT EINSTEIN","ax":["EINSTEIN"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7603","q":[
@@ -3766,7 +3763,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7605","q":[
 {"i":96405,"s":"phys","f":"MC","qt":"bonus","n":1663,"q":"Which of the following is not a consequence of general relativity?","c":{"W":"Time goes more slowly in higher gravitational fields.","X":"Orbits precess in a way unexpected in Newton's theory of gravity.","Y":"Rays of light always move in a straight line regardless of a gravitational field.","Z":"Frame-dragging, in which a rotating mass \"drags along\" the space time around it."},"a":{"t":"Rays of light always move in a straight line regardless of a gravitational field.","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7607","q":[
-{"i":94861,"s":"phys","f":"MC","qt":"tossup","n":1664,"q":"An object has a density of 0.50Kg/m^3 and a mass of 10.0Kg . Assuming g=10.0m/s^2 What is the buoyant force in newtons when it is placed in water?","c":{"W":"100","X":"200","Y":"0.5","Z":"500"},"a":{"t":"100","l":"W"}}]},
+{"i":94861,"s":"phys","f":"MC","qt":"tossup","n":1664,"q":"An object has a density of 0.50Kg/m^3 and a mass of 10.0Kg. Assuming g=10.0m/s^2, what is the buoyant force in newtons when it is placed in water?","c":{"W":"100","X":"200","Y":"0.5","Z":"500"},"a":{"t":"100","l":"W"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7607","q":[
 {"i":94862,"s":"phys","f":"SA","qt":"bonus","n":1665,"q":"If a balloon is inflated to the size of two cubic meters on the surface of a lake, what volume will the balloon be at a depth of 99 feet of water?","a":{"t":"0.5 CUBIC METERS","ax":["0.5 M^3","0.5","half a cubic meter","0.5 cubic metres"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7609","q":[
@@ -3864,7 +3861,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7633","q":[
 {"i":94906,"s":"phys","f":"MC","qt":"bonus","n":1712,"q":"X-Rays consist of:","c":{"W":"A stream of neutrons","X":"a stream of Compton particles","Y":"radiation similar to radon","Z":"radiation similar to gamma rays"},"a":{"t":"radiation similar to gamma rays","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7634","q":[
-{"i":94907,"s":"phys","f":"SA","qt":"bonus","n":1713,"q":"The electric dipole moment does not depend on the choice of origin if what condition is met?","a":{"t":"THE TOTAL CHARGE IS ZERO","ax":["THE TOTAL CHARGE OF THE SYSTEM MUST BE ZERO","ZERO NET CHARGE","zero total charge","the net charge is zero"]}}]},
+{"i":94907,"s":"phys","f":"SA","qt":"bonus","n":1713,"q":"The electric dipole moment is the same in every reference frame if what condition is met?","a":{"t":"THE TOTAL CHARGE IS ZERO","ax":["THE TOTAL CHARGE OF THE SYSTEM MUST BE ZERO","ZERO NET CHARGE","zero total charge","the net charge is zero"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7635","q":[
 {"i":94908,"s":"phys","f":"MC","qt":"tossup","n":1714,"q":"Which of the following produces electromagnetic radiation?","c":{"W":"A charged particle moving at a constant velocity","X":"A steady current moving along a circular wire","Y":"An accelerating neutral particle","Z":"A current changing in time"},"a":{"t":"A current changing in time","l":"Z"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7635","q":[
@@ -3890,7 +3887,7 @@
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7641","q":[
 {"i":96409,"s":"phys","f":"MC","qt":"tossup","n":1725,"q":"Which of the following is NOT a fictitious force?","c":{"W":"Coriolis Force","X":"Centrifugal Force","Y":"Centripetal Force","Z":"Euler Force"},"a":{"t":"Centripetal Force","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7641","q":[
-{"i":94919,"s":"phys","f":"SA","qt":"bonus","n":1726,"q":"A block with a mass of 1 kilogram is speeding up while traveling in a circular trajectory with radius 1 meter. At a certain time, the particle is traveling at 4 meters per second and experiences a net force of 20 Newtons. What is the particle’s tangential acceleration at this time?","a":{"t":"12 METERS PER SECOND SQUARED","ax":["12"]}}]},
+{"i":94919,"s":"phys","f":"SA","qt":"bonus","n":1726,"q":"A block weighing 1 kilogram is speeding up while traveling in a circular trajectory with radius 1 meter. At a certain time, the particle is traveling at 4 meters per second and experiences a net force of 20 Newtons. What is the particle’s tangential acceleration at this time?","a":{"t":"12 METERS PER SECOND SQUARED","ax":["12"]}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7642","q":[
 {"i":94920,"s":"phys","f":"MC","qt":"tossup","n":1727,"q":"A proton and antiproton annihilate to produce X number of photons. What is lowest value that X can take?","c":{"W":"0","X":"1","Y":"2","Z":"3"},"a":{"t":"2","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7642","q":[
@@ -4097,12 +4094,56 @@
 {"i":94233,"s":"phys","f":"SA","qt":"bonus","n":992,"q":"What is the main difference between refracting and reflecting telescopes?","a":{"t":"REFRACTING TELESCOPES USE ONLY LENSES, BUT REFLECTING TELESCOPES USE MIRRORS AND LENSES","ac":["REFRACTORS USE LENSES; REFLECTORS USE MIRRORS","REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS"],"ax":["LENSES VS MIRRORS","REFRACTING TELESCOPES USE LENSES, REFLECTING TELESCOPES USE MIRRORS","refracting uses lenses, reflecting uses mirrors","refractors lenses, reflectors mirrors"]}}]},
 {"rl":"Earth Science","r":null,"u":"https://scibowldb.com/tossup/6441","q":[
 {"i":96295,"s":"ess","f":"MC","qt":"tossup","n":23,"q":"All of the following are examples of chemically precipitated sedimentary rock except:","c":{"W":"limestone","X":"sandstone","Y":"dolomite","Z":"rock salt"},"a":{"t":"sandstone","l":"X"}}]},
+{"rl":"Earth Science","r":null,"u":"https://scibowldb.com/tossup/6395","q":[
+{"i":96289,"s":"ess","f":"MC","qt":"tossup","n":5,"q":"Iceland is least likely to have","c":{"W":"a fissure eruption","X":"a lava plateau","Y":"an explosive eruption","Z":"a shield volcano"},"a":{"t":"an explosive eruption","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6744","q":[
 {"i":93310,"s":"energy","f":"MC","qt":"tossup","n":27,"q":"Which of the following is an example of secondary storage in most modern computers?","c":{"W":"RAM","X":"hard drives","Y":"DRAM","Z":"CPU registers"},"a":{"t":"hard drives","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7112","q":[
 {"i":93990,"s":"phys","f":"MC","qt":"bonus","n":739,"q":"Bob is tumbling at 4 m/s when he starts down a frictionless ramp with a height of 2.4 meters. Using g = 10 m/s^2, what is his final speed at the bottom of the ramp?","c":{"W":"4 M/S","X":"6 M/S","Y":"8 M/S","Z":"10 M/S"},"a":{"t":"8 M/S","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7376","q":[
-{"i":94473,"s":"phys","f":"MC","qt":"bonus","n":1240,"q":"A 10 m plank is moving lengthwise at 0.8 times the speed of light past a stationary observer. What is the plank’s length according to the observer?","c":{"W":"3 m","X":"6 m","Y":"9 m","Z":"10 m"},"a":{"t":"6 m","l":"X"}}]},
+{"i":94473,"s":"phys","f":"MC","qt":"bonus","n":1240,"q":"A 10 m plank is moving lengthwise at 0.8 times the speed of light past a stationary observer. What is the Planck length according to the observer?","c":{"W":"3 m","X":"6 m","Y":"9 m","Z":"10 m"},"a":{"t":"6 m","l":"X"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7520","q":[
-{"i":94719,"s":"phys","f":"SA","qt":"bonus","n":1506,"q":"A projectile is launched from level ground at 20 meters per second, at an angle of 30 degrees above the horizontal. In seconds and to 1 decimal place, how long is it in the air (taking g = 10 m/s^2)?","a":{"t":"2.0","ax":["2"]}}]}
+{"i":94719,"s":"phys","f":"SA","qt":"bonus","n":1506,"q":"A projectile is launched from level ground at 20 meters per second, at an angle of 30 degrees above the horizontal. In seconds and to 1 decimal place, how long is it in the air (taking g = 10 m/s^2)?","a":{"t":"2.0","ax":["2"]}}]},
+{"rl":"Energy","r":null,"u":"https://scibowldb.com/tossup/6454","q":[
+{"i":96298,"s":"energy","f":"MC","qt":"tossup","n":6,"q":"Electric power is less expensive at night because:","c":{"W":"more hydroelectric generation is brought on line at night","X":"there is less demand at night","Y":"pollution control is less stringent at night","Z":"power plants are more efficient at night"},"a":{"t":"there is less demand at night","l":"X"}}]},
+{"rl":"Energy","r":null,"u":"https://scibowldb.com/bonus/6451","q":[
+{"i":96296,"s":"ess","f":"MC","qt":"bonus","n":4,"q":"Which of the following is considered a renewable resource?","c":{"W":"Coal fired power plant","X":"Hydroelectric dam","Y":"Combustion turbine facility","Z":"Nuclear fission power plant"},"a":{"t":"Hydroelectric dam","l":"X"}}]},
+{"rl":"Energy","r":null,"u":"https://scibowldb.com/tossup/6453","q":[
+{"i":96297,"s":"phys","f":"MC","qt":"tossup","n":5,"q":"What is the theoretical limit of the efficiency of a single-crystal single-junction cell in a photovoltaic system?","c":{"W":"9 percent","X":"29 percent","Y":"79 percent","Z":"99 percent"},"a":{"t":"29 percent","l":"X"}}]},
+{"rl":"Energy","r":null,"u":"https://scibowldb.com/tossup/6455","q":[
+{"i":96299,"s":"energy","f":"MC","qt":"tossup","n":7,"q":"What state in the United States has the most nuclear power plants?","c":{"W":"New York","X":"Illinois","Y":"Pennsylvania","Z":"South Carolina"},"a":{"t":"Illinois","l":"X"}}]},
+{"rl":"Energy","r":null,"u":"https://scibowldb.com/bonus/6466","q":[
+{"i":96303,"s":"phys","f":"MC","qt":"bonus","n":16,"q":"In a typical power plant used to generate electricity in the U.S., the percentage of energy in the fuel that is converted to electricity is about:","c":{"W":"99 percent","X":"50 percent","Y":"35 percent","Z":"10 percent"},"a":{"t":"35 percent","l":"Y"}}]},
+{"rl":"Energy","r":null,"u":"https://scibowldb.com/bonus/6467","q":[
+{"i":96304,"s":"ess","f":"MC","qt":"bonus","n":17,"q":"Of the energy used in the United States, about what percent is provided by hydroelectric power?","c":{"W":"4%","X":"20%","Y":"50%","Z":"75%"},"a":{"t":"4%","l":"W"}}]},
+{"rl":"Energy","r":null,"u":"https://scibowldb.com/tossup/6469","q":[
+{"i":96306,"s":"chem","f":"MC","qt":"tossup","n":20,"q":"The use of which of the following energy sources does not normally produce nitrogen oxides as a byproduct?","c":{"W":"gasoline","X":"coal","Y":"nuclear","Z":"natural gas"},"a":{"t":"nuclear","l":"Y"}}]},
+{"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6655","q":[
+{"i":93258,"s":"math","f":"SA","qt":"tossup","n":60,"q":"Add the following rational expressions and give your answer in fully factored form: x/(x+2) + 4x/(x-6)","a":{"t":"x(5x + 2)/((x - 6)(x + 2))"}}]},
+{"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6664","q":[
+{"i":93260,"s":"math","f":"SA","qt":"bonus","n":62,"q":"Solve the following inequality for x: |x+5| > -7","a":{"t":"ALL REAL NUMBERS","ax":["ALL x","(-∞, ∞)","any real number","all reals","x is any real number"]}}]},
+{"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6702","q":[
+{"i":93278,"s":"math","f":"SA","qt":"bonus","n":81,"q":"Find the following indefinite integral: ∫ xe^x dx","a":{"t":"xe^x - e^x + C"}}]},
+{"rl":"Math","r":null,"u":"https://scibowldb.com/bonus/6508","q":[
+{"i":93232,"s":"math","f":"SA","qt":"bonus","n":25,"q":"Solve the following equation for x: –10 |(x + 2)| = –50","a":{"t":"3 AND –7"}}]},
+{"rl":"Math","r":null,"u":"https://scibowldb.com/tossup/6575","q":[
+{"i":93236,"s":"math","f":"MC","qt":"tossup","n":31,"q":"Which of the following is the expression that defines the hyperbolic sine function:","c":{"W":"(e^x - e^(-x)) / 2","X":"(e^x + e^(-x)) / 2","Y":"2 / (e^x + e^(-x))","Z":"2 / (e^x - e^(-x))"},"a":{"t":"(e^x - e^(-x)) / 2","l":"W"}}]},
+{"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6849","q":[
+{"i":96329,"s":"phys","f":"MC","qt":"tossup","n":229,"q":"The reduced Planck’s constant can also be referred to as the","c":{"W":"Fermi constant","X":"Faraday constant","Y":"Zeeman constant","Z":"Dirac constant"},"a":{"t":"Dirac constant","l":"Z"}}]},
+{"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7541","q":[
+{"i":96393,"s":"phys","f":"MC","qt":"tossup","n":1541,"q":"To create an enlarged real image using a concave mirror, the object must be placed?","c":{"W":"beyond the center of curvature","X":"between the center and the focus","Y":"at the focus","Z":"closer than the focus"},"a":{"t":"between the center and the focus","l":"X"}}]},
+{"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7544","q":[
+{"i":96397,"s":"phys","f":"MC","qt":"tossup","n":1547,"q":"A Newton is equal to which of the following","c":{"W":"Kilogram meter per second","X":"meter per second squared","Y":"Kilogram meter per second squared","Z":"Kilogram per meter second"},"a":{"t":"Kilogram meter per second squared","l":"Y"}}]},
+{"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7088","q":[
+{"i":96349,"s":"phys","f":"MC","qt":"bonus","n":693,"q":"If materials become superconducting when cooled, any magnetic field will be expelled. This is called:","c":{"W":"diamagnetism","X":"repulsion","Y":"the Landau Effect","Z":"the Meissner effect"},"a":{"t":"the Meissner effect","l":"Z"}}]},
+{"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7393","q":[
+{"i":96371,"s":"phys","f":"SA","qt":"tossup","n":1272,"q":"What is the SI unit of inductance?","a":{"t":"HENRY","ax":["h"]}}]},
+{"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7458","q":[
+{"i":96381,"s":"phys","f":"MC","qt":"bonus","n":1393,"q":"The area under the velocity-time curve between two time intervals","c":{"W":"is the displacement","X":"is the velocity","Y":"is the acceleration","Z":"has no physical significance"},"a":{"t":"is the displacement","l":"W"}}]},
+{"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7552","q":[
+{"i":96399,"s":"phys","f":"MC","qt":"bonus","n":1562,"q":"The wave nature of electrons was EXPERIMENTALLY verified by:","c":{"W":"Einstein","X":"Davisson and Germer","Y":"Balmer","Z":"Bohr"},"a":{"t":"Davisson and Germer","l":"X"}}]},
+{"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7576","q":[
+{"i":96401,"s":"phys","f":"SA","qt":"tossup","n":1608,"q":"A closed 2-liter container holds 3 moles of an ideal gas. If 200 Joules of heat is added, what is the change in internal energy of the system?","a":{"t":"200 JOULES"}}]},
+{"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7684","q":[
+{"i":94995,"s":"phys","f":"SA","qt":"tossup","n":1805,"q":"Light, with a frequency f, is incident on a photoemissive metal. It is observed that electrons are emitted with both minimal and maximum kinetic energies. By name or number, identify all of the following four actions that can be done to increase the maximum kinetic energy of the emitted electrons. I. Increase the intensity of the incident light II. Increase the frequency of the incident light III. Decrease the frequency of the incident light IV. Decrease the work function by using a different metal","a":{"t":"II AND IV","ac":["2 AND 4"]}}]}
 ]

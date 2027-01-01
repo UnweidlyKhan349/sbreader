@@ -1,5 +1,4 @@
 [
-{"rl": "Round 7", "r": 7, "u": "https://lebot.djiang.xyz/packets/GWHS%20Rounds/Round%207.pdf","q":[
-{"i":125054,"qt":"bonus","n":14,"s":"ess","f":"MC","q":"Which of the following best describes the type of rock that was studied in this research for the formation of carbonates?","c":{"W":"Porous","X":"Intrusive pluton","Y":"Extrusive pluton","Z":"Evaporites"},"a":{"t":"Porous","l":"W"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":9}
-]}
+{"rl":"Round 7","r":7,"u":"https://lebot.djiang.xyz/packets/GWHS%20Rounds/Round%207.pdf","q":[
+{"i":125054,"qt":"bonus","n":14,"s":"ess","f":"MC","q":"Which of the following best describes the type of rock that was studied in this research for the formation of carbonates?","c":{"W":"Porous","X":"Intrusive pluton","Y":"Extrusive pluton","Z":"Evaporites"},"a":{"t":"Porous","l":"W"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":9}]}
 ]

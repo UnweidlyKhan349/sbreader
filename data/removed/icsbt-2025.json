@@ -1,0 +1,4 @@
+[
+{"rl":"DE7","r":10,"u":"https://lebot.djiang.xyz/packets/ICSBT-2025/DE7.pdf","q":[
+{"i":128556,"s":"energy","f":"SA","qt":"bonus","n":12,"q":"Answer the following questions about this image: 1) The operation of what recently popularized generative model is being shown in this image? 2) This type of model generally uses what loss function for the distance between probability distributions? 3) What variant of this model approximates the gradient of the log probability distribution?","pg":8,"a":{"t":"1) Diffusion Model; 2) Kullback-Leibler Divergence; 3) Score-based generative model","ac":["KL Divergence"]},"x":"Needs a figure the packet does not have, or a joke question"}]}
+]

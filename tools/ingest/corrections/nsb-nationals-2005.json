@@ -80,7 +80,7 @@
 [
 {"i":89064,"m":0,"set":{"n":21,"c.W":"π","c.X":"2π","c.Y":"4π","c.Z":"1/2 π","a.t":"4π"},"sub":{"a":["t","l"]}}],
 [
-{"i":89065,"m":0,"set":{"n":21,"q":"What is the total angular distance in degrees around a sphere?"}}],
+{"i":89065,"m":0,"set":{"n":21}}],
 [
 {"i":89066,"m":0,"set":{"s":"math","n":22}}],
 [
@@ -106,7 +106,7 @@
 [
 {"i":89077,"m":0,"set":{"n":2,"a.ax":["GENERA"]}}],
 [
-{"i":89078,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
+{"i":89078,"m":0,"set":{"n":3,"c.W":"deep sea divers breathe a mixture of helium and oxygen"},"sub":{"a":["t","l"]}}],
 [
 {"i":89079,"m":0,"set":{"n":3}}],
 [
@@ -160,7 +160,7 @@
 [
 {"i":89104,"m":0,"set":{"n":16}}],
 [
-{"i":89105,"m":0,"set":{"s":"energy","n":17,"q":"What large machine, which came on line in the summer of 2000 at the Department of Energy’s Brookhaven National Lab, was the world’s highest-energy heavy-ion collider until 2010:"},"sub":{"a":["t","l"]}}],
+{"i":89105,"m":0,"set":{"s":"energy","n":17},"sub":{"a":["t","l"]}}],
 [
 {"i":89106,"m":0,"set":{"n":17,"a.ac":["ELECTRON NEUTRINO","TAU NEUTRINO"],"a.ax":["MUON NEUTRINO"]}}],
 [
@@ -168,7 +168,7 @@
 [
 {"i":89108,"m":0,"set":{"n":18}}],
 [
-{"i":89109,"m":0,"set":{"n":19},"sub":{"a":["t","l"]}}],
+{"i":89109,"m":0,"set":{"n":19,"c.Y":"they always contain the hydroxide ion in its structure"},"sub":{"a":["t","l"]}}],
 [
 {"i":89110,"m":0,"set":{"n":19}}],
 [
@@ -204,7 +204,7 @@
 [
 {"i":89126,"m":0,"set":{"n":3,"a.t":"the disease organism can be isolated in impure culture"},"sub":{"a":["t","l"]}}],
 [
-{"i":89127,"m":0,"set":{"n":4,"q":"The 29½ days it takes the Moon to go through its phases is called a:"},"sub":{"a":["t","l"]}}],
+{"i":89127,"m":0,"set":{"n":4,"q":"The 29½ days it takes the Moon to complete an orbit around the Earth is called a:"},"sub":{"a":["t","l"]}}],
 [
 {"i":89128,"m":0,"set":{"n":4}}],
 [
@@ -230,7 +230,7 @@
 [
 {"i":89139,"m":0,"set":{"n":10}}],
 [
-{"i":89140,"m":0,"set":{"n":10,"a.t":"a colloidal suspension"},"sub":{"a":["t","l"]}}],
+{"i":89140,"m":0,"set":{"n":10,"c.Z":"mixtures of gases","a.t":"a colloidal suspension"},"sub":{"a":["t","l"]}}],
 [
 {"i":89141,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
@@ -334,11 +334,11 @@
 [
 {"i":89191,"m":0,"set":{"n":11}}],
 [
-{"i":89192,"m":0,"set":{"n":11,"q":"How many times more intense is 70 decibels than 10 decibels?","a.ax":["1,000,000","10^6","a million"]}}],
+{"i":89192,"m":0,"set":{"n":11,"a.ax":["1,000,000","10^6","a million"]}}],
 [
 {"i":89193,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
-{"i":89194,"m":0,"set":{"n":12,"a.ax":["Nicolaus Copernicus"]}}],
+{"i":89194,"m":0,"set":{"n":12,"q":"Whose book, titled “Concerning the Revolutions of Celestial Spheres”, is considered to mark the birth of modern astronomy?","a.ax":["Nicolaus Copernicus"]}}],
 [
 {"i":89195,"m":0,"set":{"n":13,"c.W":"Pythagoras"},"sub":{"a":["t","l"]}}],
 [
@@ -356,7 +356,7 @@
 [
 {"i":89202,"m":0,"set":{"n":16}}],
 [
-{"i":89203,"m":0,"set":{"n":17,"c.W":"an uncharged tRNA","c.Y":"a peptidyl tRNA"},"sub":{"a":["t","l"]}}],
+{"i":89203,"m":0,"set":{"n":17,"c.W":"an uncharged tRNA"},"sub":{"a":["t","l"]}}],
 [
 {"i":89204,"m":0,"set":{"n":17,"a.ax":["medially"]}}],
 [
@@ -442,7 +442,7 @@
 [
 {"i":89245,"m":0,"set":{"n":13},"sub":{"a":["t","l"]}}],
 [
-{"i":89246,"m":0,"set":{"n":13,"q":"Goldbach conjectured that every even integer greater than 2 can be written as the sum of two primes. Give the respective two pairs of prime numbers that when added give 8 and 12:","a.t":"5 AND 3 FOR THE NUMBER 8; AND 7 AND 5 FOR THE NUMBER 12","a.ax":["3+5 and 5+7","3 and 5; 5 and 7"]}}],
+{"i":89246,"m":0,"set":{"n":13,"a.t":"5 AND 3 FOR THE NUMBER 8; AND 7 AND 5 FOR THE NUMBER 12","a.ax":["3+5 and 5+7","3 and 5; 5 and 7"]}}],
 [
 {"i":89247,"m":0,"set":{"n":14}}],
 [
@@ -502,7 +502,7 @@
 [
 {"i":89276,"m":0,"set":{"n":3}}],
 [
-{"i":89277,"m":0,"set":{"n":4,"c.Z":"Neptune"},"sub":{"a":["t","l"]}}],
+{"i":89277,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
 {"i":89278,"m":0,"set":{"n":4,"a.ax":["atmospheric carbon dioxide"]}}],
 [
@@ -518,7 +518,7 @@
 [
 {"i":89284,"m":0,"set":{"n":7,"a.ax":["occams razor","occam's razor"]}}],
 [
-{"i":89285,"m":0,"set":{"n":8,"c.X":"to speed up access to files","a.t":"to speed up access to files","a.l":"X"},"sub":{"a":["t","l"]}}],
+{"i":89285,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
 {"i":89286,"m":0,"set":{"n":8}}],
 [
@@ -530,7 +530,7 @@
 [
 {"i":89290,"m":0,"set":{"n":10,"a.ax":["indole-3-acetic acid"]}}],
 [
-{"i":89291,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
+{"i":89291,"m":0,"set":{"n":11,"q":"Which of the following dominates the gases in the Earth’s atmosphere, making up some 78% of the air by volume:"},"sub":{"a":["t","l"]}}],
 [
 {"i":89292,"m":0,"set":{"n":11}}],
 [
@@ -710,7 +710,7 @@
 [
 {"i":89380,"m":0,"set":{"n":6}}],
 [
-{"i":89381,"m":0,"set":{"s":"bio","n":7,"q":"No reported cases of this pervasive and deadly disease has been reported in the western hemisphere for over two decades and it is believed to have been eliminated from the Earth:","a.ax":["variola"]}}],
+{"i":89381,"m":0,"set":{"s":"bio","n":7,"a.ax":["variola"]}}],
 [
 {"i":89382,"m":0,"set":{"s":"bio","n":7},"sub":{"a":["t","l"]}}],
 [
@@ -760,7 +760,7 @@
 [
 {"i":89405,"m":0,"set":{"n":19,"a.ax":["fundamental frequency","first harmonic"]}}],
 [
-{"i":89406,"m":0,"set":{"n":20,"a.ax":["dwarf galaxies"]}}],
+{"i":89406,"m":0,"set":{"n":20,"q":"The Magellanic clouds are actually what type of celestial body?","a.ax":["dwarf galaxies"]}}],
 [
 {"i":89407,"m":0,"set":{"n":20,"a.ax":["3^4","81x"]},"del":["a.ac"]}],
 [
@@ -810,13 +810,13 @@
 [
 {"i":89430,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
 [
-{"i":89431,"m":0,"set":{"s":"phys","n":7},"sub":{"a":["t","l"]}}],
+{"i":89431,"m":0,"set":{"s":"phys","n":7,"c.Z":"Reynolds Numbers"},"sub":{"a":["t","l"]}}],
 [
 {"i":89432,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
 {"i":89433,"m":0,"set":{"n":8}}],
 [
-{"i":89434,"m":0,"set":{"n":9,"a.ax":["peptide linkages","peptide"]},"sub":{"a":["t","ac","ax","rj"]}}],
+{"i":89434,"m":0,"set":{"n":9,"q":"Long chains of amino acids are linked together through what type of bond?","a.ax":["peptide linkages","peptide"]}}],
 [
 {"i":89435,"m":0,"set":{"n":9,"a.t":"200 MILLILITERS"}}],
 [
@@ -824,7 +824,7 @@
 [
 {"i":89437,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
-{"i":89438,"m":0,"set":{"n":11}}],
+{"i":89438,"m":0,"set":{"n":11,"q":"What is the name of a Graafian follicle after it releases an egg, turns into a yellow body, and begins to secrete progesterone?"}}],
 [
 {"i":89439,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
@@ -920,7 +920,7 @@
 [
 {"i":89487,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
-{"i":89488,"m":0,"set":{"n":11,"a.ax":["white phosphorus","yellow phosphorus"]}}],
+{"i":89488,"m":0,"set":{"n":11,"q":"What is the allotropic form of phosphorus that is a white waxy solid that reacts violently with air?","a.t":"WHITE PHOSPHORUS","a.ax":["white phosphorus","yellow phosphorus"]}}],
 [
 {"i":89489,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
@@ -966,13 +966,13 @@
 [
 {"i":89510,"m":0,"set":{"n":22},"sub":{"a":["t","l"]}}],
 [
-{"i":89511,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
+{"i":89511,"m":0,"set":{"n":23,"c.X":"Reynolds number","a.t":"Reynolds number"},"sub":{"a":["t","l"]}}],
 [
 {"i":89512,"m":0,"set":{"n":23,"a.t":"0.33 MICROFARADS"}}],
 [
 {"i":89513,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
-{"i":89514,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
+{"i":89514,"m":0,"set":{"n":24,"q":"Tight junctions, adherens junctions, and desmosomes are:"},"sub":{"a":["t","l"]}}],
 [
 {"i":89515,"m":0,"set":{"n":25},"sub":{"a":["t","l"]}}],
 [
@@ -990,7 +990,7 @@
 [
 {"i":89522,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
-{"i":89523,"m":0,"set":{"n":4,"a.ax":["periapsis"]},"sub":{"a":["t","ac","ax","rj"]}}],
+{"i":89523,"m":0,"set":{"n":4,"a.ax":["periapsis"]}}],
 [
 {"i":89524,"m":0,"set":{"n":4}}],
 [
@@ -1016,11 +1016,11 @@
 [
 {"i":89536,"m":0,"set":{"n":10,"a.t":"5%"}}],
 [
-{"i":89537,"m":0,"set":{"n":11,"q":"Which of the following does NOT occur in mitotic cell division:","c.Y":"sister chromatids separate as the centromere divides","c.Z":"synapsis","a.t":"synapsis"},"sub":{"a":["t","l"]}}],
+{"i":89537,"m":0,"set":{"n":11,"c.Y":"sister chromatids separate as the centromere divides","c.Z":"synapsis","a.t":"synapsis"},"sub":{"a":["t","l"]}}],
 [
-{"i":89538,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
+{"i":89538,"m":0,"set":{"n":11,"c.Z":"a type of plant found in the Kamchatka peninsula which use hydrogen sulfide as its proton donor"},"sub":{"a":["t","l"]}}],
 [
-{"i":89539,"m":0,"set":{"n":12,"c.W":"only during totality can you safely view a solar eclipse with the naked eye","a.t":"only during totality can you safely view a solar eclipse with the naked eye"},"sub":{"a":["t","l"]}}],
+{"i":89539,"m":0,"set":{"n":12,"a.t":"only during totality can you safely view a solar eclipse"},"sub":{"a":["t","l"]}}],
 [
 {"i":89540,"m":0,"set":{"n":12,"a.ax":["galactic rotation curve"]}}],
 [
@@ -1068,7 +1068,7 @@
 [
 {"i":89562,"m":0,"set":{"n":23,"a.t":"45 NEWTONS"}}],
 [
-{"i":89563,"m":0,"set":{"n":24,"q":"An element that can exist in several natural forms, such as graphite versus diamonds, are typically referred to as:"},"sub":{"a":["t","l"]}}],
+{"i":89563,"m":0,"set":{"n":24},"sub":{"a":["t","l"]}}],
 [
 {"i":89564,"m":0,"set":{"n":24,"q":"What is the characteristic geometrical arrangement in a molecule that has a hybrid orbital set of three identical sp^2 orbitals?","a.ax":["trigonal planar geometry","planar triangular"]}}],
 [
@@ -1210,7 +1210,7 @@
 [
 {"i":89634,"m":0,"set":{"n":9,"a.ax":["hcooh","HCO2H"]}}],
 [
-{"i":89635,"m":0,"set":{"n":10,"q":"This future Nobel laureate and champion of science education would co-discover ten new elements while working at Berkeley California along with Edwin McMillan:","a.ax":["Glenn T. Seaborg"]}}],
+{"i":89635,"m":0,"set":{"n":10,"a.ax":["Glenn T. Seaborg"]}}],
 [
 {"i":89636,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
@@ -1258,9 +1258,9 @@
 [
 {"i":89658,"m":0,"set":{"n":21}}],
 [
-{"i":89659,"m":0,"set":{"n":22,"q":"This nurse/statistician was one of the first people in the English speaking world to apply statistics to the study of public health and popularized the polar area diagram, or \"coxcomb\":","a.ax":["nightingale"]}}],
+{"i":89659,"m":0,"set":{"n":22,"a.ax":["nightingale"]}}],
 [
-{"i":89660,"m":0,"set":{"s":"ess","n":22},"sub":{"a":["t","l"]}}],
+{"i":89660,"m":0,"set":{"s":"ess","n":22,"c.Y":"the oceans have only a minor effect on atmospheric CO2 concentration"},"sub":{"a":["t","l"]}}],
 [
 {"i":89661,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
 [
@@ -1362,7 +1362,7 @@
 [
 {"i":89710,"m":0,"set":{"s":"chem","n":22,"c.Z":"an acid system with a hydrogen ion concentration of 10^14"},"sub":{"a":["t","l"]}}],
 [
-{"i":89711,"m":0,"set":{"n":23},"sub":{"a":["t","l"]}}],
+{"i":89711,"m":0,"set":{"n":23,"c.Z":"voltages many times greater than the average lightning bolt"},"sub":{"a":["t","l"]}}],
 [
 {"i":89712,"m":0,"set":{"n":23,"a.ax":["2nd law of thermodynamics"]}}],
 [
@@ -1410,7 +1410,7 @@
 [
 {"i":89734,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
-{"i":89735,"m":0,"set":{"n":10,"q":"Name two isotopes that have individual names and are the atoms of choice in the research efforts to create fusion reactors?","a.ax":["HYDROGEN-2 AND HYDROGEN-3","D AND T"]},"del":["a.ac"]}],
+{"i":89735,"m":0,"set":{"n":10,"a.ax":["HYDROGEN-2 AND HYDROGEN-3","D AND T"]},"del":["a.ac"]}],
 [
 {"i":89736,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
@@ -1498,7 +1498,7 @@
 [
 {"i":89780,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
-{"i":89781,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
+{"i":89781,"m":0,"set":{"n":9,"c.Z":"post prandial distension","a.t":"post prandial distension"},"sub":{"a":["t","l"]}}],
 [
 {"i":89782,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
@@ -1522,7 +1522,7 @@
 [
 {"i":89792,"m":0,"set":{"n":14,"a.ax":["Archean eon","Archaean","Archeozoic"]}}],
 [
-{"i":89793,"m":0,"set":{"n":15}}],
+{"i":89793,"m":0,"set":{"n":15,"q":"What publication of Rachel Carson ushered in a new era of environmental awareness in the USA?"}}],
 [
 {"i":89794,"m":0,"set":{"n":15,"a.t":"ZARYA AND UNITY","a.ax":["zarya and unity module"]}}],
 [
@@ -1534,7 +1534,7 @@
 [
 {"i":89798,"m":0,"set":{"n":17},"sub":{"a":["t","l"]}}],
 [
-{"i":89799,"m":0,"set":{"n":18,"c.Y":"it has a high lower flammability limit","a.t":"it has a high lower flammability limit"},"sub":{"a":["t","l"]}}],
+{"i":89799,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
 {"i":89800,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
@@ -1570,5 +1570,5 @@
 [
 {"i":89532,"m":0,"set":{"n":8,"c.Z":"network model"},"sub":{"a":["t","l"]}}],
 [
-{"i":89773,"m":0,"set":{"n":4,"q":"What nickname was given to the sheet of galaxies, hundreds of millions of light-years long, that Margaret Geller and John Huchra discovered in 1989?"}}]
+{"i":89773,"m":0,"set":{"n":4,"q":"As of 2005, the largest structure discovered in the universe was a supercluster nicknamed:"}}]
 ]

@@ -1,5 +1,5 @@
 [
-{"rl": "2025 BTHS Fall Invitational Packet Release", "r": null, "u": "https://lebot.djiang.xyz/packets/BTHS-2025/2025%20BTHS%20Fall%20Invitational%20Packet%20Release.pdf","q":[
+{"rl":"2025 BTHS Fall Invitational Packet Release","r":null,"u":"https://lebot.djiang.xyz/packets/BTHS-2025/2025%20BTHS%20Fall%20Invitational%20Packet%20Release.pdf","q":[
 {"i":1860,"s":"bio","f":"SA","qt":"tossup","n":1,"q":"What is the term for an organism's observable physical or behavioral traits, such as brown eyes or albino skin?","a":{"t":"Phenotype"},"x":"Also asked in Brooklyn Tech Invitational, where it is played (question 52648)"},
 {"i":1861,"s":"bio","f":"SA","qt":"bonus","n":1,"q":"Order the following 4 taxonomic levels from broadest to most specific. 1. Class 2. Phylum 3. Genus 4. Order","a":{"t":"2, 1, 4, 3","ac":["Phylum, Class, Order, Genus"]},"x":"Also asked in Brooklyn Tech Invitational, where it is played (question 52649)"},
 {"i":1862,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"Which of the following elements is classified as a metalloid?","a":{"t":"Antimony","l":"Z"},"c":{"W":"Oxygen","X":"Phosphorus","Y":"Gallium","Z":"Antimony"},"x":"Also asked in Brooklyn Tech Invitational, where it is played (question 52650)"},
@@ -44,6 +44,5 @@
 {"i":1902,"s":"phys","f":"SA","qt":"tossup","n":22,"q":"Which principle in quantum mechanics states that it is impossible to simultaneously know both the exact position and exact momentum of a particle?","a":{"t":"Heisenberg’s Uncertainty Principle","ac":["Uncertainty Principle"]},"x":"Also asked in Brooklyn Tech Invitational, where it is played (question 52690)","pg":14},
 {"i":1903,"s":"phys","f":"SA","qt":"bonus","n":22,"q":"In 1905, Albert Einstein published a paper that explained the random motion of particles suspended in a fluid. What is the name of this phenomenon?","a":{"t":"Brownian motion"},"x":"Also asked in Brooklyn Tech Invitational, where it is played (question 52691)","pg":14},
 {"i":1904,"s":"math","f":"SA","qt":"tossup","n":23,"q":"What is the determinant of the 2x2 matrix with first row [5, 3] and second row [2, 8]?","a":{"t":"34"},"x":"Also asked in Brooklyn Tech Invitational, where it is played (question 52692)","pg":14},
-{"i":1905,"s":"math","f":"SA","qt":"bonus","n":23,"q":"Compute the limit as theta approaches 0 of theta times cotangent of theta.","a":{"t":"1"},"x":"Also asked in Brooklyn Tech Invitational, where it is played (question 52693)","pg":14}
-]}
+{"i":1905,"s":"math","f":"SA","qt":"bonus","n":23,"q":"Compute the limit as theta approaches 0 of theta times cotangent of theta.","a":{"t":"1"},"x":"Also asked in Brooklyn Tech Invitational, where it is played (question 52693)","pg":14}]}
 ]

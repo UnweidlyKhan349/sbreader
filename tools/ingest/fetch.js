@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* Step 1 of the ingestion pipeline: downloads every source packet named in
-   tools/ingest/sources.json into .ingest/raw/ (not committed).
+   tools/ingest/sources.json, and those only left-out questions come from, into .ingest/raw/ (not committed).
 
      node tools/ingest/fetch.js [--only <slug>[,<slug>]] [--refresh] [--jobs 6]
 
@@ -134,7 +134,9 @@ async function main() {
   const iso = new Set();
   let scibowldb = false;
   for (const t of tournaments) {
-    for (const p of t.packets) {
+    // the packets only left-out questions come from too
+    const out = path.join(__dirname, '..', '..', 'data', 'removed', t.slug + '.json');
+    for (const p of [...t.packets, ...(fs.existsSync(out) ? readJson(out) : [])]) {
       const kind = sourceKind(p.u);
       if (!kind) continue;
       if (kind === 'scibowldb') scibowldb = true;

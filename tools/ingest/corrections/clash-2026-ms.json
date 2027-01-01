@@ -3,7 +3,7 @@
 {"i":46386,"m":0,"set":{"q":"Nihar cuts a hole 4 meters below the top of a 5-meter tall barrel of water, open to the atmosphere. In meters per second and using g as 10 meters per second squared, what is the speed of the water exiting the hole?","a.t":"4√5"}},
 {"i":86731,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":1,"q":"Shown in the image is an example of a U-tube manometer in 2 different scenarios, with pressures P1 and P2 in each scenario labeled. Answer the following three questions about this image: 1) Which of the following describes the relationship between P1 and P2 on the left? W) P1 is less than P2 X) P1 is greater than P2 Y) P1 is equal to P2 Z) A relationship cannot be determined 2) Identify all of the following changes that could lead to the state on the left shifting to the state on the right: 1) Increasing P1 2) Increasing P2 3) Increasing the density of the fluid 3) Pressure is proportional to the density of a fluid raised to what power?","a":true,"a.t":"1) Y) P1 is equal to P2; 2) 1 only; 3) 1","a.ac":["equal, 1 only, 1"],"im":[{"f":"clash-2026-ms/86731.webp","w":902,"h":844}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":46387,"m":2,"set":{"q":"An isosceles triangle with sides of length 1, 1, and √3 is inscribed inside of a circle. In degrees, what is the measure of the minor arc intercepted by one of the two base angles?"}},
-{"i":46388,"m":3,"set":{"q":"Which of the following is equivalent to the p-adic valuation, v_p(x^n - y^n) for all odd primes p that divide x − y but neither x nor y?","c.W":"v_p(x - y) + v_p(n)","c.X":"v_p(x - y) - v_p(n)","c.Y":"v_p(x - y) * v_p(n)","c.Z":"v_p(x - y) / v_p(n)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":46388,"m":3,"set":{"q":"Which of the following is equivalent to the p-adic valuation, v_p(x^n - y^n) for all odd primes?","c.W":"v_p(x - y) + v_p(n)","c.X":"v_p(x - y) - v_p(n)","c.Y":"v_p(x - y) * v_p(n)","c.Z":"v_p(x - y) / v_p(n)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46389,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46390,"m":5,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46391,"m":6},
@@ -35,14 +35,14 @@
 {"i":46410,"m":32},
 {"i":86739,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":17,"q":"Shown in the image is the transformation of a mug into a donut under the mathematical branch of topology. Answer the following two questions about this figure: 1) A mug and a donut are considered homeomorphic because they both have 1 of what features? 2) Identify all of the following three shapes that could be homeomorphic with a mug and a donut: 1) Ball 2) Unknot 3) Klein bottle","a":true,"a.t":"1) Holes; 2) 2 only","a.ac":["Genus","1) holes; 2) unknot","1) genus; 2) 2"],"im":[{"f":"clash-2026-ms/86739.webp","w":984,"h":778}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":46411,"m":34,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46412,"m":35,"set":{"q":"Identify all of the following 3 treatments to a short-day plant with critical period 12 hours that would cause it to flower: 1) Flash of far-red light, followed by 13 hours of darkness, followed by a flash of red light 2) Flash of far-red light, followed by 6 hours of darkness, followed by a flash of red light 3) Flash of red light, followed by 18 hours of darkness, followed by a flash of red light","a.t":"1 and 3"}},
+{"i":46412,"m":35},
 {"i":46413,"m":36},
 {"i":86740,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":19,"q":"Shown in the diagram is a titration curve of phosphoric acid, a weak triprotic acid, with sodium hydroxide, as a strong base. Given that phosphoric acid has pKa1 = 2.15, pKa2 = 7.20, and pKa3 = 12.32, and endpoints at pH = 4.70, 9.65, and 12.14, answer the following three questions about phosphoric acid: 1) Which of the following indicators would be best suited for determining when the titration reaches the 2nd endpoint? W) Methyl red X) Methyl orange Y) Bromothymol blue Z) Phenolphthalein 2) At pH = 8, which of the following species is dominant? W) H3PO4 X) [H2PO4]- Y) [HPO4]2- Z) [PO4]3- 3) At what pH are the concentrations of H3PO4 and H2PO4^- the same?","a":true,"a.t":"1) Z) Phenolphthalein; 2) Y) [HPO4]2-; 3) 2.15","a.ac":["Z, Y, 2.15","phenolphthalein, HPO4 2-, 2.15"],"im":[{"f":"clash-2026-ms/86740.webp","w":1400,"h":525}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":46414,"m":38},
 {"i":46415,"m":39,"set":{"q":"What rule allows the determination of composition of melting and crystallization phases by averaging distances on a horizontal line drawn on a temperature-composition phase diagram?"}},
 {"i":46416,"m":-1,"set":{"s":"ess","f":"MC","qt":"tossup","n":21,"q":"Nihar notes that the delta oxygen-18 proxy of an ice core shows increasing concentration of oxygen-18 as the age of the ice increases. If a hypertime chemical reaction has been occurring throughout the creation of this ice core, with a positive delta H and a positive delta S, how does the favorability of this reaction likely change as ice ages?","c":true,"c.W":"Increases","c.X":"Decreases","c.Y":"Stays the same","c.Z":"Indeterminate","a":true,"a.t":"Increases","a.l":"W"},"order":["s","f","qt","n","q","a","c"]},
 {"i":46417,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":21,"q":"Echinoderms have symmetry similar to which of the following point groups?","c":true,"c.W":"C1","c.X":"Td","c.Y":"C5","c.Z":"Oh","a":true,"a.t":"C5","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
-{"i":46418,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":21,"q":"Let (3x+1)/(x^2) represent Praneel's cortisol where x is measured in hours from his AP Government test. Which of the following best explains what symptoms may occur as time continues to infinity?","c":true,"c.W":"Higher calcium levels","c.X":"Lower cytokine concentrations","c.Y":"Higher T-cell counts","c.Z":"Low blood sugar levels","a":true,"a.t":"Low blood sugar levels","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
+{"i":46418,"m":-1,"set":{"s":"bio","f":"MC","qt":"bonus","n":21,"q":"Let (3x+1)/(x^2) represent Praneel's cortisol where x is measured in hours from his AP Government test. Which of the following best explains what symptoms may occur as time continues to infinity?","c":true,"c.W":"Higher calcium levels","c.X":"Lower cytokine concentrations","c.Y":"Lower T-cell counts","c.Z":"Low blood sugar levels","a":true,"a.t":"Low blood sugar levels","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":46419,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46420,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
@@ -217,15 +217,15 @@
 {"i":46585,"m":38,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46586,"m":39,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46587,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":21,"q":"A plant located at the summit of a mountain is receiving light from the rising sun. In which of the following cardinal directions will most auxin accumulate on the plant?","c":true,"c.W":"North","c.X":"West","c.Y":"South","c.Z":"East","a":true,"a.t":"West","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
-{"i":46588,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":21,"q":"Chelicates are named for what type of structure, commonly seen in the subphylum Chelicerata?","a":true,"a.t":"Chelicerae"},"order":["s","f","qt","n","q","a"]},
+{"i":46588,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":21,"q":"Chelicates are named for what type of structure, commonly seen in the subphylum Chelicerata?","a":true,"a.t":"Fang","a.ac":["Chelicerae"]},"order":["s","f","qt","n","q","a"]},
 {"i":46589,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":21,"q":"At the compensation depth, the pressure beneath mountain and normal crust are the same because of isostasy. Isostasy is an application of what physical principle?","a":true,"a.t":"Archimedes"},"order":["s","f","qt","n","q","a"]}],
 [
 {"i":46590,"m":0},
 {"i":46591,"m":1,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46592,"m":2,"set":{"q":"At what x-coordinate does the function f(x) = 2x^2 - 8x + 6 reach a minimum?"}},
-{"i":46593,"m":3,"set":{"q":"What is the ratio of the area of a regular hexagon inscribed in a circle to the area of a regular hexagon circumscribing that same circle?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
+{"i":46593,"m":3,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46594,"m":4,"set":{"a.ax":["molecular oxygen"]}},
-{"i":46595,"m":5,"set":{"q":"Statins, or HMG-CoA reductase inhibitors, are used to treat high levels of what substance in the blood, which is carried by both LDL and HDL?"}},
+{"i":46595,"m":5},
 {"i":46596,"m":6,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46597,"m":7,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46598,"m":8},
@@ -258,7 +258,7 @@
 {"i":46625,"m":35,"set":{"a.ax":["phalanx"]}},
 {"i":46626,"m":36,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46627,"m":37,"set":{"c.Y":"Chlorine pentafluoride"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46628,"m":38,"set":{"a.ax":["escarpment","escarpments"]},"sub":{"a":["t","ax","rj"]}},
+{"i":46628,"m":38,"set":{"a.ax":["escarpment","escarpments"]}},
 {"i":46629,"m":39},
 {"i":46630,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":21,"q":"Through which of the following pathways do echinoderms operate their tube feet?","c":true,"c.W":"Electrochemical signals","c.X":"Suction","c.Y":"Hydraulic pressure","c.Z":"Rotary muscles","a":true,"a.t":"Hydraulic pressure","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":46631,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":21,"q":"What line on a binary phase diagram indicates the temperature below which the mixture is entirely solid?","a":true,"a.t":"Solidus"},"order":["s","f","qt","n","q","a"]},
@@ -329,7 +329,7 @@
 {"i":46694,"m":18},
 {"i":46695,"m":19,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46696,"m":20,"set":{"c.W":"10^13"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":46697,"m":21,"set":{"q":"What device opposes changes in current by creating a magnetic field?","a.ax":["inductor coil"]}},
+{"i":46697,"m":21,"set":{"a.ax":["inductor coil"]}},
 {"i":46698,"m":22,"set":{"q":"What is the value of log_3(4)*log_2(27)?"}},
 {"i":46699,"m":23},
 {"i":46700,"m":24},
@@ -364,7 +364,7 @@
 {"i":46728,"m":9},
 {"i":46729,"m":10,"set":{"a.ax":["first power"]}},
 {"i":46730,"m":11},
-{"i":46731,"m":12,"set":{"q":"What are the dimensions of a matrix with 6 entries and first row 4, -2?","a.ax":["3x2","3 x 2","3 rows by 2 columns"],"a.rj":["2 by 3"]}},
+{"i":46731,"m":12,"set":{"q":"What are the dimensions of a matrix with 6 entries and first row 4, -2?","a.rj":["2 by 3"],"a.ax":["3x2","3 x 2","3 rows by 2 columns"]}},
 {"i":46732,"m":13,"set":{"q":"What is the set of solutions to the inequality √(x - 6) < 3?","c.W":"[6, 15]","c.X":"(6, 15]","c.Y":"[6, 15)","c.Z":"(6, 15)"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":46733,"m":14,"set":{"a.ax":["triploid endosperm"]}},
 {"i":46734,"m":15,"set":{"q":"In contrast to Osteichthyes that have bony skeletons, what class of fishes includes sharks and rays and possesses skeletons made of cartilage?","a.ac":["cartilaginous fishes","chondrichthyans"],"a.ax":["CONDRICHTHYANS"]}},
@@ -424,7 +424,7 @@
 [
 {"i":71159,"m":-1,"set":{"s":"bio","f":"MC","qt":"tossup","n":3,"q":"Which of the following elements is present in the highest mass in the human body?","c":true,"c.W":"Hydrogen","c.X":"Carbon","c.Y":"Oxygen","c.Z":"Nitrogen","a":true,"a.t":"Oxygen","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]}],
 [
-{"i":71202,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":3,"q":"Which law relates the temperature of a black body and the wavelength of the radiation it emits?","c":true,"c.W":"Stefan-Boltzmann law","c.X":"Wien's law","c.Y":"Schrödinger Equation","c.Z":"Rayleigh-Jean's law","a":true,"a.t":"Wien's law","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
+{"i":71202,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":3,"q":"Which law relates the temperature of a black body and the wavelength of the radiation it emits?","c":true,"c.W":"Stefan-Boltzmann law","c.X":"Wien's law","c.Y":"Schrödinger Equation","c.Z":"Rayleigh-Jeans law","a":true,"a.t":"Wien's law","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":71208,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":3,"q":"Between what 2 geological periods did the extinction occurring about 60 million years ago, which wiped out over 75% of the species at the time, occur?","a":true,"a.t":"Cretaceous and Paleogene"},"order":["s","f","qt","n","q","a"]}],
 [
@@ -477,7 +477,7 @@
 [
 {"i":71171,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":9,"q":"What is the term for the small, repeating sequences of DNA throughout the human genome that serves as the gold standard for DNA fingerprinting in forensics?","a":true,"a.t":"Short Tandem Repeats","a.ac":["STRs"],"a.ax":["microsatellites"]},"order":["s","f","qt","n","q","a"]}],
 [
-{"i":71221,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":9,"q":"The Mohs scale is not linear! Approximately how many time harder is diamond than corundum?","c":true,"c.W":"1","c.X":"4","c.Y":"10","c.Z":"25","a":true,"a.t":"4","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
+{"i":71221,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":9,"q":"The Mohs scale is not linear! Approximately how many times harder is diamond than corundum?","c":true,"c.W":"1","c.X":"4","c.Y":"10","c.Z":"25","a":true,"a.t":"4","a.l":"X"},"order":["s","f","qt","n","q","a","c"]}],
 [
 {"i":96435,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":25,"q":"What highly porous, crystalline nanomaterials can be used to extensively improve carbon capture and water harvesting?","a":true,"a.t":"Metal-organic frameworks","a.ac":["MOFS","METAL ORGANIC FRAMEWORKS"]},"order":["s","f","qt","n","q","a"]}]
 ]

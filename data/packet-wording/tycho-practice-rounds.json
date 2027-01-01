@@ -30,7 +30,7 @@
 "97589":{"q":"A monoicous bryophyte will possess which TWO sexual organs of the gametocyte phase of reproduction?"},
 "97592":{"al":"(100√3 – 100) m/s^2"},
 "97594":{"cl":"wxyz","al":"x. hydrocortisone to reduce inflammation"},
-"97597":{"q":"A particle moves on the x-axis with a displacement from its initial point given by the function s(t) = 4t^3 -12t –1, where s(t) is in meters, and t is measured is seconds. If the particle is initially at +3 meters, what is the position of the particle and the time elapsed when it is changing direction?"},
+"97597":{"q":"A particle moves on the x-axis with a displacement from its initial point given by the function s(t) = 4t^3 -12t –1, where s(t) is in meters, and t is measured in seconds. If the particle is initially at +3 meters, what is the position of the particle and the time elapsed when it is changing direction?"},
 "97599":{"al":"X"},
 "97601":{"al":"Late Heavy Bombardment"},
 "97603":{"al":"X"},
@@ -106,7 +106,7 @@
 "97706":{"q":"On a frictionless 2D surface, a block of mass M moving at speed v collides elastically with another block of the same mass M that is initially at rest. After the collision, the first block moves at an angle θ to its initial direction and has a speed v/2. The second block’s speed after the collision is which of the following?","c":{"W":"SQRT(3) v/4","X":"v/4","Y":"SQRT(3) v/2","Z":"v/2"},"al":"Y"},
 "97710":{"q":"Let A be a normal distributed random variable with mean 1 and variance 4, and B be normally distributed random variable with mean 2 and variance 9. Which of the following statements is FALSE concerning A + B?","al":"Y"},
 "97711":{"c":{"W":"y’’ + 2y = sin(x)","X":"y’’ + 2y’ + 2y = 0","Y":"y’’ + 2y’ + 2y = sin(x)","Z":"y’’ + 2y’ + 2y = step function of x"},"al":"W"},
-"97714":{"c":{"W":"Pyridoxal 5’-phosphate","X":"S-adenosylmethionine","Y":"Tetrahydrofolate","Z":"Cyanocobalmin"},"al":"W"},
+"97714":{"c":{"W":"Pyridoxal 5’-phosphate","X":"S-adenosylmethionine","Y":"Tetrahydrofolate","Z":"Cyanocobalamin"},"al":"W"},
 "97716":{"al":"Frasch Process"},
 "97718":{"al":"X"},
 "97720":{"al":"Y"},
@@ -158,7 +158,7 @@
 "97794":{"al":"W) GLOBAL INCREASE IN OXYGEN-18 to OXYGEN-16 RATIO IN CALCIUM CARBONATE"},
 "97798":{"al":"Z"},
 "97799":{"al":"PARIETAL CELLS"},
-"97802":{"q":"The miniGRAIL resonant mass antenna, as part of an collaboration between LBNL and Leiden University, is a pure silicon-28 sphere weighing approximately 1 ton, cooled to 20 milliKelvin. What phenomena is this massive sphere used to detect and measure?","al":"GRAVITATIONAL WAVES"},
+"97802":{"q":"The miniGRAIL resonant mass antenna, as part of a collaboration between LBNL and Leiden University, is a pure silicon-28 sphere weighing approximately 1 ton, cooled to 20 milliKelvin. What phenomena is this massive sphere used to detect and measure?","al":"GRAVITATIONAL WAVES"},
 "97805":{"al":"X) THE REACTION IS SPONTANEOUS AT ALL TEMPERATURES"},
 "97806":{"al":"W) GLUCOSE-1-PHOSPHATE"},
 "97811":{"q":"Which of the following functions is a solution to the differential equation y’’ + 4y = 1?","al":"X) Y = SIN(2X) + 1/4"},
@@ -203,6 +203,7 @@
 "97921":{"al":"SQRT(15)"},
 "97923":{"q":"Suppose that f(x) = sum from n=1 to infinity of x^n/n, a power series with a radius of convergence of at least 1. What is f’(1/2)?"},
 "97924":{"q":"Why are Type 1a supernovae [soo-per-NOH-vee] thought to have different progenitors from other kinds of supernovae?","al":"Z) THEY ARE SEEN IN ALL GALAXIES, WHEREAS OTHER KINDS OF SUPERNOVAE ARE ONLY SEEN IN STAR-FORMING REGIONS OF SPIRAL GALAXIES"},
+"97925":{"al":"1, 2, 3, 4 (ACCEPT: FRESH SNOW, OLD SNOW, WATER AT A SMALL ZENITH ANGLE, SHORT GRASS)"},
 "97927":{"q":"Scientists over the past decades at the DOE’s Fermilab were instrumental in better constraining the masses of quarks. Rank the following four quarks by increasing rest mass: 1. Up 2. Down 3. Charm 4. Strange"},
 "97928":{"al":"Z) LEAD(II) AND BROMIDE ARE BOTH SOFT, BUT NITRATE IS HARD"},
 "97930":{"q":"A spring of force constant k stretched a distance d has a potential energy U. A spring of force constant k’ is stretched a distance d/2 and has potential energy 2U. What is the ratio of k’ to k?"},
@@ -275,5 +276,6 @@
 "126628":{"al":"Y"},
 "126629":{"q":"Providing your answer in simplest form, what is sec(11π/6) [secant of 11 pi over 6]?"},
 "126631":{"q":"Solve the following equation for x: (x - 9)^(2/3) = 16 [the quantity x minus 9 to the power of two thirds equals 16]","c":{"W":"*73*","X":"*± 73*","Y":"*73* and *-55*","Z":"*-649*"}},
-"126632":{"al":"2 AND 3"}
+"126632":{"al":"2 AND 3"},
+"128557":{"q":"Consider a 1+1 dimensional Minkowski space, with time represented on the y-axis and space represented on the x-axis. Assuming natural units where c=1, which of the following is FALSE?","c":{"W":"For all observers, light is the diagonal line y = x","X":"The Euclidean length of a vector connecting any two points in the space is preserved under boosts","Y":"For any two points in the space, the order of x-coordinates is NOT preserved under boosts","Z":"An event occurring at (0,0) could physically cause an event occurring at (2,1)"}}
 }

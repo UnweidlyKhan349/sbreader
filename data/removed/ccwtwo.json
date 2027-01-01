@@ -1,8 +1,6 @@
 [
-{"rl": "Blair_C_Packet_1_CCWTWO", "r": 1, "u": "https://lebot.djiang.xyz/packets/CCWTWO/Blair_C_Packet_1_CCWTWO.pdf","q":[
-{"i":2835,"s":"math","f":"MC","qt":"bonus","n":8,"q":"Where do the lines with the equations y = 5x + 2 and 6x + 4y = 3 intersect","a":{"t":"The lines containing two intersecting chords","l":"Z"},"c":{"W":"Two tangents","X":"Two secants that intersect outside the circle","Y":"A tangent and a secant that intersect outside the circle","Z":"The lines containing two intersecting chords"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":4}
-]},
-{"rl": "Scibowl_Blair_B_Set_1", "r": 1, "u": "https://lebot.djiang.xyz/packets/CCWTWO/Scibowl_Blair_B_Set_1.pdf","q":[
-{"i":3006,"s":"energy","f":"MC","qt":"tossup","n":6,"q":"Which of the following is the closest to the percentage of energy produced in the United States that is derived from nuclear energy?","a":{"t":"20%","l":"Z"},"c":{"W":"5%","X":"10%","Y":"15%","Z":"20%"},"pg":3,"x":"Dated: the answer has changed or may change"}
-]}
+{"rl":"Blair_C_Packet_1_CCWTWO","r":1,"u":"https://lebot.djiang.xyz/packets/CCWTWO/Blair_C_Packet_1_CCWTWO.pdf","q":[
+{"i":2835,"s":"math","f":"MC","qt":"bonus","n":8,"q":"Where do the lines with the equations y = 5x + 2 and 6x + 4y = 3 intersect","a":{"t":"The lines containing two intersecting chords","l":"Z"},"c":{"W":"Two tangents","X":"Two secants that intersect outside the circle","Y":"A tangent and a secant that intersect outside the circle","Z":"The lines containing two intersecting chords"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":4}]},
+{"rl":"Scibowl_Blair_B_Set_1","r":1,"u":"https://lebot.djiang.xyz/packets/CCWTWO/Scibowl_Blair_B_Set_1.pdf","q":[
+{"i":3006,"s":"energy","f":"MC","qt":"tossup","n":6,"q":"Which of the following is the closest to the percentage of energy produced in the United States that is derived from nuclear energy?","a":{"t":"20%","l":"Z"},"c":{"W":"5%","X":"10%","Y":"15%","Z":"20%"},"pg":3,"x":"Dated: the answer has changed or may change"}]}
 ]

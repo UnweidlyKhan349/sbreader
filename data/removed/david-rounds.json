@@ -1,12 +1,5 @@
 [
-{"rl": "David Round 1", "r": 1, "u": "https://lebot.djiang.xyz/packets/David%20Rounds/David%20Round%201.pdf","q":[
+{"rl":"David Round 1","r":1,"u":"https://lebot.djiang.xyz/packets/David%20Rounds/David%20Round%201.pdf","q":[
 {"i":6705,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"The function is the function for a particle's position in m at a given time in seconds. What would the units have to be for a and b respectively?","a":{"t":"and"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"},
-{"i":6712,"s":"math","f":"SA","qt":"tossup","n":5,"q":"Completely factor the following polynomial:","a":{"t":"(Do not accept: 2","ac":["x+2"]},"x":"Unreadable after conversion (the formatting pass)","pg":3}
-]},
-{"rl": "Middleton 2", "r": 2, "u": "https://lebot.djiang.xyz/packets/David%20Rounds/Middleton%202.pdf","q":[
-{"i":7003,"s":"chem","f":"MC","qt":"tossup","n":23,"q":"In lab, you use a 5.00 mL volumetric pipet, a 25.00 mL volumetric flask, and a 250 mL beaker to measure out solutions to make a series of dilutions. The number of significant figures you need in the concentration of the final solution is:","a":{"t":"3","l":"Y"},"c":{"W":"1","X":"2","Y":"3","Z":"4"},"pg":12,"x":"Also asked in this set, where it is played (question 6976)"}
-]},
-{"rl": "MHS Round 3pdf", "r": 3, "u": "https://lebot.djiang.xyz/packets/David%20Rounds/MHS%20Round%203pdf.pdf","q":[
-{"i":6785,"s":"ess","f":"SA","qt":"bonus","n":19,"q":"What is the term used to measure the intensity of solar radiation and is equal to one gram calorie per square centimeter per minute?","a":{"t":"LANGLEY"},"pg":10,"x":"Also asked in Science Bowl Subject Sets 1991–93, where it is played (question 91579)"}
-]}
+{"i":6712,"s":"math","f":"SA","qt":"tossup","n":5,"q":"Completely factor the following polynomial:","a":{"t":"(Do not accept: 2","ac":["x+2"]},"x":"Unreadable after conversion (the formatting pass)","pg":3}]}
 ]

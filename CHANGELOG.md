@@ -623,3 +623,8 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Multiplayer: the arrow beside a player's name is no longer left outlined after you press Votekick or Ban and close the message.
 - The Google tag is the default one again on every page: visits that say they come from aocr.org are counted like any other (they were left out from December 24, 2026).
 - Set and packet pages: a multiple-choice answer from isobowl.com shows its letter, as the printed packet does ("ANSWER: Y) PARASITIC PLANT"). 1,182 answers had lost it.
+- Questions follow their packets again: every one was read from its source anew and set beside the packet, and a change stays only where the packet's version can't be answered. About 3,350 questions have their packet's words back.
+- New: all the ISOBowl Invitational 2026 rounds, high school and middle school (1,152 questions), and 299 questions from packets we already had that had never been added.
+- A practice-set question that repeats another is played in both places again (about 2,300 questions). Only a whole packet that is a copy is left out.
+- Trio Online Math Bowl 2026 links to the writers' own documents.
+- Short answers: leaving out a dash or an apostrophe counts as right, even with the words run together ("herbigharo objects", "2butene", "fe56", "3 end"). A misspelling is Close.

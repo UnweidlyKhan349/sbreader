@@ -78,7 +78,8 @@
 [
 {"i":93111,"m":0,"set":{"n":39},"sub":{"a":["t","l"]}}],
 [
-{"i":93112,"m":0,"set":{"n":40,"q":"The \"Great Dark Spot\" seen by Voyager 2 in 1989 was located on"},"sub":{"a":["t","l"]}}],
+{"i":93112,"m":0,"set":{"n":40,"q":"The \"Great Dark Spot\" is located on"},"sub":{"a":["t","l"]}},
+{"i":124915,"m":-1,"set":{"s":"ess","f":"SA","qt":"tossup","n":65,"q":"Where is the Great Dark Spot located?","a":true,"a.t":"Neptune"},"order":["qt","n","s","f","q","a"]}],
 [
 {"i":93113,"m":0,"set":{"n":41,"q":"Which of these is NOT a reason on why the Martian water is gone?"},"sub":{"a":["t","l"]}}],
 [
@@ -162,7 +163,7 @@
 [
 {"i":93150,"m":0,"set":{"s":"ess","n":17}}],
 [
-{"i":93151,"m":0,"set":{"n":18,"q":"The green sea slug Elysia chlorotica photosynthesizes with chloroplasts it takes from the algae it eats. In what phylum is Elysia chlorotica classified?"},"sub":{"a":["t","l"]}}],
+{"i":93151,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
 {"i":93152,"m":0,"set":{"n":19,"a.ax":["CHROMATOGRAPHY"]}}],
 [
@@ -214,9 +215,15 @@
 [
 {"i":93172,"m":0,"set":{"n":46},"sub":{"a":["t","l"]}}],
 [
-{"i":93173,"m":0,"set":{"n":47},"sub":{"a":["t","l"]}}],
+{"i":93173,"m":0,"set":{"n":47,"c.X":"ubiquitination"},"sub":{"a":["t","l"]}}],
 [
 {"i":96282,"m":0,"set":{"n":48,"c.X":"pheromones","a.t":"pheromones"},"sub":{"a":["t","l"]}}],
+[
+{"i":93165,"m":0,"set":{"n":37,"a.t":"SKIN"}}],
+[
+{"i":93166,"m":0,"set":{"n":40},"sub":{"a":["t","l"]}}],
+[
+{"i":93167,"m":0,"set":{"n":41},"sub":{"a":["t","l"]}}],
 [
 {"i":93174,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
@@ -239,6 +246,10 @@
 {"i":96286,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
 {"i":93182,"m":0,"set":{"n":13},"sub":{"a":["t","l"]}}],
+[
+{"i":93175,"m":0,"set":{"n":2,"q":"The IUPAC name for formaldehyde is"},"sub":{"a":["t","l"]}}],
+[
+{"i":93177,"m":0,"set":{"n":5,"q":"Arrange the following 4 bonds in order of INCREASING bond lengths: C−C; C=C; C≡C; C–H","a.t":"C–H; C≡C; C=C; C−C","a.ax":["C-H, triple, double, single"],"a.rj":["C-H; C=C; C≡C; C−C"]}}],
 [
 {"i":93183,"m":0,"set":{"s":"energy","n":1},"sub":{"a":["t","l"]}}],
 [
@@ -286,11 +297,9 @@
 [
 {"i":93198,"m":0,"set":{"s":"bio","n":1},"sub":{"a":["t","l"]}}],
 [
-{"i":93199,"m":0,"set":{"n":2,"q":"The Thanet offshore wind farm, the world's largest when it opened in 2010, is located in the North Sea off the coast of what country?"},"sub":{"a":["t","l"]}}],
+{"i":93199,"m":0,"set":{"n":2,"q":"The world's largest offshore wind farm at Thanet is located in the North Sea off the coast of what country?"},"sub":{"a":["t","l"]}}],
 [
 {"i":93202,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
-[
-{"i":96298,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
 {"i":93203,"m":0,"set":{"s":"chem","n":12},"sub":{"a":["t","l"]}}],
 [
@@ -418,11 +427,7 @@
 [
 {"i":96317,"m":0,"set":{"n":59,"q":"If the cos A = 1/2 and terminates in Quadrant I of the Cartesian coordinate system, in a unit circle find sin A:","c.W":"√3 / (2*√2)","c.X":"2 / √3","c.Y":"√3 / 2","c.Z":"2√3","a.t":"√3 / 2"},"sub":{"a":["t","l"]}}],
 [
-{"i":93258,"m":0,"set":{"n":60,"q":"Add the following rational expressions and give your answer in fully factored form: x/(x+2) + 4x/(x-6)","a.t":"x(5x + 2)/((x - 6)(x + 2))"}}],
-[
 {"i":93259,"m":0,"set":{"n":61,"q":"To the nearest integer, approximate the following radical expression: 5√3 - 7√5"}}],
-[
-{"i":93260,"m":0,"set":{"n":62,"q":"Solve the following inequality for x: |x+5| > -7","a.t":"ALL REAL NUMBERS","a.ax":["ALL x","(-∞, ∞)","any real number","all reals","x is any real number"]},"del":["a.ac"]}],
 [
 {"i":96318,"m":0,"set":{"n":63,"q":"Find the derivative of the function f(x)=x^2","c.W":"x^2","c.X":"2x","c.Y":"2","a.t":"2x"},"sub":{"a":["t","l"]}}],
 [
@@ -459,8 +464,6 @@
 {"i":93276,"m":0,"set":{"n":79},"sub":{"a":["t","l"]}}],
 [
 {"i":93277,"m":0,"set":{"n":80}}],
-[
-{"i":93278,"m":0,"set":{"n":81,"q":"Find the following indefinite integral: ∫ xe^x dx","a.t":"xe^x - e^x + C"}}],
 [
 {"i":93279,"m":0,"set":{"s":"bio","n":82},"sub":{"a":["t","l"]}}],
 [
@@ -554,7 +557,7 @@
 [
 {"i":93323,"m":0,"set":{"n":41,"a.t":"SCHWARZSCHILD RADIUS"}}],
 [
-{"i":93324,"m":0,"set":{"n":42,"q":"What is the name of the radiation black holes are predicted to emit, which lets them evaporate through mass loss?","a.ax":["bekenstein-hawking radiation"]}}],
+{"i":93324,"m":0,"set":{"n":42,"a.ax":["bekenstein-hawking radiation"]}}],
 [
 {"i":93325,"m":0,"set":{"n":43},"sub":{"a":["t","l"]}}],
 [
@@ -574,11 +577,11 @@
 [
 {"i":93333,"m":0,"set":{"n":51},"sub":{"a":["t","l"]}}],
 [
-{"i":93334,"m":0,"set":{"n":52,"a.t":"UP AND ANTI-DOWN","a.ac":["UP QUARK AND ANTIDOWN QUARK"],"a.ax":["UP AND ANTIDOWN","u and anti-d","up and antidown quark","u and d-bar"],"a.rj":["down and anti-up"]}}],
+{"i":93334,"m":0,"set":{"n":52,"a.t":"UP AND ANTI-DOWN","a.ac":["UP QUARK AND ANTIDOWN QUARK"],"a.rj":["down and anti-up"],"a.ax":["UP AND ANTIDOWN","u and anti-d","up and antidown quark","u and d-bar"]}}],
 [
-{"i":93335,"m":0,"set":{"n":53,"q":"BCS theory, which explains superconductivity in type-I superconductors, is named after the three physicists who developed it. Who are they?","a.ax":["BARDEEN, COOPER, SCHRIEFFER"]}}],
+{"i":93335,"m":0,"set":{"n":53,"q":"BCS Theory, which explains how superconducting works in type-I superconductor, is named after the three recognized discoverers of superconductivity. What three people are thus credited?","a.ax":["BARDEEN, COOPER, SCHRIEFFER"]}}],
 [
-{"i":93336,"m":0,"set":{"n":54},"sub":{"a":["t","l"]}}],
+{"i":93336,"m":0,"set":{"n":54,"c.X":"phosphorus"},"sub":{"a":["t","l"]}}],
 [
 {"i":93337,"m":0,"set":{"n":55}}],
 [
@@ -866,7 +869,7 @@
 [
 {"i":93476,"m":0,"set":{"n":198,"a.t":"0, negative","a.l":"Y"},"sub":{"a":["t","l"]}}],
 [
-{"i":96325,"m":0,"set":{"n":199},"sub":{"a":["t","l"]}}],
+{"i":96325,"m":0,"set":{"n":199,"c.Y":"the square root of the average speed of particles"},"sub":{"a":["t","l"]}}],
 [
 {"i":93477,"m":0,"set":{"n":200}}],
 [
@@ -894,7 +897,7 @@
 [
 {"i":93488,"m":0,"set":{"n":212,"q":"An ideal voltage source is connected across a resistor of resistance R, and current flows. If another resistor of resistance R is attached in parallel to the first one, by what factor does the current flowing through the original resistor change?"},"sub":{"a":["t","l"]}}],
 [
-{"i":93489,"m":0,"set":{"n":213,"q":"Which of Maxwell’s equations is directly based on the universal absence of magnetic monopoles?","a.t":"GAUSS'S LAW FOR MAGNETISM","a.ax":["GAUSS LAW FOR MAGNETISM","gauss's law for magnetic fields","gauss's law for B"]}}],
+{"i":93489,"m":0,"set":{"n":213,"a.t":"GAUSS'S LAW FOR MAGNETISM","a.ax":["GAUSS LAW FOR MAGNETISM","gauss's law for magnetic fields","gauss's law for B","gauss law of magnetism"]}}],
 [
 {"i":93490,"m":0,"set":{"n":214},"sub":{"a":["t","l"]}}],
 [
@@ -925,8 +928,6 @@
 {"i":93501,"m":0,"set":{"n":227},"sub":{"a":["t","l"]}}],
 [
 {"i":93502,"m":0,"set":{"n":228}}],
-[
-{"i":96329,"m":0,"set":{"n":229,"q":"The reduced Planck’s constant can also be referred to as the"},"sub":{"a":["t","l"]}}],
 [
 {"i":93503,"m":0,"set":{"n":230,"q":"Give Planck’s constant in Joule seconds to two significant figures.","a.t":"6.6 × 10^-34 J·s","a.ax":["6.6 × 10^-34"]}}],
 [
@@ -1010,7 +1011,7 @@
 [
 {"i":93543,"m":0,"set":{"n":270,"a.ax":["diffuse","irregular reflection"]}}],
 [
-{"i":93544,"m":0,"set":{"n":271,"q":"A laser emits light at a power of 105 mW. If shined at a perfectly absorbing body with a heat capacity of 1.05 J/K, how long does it take for the blackbody to raise in temperature by 2 degrees Celsius?","c.W":"1 second"},"sub":{"a":["t","l"]}}],
+{"i":93544,"m":0,"set":{"n":271,"q":"A laser emits light at a power of 105 mW. If shined at a perfectly absorbing body with a heat capacity of 1.05 J/K, how long does it take for the blackbody to rise in temperature by 2 degrees Celsius?","c.W":"1 second"},"sub":{"a":["t","l"]}}],
 [
 {"i":93545,"m":0,"set":{"n":272,"a.ax":["CHWOLSON RING","EINSTEIN-CHWOLSON RING"]}}],
 [
@@ -1108,7 +1109,7 @@
 [
 {"i":93592,"m":0,"set":{"n":319},"sub":{"a":["t","l"]}}],
 [
-{"i":93593,"m":0,"set":{"n":320,"a.t":"PLANCK'S LAW","a.ax":["planck's radiation law","Planck distribution","Planck's law of blackbody radiation"]},"sub":{"a":["t","ax","rj"]}}],
+{"i":93593,"m":0,"set":{"n":320,"a.t":"PLANCK'S LAW","a.ax":["planck's radiation law","Planck distribution","Planck's law of blackbody radiation"]}}],
 [
 {"i":93594,"m":0,"set":{"n":321}}],
 [
@@ -1116,7 +1117,7 @@
 [
 {"i":93596,"m":0,"set":{"n":323,"c.X":"-0.4"},"sub":{"a":["t","l"]}}],
 [
-{"i":93597,"m":0,"set":{"n":324,"a.ax":["CROWN AND FLINT"],"a.rj":["flint and crown"]}}],
+{"i":93597,"m":0,"set":{"n":324,"a.rj":["flint and crown"],"a.ax":["CROWN AND FLINT"]}}],
 [
 {"i":93598,"m":0,"set":{"n":325,"a.t":"ERNEST RUTHERFORD","a.ax":["RUTHERFORD","E. Rutherford"]}}],
 [
@@ -1212,7 +1213,7 @@
 [
 {"i":93642,"m":0,"set":{"n":371},"sub":{"a":["t","l"]}}],
 [
-{"i":93643,"m":0,"set":{"n":372},"sub":{"a":["t","l"]}}],
+{"i":93643,"m":0,"set":{"n":372,"c.Y":"proportional to the container’s rotation"},"sub":{"a":["t","l"]}}],
 [
 {"i":93644,"m":0,"set":{"n":373},"sub":{"a":["t","l"]}}],
 [
@@ -1320,7 +1321,7 @@
 [
 {"i":93691,"m":0,"set":{"n":425},"sub":{"a":["t","l"]}}],
 [
-{"i":93692,"m":0,"set":{"n":426,"q":"Which of following gauge bosons are electrically neutral: photon, gluon, z boson, w-boson, w+ boson.","a.t":"PHOTON, GLUON, AND Z BOSON","a.ac":["PHOTON, GLUON, Z BOSON","FIRST, SECOND, THIRD"]}}],
+{"i":93692,"m":0,"set":{"n":426,"q":"Which of the following gauge bosons are electrically neutral: photon, gluon, z boson, w-boson, w+ boson.","a.t":"PHOTON, GLUON, AND Z BOSON","a.ac":["PHOTON, GLUON, Z BOSON","FIRST, SECOND, THIRD"]}}],
 [
 {"i":93693,"m":0,"set":{"n":427}}],
 [
@@ -1386,7 +1387,7 @@
 [
 {"i":93723,"m":0,"set":{"f":"SA","n":458,"q":"The Sun is a white star. Why does it appear yellow when seen from the Earth?","a.t":"RAYLEIGH SCATTERING REMOVES THE SHORTER (BLUE) WAVELENGTHS FROM ITS DIRECT LIGHT","a.ac":["RAYLEIGH SCATTERING","BLUE LIGHT IS SCATTERED"],"a.ax":["BLUE LIGHT IS SCATTERED AWAY","SCATTERING OF BLUE LIGHT","THE ATMOSPHERE SCATTERS BLUE LIGHT"]},"del":["c","c.W","c.X","c.Y","c.Z"]}],
 [
-{"i":93725,"m":0,"set":{"n":460,"q":"Who was awarded the first Nobel Prize in Physics, for his discovery of X-rays?","a.t":"WILHELM CONRAD RÖNTGEN","a.ac":["WILHELM RÖNTGEN"],"a.ax":["ROENTGEN","RÖNTGEN","WILHELM CONRAD ROENTGEN","wilhelm roentgen"]}}],
+{"i":93725,"m":0,"set":{"n":460,"q":"He was awarded the first ever Nobel Prize in Physics for his production of X-Rays.","a.t":"WILHELM CONRAD RÖNTGEN","a.ac":["WILHELM RÖNTGEN"],"a.ax":["ROENTGEN","RÖNTGEN","WILHELM CONRAD ROENTGEN","wilhelm roentgen"]}}],
 [
 {"i":93726,"m":0,"set":{"n":461,"a.ax":["SOFT, HARD","soft x-rays and hard x-rays"]}}],
 [
@@ -1492,7 +1493,7 @@
 [
 {"i":93777,"m":0,"set":{"n":513,"a.ax":["josephson tunneling"]}}],
 [
-{"i":93778,"m":0,"set":{"n":514,"a.t":"photoconductor","a.l":"X"},"sub":{"a":["t","l"]}}],
+{"i":93778,"m":0,"set":{"n":514,"c.Z":"van de Graaff conductor","a.t":"photoconductor","a.l":"X"},"sub":{"a":["t","l"]}}],
 [
 {"i":93779,"m":0,"set":{"n":515,"a.ax":["electrophotography"]}}],
 [
@@ -1742,7 +1743,7 @@
 [
 {"i":93896,"m":0,"set":{"n":638,"a.ax":["30"]}}],
 [
-{"i":93897,"m":0,"set":{"n":639,"q":"This theory, which proposes that every fermion has a boson partner and every boson a fermion partner, is abbreviated SUSY. What is it?","a.ax":["supersymmetric theory"]}}],
+{"i":93897,"m":0,"set":{"n":639,"a.ax":["supersymmetric theory"]}}],
 [
 {"i":93898,"m":0,"set":{"n":640,"q":"Which of the following does not match each boson with its theorized supersymmetric partner?","c.W":"W boson – wino","c.X":"photon – photino","c.Y":"Z boson – zitino","a.t":"Z boson – zitino"},"sub":{"a":["t","l"]}}],
 [
@@ -1756,7 +1757,7 @@
 [
 {"i":96345,"m":0,"set":{"n":645},"sub":{"a":["t","l"]}}],
 [
-{"i":93903,"m":0,"set":{"n":646,"q":"This device, described in the first century AD, consists of a flask with two twisted protruding tubes. When water in the flask is boiled, the steam exits through the two tubes, creating torque that rotates the flask."},"sub":{"a":["t","l"]}}],
+{"i":93903,"m":0,"set":{"n":646},"sub":{"a":["t","l"]}}],
 [
 {"i":93904,"m":0,"set":{"n":647,"q":"If 1.00 × 10^2 calories of heat are added to a system, how many joules of heat are added?","a.ax":["419","418.6"]}}],
 [
@@ -1864,9 +1865,9 @@
 [
 {"i":96350,"m":0,"set":{"n":700},"sub":{"a":["t","l"]}}],
 [
-{"i":93953,"m":0,"set":{"n":701,"q":"This New York physicist, introduced weather forecasting systems based on meteorological information and experimented with electromagnetism. He built one of the first electromagnets and independently discovered mutual induction, although he is not formally credited with its discovery. The SI unit of inductance is named after him.","a.ax":["HENRY"]}}],
+{"i":93953,"m":0,"set":{"n":701,"a.ax":["HENRY"]}}],
 [
-{"i":93954,"m":0,"set":{"n":702,"q":"Joseph Henry was not formally credited with the discovery of mutual induction because another scientist published his results first. Name this British physicist, who first discovered both benzene and electromagnetic induction, and whose inventions include the electric motor, the generator, and the transformer.","a.ax":["FARADAY"]}}],
+{"i":93954,"m":0,"set":{"n":702,"a.ax":["FARADAY"]}}],
 [
 {"i":93955,"m":0,"set":{"n":703,"a.ax":["30","30°"]}}],
 [
@@ -1910,7 +1911,7 @@
 [
 {"i":93975,"m":0,"set":{"n":723},"sub":{"a":["t","l"]}}],
 [
-{"i":93976,"m":0,"set":{"n":724,"q":"Invented by M.S. Livingston and E.O. Lawrence in the early 1930s, this machine accelerates charged particles to very high speeds. What is it?","a.ax":["cyclotron accelerator"]}}],
+{"i":93976,"m":0,"set":{"n":724,"a.ax":["cyclotron accelerator"]}}],
 [
 {"i":93977,"m":0,"set":{"n":725},"sub":{"a":["t","l"]}}],
 [
@@ -2038,7 +2039,7 @@
 [
 {"i":94038,"m":0,"set":{"n":788},"sub":{"a":["t","l"]}}],
 [
-{"i":94039,"m":0,"set":{"n":789,"q":"The 'magic numbers' for proton and neutron numbers are 20, 28, 50, 82, 126, and what two other values less than 10?"}}],
+{"i":94039,"m":0,"set":{"n":789}}],
 [
 {"i":94040,"m":0,"set":{"n":790,"q":"What unit of activity is the approximate activity of one gram of radium and is equal to about 37 billion becquerels?"},"sub":{"a":["t","l"]}}],
 [
@@ -2050,9 +2051,9 @@
 [
 {"i":94043,"m":0,"set":{"n":794,"a.ax":["72"]}}],
 [
-{"i":94044,"m":0,"set":{"n":795,"q":"An organ pipe 6 meters long and open at both ends has a second overtone of what wavelength?"},"sub":{"a":["t","l"]}}],
+{"i":94044,"m":0,"set":{"n":795},"sub":{"a":["t","l"]}}],
 [
-{"i":94045,"m":0,"set":{"n":796,"q":"Also called the folding frequency, what is half the sampling rate of a discrete signal processing system?","c.X":"ceiling frequency"},"sub":{"a":["t","l"]}}],
+{"i":94045,"m":0,"set":{"n":796,"c.X":"ceiling frequency"},"sub":{"a":["t","l"]}}],
 [
 {"i":94046,"m":0,"set":{"n":797,"a.ax":["PLASTIC STRAIN","PLASTIC"]}}],
 [
@@ -2130,7 +2131,7 @@
 [
 {"i":94082,"m":0,"set":{"n":834},"sub":{"a":["t","l"]}}],
 [
-{"i":94083,"m":0,"set":{"n":835},"sub":{"a":["t","l"]}}],
+{"i":94083,"m":0,"set":{"n":835,"c.X":"van de Graaff sphere"},"sub":{"a":["t","l"]}}],
 [
 {"i":94084,"m":0,"set":{"n":836},"sub":{"a":["t","l"]}}],
 [
@@ -2364,7 +2365,7 @@
 [
 {"i":94198,"m":0,"set":{"n":953},"sub":{"a":["t","l"]}}],
 [
-{"i":94199,"m":0,"set":{"n":954,"q":"This model of nuclear structure treats the nucleons as molecules in a drop of liquid which constantly interact and collide. Bohr developed it in the 1930s. What is it?","a.ax":["LIQUID DROP MODEL"]}}],
+{"i":94199,"m":0,"set":{"n":954,"a.ax":["LIQUID DROP MODEL"]}}],
 [
 {"i":94200,"m":0,"set":{"n":955,"a.t":"Compton repulsion effect","a.l":"X"},"sub":{"a":["t","l"]}}],
 [
@@ -2376,7 +2377,7 @@
 [
 {"i":94204,"m":0,"set":{"n":959,"a.ax":["392"]}}],
 [
-{"i":94205,"m":0,"set":{"n":960,"q":"Coming from the Greek word meaning 'transformation', this state function quantifies the unavailability of a system's energy to do useful work. In statistical thermodynamics, it is tied to the number of microstates of a system. What is it?","a.ax":["delta S","change in entropy"]}}],
+{"i":94205,"m":0,"set":{"n":960,"q":"Coming from the Greek word meaning 'transformation', this state function quantifies the unavailability of a system's energy to do useful work. In statistical thermodynamics, it denotes the number of microstates of a system.","a.ax":["delta S","change in entropy"]}}],
 [
 {"i":94206,"m":0,"set":{"n":961},"sub":{"a":["t","l"]}}],
 [
@@ -2424,7 +2425,7 @@
 [
 {"i":94225,"m":0,"set":{"n":983,"a.t":"ARNO PENZIAS AND ROBERT WILSON, AT BELL LABS","a.ax":["PENZIAS AND WILSON AT BELL LABS","penzias and wilson at bell laboratories"]}}],
 [
-{"i":94226,"m":0,"set":{"n":984,"q":"A 875 kg car drives through a vertical frictionless loop with a radius of 32.4 meters. What minimum velocity must the car have at the top to round the loop without falling off? Take g to be 10 meters per second squared."},"sub":{"a":["t","l"]}}],
+{"i":94226,"m":0,"set":{"n":984,"q":"An 875 kg car drives through a vertical frictionless loop with a radius of 32.4 meters. What minimum velocity must the car have at the top to round the loop without falling off? Take g to be 10 meters per second squared."},"sub":{"a":["t","l"]}}],
 [
 {"i":94227,"m":0,"set":{"n":985},"sub":{"a":["t","l"]}}],
 [
@@ -2556,7 +2557,7 @@
 [
 {"i":94290,"m":0,"set":{"n":1050},"sub":{"a":["t","l"]}}],
 [
-{"i":94291,"m":0,"set":{"n":1051,"q":"What is the name for the energy gap between the valence band and the conduction band of a material?","a.ax":["forbidden gap","band gap energy"]}}],
+{"i":94291,"m":0,"set":{"n":1051,"a.ax":["forbidden gap","band gap energy"]}}],
 [
 {"i":94292,"m":0,"set":{"n":1052},"sub":{"a":["t","l"]}}],
 [
@@ -2588,7 +2589,7 @@
 [
 {"i":94306,"m":0,"set":{"n":1066,"a.ax":["IMPEDANCE DIAGRAM"]}}],
 [
-{"i":94307,"m":0,"set":{"n":1067,"q":"An RLC circuit contains a resistor of 200 ohms, an inductor of 4 millihenries, and a 10 microfarad capacitor. The circuit is driven by an alternating current with angular frequency 5000 radians per second. Which of the following is true?"},"sub":{"a":["t","l"]}}],
+{"i":94307,"m":0,"set":{"n":1067},"sub":{"a":["t","l"]}}],
 [
 {"i":94308,"m":0,"set":{"n":1068},"sub":{"a":["t","l"]}}],
 [
@@ -2642,7 +2643,7 @@
 [
 {"i":94332,"m":0,"set":{"n":1093,"a.t":"GRAVITATIONAL WAVES","a.ac":["GRAVITY WAVES"],"a.ax":["gravitational radiation"]}}],
 [
-{"i":94333,"m":0,"set":{"n":1094,"q":"The LIGO is designed to detect the very minute physical strains produced by passing gravitational waves. What does LIGO stand for?","a.t":"LASER INTERFEROMETER GRAVITATIONAL-WAVE OBSERVATORY"}}],
+{"i":94333,"m":0,"set":{"n":1094,"a.t":"LASER INTERFEROMETER GRAVITATIONAL-WAVE OBSERVATORY"}}],
 [
 {"i":94334,"m":0,"set":{"n":1095,"c.Z":"1/(c * M)"},"sub":{"a":["t","l"]}}],
 [
@@ -2734,7 +2735,7 @@
 [
 {"i":94376,"m":0,"set":{"n":1139},"sub":{"a":["t","l"]}}],
 [
-{"i":94377,"m":0,"set":{"n":1140,"q":"Stimulated emission, which is a key part of laser operation, occurs when a photon of the right wavelength encounters an already excited electron, such that the electron drops to a lower state and releases a second photon. The distinctive part of this process that allows for successful laser operation is that"},"sub":{"a":["t","l"]}}],
+{"i":94377,"m":0,"set":{"n":1140},"sub":{"a":["t","l"]}}],
 [
 {"i":94378,"m":0,"set":{"n":1141},"sub":{"a":["t","l"]}}],
 [
@@ -2768,7 +2769,7 @@
 [
 {"i":94392,"m":0,"set":{"n":1156},"sub":{"a":["t","l"]}}],
 [
-{"i":94393,"m":0,"set":{"n":1157,"q":"The ground state energy level in a simple atom of protium has an energy of -13.6 electron volts. Approximately what is the ground state energy of positronium?","a.ax":["-6.8 EV","-6.8"]}}],
+{"i":94393,"m":0,"set":{"n":1157,"a.ax":["-6.8 EV","-6.8"]}}],
 [
 {"i":94394,"m":0,"set":{"n":1158,"a.ax":["8"]}}],
 [
@@ -2782,7 +2783,7 @@
 [
 {"i":94399,"m":0,"set":{"n":1163,"a.t":"INVAR"}}],
 [
-{"i":94400,"m":0,"set":{"n":1164,"q":"When referring to a graph of flux versus wavelength for a spectrum, FWHM is a measure of the width of a spectral line and stands for what?","a.ax":["full width half maximum","full width at half max","full-width half-maximum"]}}],
+{"i":94400,"m":0,"set":{"n":1164,"a.ax":["full width half maximum","full width at half max","full-width half-maximum"]}}],
 [
 {"i":94401,"m":0,"set":{"n":1165},"sub":{"a":["t","l"]}}],
 [
@@ -2896,7 +2897,7 @@
 [
 {"i":94455,"m":0,"set":{"n":1220,"a.t":"The frequency will decrease."},"sub":{"a":["t","l"]}}],
 [
-{"i":94456,"m":0,"set":{"n":1221,"q":"Name this Italian Scientist who is credited with inventing the thermoscope, a tool that is used to determine differences in temperature between two or more substances, and is also the predecessor to the modern thermometer. Who was he?","a.t":"GALILEO","a.ax":["GALILEO GALILEI"]}}],
+{"i":94456,"m":0,"set":{"n":1221,"a.t":"GALILEO","a.ax":["GALILEO GALILEI"]}}],
 [
 {"i":94457,"m":0,"set":{"n":1222}}],
 [
@@ -2904,7 +2905,7 @@
 [
 {"i":94458,"m":0,"set":{"n":1224},"sub":{"a":["t","l"]}}],
 [
-{"i":94459,"m":0,"set":{"n":1225,"q":"Some anisotropic crystals such as that of boron nitride or calcite show a distinctive feature when a light ray is passed through them- the light ray decomposes into two different light rays. Such anisotropic materials, known for having multiple indices of refraction, show what property?","a.t":"BIREFRINGENCE","a.ax":["BIREFRINGENT","DOUBLE REFRACTION"]}}],
+{"i":94459,"m":0,"set":{"n":1225,"a.t":"BIREFRINGENCE","a.ax":["BIREFRINGENT","DOUBLE REFRACTION"]}}],
 [
 {"i":94460,"m":0,"set":{"n":1226},"sub":{"a":["t","l"]}}],
 [
@@ -2924,7 +2925,7 @@
 [
 {"i":96369,"m":0,"set":{"n":1234},"sub":{"a":["t","l"]}}],
 [
-{"i":94468,"m":0,"set":{"n":1235,"q":"An object has a moment of inertia about an axis 1m away from its center of mass of 10 kg·m^2. If the object has a mass of 5 kg, what is its moment of inertia about a parallel axis through its center of mass?","c.W":"1 kg·m^2","c.X":"5 kg·m^2","c.Y":"10 kg·m^2","c.Z":"20 kg·m^2","a.t":"5 kg·m^2"},"sub":{"a":["t","l"]}}],
+{"i":94468,"m":0,"set":{"n":1235,"q":"An object has a moment of inertia about an axis 1m away from its center of mass of 10 kg·m^2. If the object weighs 5 kg, what is its moment of inertia about a parallel axis through its center of mass?","c.W":"1 kg·m^2","c.X":"5 kg·m^2","c.Y":"10 kg·m^2","c.Z":"20 kg·m^2","a.t":"5 kg·m^2"},"sub":{"a":["t","l"]}}],
 [
 {"i":94469,"m":0,"set":{"n":1236,"q":"What can be done to increase an object’s angular velocity by 4 times without increasing or decreasing its total kinetic energy?","a.t":"DECREASE THE OBJECT’S RADIUS BY 4 TIMES","a.ax":["DECREASE ITS MOMENT OF INERTIA BY A FACTOR OF 16","decrease its radius by a factor of 4","decrease radius by 4"]}}],
 [
@@ -2952,7 +2953,7 @@
 [
 {"i":94481,"m":0,"set":{"n":1249,"q":"A .02kg bullet is fired at 300m/s into a stationary 4kg chunk of ballistics gel, and exits at 100m/s, if the gel is on a frictionless horizontal surface, what is its speed?","a.t":"1 M/S","a.ax":["1"]}}],
 [
-{"i":94482,"m":0,"set":{"n":1250},"sub":{"a":["t","l"]}}],
+{"i":94482,"m":0,"set":{"n":1250,"q":"A 2kg object with velocity 10m/s collides with an 8kg, initially stationary object, and the 2kg object bounces back at -2m/s, how much energy has been dissipated in the collision?"},"sub":{"a":["t","l"]}}],
 [
 {"i":94483,"m":0,"set":{"n":1251},"sub":{"a":["t","l"]}}],
 [
@@ -3058,7 +3059,7 @@
 [
 {"i":94532,"m":0,"set":{"n":1303},"sub":{"a":["t","l"]}}],
 [
-{"i":94533,"m":0,"set":{"n":1304,"q":"Name this study or field which fuses lights and electronics for the purpose of the generation, emission, transmission, modulation, signal processing, switching, amplification, detection and sensing of light. What is it?"}}],
+{"i":94533,"m":0,"set":{"n":1304}}],
 [
 {"i":94534,"m":0,"set":{"n":1305},"sub":{"a":["t","l"]}}],
 [
@@ -3158,7 +3159,7 @@
 [
 {"i":94578,"m":0,"set":{"s":"bio","n":1353,"a.ax":["MAGNETORECEPTION"]}}],
 [
-{"i":94579,"m":0,"set":{"n":1354,"q":"Doubling the cross-sectional area of a piece of wire has what effect on the current at the same voltage?"},"sub":{"a":["t","l"]}}],
+{"i":94579,"m":0,"set":{"n":1354},"sub":{"a":["t","l"]}}],
 [
 {"i":94580,"m":0,"set":{"n":1355,"q":"The charge on a capacitor is given by the function Q(t) = 0.016t^4 coulombs. What is the magnitude of the displacement current at t = 5 seconds?","a.ax":["8"]}}],
 [
@@ -3166,7 +3167,7 @@
 [
 {"i":94582,"m":0,"set":{"n":1357,"a.t":"1/(20π) HERTZ","a.ax":["1/20π","0.0159 HZ"]}}],
 [
-{"i":94583,"m":0,"set":{"n":1358,"q":"The presence of what objects would cause there to be a net magnetic flux through a closed surface?","a.ax":["monopoles"]}}],
+{"i":94583,"m":0,"set":{"n":1358,"q":"The presence of what objects would cause there to be a magnetic flux through a closed surface?","a.ax":["monopoles"]}}],
 [
 {"i":94584,"m":0,"set":{"n":1359,"q":"A magnetic field is caused by which two sources?","a.t":"MOVING ELECTRIC CHARGES AND PARTICLES WITH A NONZERO MAGNETIC MOMENT","a.ac":["MOVING ELECTRIC CHARGES AND PARTICLES WITH INTRINSIC MAGNETIC MOMENTS"],"a.ax":["MOVING CHARGES AND MAGNETIC MOMENTS","CURRENTS AND INTRINSIC MAGNETIC MOMENTS","moving charges and intrinsic magnetic moments"]}}],
 [
@@ -3174,7 +3175,7 @@
 [
 {"i":94586,"m":0,"set":{"s":"ess","n":1361,"q":"From 1993 to 1995, The United States and the United Kingdom collaborated together to perform a series of tests concerning the nature of iron seeding near the Galapagos Islands. What were these tests, which surprisingly showed that iron seeding tripled phytoplankton production, called?","a.ax":["ironex experiments"]}}],
 [
-{"i":94587,"m":0,"set":{"s":"ess","n":1362,"q":"Relatively hotter hydrothermal vents that released water rich in metal oxides and sulfides and relatively cooler hydrothermal vents that released water rich in silicates are known by what respective colloquial terms?","a.t":"BLACK SMOKERS AND WHITE SMOKERS","a.ax":["BLACK SMOKERS, WHITE SMOKERS","black and white smokers"],"a.rj":["white smokers and black smokers"]}}],
+{"i":94587,"m":0,"set":{"s":"ess","n":1362,"q":"Relatively hotter hydrothermal vents that released water rich in metal oxides and sulfides and relatively cooler hydrothermal vents that released water rich in silicates are known by what respective colloquial terms?","a.t":"BLACK SMOKERS AND WHITE SMOKERS","a.rj":["white smokers and black smokers"],"a.ax":["BLACK SMOKERS, WHITE SMOKERS","black and white smokers"]}}],
 [
 {"i":94588,"m":0,"set":{"n":1363},"sub":{"a":["t","l"]}}],
 [
@@ -3276,7 +3277,7 @@
 [
 {"i":94634,"m":0,"set":{"n":1413,"a.t":"3 MILLIAMPERES AND 20.55 MILLIAMPERES","a.ax":["3 mA AND 20.55 mA","0.003 A and 0.02055 A"]}}],
 [
-{"i":94635,"m":0,"set":{"n":1414,"q":"Two wheels with moments of inertia I_1 and I_2 respectively are rotating on a pole with angular speeds of ω_1 and ω_2. An external force pushes both of the wheels together with a force that creates no torque. After a while, what is the new angular speed of both wheels?","a.t":"(I_1 ω_1 + I_2 ω_2)/(I_1 + I_2)","a.ax":["(I1*w1 + I2*w2)/(I1 + I2)","(i1w1+i2w2)/(i1+i2)"]}}],
+{"i":94635,"m":0,"set":{"n":1414,"q":"Two wheels with moments of inertia I_1 and I_2 respectively are rotating on a pole with angular speeds of ω_1 and ω_2. An external force pushes both of the wheels together with a force that creates no torque. After a while, what is the new speed of both wheels?","a.t":"(I_1 ω_1 + I_2 ω_2)/(I_1 + I_2)","a.ax":["(I1*w1 + I2*w2)/(I1 + I2)","(i1w1+i2w2)/(i1+i2)"]}}],
 [
 {"i":94636,"m":0,"set":{"n":1415,"c.W":"50 meters per second squared","c.X":"350 meters per second squared","c.Y":"625 meters per second squared","c.Z":"1250 meters per second squared","a.t":"625 meters per second squared"},"sub":{"a":["t","l"]}}],
 [
@@ -3286,7 +3287,7 @@
 [
 {"i":94639,"m":0,"set":{"n":1418},"sub":{"a":["t","l"]}}],
 [
-{"i":94640,"m":0,"set":{"n":1419,"q":"The magnetic field can be described by which SI units?","c.Y":"NAs^2/m"},"sub":{"a":["t","l"]}}],
+{"i":94640,"m":0,"set":{"n":1419,"c.Y":"NAs^2/m"},"sub":{"a":["t","l"]}}],
 [
 {"i":94641,"m":0,"set":{"n":1420,"a.ax":["0.0048 M/S^2 UP","4.8e-3 m/s^2 up"]}}],
 [
@@ -3294,7 +3295,7 @@
 [
 {"i":96382,"m":0,"set":{"n":1422},"sub":{"a":["t","l"]}}],
 [
-{"i":94643,"m":0,"set":{"f":"MC","n":1423,"q":"A ball is launched into the air with an initial velocity of 7 meters per second. What is the ball’s highest point in the air if it is launched straight up from the ground?","c":true,"c.W":"1.7 meters","c.X":"2.5 meters","c.Y":"4 meters","c.Z":"7 meters","a.t":"2.5 meters","a.l":"X"}}],
+{"i":94643,"m":0,"set":{"f":"MC","n":1423,"q":"A ball is launched into the air with an initial velocity of 7 meters per second. What is the ball’s highest point in the air if it is launched from the ground?","c":true,"c.W":"1.7 meters","c.X":"2.5 meters","c.Y":"4 meters","c.Z":"7 meters","a.t":"2.5 meters","a.l":"X"}}],
 [
 {"i":94644,"m":0,"set":{"n":1424,"a.t":"SNAP","a.ax":["JOUNCE"]}}],
 [
@@ -3344,7 +3345,7 @@
 [
 {"i":94663,"m":0,"set":{"n":1447,"a.t":"100 VOLT-METERS","a.ax":["100 N·m^2/C","100","100 v*m"]},"del":["a.ac"]}],
 [
-{"i":94664,"m":0,"set":{"n":1448,"q":"In amending Ampere’s law, Maxwell said that a changing electric field also produces a magnetic field. In the integral form of his equation, he added a term equal to the time derivative of the electric flux multiplied by the electric permittivity constant. What did Maxwell name this term?","a.ax":["maxwell's displacement current"]}}],
+{"i":94664,"m":0,"set":{"n":1448,"a.ax":["maxwell's displacement current"]}}],
 [
 {"i":94665,"m":0,"set":{"n":1449}}],
 [
@@ -3354,7 +3355,7 @@
 [
 {"i":94667,"m":0,"set":{"n":1452,"q":"A particle’s velocity, as described by its wave function, is given by","c.W":"ω/k","c.X":"f × wavelength","c.Y":"the partial derivative of ω with respect to k","c.Z":"A^2/m","a.t":"the partial derivative of ω with respect to k"},"sub":{"a":["t","l"]}}],
 [
-{"i":94668,"m":0,"set":{"n":1453,"c.X":"Shear Modulus","c.Z":"Section Modulus","a.t":"Shear Modulus"},"sub":{"a":["t","l"]}}],
+{"i":94668,"m":0,"set":{"n":1453,"c.X":"Shear Modulus","a.t":"Shear Modulus"},"sub":{"a":["t","l"]}}],
 [
 {"i":94669,"m":0,"set":{"n":1454,"q":"A fast neutron that is slowed down significantly is said to be what?","a.ax":["thermalised"]}}],
 [
@@ -3460,7 +3461,7 @@
 [
 {"i":94718,"m":0,"set":{"n":1505,"q":"The maximum height of a projectile with an initial speed of 20.0m/s and a launch angle of 30.0 degrees is how many meters, in terms of g?"},"sub":{"a":["t","l"]}}],
 [
-{"i":94720,"m":0,"set":{"n":1507,"q":"A metal ball on an insulated stand is touched by a positively charged glass rod. Which of the following is correct?","a.t":"the ball loses electrons and the rod gains electron"},"sub":{"a":["t","l"]}}],
+{"i":94720,"m":0,"set":{"n":1507,"q":"A metal ball on an insulated stand is touched by a positively charged glass rod. Which of the following is correct?","c.W":"the ball loses electrons and the rod gains electrons","a.t":"the ball loses electrons and the rod gains electrons"},"sub":{"a":["t","l"]}}],
 [
 {"i":94721,"m":0,"set":{"n":1508,"q":"If a 0.44m long guitar string is tuned to an A note at 440Hz above middle C, what is the wavelength in cm of the fundamental, to 2 significant figures?","a.t":"88 CENTIMETERS","a.ax":["88"]}}],
 [
@@ -3514,7 +3515,7 @@
 [
 {"i":94743,"m":0,"set":{"n":1533}}],
 [
-{"i":94744,"m":0,"set":{"n":1534,"a.ax":["1 CM","0.01 METERS"],"a.rj":["1 meter"]}}],
+{"i":94744,"m":0,"set":{"n":1534,"a.rj":["1 meter"],"a.ax":["1 CM","0.01 METERS"]}}],
 [
 {"i":94745,"m":0,"set":{"n":1535,"a.t":"a pseudoscalar"},"sub":{"a":["t","l"]}}],
 [
@@ -3526,9 +3527,7 @@
 [
 {"i":94749,"m":0,"set":{"n":1539,"q":"The Leyden jar became the basis for what modern-day device?","a.ax":["condenser"]}}],
 [
-{"i":94750,"m":0,"set":{"n":1540,"q":"The Leyden jar consisted of two conducting layers, usually metal foil, separated by glass or plastic. What is the glass or plastic insulator called?","a.ax":["dielectric material"]}}],
-[
-{"i":96393,"m":0,"set":{"n":1541,"a.t":"between the center and the focus"},"sub":{"a":["t","l"]}}],
+{"i":94750,"m":0,"set":{"n":1540,"q":"The Leyden jar consisted of two conducting plates, usually aluminum foil, separated by glass or plastic. What is the glass or plastic insulator called?","a.ax":["dielectric material"]}}],
 [
 {"i":94751,"m":0,"set":{"n":1542},"sub":{"a":["t","l"]}}],
 [
@@ -3540,13 +3539,11 @@
 [
 {"i":96396,"m":0,"set":{"n":1546}}],
 [
-{"i":96397,"m":0,"set":{"n":1547},"sub":{"a":["t","l"]}}],
-[
 {"i":94753,"m":0,"set":{"n":1548,"q":"A car is traveling at 20 meters per second in a straight line. If the car stops in 4.0 seconds, what is its rate of deceleration?","a.t":"5.0 M/S^2","a.ax":["5","5 METERS PER SECOND SQUARED"]}}],
 [
 {"i":94754,"m":0,"set":{"n":1549},"sub":{"a":["t","l"]}}],
 [
-{"i":94755,"m":0,"set":{"n":1550,"q":"Who is given credit for being first to detect the Neutrino?"},"sub":{"a":["t","l"]}}],
+{"i":94755,"m":0,"set":{"n":1550,"q":"Who is given credit for being first to detect the Neutrino?","c.W":"Wolfgang Pauli","c.Y":"Clyde Cowan Jr. and Frederick Reines","a.t":"Clyde Cowan Jr. and Frederick Reines"},"sub":{"a":["t","l"]}}],
 [
 {"i":94756,"m":0,"set":{"n":1551,"q":"The neutrino detector at the Homestake Gold Mine near Lead, South Dakota, functions on the basis that neutrinos interact with Chlorine-37 atoms to produce what?","a.t":"ARGON-37","a.ac":["RADIOACTIVE ARGON-37"],"a.ax":["ARGON","ar-37"]}}],
 [
@@ -3570,7 +3567,7 @@
 [
 {"i":94765,"m":0,"set":{"n":1561},"sub":{"a":["t","l"]}}],
 [
-{"i":94766,"m":0,"set":{"n":1563,"q":"An ideal pendulum of length 500 cm on a planet has a period of 2π seconds. What is the acceleration due to gravity on the planet?","c.W":"1.0 m/s^2","c.X":"2.0 m/s^2","c.Y":"5.0 m/s^2","c.Z":"10.0 m/s^2","a.t":"5.0 m/s^2"},"sub":{"a":["t","l"]}}],
+{"i":94766,"m":0,"set":{"n":1563,"q":"an ideal pendulum of length 500 cm on a planet with a period of 2π seconds. What is the force of gravity on the planet?","c.W":"1.0 m/sec^2","c.X":"2.0 m/sec^2","c.Y":"5.0 m/sec^2","c.Z":"10.0 m/sec^2","a.t":"5.0 m/sec^2"},"sub":{"a":["t","l"]}}],
 [
 {"i":94767,"m":0,"set":{"n":1564,"c.W":"2.2 × 10^5 km","c.X":"4.6 × 10^5 km","c.Y":"1.4 × 10^6 km","c.Z":"3.6 × 10^6 km","a.t":"1.4 × 10^6 km"},"sub":{"a":["t","l"]}}],
 [
@@ -3590,7 +3587,7 @@
 [
 {"i":94775,"m":0,"set":{"n":1572,"a.t":"20 Joules"},"sub":{"a":["t","l"]}}],
 [
-{"i":94776,"m":0,"set":{"n":1573},"sub":{"a":["t","l"]}}],
+{"i":94776,"m":0,"set":{"n":1573,"q":"An object’s angular momentum can be described as a function of time as follows: L(t) = 100 + 4t^2. What is the external torque on the object at t = 3?"},"sub":{"a":["t","l"]}}],
 [
 {"i":94777,"m":0,"set":{"n":1574,"a.ax":["12.5","12.5 s^-1"]}}],
 [
@@ -3606,7 +3603,7 @@
 [
 {"i":94784,"m":0,"set":{"n":1581,"q":"When light rays from a common source are passed through two slits whose diameters are much greater than the light ray’s wavelength, what happens to the light rays?"},"sub":{"a":["t","l"]}}],
 [
-{"i":94785,"m":0,"set":{"n":1582,"q":"A water bed has a length and a width of 2.0 meters and a depth of 30.0 cm. What is the weight of the water in newtons?","a.ax":["11,760 N","11,800 N","1.2 × 10^4 N"]}}],
+{"i":94785,"m":0,"set":{"n":1582,"a.ax":["11,760 N","11,800 N","1.2 × 10^4 N"]}}],
 [
 {"i":94786,"m":0,"set":{"n":1583},"sub":{"a":["t","l"]}}],
 [
@@ -3638,7 +3635,7 @@
 [
 {"i":94800,"m":0,"set":{"n":1598},"sub":{"a":["t","l"]}}],
 [
-{"i":94801,"m":0,"set":{"n":1599,"c.X":"mercury barometer","c.Y":"sphygmomanometer","c.Z":"Bourdon pressure gauge"},"sub":{"a":["t","l"]}}],
+{"i":94801,"m":0,"set":{"n":1599,"c.X":"mercury barometer","c.Y":"sphygmomanometer","c.Z":"Bourdon pressure device"},"sub":{"a":["t","l"]}}],
 [
 {"i":94802,"m":0,"set":{"n":1600,"q":"What is the centripetal acceleration of a body moving in a circular motion with a velocity of 30 m/s and a radius of 5 meters?"},"sub":{"a":["t","l"]}}],
 [
@@ -3706,15 +3703,15 @@
 [
 {"i":94832,"m":0,"set":{"n":1633,"q":"Who coined the phrase \"theory of relativity\"?","c.Y":"Planck","a.t":"Planck"},"sub":{"a":["t","l"]}}],
 [
-{"i":94833,"m":0,"set":{"s":"energy","n":1634,"q":"Who is given credit for inventing the superheterodyne receiver?","a.ac":["EDWIN ARMSTRONG"],"a.ax":["ARMSTRONG","edwin howard armstrong"]}}],
+{"i":94833,"m":0,"set":{"s":"energy","n":1634,"q":"Who is given credit for inventing the superheterodyne receiver which makes FM transitions possible","a.ac":["EDWIN ARMSTRONG"],"a.ax":["ARMSTRONG","edwin howard armstrong"]}}],
 [
 {"i":94834,"m":0,"set":{"s":"energy","n":1635,"q":"Taser is an acronym for a fictional weapon. What does it stand for?","a.t":"THOMAS A. SWIFT'S ELECTRIC RIFLE"}}],
 [
 {"i":94835,"m":0,"set":{"n":1636,"c.X":"surface area","c.Z":"center of gravity","a.t":"center of gravity"},"sub":{"a":["t","l"]}}],
 [
-{"i":94836,"m":0,"set":{"n":1637,"q":"A high-energy photon scatters off an electron and leaves in a new direction with a slightly different wavelength. What is this difference in wavelength called?","a.ax":["COMPTON EFFECT"]}}],
+{"i":94836,"m":0,"set":{"n":1637,"a.ax":["COMPTON EFFECT"]}}],
 [
-{"i":94837,"m":0,"set":{"n":1638,"q":"In the low-energy limit of Compton Scattering, if a 500 nm photon is scattered by an electron, approximately what wavelength will the scattered photon have?","a.ax":["500"]}}],
+{"i":94837,"m":0,"set":{"n":1638,"a.ax":["500"]}}],
 [
 {"i":94838,"m":0,"set":{"n":1639},"sub":{"a":["t","l"]}}],
 [
@@ -3752,7 +3749,7 @@
 [
 {"i":94854,"m":0,"set":{"n":1656},"sub":{"a":["t","l"]}}],
 [
-{"i":94855,"m":0,"set":{"n":1657,"q":"Which of the following colors on the light spectrum move faster than green light in a vacuum? I. Red II. Blue III. Violet IV. Yellow","a.ax":["nothing","all travel at the same speed"]}}],
+{"i":94855,"m":0,"set":{"n":1657,"a.ax":["nothing","all travel at the same speed"]}}],
 [
 {"i":94856,"m":0,"set":{"n":1658,"a.ax":["EINSTEIN"]}}],
 [
@@ -3766,7 +3763,7 @@
 [
 {"i":96405,"m":0,"set":{"n":1663,"q":"Which of the following is not a consequence of general relativity?","c.Y":"Rays of light always move in a straight line regardless of a gravitational field.","a.t":"Rays of light always move in a straight line regardless of a gravitational field."},"sub":{"a":["t","l"]}}],
 [
-{"i":94861,"m":0,"set":{"n":1664,"q":"An object has a density of 0.50Kg/m^3 and a mass of 10.0Kg . Assuming g=10.0m/s^2 What is the buoyant force in newtons when it is placed in water?","c.Y":"0.5","a.t":"100"},"sub":{"a":["t","l"]}}],
+{"i":94861,"m":0,"set":{"n":1664,"q":"An object has a density of 0.50Kg/m^3 and a mass of 10.0Kg. Assuming g=10.0m/s^2, what is the buoyant force in newtons when it is placed in water?","c.Y":"0.5","a.t":"100"},"sub":{"a":["t","l"]}}],
 [
 {"i":94862,"m":0,"set":{"n":1665,"q":"If a balloon is inflated to the size of two cubic meters on the surface of a lake, what volume will the balloon be at a depth of 99 feet of water?","a.t":"0.5 CUBIC METERS","a.ax":["0.5 M^3","0.5","half a cubic meter","0.5 cubic metres"]}}],
 [
@@ -3864,7 +3861,7 @@
 [
 {"i":94906,"m":0,"set":{"f":"MC","n":1712,"q":"X-Rays consist of:","c":true,"c.W":"A stream of neutrons","c.X":"a stream of Compton particles","c.Y":"radiation similar to radon","c.Z":"radiation similar to gamma rays","a.t":"radiation similar to gamma rays","a.l":"Z"}}],
 [
-{"i":94907,"m":0,"set":{"n":1713,"q":"The electric dipole moment does not depend on the choice of origin if what condition is met?","a.t":"THE TOTAL CHARGE IS ZERO","a.ax":["THE TOTAL CHARGE OF THE SYSTEM MUST BE ZERO","ZERO NET CHARGE","zero total charge","the net charge is zero"]}}],
+{"i":94907,"m":0,"set":{"n":1713,"a.t":"THE TOTAL CHARGE IS ZERO","a.ax":["THE TOTAL CHARGE OF THE SYSTEM MUST BE ZERO","ZERO NET CHARGE","zero total charge","the net charge is zero"]}}],
 [
 {"i":94908,"m":0,"set":{"n":1714},"sub":{"a":["t","l"]}}],
 [
@@ -3890,7 +3887,7 @@
 [
 {"i":96409,"m":0,"set":{"n":1725},"sub":{"a":["t","l"]}}],
 [
-{"i":94919,"m":0,"set":{"n":1726,"q":"A block with a mass of 1 kilogram is speeding up while traveling in a circular trajectory with radius 1 meter. At a certain time, the particle is traveling at 4 meters per second and experiences a net force of 20 Newtons. What is the particle’s tangential acceleration at this time?","a.ax":["12"]}}],
+{"i":94919,"m":0,"set":{"n":1726,"a.ax":["12"]}}],
 [
 {"i":94920,"m":0,"set":{"n":1727},"sub":{"a":["t","l"]}}],
 [
@@ -4098,11 +4095,55 @@
 [
 {"i":96295,"m":0,"set":{"n":23,"c.Z":"rock salt"},"sub":{"a":["t","l"]}}],
 [
+{"i":96289,"m":0,"set":{"n":5},"sub":{"a":["t","l"]}}],
+[
 {"i":93310,"m":0,"set":{"s":"energy","n":27,"c.Z":"CPU registers"},"sub":{"a":["t","l"]}}],
 [
 {"i":93990,"m":0,"set":{"n":739,"q":"Bob is tumbling at 4 m/s when he starts down a frictionless ramp with a height of 2.4 meters. Using g = 10 m/s^2, what is his final speed at the bottom of the ramp?"},"sub":{"a":["t","l"]}}],
 [
-{"i":94473,"m":0,"set":{"n":1240,"q":"A 10 m plank is moving lengthwise at 0.8 times the speed of light past a stationary observer. What is the plank’s length according to the observer?"},"sub":{"a":["t","l"]}}],
+{"i":94473,"m":0,"set":{"n":1240,"q":"A 10 m plank is moving lengthwise at 0.8 times the speed of light past a stationary observer. What is the Planck length according to the observer?"},"sub":{"a":["t","l"]}}],
 [
-{"i":94719,"m":0,"set":{"n":1506,"q":"A projectile is launched from level ground at 20 meters per second, at an angle of 30 degrees above the horizontal. In seconds and to 1 decimal place, how long is it in the air (taking g = 10 m/s^2)?","a.t":"2.0","a.ax":["2"]}}]
+{"i":94719,"m":0,"set":{"n":1506,"q":"A projectile is launched from level ground at 20 meters per second, at an angle of 30 degrees above the horizontal. In seconds and to 1 decimal place, how long is it in the air (taking g = 10 m/s^2)?","a.t":"2.0","a.ax":["2"]}}],
+[
+{"i":96298,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
+[
+{"i":96296,"m":0,"set":{"s":"ess","n":4},"sub":{"a":["t","l"]}}],
+[
+{"i":96297,"m":0,"set":{"s":"phys","n":5},"sub":{"a":["t","l"]}}],
+[
+{"i":96299,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
+[
+{"i":96303,"m":0,"set":{"s":"phys","n":16},"sub":{"a":["t","l"]}}],
+[
+{"i":96304,"m":0,"set":{"s":"ess","n":17,"c.W":"4%","c.X":"20%","c.Y":"50%","c.Z":"75%","a.t":"4%"},"sub":{"a":["t","l"]}}],
+[
+{"i":96306,"m":0,"set":{"s":"chem","n":20},"sub":{"a":["t","l"]}}],
+[
+{"i":93258,"m":0,"set":{"n":60,"q":"Add the following rational expressions and give your answer in fully factored form: x/(x+2) + 4x/(x-6)","a.t":"x(5x + 2)/((x - 6)(x + 2))"}}],
+[
+{"i":93260,"m":0,"set":{"n":62,"q":"Solve the following inequality for x: |x+5| > -7","a.t":"ALL REAL NUMBERS","a.ax":["ALL x","(-∞, ∞)","any real number","all reals","x is any real number"]},"del":["a.ac"]}],
+[
+{"i":93278,"m":0,"set":{"n":81,"q":"Find the following indefinite integral: ∫ xe^x dx","a.t":"xe^x - e^x + C"}}],
+[
+{"i":93232,"m":0,"set":{"n":25,"q":"Solve the following equation for x: –10 |(x + 2)| = –50","a.t":"3 AND –7"}}],
+[
+{"i":93236,"m":0,"set":{"n":31,"c.W":"(e^x - e^(-x)) / 2","c.X":"(e^x + e^(-x)) / 2","c.Y":"2 / (e^x + e^(-x))","c.Z":"2 / (e^x - e^(-x))","a.t":"(e^x - e^(-x)) / 2"},"sub":{"a":["t","l"]}}],
+[
+{"i":96329,"m":0,"set":{"n":229,"q":"The reduced Planck’s constant can also be referred to as the"},"sub":{"a":["t","l"]}}],
+[
+{"i":96393,"m":0,"set":{"n":1541,"a.t":"between the center and the focus"},"sub":{"a":["t","l"]}}],
+[
+{"i":96397,"m":0,"set":{"n":1547},"sub":{"a":["t","l"]}}],
+[
+{"i":96349,"m":0,"set":{"f":"MC","n":693,"q":"If materials become superconducting when cooled, any magnetic field will be expelled. This is called:","c":true,"c.W":"diamagnetism","c.X":"repulsion","c.Y":"the Landau Effect","c.Z":"the Meissner effect","a.t":"the Meissner effect","a.l":"Z"}}],
+[
+{"i":96371,"m":0,"set":{"n":1272,"a.ax":["h"]}}],
+[
+{"i":96381,"m":0,"set":{"n":1393},"sub":{"a":["t","l"]}}],
+[
+{"i":96399,"m":0,"set":{"n":1562,"q":"The wave nature of electrons was EXPERIMENTALLY verified by:"},"sub":{"a":["t","l"]}}],
+[
+{"i":96401,"m":0,"set":{"n":1608,"q":"A closed 2-liter container holds 3 moles of an ideal gas. If 200 Joules of heat is added, what is the change in internal energy of the system?"}}],
+[
+{"i":94995,"m":0,"set":{"n":1805,"q":"Light, with a frequency f, is incident on a photoemissive metal. It is observed that electrons are emitted with both minimal and maximum kinetic energies. By name or number, identify all of the following four actions that can be done to increase the maximum kinetic energy of the emitted electrons. I. Increase the intensity of the incident light II. Increase the frequency of the incident light III. Decrease the frequency of the incident light IV. Decrease the work function by using a different metal","a.ac":["2 AND 4"]}}]
 ]

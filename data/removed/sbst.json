@@ -1,5 +1,4 @@
 [
-{"rl": "Round 13", "r": 13, "u": "https://lebot.djiang.xyz/packets/SBST/SBSTWO/Round%2013.pdf","q":[
-{"i":125673,"qt":"bonus","n":11,"s":"math","f":"SA","q":"Shown below is a weighted graph containing the 5 vertices A, B, C, D, and E. Answer the following two questions about this graph: 1) What is the total edge weight of the graph’s minimum spanning tree; 2) Given that edges of weight 5 can be added to the graph, and any combination of edges can be removed, what is the minimum total weight of a complete graph containing vertices A, B, C, D, and E?","a":{"t":"1) 10; 2) 39"},"x":"Needs a figure the packet does not have, or a joke question","pg":6}
-]}
+{"rl":"Round 13","r":13,"u":"https://lebot.djiang.xyz/packets/SBST/SBSTWO/Round%2013.pdf","q":[
+{"i":125673,"qt":"bonus","n":11,"s":"math","f":"SA","q":"Shown below is a weighted graph containing the 5 vertices A, B, C, D, and E. Answer the following two questions about this graph: 1) What is the total edge weight of the graph’s minimum spanning tree; 2) Given that edges of weight 5 can be added to the graph, and any combination of edges can be removed, what is the minimum total weight of a complete graph containing vertices A, B, C, D, and E?","a":{"t":"1) 10; 2) 39"},"x":"Needs a figure the packet does not have, or a joke question","pg":6}]}
 ]

@@ -1,11 +1,8 @@
 [
-{"rl": "Round 6", "r": 6, "u": "https://scibowldb.com/bonus/3672","q":[
-{"i":89264,"s":"energy","f":"MC","qt":"bonus","n":22,"q":"Which of the following most closely approximates the weight of a 1999 United States nickel:","c":{"W":"1.9 grams","X":"2.9 grams","Y":"5.9 grams","Z":"8.9 grams"},"a":{"t":"5.9 grams","l":"Y"},"x":"Energy trivia left out on December 13, 2026 (owner rule): marked remove by the owner"}
-]},
-{"rl": "Round 10", "r": 10, "u": "https://scibowldb.com/bonus/3365","q":[
-{"i":89446,"s":"energy","f":"SA","qt":"bonus","n":15,"q":"What were the two most valuable products derived from the tree Castanea americana?","a":{"t":"CHESTNUTS AND WOOD","ac":["FOOD AND WOOD","nuts and timber","chestnuts and timber"]},"x":"Energy trivia left out on December 13, 2026 (owner rule): products of the American chestnut, random trivia"}
-]},
-{"rl": "Round 16", "r": 16, "u": "https://scibowldb.com/tossup/3522","q":[
-{"i":89758,"s":"energy","f":"MC","qt":"tossup","n":22,"q":"Which of the following was introduced to the Americas from Africa:","c":{"W":"banana","X":"sweet potato","Y":"corn","Z":"lima bean"},"a":{"t":"banana","l":"W"},"x":"Energy trivia left out on December 13, 2026 (owner rule): crop introduced from Africa, history with no science"}
-]}
+{"rl":"Round 6","r":6,"u":"https://scibowldb.com/bonus/3672","q":[
+{"i":89264,"s":"energy","f":"MC","qt":"bonus","n":22,"q":"Which of the following most closely approximates the weight of a 1999 United States nickel:","c":{"W":"1.9 grams","X":"2.9 grams","Y":"5.9 grams","Z":"8.9 grams"},"a":{"t":"5.9 grams","l":"Y"},"x":"Energy trivia left out on December 13, 2026 (owner rule): marked remove by the owner"}]},
+{"rl":"Round 10","r":10,"u":"https://scibowldb.com/bonus/3365","q":[
+{"i":89446,"s":"energy","f":"SA","qt":"bonus","n":15,"q":"What were the two most valuable products derived from the tree Castanea americana?","a":{"t":"CHESTNUTS AND WOOD","ac":["FOOD AND WOOD","nuts and timber","chestnuts and timber"]},"x":"Energy trivia left out on December 13, 2026 (owner rule): products of the American chestnut, random trivia"}]},
+{"rl":"Round 16","r":16,"u":"https://scibowldb.com/tossup/3522","q":[
+{"i":89758,"s":"energy","f":"MC","qt":"tossup","n":22,"q":"Which of the following was introduced to the Americas from Africa:","c":{"W":"banana","X":"sweet potato","Y":"corn","Z":"lima bean"},"a":{"t":"banana","l":"W"},"x":"Energy trivia left out on December 13, 2026 (owner rule): crop introduced from Africa, history with no science"}]}
 ]

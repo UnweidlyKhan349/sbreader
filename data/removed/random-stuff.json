@@ -1,11 +1,5 @@
 [
-{"rl": "LACES_Venice Science Bowl Scrimmage Round 1", "r": 1, "u": "https://lebot.djiang.xyz/packets/Random%20Stuff/LACES_Venice%20Science%20Bowl%20Scrimmage%20Round%201.pdf","q":[
-{"i":24576,"s":"ess","f":"MC","qt":"bonus","n":3,"q":"The urban heat island effect is strongest during which of the following conditions?","a":{"t":"Night, high pressure and light winds","l":"X"},"c":{"W":"Night, low pressure and relatively strong converging winds","X":"Night, high pressure and light winds","Y":"Day, low pressure and relatively strong converging winds","Z":"Day, high pressure and light winds"},"pg":2,"x":"Also asked in this set, where it is played (question 24520)"}
-]},
-{"rl": "MS ESS Packet 1", "r": 1, "u": "https://lebot.djiang.xyz/packets/Random%20Stuff/MS%20ESS%20Packet%201.pdf","q":[
-{"i":123534,"qt":"tossup","n":10,"s":"ess","f":"SA","q":"Icebergs are produced when large chunks of ice break from the front of a glacier during what process?","a":{"t":"CALVING"},"x":"Also asked in MEHS Rounds, where it is played (question 12690)","pg":5}
-]},
-{"rl": "Westview - 2", "r": 2, "u": "https://lebot.djiang.xyz/packets/Random%20Stuff/Westview%20-%202.pdf","q":[
+{"rl":"Westview - 2","r":2,"u":"https://lebot.djiang.xyz/packets/Random%20Stuff/Westview%20-%202.pdf","q":[
 {"i":24794,"s":"phys","f":"SA","qt":"tossup","n":1,"q":"Calculate the equivalent resistance through a system of 2 resistors with resistances of 6 and 12 ohms in parallel.","a":{"t":"4 OHMS"},"x":"Also asked in CCWT, where it is played (question 2701)"},
 {"i":24795,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"A mass of 10 kilograms traveling 3 meters per second east collides perfectly elastically with a mass of 5 kilograms traveling 4 meters per second north. What is the total kinetic energy of the system following the collision, in joules?","a":{"t":"85 J"},"x":"Also asked in CCWT, where it is played (question 2702)"},
 {"i":24796,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"By name or number, order the following 4 intermolecular forces from STRONGEST to WEAKEST: 1) dipole-dipole; 2) London dispersion; 3) ion-dipole; 4) hydrogen bonding.","a":{"t":"3,4,1,2"},"x":"Also asked in CCWT, where it is played (question 2703)"},
@@ -39,14 +33,8 @@
 {"i":24828,"s":"bio","f":"SA","qt":"tossup","n":18,"q":"Ferredoxins are defined as having what two elements?","a":{"t":"IRON AND SULFUR","ac":["SULFUR AND IRON","Fe AND S","iron and sulphur"]},"x":"Also asked in CCWT, where it is played (question 2735)","pg":9},
 {"i":24830,"s":"ess","f":"MC","qt":"tossup","n":19,"q":"During which of the following months is the Cancer constellation most visible from the Northern hemisphere?","a":{"t":"March","l":"W"},"c":{"W":"March","X":"June","Y":"September","Z":"December"},"x":"Also asked in CCWT, where it is played (question 2737)","pg":10},
 {"i":24831,"s":"ess","f":"SA","qt":"bonus","n":19,"q":"What mineral is the chief source of chromium?","a":{"t":"CHROMITE","ac":["chromite ore","FeCr2O4"]},"x":"Also asked in CCWT, where it is played (question 2738)","pg":10},
-{"i":24832,"s":"math","f":"SA","qt":"tossup","n":20,"q":"Compute e^(0.5iπ).","a":{"t":"i"},"x":"Also asked in CCWT, where it is played (question 2739)","pg":10}
-]},
-{"rl": "Tesla STEM Round 3", "r": 3, "u": "https://lebot.djiang.xyz/packets/Random%20Stuff/Tesla%20STEM%20Round%203.pdf","q":[
-{"i":24781,"s":"math","f":"SA","qt":"tossup","n":14,"q":"5 students are sitting at a round table. How many seatings are possible if rotations are indistinct?","a":{"t":"24"},"pg":7,"x":"Also asked in CCWT, where it is played (question 2697)"},
-{"i":24782,"s":"math","f":"SA","qt":"bonus","n":14,"q":"What is the area of a triangle with side lengths of 13, 14, and 15?","a":{"t":"84"},"pg":7,"x":"Also asked in Berkeley 2023, where it is played (question 50787)"},
-{"i":24783,"s":"phys","f":"SA","qt":"tossup","n":15,"q":"An ideal refrigerator is operating between temperatures of 27 degrees celsius and 77 degrees celsius. What is the coefficient of performance of this refrigerator?","a":{"t":"6"},"pg":8,"x":"Also asked in CCWT, where it is played (question 2695)"}
-]},
-{"rl": "Westview - 3", "r": 3, "u": "https://lebot.djiang.xyz/packets/Random%20Stuff/Westview%20-%203.pdf","q":[
+{"i":24832,"s":"math","f":"SA","qt":"tossup","n":20,"q":"Compute e^(0.5iπ).","a":{"t":"i"},"x":"Also asked in CCWT, where it is played (question 2739)","pg":10}]},
+{"rl":"Westview - 3","r":3,"u":"https://lebot.djiang.xyz/packets/Random%20Stuff/Westview%20-%203.pdf","q":[
 {"i":24834,"s":"phys","f":"SA","qt":"tossup","n":1,"q":"Calculate the equivalent resistance through a system of 2 resistors with resistances of 6 and 12 ohms in parallel.","a":{"t":"4 OHMS"},"x":"Also asked in CCWT, where it is played (question 2701)"},
 {"i":24835,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"A mass of 10 kilograms traveling 3 meters per second east collides perfectly elastically with a mass of 5 kilograms traveling 4 meters per second north. What is the total kinetic energy of the system following the collision, in joules?","a":{"t":"85 J"},"x":"Also asked in CCWT, where it is played (question 2702)"},
 {"i":24836,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"By name or number, order the following 4 intermolecular forces from STRONGEST to WEAKEST: 1) dipole-dipole; 2) London dispersion; 3) ion-dipole; 4) hydrogen bonding.","a":{"t":"3,4,1,2"},"x":"Also asked in CCWT, where it is played (question 2703)"},
@@ -85,9 +73,8 @@
 {"i":24869,"s":"bio","f":"SA","qt":"bonus","n":18,"q":"The rate limiting step in the Krebs cycle produces alpha-ketoglutarate and CO2 from what molecule?","a":{"t":"ISOCITRATE"},"x":"Also asked in this set, where it is played (question 24829)","pg":9},
 {"i":24870,"s":"ess","f":"MC","qt":"tossup","n":19,"q":"During which of the following months is the Cancer constellation most visible from the Northern hemisphere?","a":{"t":"March","l":"W"},"c":{"W":"March","X":"June","Y":"September","Z":"December"},"x":"Also asked in CCWT, where it is played (question 2737)","pg":10},
 {"i":24872,"s":"math","f":"SA","qt":"bonus","n":19,"q":"Compute e^(0.5iπ).","a":{"t":"i"},"x":"Also asked in CCWT, where it is played (question 2739)","pg":10},
-{"i":24873,"s":"math","f":"SA","qt":"tossup","n":20,"q":"Define a sequence such that a_1 = 20, a_2 = 20, and for all n > 2, a_n = a_(n−1) + a_(n−2). What is a_8?","a":{"t":"420"},"x":"Also asked in this set, where it is played (question 24833)","pg":10}
-]},
-{"rl": "Westview - 4", "r": 4, "u": "https://lebot.djiang.xyz/packets/Random%20Stuff/Westview%20-%204.pdf","q":[
+{"i":24873,"s":"math","f":"SA","qt":"tossup","n":20,"q":"Define a sequence such that a_1 = 20, a_2 = 20, and for all n > 2, a_n = a_(n−1) + a_(n−2). What is a_8?","a":{"t":"420"},"x":"Also asked in this set, where it is played (question 24833)","pg":10}]},
+{"rl":"Westview - 4","r":4,"u":"https://lebot.djiang.xyz/packets/Random%20Stuff/Westview%20-%204.pdf","q":[
 {"i":24874,"s":"phys","f":"SA","qt":"tossup","n":1,"q":"Calculate the equivalent resistance through a system of 2 resistors with resistances of 6 and 12 ohms in parallel.","a":{"t":"4 OHMS"},"x":"Also asked in CCWT, where it is played (question 2701)"},
 {"i":24875,"s":"phys","f":"SA","qt":"bonus","n":1,"q":"A mass of 10 kilograms traveling 3 meters per second east collides perfectly elastically with a mass of 5 kilograms traveling 4 meters per second north. What is the total kinetic energy of the system following the collision, in joules?","a":{"t":"85 J"},"x":"Also asked in CCWT, where it is played (question 2702)"},
 {"i":24876,"s":"chem","f":"SA","qt":"tossup","n":2,"q":"By name or number, order the following 4 intermolecular forces from STRONGEST to WEAKEST: 1) dipole-dipole; 2) London dispersion; 3) ion-dipole; 4) hydrogen bonding.","a":{"t":"3,4,1,2"},"x":"Also asked in CCWT, where it is played (question 2703)"},
@@ -127,9 +114,8 @@
 {"i":24910,"s":"ess","f":"MC","qt":"tossup","n":19,"q":"During which of the following months is the Cancer constellation most visible from the Northern hemisphere?","a":{"t":"March","l":"W"},"c":{"W":"March","X":"June","Y":"September","Z":"December"},"x":"Also asked in CCWT, where it is played (question 2737)","pg":10},
 {"i":24911,"s":"ess","f":"SA","qt":"bonus","n":19,"q":"What mineral is the chief source of chromium?","a":{"t":"CHROMITE","ac":["chromite ore","FeCr2O4"]},"x":"Also asked in CCWT, where it is played (question 2738)","pg":10},
 {"i":24912,"s":"math","f":"SA","qt":"tossup","n":20,"q":"Compute e^(0.5iπ).","a":{"t":"i"},"x":"Also asked in CCWT, where it is played (question 2739)","pg":10},
-{"i":24913,"s":"math","f":"SA","qt":"bonus","n":20,"q":"Compute the area of a cyclic quadrilateral with sides 7, 15, 20, 24, in that order.","a":{"t":"234"},"x":"Also asked in CCWT, where it is played (question 2740)","pg":10}
-]},
-{"rl": "Copy of GideonDanielSean", "r": null, "u": "https://lebot.djiang.xyz/packets/Random%20Stuff/Copy%20of%20GideonDanielSean.pdf","q":[
+{"i":24913,"s":"math","f":"SA","qt":"bonus","n":20,"q":"Compute the area of a cyclic quadrilateral with sides 7, 15, 20, 24, in that order.","a":{"t":"234"},"x":"Also asked in CCWT, where it is played (question 2740)","pg":10}]},
+{"rl":"Copy of GideonDanielSean","r":null,"u":"https://lebot.djiang.xyz/packets/Random%20Stuff/Copy%20of%20GideonDanielSean.pdf","q":[
 {"i":125661,"qt":"tossup","n":2,"s":"ess","f":"MC","q":"What mechanism most likely forms malachite?","c":{"W":"Magmatic Differentiation","X":"Hydrothermal Enrichment","Y":"Placer Deposition","Z":"Secondary Replacement"},"a":{"t":"Secondary Replacement","l":"Z"},"x":"Also asked in CCWT, where it is played (question 2624)"},
 {"i":123518,"qt":"bonus","n":2,"s":"ess","f":"SA","q":"Name all of the following 3 statements concerning hydrothermal enrichment that are true: 1) Sedimentary Exhalative deposits are fluvial; 2) Skarn is formed with calc alkaline fluids; 3) Porphyries are found near Mid ocean ridges.","a":{"t":"2 ONLY"},"x":"Also asked in CCWT, where it is played (question 2625)"},
 {"i":123519,"qt":"tossup","n":4,"s":"math","f":"SA","q":"Given that f(x) = x^3 + x + 1, find the slope of the tangent line of f inverse of x at x = 1.","a":{"t":"1"},"x":"Also asked in CCWT, where it is played (question 2628)","pg":2},
@@ -151,6 +137,5 @@
 {"i":123532,"qt":"bonus","n":18,"s":"chem","f":"MC","q":"Which of the following crown ethers is best for sequestering the Mg^(2+) cation?","c":{"W":"12-crown-4","X":"15-crown-5","Y":"18-crown-6","Z":"21-crown-7"},"a":{"t":"12-crown-4","l":"W"},"x":"Also asked in CCWT, where it is played (question 2657)","pg":9},
 {"i":123533,"qt":"tossup","n":19,"s":"math","f":"SA","q":"What is the remainder when 4^2020 is divided by 3?","a":{"t":"1"},"x":"Also asked in CCWT, where it is played (question 2658)","pg":9},
 {"i":125665,"qt":"bonus","n":19,"s":"math","f":"MC","q":"Which of the following powers of 10 is closest to 4^300?","c":{"W":"175","X":"180","Y":"185","Z":"190"},"a":{"t":"180","l":"X"},"x":"Also asked in CCWT, where it is played (question 2659)","pg":9},
-{"i":24502,"s":"chem","f":"MC","qt":"bonus","n":null,"q":"Which of the following is used to remove the BOC protecting group from amines?","a":{"t":"Trifluoroacetic acid","l":"Z"},"c":{"W":"Carbamic acid","X":"Methanimidic acid","Y":"Tetra-n-butylammonium fluoride","Z":"Trifluoroacetic acid"},"x":"Also asked in CCWT, where it is played (question 2661)","pg":10}
-]}
+{"i":24502,"s":"chem","f":"MC","qt":"bonus","n":null,"q":"Which of the following is used to remove the BOC protecting group from amines?","a":{"t":"Trifluoroacetic acid","l":"Z"},"c":{"W":"Carbamic acid","X":"Methanimidic acid","Y":"Tetra-n-butylammonium fluoride","Z":"Trifluoroacetic acid"},"x":"Also asked in CCWT, where it is played (question 2661)","pg":10}]}
 ]

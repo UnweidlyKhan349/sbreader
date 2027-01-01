@@ -376,22 +376,33 @@ test('shuffle keeps every question once and leaves the list alone', () => {
   assert.deepStrictEqual(SBData.shuffle([]), []);
 });
 
-test('a practice set holds no word-for-word copy of a tournament question or of another practice-set question', () => {
-  const { questions, meta } = loadCorpus();
-  const practice = new Set(meta.tournaments.filter((t) => t.kind === 'practice').map((t) => t.slug));
-  assert.ok(practice.size >= 10);
-  // Case, spacing and punctuation aside; never a math sign or a number; choices included.
-  const key = (q) => (q.question + ' | ' + ['W', 'X', 'Y', 'Z'].map((L) => (q.choices || {})[L] || '').join(' | ')).toLowerCase()
-    .replace(/[\u2212\u2013]/g, '-').replace(/[^a-z0-9+\-=<>^/*.%\u221a\u03c0 ]+/g, ' ').replace(/\s+/g, ' ').trim();
-  const seen = new Map();
-  for (const q of questions) { const k = key(q); if (k.length < 20) continue; if (!seen.has(k)) seen.set(k, []); seen.get(k).push(q); }
-  const copies = [];
-  for (const g of seen.values()) {
-    if (g.length < 2) continue;
-    const inPractice = g.filter((q) => practice.has(q.tSlug));
-    if (inPractice.length && (inPractice.length < g.length || inPractice.length > 1)) copies.push(g.map((q) => q.id));
+test('a copy is left out only with its whole packet, or when one question was read twice', () => {
+  // (the owner's rule, December 31, 2026; README, Inclusion and duplicate policy, 4 and 5)
+  const fs = require('fs');
+  const path = require('path');
+  const dir = path.join(__dirname, '..', 'data');
+  const read = (d, f) => (fs.existsSync(path.join(dir, d, f)) ? JSON.parse(fs.readFileSync(path.join(dir, d, f), 'utf8')) : []);
+  const packetOf = new Map(); // question id -> its packet's { size, copies }
+  const left = [];
+  for (const f of fs.readdirSync(path.join(dir, 'removed'))) {
+    const packets = {};
+    for (const p of [...read('bank', f), ...read('removed', f)]) {
+      const name = p.rl || p.r;
+      const at = packets[name] = packets[name] || { size: 0, copies: 0 };
+      for (const q of p.q) {
+        at.size++;
+        packetOf.set(q.i, at);
+        const other = /^Also asked in (.*?), where it is played \(question (\d+)\)/.exec(q.x || '');
+        if (/^Also asked/.test(q.x || '')) at.copies++;
+        if (other && other[1] !== 'this set' && other[1] !== meta.tournaments.find((t) => t.slug + '.json' === f).name) left.push([q, name, f, +other[2]]);
+      }
+    }
   }
-  assert.deepStrictEqual(copies.slice(0, 10), []);
+  // Most of its packet is copies, or most of the packet it is played in (the
+  // same packet, posted twice: DAST1 and DAST 2 share theirs out).
+  const copied = (at) => at && at.copies * 2 >= at.size;
+  const lone = left.filter(([q, , , kept]) => !copied(packetOf.get(q.i)) && !copied(packetOf.get(kept))).map(([q, name, f]) => `${f} ${name} ${q.i}: ${q.x}`);
+  assert.deepStrictEqual(lone, []);
 });
 
 test('frequency lists count a plural with its singular and show a spelling that is not all capitals', () => {

@@ -59,9 +59,9 @@
 {"i":15064,"m":22},
 {"i":15065,"m":23,"set":{"q":"Jeff is rolling an object that weighs 100 kilograms and has a radius of 0.1 meters down a 30 degrees ramp of a one meter height. Which of the following is closest to the moment of inertia of the object if it reaches a speed of 4 meters per second at the bottom of the ramp?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15066,"m":24,"set":{"a.ax":["0 volts","0 v"]}},
-{"i":15067,"m":25,"set":{"a.t":"3","a.ac":["3 times Z","3Z","3*Z"]}},
+{"i":15067,"m":25},
 {"i":15068,"m":26,"set":{"c.Z":"While usually thought of as a linear process, gene transfer is surprisingly frequent between unrelated species","a.t":"While usually thought of as a linear process, gene transfer is surprisingly frequent between unrelated species"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":15069,"m":27,"set":{"a.t":"1 and 2"}},
+{"i":15069,"m":27},
 {"i":15070,"m":28,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15071,"m":29,"set":{"a.t":"Nitroethene","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15072,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -131,12 +131,12 @@
 {"i":15139,"m":6},
 {"i":15141,"m":8},
 {"i":15142,"m":9,"set":{"q":"By name or number, rank the following four compounds by increasing rate of nucleophilic aromatic substitution: 1) 2-fluoronitrobenzene 2) 2-chloronitrobenzene 3) 2-bromonitrobenzene 4) 2-iodonitrobenzene","a.t":"4,3,2,1"}},
-{"i":15143,"m":10,"set":{"s":"bio","q":"Researchers at the Weng Lab at MIT have recently discovered the halogenase enzyme that helps make acutumine and requires a ferrous cofactor. What inorganic ion acts as a cofactor for hexokinase by stabilizing the negative phosphate groups on ATP?","a.t":"Mg^(2+)","a.ax":["Magnesium"]}},
+{"i":15143,"m":10,"set":{"s":"bio","a.t":"Mg^(2+)","a.ax":["Magnesium"]}},
 {"i":15144,"m":11,"set":{"s":"bio"}},
 {"i":15145,"m":12,"set":{"q":"A proton-NMR spectrum of N,N-dimethylformamide is taken at cryogenic temperatures. How many distinct signals are expected for this NMR spectrum?"}},
 {"i":15146,"m":13,"set":{"q":"An IR spectrometer can resolve peaks to 0.1 wavenumber. Which of the following is closest to the shortest time scale of processes which the IR spectrometer can resolve in seconds?","c.W":"10^-7","c.X":"10^-9","c.Y":"10^-11","c.Z":"10^-13","a.t":"10^-11"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15149,"m":16,"set":{"s":"phys","q":"Researchers at MIT’s Plasma Science and Fusion Center are currently investigating the existence of exotic mesons. What is the name given to the proposed class of exotic mesons that consist of no valence quarks but interact with one another through the strong force?","a.ax":["gluon ball"]}},
-{"i":15150,"m":17,"set":{"s":"phys","q":"MIT physicists have cooled and trapped a gas of potassium atoms to form an ultracold Bose-Einstein condensate. By name or number, identify all of the following three neutral isotopes of potassium which could theoretically form this state: 1) Potassium-39 2) Potassium-40 3) Potassium-41","a.ax":["ALL BUT 2","39 and 41"]},"del":["a.ac"]},
+{"i":15150,"m":17,"set":{"s":"phys","q":"MIT physicists have cooled and trapped a gas of potassium atoms to form an ultracold condensate. By name or number, identify all of the following three neutral isotopes of potassium which could theoretically form this state: 1) Potassium-39 2) Potassium-40 3) Potassium-41","a.ax":["ALL BUT 2","39 and 41"]},"del":["a.ac"]},
 {"i":15151,"m":18,"set":{"q":"Which of the following statements explains why superior mirages are more prevalent over water bodies or icy surfaces?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15152,"m":19},
 {"i":15153,"m":20,"set":{"q":"By name or number, identify all of the following four blood cells that are derived from myeloid stem cells: 1) Erythrocytes 2) Platelets 3) B cells 4) Neutrophils","a.t":"1,2,4"}},
@@ -158,10 +158,10 @@
 {"i":15171,"m":38,"set":{"c.W":"√(5x^2 + 7x)","c.X":"√(5x^2/2 + 7x)","c.Y":"√(10x^2 + 14x)","c.Z":"√(5x^2 + 14x)","a.t":"√(5x^2 + 14x)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15172,"m":39,"set":{"a.t":"−20"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15173,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":15175,"m":42,"set":{"q":"Which of the following gymnosperms has traditionally been considered the closest relative to angiosperms?","c.W":"Cycadophyta","c.X":"Coniferophyta","c.Y":"Ginkgophyta","c.Z":"Gnetophyta"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":15175,"m":42,"set":{"q":"Which of the following gymnosperms (JIM-no-sperm) is the closest relative to angiosperms","c.W":"Cycadophyta","c.X":"Coniferophyta","c.Y":"Ginkgophyta","c.Z":"Gnetophyta"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15176,"m":43,"set":{"q":"By name or number, identify all of the following four groups that undergo spiral cleavage during development: 1) Echinodermata 2) Mollusca 3) Annelida 4) Nematoda"},"del":["a.ac"]},
 {"i":15177,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":15178,"m":45,"set":{"q":"The Hubble Space Telescope originally suffered from which of the following distortions due to its overly flat mirror?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":15178,"m":45,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":15179,"m":0},
 {"i":15180,"m":1},
@@ -246,7 +246,7 @@
 {"i":15264,"m":40,"set":{"a.ax":["Ea","activation energy barrier","E_A","activation energy (Ea)"]}},
 {"i":15265,"m":41},
 {"i":15266,"m":42},
-{"i":15267,"m":43,"set":{"a.t":"1/8"},"del":["a.ac"]},
+{"i":15267,"m":43,"set":{"q":"Alberto’s only sister, Alberta, is deciding whether or not to start a family. Her fiancé, Daniel, is a fellow victim of Albertism, an X-linked recessive disease. Given that Alberta is unaffected and that Albertism is not fatal for developing humans, what is the probability that if they have a child that it will be a daughter with Albertism?","a.t":"1/8"},"del":["a.ac"]},
 {"i":15268,"m":44,"set":{"q":"An object’s position changes with time according to the equation x(t) = 2 t^3 − 6 t^2 + 4 t + 6. At what times does the object experience no acceleration?","a.ax":["1 second","t equals 1"]}},
 {"i":15269,"m":45}],
 [
@@ -279,7 +279,7 @@
 {"i":15300,"m":30,"set":{"q":"By name or number, rank the following four elements by increasing melting point of their standard state: 1) Carbon 2) Argon 3) Iron 4) Bromine","a.t":"2,4,3,1"}},
 {"i":15302,"m":32,"set":{"s":"chem","q":"Researchers in the Solomon group at MIT are studying the healing of the Antarctic ozone hole, which was caused mainly by chlorofluorocarbons and other ozone-depleting substances. In the structure of the ozone molecule, what is the hybridization of the central oxygen atom?","a.t":"sp^2"}},
 {"i":15303,"m":33,"set":{"s":"chem","q":"Researchers in the Swager group at MIT have developed a chemiresistive sensor that exhibits selectivity for methane over heavier hydrocarbons like benzene and toluene. To two significant figures and in kelvin, at what temperature is the effusion rate of toluene equal to the effusion rate of methane at 400 kelvin?"}},
-{"i":15304,"m":34,"set":{"q":"How many sister chromatids are in a single human cell during the G2 phase of the cell cycle?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":15304,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15305,"m":35},
 {"i":15306,"m":36,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15307,"m":37,"set":{"a.ax":["SZE"]}},
@@ -377,7 +377,7 @@
 {"i":15402,"m":40,"set":{"q":"If a ⋆ b = a^2 b + ab^2, what is the value of 10 ⋆ 11?","pg":15},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15405,"m":43},
 {"i":15406,"m":44,"set":{"a.ax":["paramagnetic","paramagnetic behavior"]}},
-{"i":15407,"m":45,"set":{"q":"At a pressure of 40 atmospheres, methane hydrates decompose above 4 degrees celsius. Identify the sign of each of the following three quantities for the formation of methane hydrates at 40 atmospheres and 0 degrees celsius as positive, negative, or zero: 1) Δ H 2) Δ S 3) Δ G","a.ax":["all negative"]}}],
+{"i":15407,"m":45,"set":{"q":"At atmospheric pressure, methane hydrates decompose above 4 degrees celsius. Identify the sign of each of the following three quantities for the formation of methane hydrates at STP as positive, negative, or zero: 1) Δ H 2) Δ S 3) Δ G","a.ax":["all negative"]}}],
 [
 {"i":15408,"m":0,"set":{"q":"The bacteria causing botulism and tetanus belong to what genus?"}},
 {"i":15409,"m":1,"set":{"q":"By name or number, identify all of the following four plant phyla that are NOT vascular plants: 1) Cycadophyta 2) Angiosperms 3) Bryophyta 4) Hepatophyta"}},
@@ -464,7 +464,7 @@
 {"i":15494,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15495,"m":41,"set":{"q":"In a population of humans in Hardy-Weinberg equilibrium, red-green colorblindness is found in 40% of the men. What percent of women in this population are red-green colorblind?"}},
 {"i":15496,"m":42,"set":{"c.X":"Chandrasekhar limit"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":15497,"m":43,"set":{"q":"Which of the following could be associated with a short gamma-ray burst?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":15497,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15498,"m":44,"set":{"c.Z":"The reaction proceeds through a radical mechanism rather than an ionic mechanism","a.t":"The reaction proceeds through a radical mechanism rather than an ionic mechanism"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15499,"m":45,"set":{"q":"A standard galvanic cell is constructed based on the reaction 3 Cu^(2+) + 2 Al → 3 Cu + 2 Al^(3+), with KCl in the salt bridge. By name or number, identify all of the following three changes that would increase the cell potential: 1) Addition of sodium hydroxide solution to the aluminum half-cell 2) Replacing KCl with K2SO4 in the salt bridge 3) Addition of distilled water to double the volume in both half-cells"}}],
 [
@@ -565,7 +565,7 @@
 [
 {"i":15598,"m":1},
 {"i":15599,"m":2,"set":{"a.ax":["4th","fourth","fourth power"]}},
-{"i":15600,"m":3,"set":{"a.t":"Cl-"}},
+{"i":15600,"m":3,"set":{"a.t":"Cl-","a.ac":["Chloride"]}},
 {"i":15601,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":15602,"m":0,"set":{"c.Y":"Homogeneous catalyst","c.Z":"Heterogeneous catalyst"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -613,7 +613,7 @@
 [
 {"i":51629,"m":2,"set":{"f":"SA","q":"By name or number, identify all of the following three molecules that contribute to the heavily reducing environment of the cytosol of animal cells: 1) Glutathione 2) NADPH 3) NAD+"}}],
 [
-{"i":51630,"m":27,"set":{"f":"SA","a.t":"2, 3, 1"}}],
+{"i":51630,"m":27,"set":{"f":"SA"}}],
 [
 {"i":51631,"m":0,"set":{"f":"SA","a.ax":["sodium methanoate","hcoona"]}}],
 [
@@ -622,7 +622,7 @@
 {"i":51633,"m":0,"set":{"f":"SA","q":"By name or number, identify all of the following three homonuclear diatomic species that have a higher ionization energy than their neutral parent atom: 1) He2 2) N2 3) F2"}}],
 [
 {"i":69127,"m":3,"set":{"q":"If log_2 log_3 log_4 x = 0, then what is the value of x?"}},
-{"i":69128,"m":4,"set":{"s":"bio","q":"The Gehring Lab at MIT is studying gene imprinting in the endosperm, a plant structure that typically has which of the following polyploidys?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":69128,"m":4,"set":{"s":"bio","q":"The Gehring Lab at MIT is studying gene imprinting in the endosperm, a plant structure that typically has which of the following ploidies?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69129,"m":6,"set":{"q":"Which of the following interactions found in the tertiary structure of proteins is the strongest?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69130,"m":11,"set":{"q":"Two cylinders are similar with a 1 to 2 ratio; the dimensions of one cylinder are exactly twice the dimensions of the other. Anka pours the same amount of water into each cylinder, and neither overflows. What is the ratio of the water pressure at the bottom of the larger cylinder to the water pressure at the bottom of the smaller cylinder?"}},
 {"i":69133,"m":21},
@@ -648,7 +648,7 @@
 [
 {"i":69153,"m":41}],
 [
-{"i":69156,"m":2,"set":{"s":"bio","q":"The Boyer Lab at MIT also uses hiPSC-directed differentiation strategies in modeling the human heart. They were able to replicate a congenital condition in which the right and left atria are connected via what hole?"}},
+{"i":69156,"m":2,"set":{"s":"bio","q":"The Boyer Lab at MIT also uses hiPSC-directed differentiation strategies in modeling the human heart. They were able to replicate a fetal disorder in which the right and left atria are connected via what hole?"}},
 {"i":69160,"m":13,"set":{"q":"What is the sum of all integer values of x such that x^3 + 8 is the square of a prime?"}},
 {"i":69165,"m":43,"set":{"q":"Water has a surface tension of approximately 10^(−2) newtons per meter. The Eotvos number is a dimensionless quantity characterizing the ratio of the significance of gravity to that of surface tension in a specific situation, and surface tension appears in the formula raised to the −1. To the nearest power of 10, what is the Eotvos number of a spherical water droplet near the surface of Earth with a radius of 1 millimeter?"},"del":["a.ac"]},
 {"i":69166,"m":12},
@@ -689,7 +689,7 @@
 [
 {"i":69210,"m":4,"set":{"q":"At which of the following x-values is the curvature of the parabola y = x^2 − 2x + 3 the greatest?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":69212,"m":3,"set":{"q":"Evidence that charophyte algaes are the closest living relatives of land plants comes from the fact that both share rosetteshaped structures of certain enzymes. These enzymes synthesize what compound?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":69212,"m":3,"set":{"q":"Evidence that charophyte algae are the closest living relatives of land plants comes from the fact that both share rosetteshaped structures of certain enzymes. These enzymes synthesize what compound?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":69215,"m":4,"set":{"q":"What is the eccentricity of the conic with equation y = x^2 − 25?"}}],
 [

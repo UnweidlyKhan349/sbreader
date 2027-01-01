@@ -1454,3 +1454,25 @@ test('one extreme to the other is an order, whatever the verb', () => {
     assert.ok(!isCorrect(key, wrong, { question }), `${wrong} for ${key}`);
   }
 });
+
+// The owner's rule (January 1, 2027): on a short answer, a dash or an
+// apostrophe left out is right and a misspelling is Close.
+test('short answer: a dash or an apostrophe left out is right, a misspelling is Close', () => {
+  const verdict = (key, typed, extra) => { const r = grade(key, typed, extra); return r.correct ? 'right' : r.close ? 'close' : 'wrong'; };
+  for (const [key, typed] of [
+    ["SNELL'S LAW", 'snells law'], ['STOKES’ THEOREM', 'stokes theorem'], ["3' END", '3 end'],
+    ['Herbig–Haro objects', 'herbigharo objects'], ['Herbig–Haro objects', 'herbig haro objects'],
+    ['IRÈNE JOLIOT-CURIE', 'irene joliotcurie'], ['2-BUTENE', '2butene'], ['2-BUTENE', '2 butene'],
+    ['2-METHYLBUT-2-ENE', '2methylbut2ene'], ['Fe-56', 'fe56'], ['Fe-56', 'Fe 56'], ['He-4 and Na-23', 'he4 and na23'],
+    ['1) X-RAY; 2) WHIM', '1) xray; 2) whim'], ['SLOPE = 2; y-INTERCEPT = 5', 'slope = 2; yintercept = 5'],
+  ]) assert.strictEqual(verdict(key, typed), 'right', `${typed} for ${key}`);
+  // a minus sign, or a prime that means something else, still counts
+  for (const [key, typed] of [['(4-pi)/4', '(4 pi)/4'], ['(x+y)(x^2-xy+y^2)', '(x+y)(x^2 xy+y^2)'], ["f'(x) = 2x", 'f(x) = 2x'], ["D'' layer", 'd layer'], ['-5', '5'], ['1-3', '13']]) {
+    assert.notStrictEqual(verdict(key, typed), 'right', `${typed} for ${key}`);
+  }
+  for (const [key, typed] of [['CLIMATE', 'climite'], ['ISOTOPES', 'isotopis'], ['MITOCHONDRIA', 'mitocondria'], ['GNEISS', 'gneisss'], ['CALCAREOUS OOZE', 'calcareou ooze'], ['ALBATROSS', 'albatros']]) {
+    assert.strictEqual(verdict(key, typed), 'close', `${typed} for ${key}`);
+  }
+  assert.strictEqual(verdict('SULFATE', 'sulfite'), 'wrong');
+  assert.strictEqual(verdict('MITOSIS', 'mitoses'), 'right');
+});

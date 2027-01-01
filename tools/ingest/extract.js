@@ -10,6 +10,8 @@
    - .odt: its paragraphs. .pptx: each slide's text.
    - Plain text (.txt, .round, .md): as is.
    - Old binary .doc (Word 97-2003): its text, read by lib/doc.js.
+   - Microsoft Works (.wps): its text, through LibreOffice.
+   - A saved email (.mail): its text and its attached files' text.
    Anything else is listed as unsupported.
 
      node tools/ingest/extract.js [--refresh] */
@@ -18,7 +20,9 @@ const path = require('path');
 const { execFileSync } = require('child_process');
 const { RAW, TEXT, WORK, writeJson } = require('./lib/common');
 const { readZip } = require('./lib/zip');
+const os = require('os');
 const { docText } = require('./lib/doc');
+const { isMail, mailText } = require('./lib/mail');
 
 const decode = (s) => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'")
   .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&amp;/g, '&');
@@ -49,12 +53,22 @@ function pptxText(zip) {
   return slides.map((n) => decode(zip.text(n).replace(/<\/a:p>/g, '\n').replace(/<[^>]+>/g, ''))).join('\n\f\n');
 }
 
+// Works files (.wps) and the like, through LibreOffice where it's installed.
+function office(buf) {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sb-office-'));
+  try {
+    fs.writeFileSync(path.join(dir, 'f.wps'), buf);
+    execFileSync('soffice', ['--headless', '--convert-to', 'txt:Text', '--outdir', dir, path.join(dir, 'f.wps')], { stdio: 'ignore', timeout: 90000 });
+    return { text: fs.readFileSync(path.join(dir, 'f.txt'), 'utf8').replace(/^\uFEFF/, '') };
+  } catch (e) { return null; } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+}
+
 // -> { text } or { unsupported: reason }
 function extract(file) {
-  const buf = fs.readFileSync(file);
+  const buf = Buffer.isBuffer(file) ? file : fs.readFileSync(file);
   const head = buf.subarray(0, 8);
   if (head.toString('latin1', 0, 5) === '%PDF-') {
-    return { text: execFileSync('pdftotext', ['-raw', '-enc', 'UTF-8', file, '-'], { maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore'] }).toString('utf8') };
+    return { text: execFileSync('pdftotext', ['-raw', '-enc', 'UTF-8', Buffer.isBuffer(file) ? '-' : file, '-'], { maxBuffer: 1 << 28, stdio: ['pipe', 'pipe', 'ignore'], input: Buffer.isBuffer(file) ? file : '' }).toString('utf8') };
   }
   if (head.readUInt32LE(0) === 0x04034b50) {
     const zip = readZip(buf);
@@ -64,8 +78,9 @@ function extract(file) {
     return { unsupported: 'zip that is not a document' };
   }
   if (head.toString('hex') === 'd0cf11e0a1b11ae1') {
-    try { return { text: docText(buf) }; } catch (e) { return { unsupported: `old binary Office file (${e.message})` }; }
+    try { return { text: docText(buf) }; } catch (e) { return office(buf) || { unsupported: `old binary Office file (${e.message})` }; }
   }
+  if (isMail(buf)) return { text: mailText(buf, (b) => { try { return extract(b).text || null; } catch (e) { return null; } }) };
   const text = buf.toString('utf8');
   if (/<html|<!doctype html/i.test(text.slice(0, 500))) return { unsupported: 'a web page, not the file' };
   if (/\u0000/.test(text.slice(0, 2000))) return { unsupported: 'binary file of unknown type' };

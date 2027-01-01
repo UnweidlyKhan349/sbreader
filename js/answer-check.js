@@ -1292,6 +1292,7 @@
     ['ATE', 'ITE'], ['IDE', 'ATE'], ['IDE', 'ITE'], ['OUS', 'IC'],
   ];
   // Prefixes that negate the word they're on: AEROBIC/ANAEROBIC, BIOTIC/ABIOTIC.
+  const SALT_RE = /(?:SUL(?:F|PH)|NITR|PHOSPH|CHLOR|BROM|IOD|CHROM|SELEN|TELLUR|ARSEN|ANTIMON|MANGAN|FERR|SILIC|TITAN|TUNGST|URAN|STANN|PLUMB|ALUMIN|VANAD|CARBON|THION|BOR)[AI]TES?$/;
   const NEGATING_PREFIXES = ['A', 'AN', 'UN', 'NON', 'IN', 'IM', 'IR', 'IL', 'DIS', 'DE', 'ANTI'];
   function swapsTo(a, b, from, to) {
     for (let i = a.indexOf(from); i !== -1; i = a.indexOf(from, i + 1)) {
@@ -1301,6 +1302,8 @@
   }
   function contrastingWords(a, b) {
     for (const [x, y] of CONTRAST_SWAPS) {
+      // (only a salt or an ion has an -ate and an -ite: "climite" is a slip)
+      if (x === 'ATE' && y === 'ITE' && !SALT_RE.test(a)) continue;
       if (swapsTo(a, b, x, y) || swapsTo(a, b, y, x)) return true;
     }
     return NEGATING_PREFIXES.some((p) => a === p + b || b === p + a);
@@ -1317,6 +1320,9 @@
   // "test" "testes" (all passed until December 23, 2026).
   const GREEK_ON_RE = /(?:HEDR|CHONDRI|GANGLI|HELI|CRITERI|PHENOMEN|TAX|ARCHAE|ZO|AUTOMAT)$/;
   const TAKES_ES_RE = /(?:S|X|Z|CH|SH|O)$/;
+  // ...and only these are -IS one and -ES many: "axes", "mitoses", "testes",
+  // while "isotopis" is a slip of ISOTOPES.
+  const IS_NOUN_RE = /(?:[SXV]|TEST|GLOTT|PEN|DERM|IR|AMANUENS)$/;
   function inflectionOnly(a, b) {
     if (NOT_PLURALS.test(a) && NOT_PLURALS.test(b)) return false;
     let i = 0;
@@ -1325,7 +1331,9 @@
     const stem = a.slice(0, i), ta = a.slice(i), tb = b.slice(i);
     return INFLECTION_PAIRS.some(([x, y]) => ((ta === x && tb === y) || (ta === y && tb === x))
       && (x !== 'ON' || GREEK_ON_RE.test(stem))
-      && (y !== 'ES' || x === 'IS' || TAKES_ES_RE.test(stem) || (x === 'S' && /NTH$/.test(stem))));
+      // ("gneisss", "albatros", "calcareou": a slip, not a plural)
+      && !(((x === '' && y === 'S') || (x === 'S' && y === '')) && /(?:S|OU)$/.test(stem))
+      && (y !== 'ES' || (x === 'IS' && IS_NOUN_RE.test(stem)) || TAKES_ES_RE.test(stem) || (x === 'S' && /NTH$/.test(stem))));
   }
 
   // One word written two ways: a possessive counts with or without its
@@ -3784,6 +3792,50 @@
       askedWords = outerAsked;
     }
   }
+  // A dash or an apostrophe left out is right on a short answer (the owner's
+  // rule, January 1, 2027), whether a space took the dash's place or the words
+  // ran together: "herbigharo objects", "2butene", "Fe 56", "3 end" for 3'
+  // END. The typed answer is graded again with the key's own marks put back.
+  // Only a hyphen in a name: never a minus sign ("(4-pi)/4", "ms-1") or a
+  // prime that means something else ("f'(x)", "D'' layer").
+  const MARK_MATH_RE = /^(?:ln|log|sin|cos|tan|sec|csc|cot|sinh|cosh|tanh|exp|sqrt|pi|arc\w+)/i;
+  const MARK_UNIT_RE = /^(?:m|s|cm|mm|nm|km|kg|ms|mol|min|hr|yr|sec)$/i;
+  const reEscape = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  function withKeyMarks(answer, typed) {
+    const plain = (x) => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘′]/g, "'").replace(/[‐‑–]/g, '-');
+    let out = plain(typed);
+    const start = out;
+    for (const key of [answer.text, ...(answer.accept || [])]) {
+      const k = plain(key);
+      if (!/[-']/.test(k)) continue;
+      {
+        // (in an equation or a product a short one is a minus sign: "x^2-xy")
+        const math = /[=^*√]|\)\s*\//.test(k);
+        for (const m of k.match(/(?:[A-Za-z]+|\d+)(?:-(?:[A-Za-z]+|\d+))+/g) || []) {
+          const parts = m.split('-');
+          const name = parts.every((x, i) => {
+            if (!i) return true;
+            const y = parts[i - 1];
+            if (MARK_MATH_RE.test(x) && x.length < 5) return false;
+            if (/^\d/.test(x)) return /^[A-Za-z]{2,}$/.test(y) && !MARK_UNIT_RE.test(y);
+            return x.length >= 2 || /^[A-Za-z]{2,}$/.test(y);
+          }) && parts.some((x) => /^[A-Za-z]{2,}$/.test(x) && !MARK_MATH_RE.test(x + '$'));
+          if (math && !parts.some((x) => /^[A-Za-z]{3,}$/.test(x) && !(MARK_MATH_RE.test(x) && x.length < 5))) continue;
+          if (!name) continue;
+          const edge = /^\d/.test(m) ? '(^|[^\\d.])' : '(^|[^A-Za-z])';
+          const end = /\d$/.test(m) ? '(?!\\d)' : '(?![A-Za-z])';
+          out = out.replace(new RegExp(edge + parts.map(reEscape).join('\\s*-?\\s*') + end, 'gi'), (w, before) => before + m);
+        }
+      }
+      // the ends of a strand, and a primed place in a compound's name
+      if (/[A-Za-z]{2}/.test(k) && !/=/.test(k)) {
+        for (const m of k.match(/\b[2-5]'(?=\s*(?:-|,\s*\d|end\b|tail\b|cap\b|[ACGTU]{3}|$))/gi) || []) {
+          out = out.replace(new RegExp(`(^|[^\\d.])${m[0]}(?![\\d'.])(?=\\s*(?:-|,\\s*\\d|end\\b|tail\\b|cap\\b|[ACGTU]{3}|$))`, 'gi'), `$1${m}`);
+        }
+      }
+    }
+    return out === start ? null : out;
+  }
   function checkAnswerOuter(question, userInput) {
     if (question && question.answer && (question.answer.accept || []).some(isNote)) {
       const a = question.answer;
@@ -4927,6 +4979,15 @@
     return out;
   }
   function checkAnswer(question, userInput) {
+    const r = checkAnswerUnmarked(question, userInput);
+    if (r.correct || r.rejected || r.empty || !question || !question.answer || !question.answer.text || question.format === 'MC') return r;
+    // (a dash or an apostrophe left out: see withKeyMarks)
+    const typed = String(userInput == null ? '' : userInput);
+    const marked = typed.length > MAX_ANSWER_LENGTH ? null : withKeyMarks(question.answer, typed);
+    const again = marked && checkAnswerUnmarked(question, marked);
+    return again && again.correct ? again : r;
+  }
+  function checkAnswerUnmarked(question, userInput) {
     // (a question mark, as if asking the moderator)
     if (typeof userInput === 'string') userInput = userInput.replace(/(\S)\s*\?+\s*$/, '$1').replace(/^\s*\$\s*([-−–])\s*(?=[\d.])/, '$1$');
     // ("1" for type 1a)

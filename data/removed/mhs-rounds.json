@@ -1,5 +1,6 @@
 [
-{"rl": "Copy of MHS Set 2 Round 14", "r": 14, "u": "https://lebot.djiang.xyz/packets/MHS%20Rounds/Copy%20of%20MHS%20Set%202%20Round%2014.pdf","q":[
-{"i":13288,"s":"chem","f":"SA","qt":"bonus","n":14,"q":"I’m too lazy to think of another question, so uh, tell the person next to you that you love them and then pass go for 10 points.","a":{"t":"NEG 5"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":7}
-]}
+{"rl":"Copy of MHS Set 2 Round 14","r":14,"u":"https://lebot.djiang.xyz/packets/MHS%20Rounds/Copy%20of%20MHS%20Set%202%20Round%2014.pdf","q":[
+{"i":13288,"s":"chem","f":"SA","qt":"bonus","n":14,"q":"I’m too lazy to think of another question, so uh, tell the person next to you that you love them and then pass go for 10 points.","a":{"t":"NEG 5"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":7}]},
+{"rl":"Copy of Extra Questions","r":null,"u":"https://lebot.djiang.xyz/packets/MHS%20Rounds/Copy%20of%20Extra%20Questions.pdf","q":[
+{"i":128832,"s":"chem","f":"MC","qt":"bonus","n":8,"q":"Which of the following statements is NOT true regarding acid-catalyzed hydration reaction of alkenes?","pg":3,"c":{"W":"It is a syn addition","X":"An alcohol will be produced","Y":"Water acts as the electrophile","Z":"The product will be optically active"},"a":{"t":"It is a syn addition","l":"W"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer"}]}
 ]

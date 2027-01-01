@@ -44,13 +44,13 @@
 [
 {"i":95042,"m":0,"set":{"n":2}}],
 [
-{"i":95043,"m":0,"set":{"n":3,"a.t":"48.0 A","a.ax":["48 A","48","48.0"],"a.rj":["48 mA"]}}],
+{"i":95043,"m":0,"set":{"n":3,"a.t":"48.0 A","a.rj":["48 mA"],"a.ax":["48 A","48","48.0"]}}],
 [
 {"i":95044,"m":0,"set":{"n":4,"a.ax":["avalanche, zener, silicon, germanium"]}}],
 [
 {"i":95045,"m":0,"set":{"n":5}}],
 [
-{"i":95046,"m":0,"set":{"n":6,"q":"Gas lamp mantles contain what actinide?"},"sub":{"a":["t","l"]}}],
+{"i":95046,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
 {"i":95047,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
 [
@@ -116,9 +116,9 @@
 [
 {"i":95074,"m":0,"set":{"n":4,"a.ax":["BIOFILMS"]}}],
 [
-{"i":95075,"m":0,"set":{"n":5,"q":"How much heat is needed to heat 10 grams of pure water from 30 degrees Celsius to 40 degrees Celsius?","a.t":"100 CALORIES","a.ax":["419 JOULES","418.4 J"]}}],
+{"i":95075,"m":0,"set":{"n":5,"a.t":"100 CALORIES","a.ax":["419 JOULES","418.4 J"]}}],
 [
-{"i":95076,"m":0,"set":{"n":6,"q":"About how long does it take for the moon to rotate about its axis?"},"sub":{"a":["t","l"]}}],
+{"i":95076,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
 {"i":95077,"m":0,"set":{"n":7,"c.Y":"Ganymede"},"sub":{"a":["t","l"]}}],
 [
@@ -158,7 +158,7 @@
 [
 {"i":95093,"m":0,"set":{"n":4}}],
 [
-{"i":95094,"m":0,"set":{"n":5,"a.ax":["dauer larvae"]},"sub":{"a":["t","ax","rj"]}}],
+{"i":95094,"m":0,"set":{"n":5,"a.ax":["dauer larvae"]}}],
 [
 {"i":95095,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
@@ -185,6 +185,10 @@
 {"i":95103,"m":0,"set":{"n":10,"a.t":"CHASLES' THEOREM","a.ac":["CHASLES'S THEOREM"],"a.ax":["mozzi-chasles theorem"]}}],
 [
 {"i":95104,"m":0,"set":{"n":11,"a.t":"UNITED STATES","a.ac":["USA"],"a.ax":["US","United States of America","America"]}}],
+[
+{"i":96119,"m":0,"set":{"n":7,"a.t":"CHOLESTEROL"}}],
+[
+{"i":96120,"m":0,"set":{"n":8,"a.t":"RIBOFLAVIN","a.ac":["VITAMIN B2"],"a.ax":["B2"]}}],
 [
 {"i":95105,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
@@ -226,7 +230,7 @@
 [
 {"i":95125,"m":0,"set":{"n":9,"a.t":"BOTH NEGATIVE","a.ac":["ENTHALPY IS NEGATIVE AND ENTROPY IS NEGATIVE"],"a.ax":["negative and negative","both are negative"]}}],
 [
-{"i":95126,"m":0,"set":{"n":10,"q":"What is the derivative with respect to x of ln(sin(x))? Give your answer in simplest form.","a.t":"cot(x)","a.ac":["cot x"],"a.ax":["cos(x)/sin(x)"],"a.rj":["-cot(x)"]}}],
+{"i":95126,"m":0,"set":{"n":10,"q":"What is the derivative with respect to x of ln(sin(x))? Give your answer in simplest form.","a.t":"cot(x)","a.ac":["cot x"],"a.rj":["-cot(x)"],"a.ax":["cos(x)/sin(x)"]}}],
 [
 {"i":95127,"m":0,"set":{"n":11,"q":"Find an expression for the integral from -a to a for any real number a of sin(x) + 2."}}],
 [
@@ -288,7 +292,7 @@
 [
 {"i":95156,"m":0,"set":{"n":7}}],
 [
-{"i":96122,"m":0,"set":{"n":8,"q":"In solar masses and to the nearest tenth, what is the Chandrasekhar limit?","a.ax":["1.4 SOLAR MASSES"]}}],
+{"i":96122,"m":0,"set":{"n":8,"a.ax":["1.4 SOLAR MASSES"]}}],
 [
 {"i":95157,"m":0,"set":{"n":9,"a.ax":["conservative field"]}}],
 [
@@ -332,7 +336,7 @@
 [
 {"i":95177,"m":0,"set":{"n":5,"a.t":"45 degrees"},"sub":{"a":["t","l"]}}],
 [
-{"i":95178,"m":0,"set":{"n":6,"q":"Light travels at three hundred million meters per second. In hertz, what is the frequency of light with a wavelength of 600 nanometers?","a.t":"5 × 10^14","a.ax":["500 TERAHERTZ"]},"del":["a.ac"]}],
+{"i":95178,"m":0,"set":{"n":6,"q":"The speed of Blue light is three hundred million meters per second, and it has a wavelength of 600 nanometers. In terms of hertz, what is the frequency of blue light?","a.t":"5 × 10^14","a.ax":["500 TERAHERTZ"]},"del":["a.ac"]}],
 [
 {"i":95179,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
 [
@@ -344,15 +348,15 @@
 [
 {"i":96123,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
-{"i":95183,"m":0,"set":{"n":12,"a.t":"0.064","a.ax":["64 METERS"],"a.rj":["64"]}}],
+{"i":95183,"m":0,"set":{"n":12,"a.t":"0.064","a.rj":["64"],"a.ax":["64 METERS"]}}],
 [
 {"i":95184,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
-{"i":95185,"m":0,"set":{"n":2,"a.ax":["HEAT ENERGY"]},"sub":{"a":["t","ax","rj"]}}],
+{"i":95185,"m":0,"set":{"n":2,"a.ax":["HEAT ENERGY"]}}],
 [
-{"i":95186,"m":0,"set":{"n":3,"q":"What is the integral of cos(x) dx from 1/4 π to 0?","a.t":"-√2/2","a.ax":["-SQUARE ROOT OF 2 OVER 2","-0.707"],"a.rj":["√2/2"]}}],
+{"i":95186,"m":0,"set":{"n":3,"q":"What is the integral of cos(x) dx from 1/4 π to 0?","a.t":"-√2/2","a.rj":["√2/2"],"a.ax":["-SQUARE ROOT OF 2 OVER 2","-0.707"]}}],
 [
-{"i":95187,"m":0,"set":{"n":4,"q":"Categorize the following molecules according to the arrangement of electron pairs geometry: carbon dioxide, dihydrogen monoxide, and methane.","a.t":"CARBON DIOXIDE IS LINEAR; DIHYDROGEN MONOXIDE IS TETRAHEDRAL; METHANE IS TETRAHEDRAL","a.ac":["LINEAR; TETRAHEDRAL; TETRAHEDRAL"]}}],
+{"i":95187,"m":0,"set":{"n":4,"a.t":"CARBON DIOXIDE IS LINEAR; DIHYDROGEN MONOXIDE IS TETRAHEDRAL; METHANE IS TETRAHEDRAL","a.ac":["LINEAR; TETRAHEDRAL; TETRAHEDRAL"]}}],
 [
 {"i":95188,"m":0,"set":{"n":5,"a.ax":["gravitational radiation"]}}],
 [
@@ -398,11 +402,13 @@
 [
 {"i":95208,"m":0,"set":{"n":7}}],
 [
-{"i":95209,"m":0,"set":{"n":8,"q":"What is the mass number of the atom that uranium-238 becomes after alpha decay?"}}],
+{"i":95209,"m":0,"set":{"n":8}}],
 [
 {"i":95210,"m":0,"set":{"n":9,"a.t":"COUNTERCLOCKWISE","a.ax":["ccw","anticlockwise"]}}],
 [
 {"i":95211,"m":0,"set":{"n":10,"c.Y":"Isotropic Winds"},"sub":{"a":["t","l"]}}],
+[
+{"i":96125,"m":0,"set":{"n":5,"a.t":"CANDELA","a.ax":["cd"]}}],
 [
 {"i":95212,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
@@ -488,9 +494,9 @@
 [
 {"i":95247,"m":0,"set":{"n":2,"a.ax":["white, red, violet, black"]}}],
 [
-{"i":95248,"m":0,"set":{"n":3,"q":"The idea of \"Tired Light\", the hypothesis that light from distant galaxies loses energy due to collisions with other particles, was an outdated explanation for what discovery?","a.ax":["hubble-lemaitre law"]}}],
+{"i":95248,"m":0,"set":{"n":3,"a.ax":["hubble-lemaitre law"]}}],
 [
-{"i":95249,"m":0,"set":{"n":4,"q":"Newtonian physics predicts that a planet orbiting the Sun would travel in an elliptical orbit and the position of this ellipse would undergo precession due to the other planets in the solar system. However, one of the planets in the solar system deviates from the precession that was predicted, and thus disobeys Newtonian physics. Identify this planet."}}],
+{"i":95249,"m":0,"set":{"n":4}}],
 [
 {"i":95250,"m":0,"set":{"n":5,"a.ax":["greenhouse gas effect"]}}],
 [
@@ -538,7 +544,7 @@
 [
 {"i":95271,"m":0,"set":{"n":8,"c.W":"10^7","c.X":"10^8","c.Y":"10^9","c.Z":"10^10","a.t":"10^7"},"sub":{"a":["t","l"]}}],
 [
-{"i":95272,"m":0,"set":{"n":9,"q":"Low-mass stars, upon consuming their core hydrogen fuel, undergo an aptly named \"helium flash,\" when the triple-alpha process of helium fusion initiates after the star’s contraction heats the core to a critical temperature on the order of magnitude of approximately how many kelvin?","c.W":"10^7","c.X":"10^8","c.Y":"10^9","c.Z":"10^10","a.t":"10^8"},"sub":{"a":["t","l"]}}],
+{"i":95272,"m":0,"set":{"n":9,"c.W":"10^7","c.X":"10^8","c.Y":"10^9","c.Z":"10^10","a.t":"10^8"},"sub":{"a":["t","l"]}}],
 [
 {"i":95273,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
@@ -594,7 +600,7 @@
 [
 {"i":95298,"m":0,"set":{"n":3,"q":"Several bodies in our solar system have an atmosphere comprised primarily of nitrogen. Name two.","a.t":"ANY 2 OF: EARTH, TITAN, PLUTO, TRITON"}}],
 [
-{"i":95299,"m":0,"set":{"n":4,"a.ax":["basalt, andesite, rhyolite"],"a.rj":["rhyolitic, andesitic, basaltic"]}}],
+{"i":95299,"m":0,"set":{"n":4,"a.rj":["rhyolitic, andesitic, basaltic"],"a.ax":["basalt, andesite, rhyolite"]}}],
 [
 {"i":95300,"m":0,"set":{"n":5},"sub":{"a":["t","l"]}}],
 [
@@ -650,7 +656,7 @@
 [
 {"i":95323,"m":0,"set":{"n":6,"a.ax":["remanent magnetization","residual magnetization","remnant magnetism"]}}],
 [
-{"i":95324,"m":0,"set":{"n":7,"q":"What was the observation device used to gather a decade’s worth of data to determine that the density parameter of the Universe is roughly 1, implying that the Universe is flat?"},"sub":{"a":["t","l"]}}],
+{"i":95324,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
 [
 {"i":95325,"m":0,"set":{"n":8,"a.t":"1.74","a.ax":["1.7"]}}],
 [
@@ -692,7 +698,7 @@
 [
 {"i":95343,"m":0,"set":{"n":8,"a.ax":["SiO2"]}}],
 [
-{"i":95344,"m":0,"set":{"n":9,"q":"During the Industrial Revolution, soot from factories darkened the trees around London, the habitats of peppered moths. What type of natural selection did these moths undergo?"},"sub":{"a":["t","l"]}}],
+{"i":95344,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
 {"i":95345,"m":0,"set":{"n":10,"a.ax":["genetic bottleneck effect"]}}],
 [
@@ -738,7 +744,7 @@
 [
 {"i":95365,"m":0,"set":{"n":4},"sub":{"a":["t","l"]}}],
 [
-{"i":95366,"m":0,"set":{"n":5,"q":"An ideal gas is contained in a cylindrical container. The initial volume is 3 L, the initial pressure is 1 atm, and the initial temperature is 27°C. The gas is then compressed isothermally to a volume of 1 L. What is the change in internal energy of the gas?","a.t":"0 J","a.ac":["0"],"a.ax":["ZERO","NO CHANGE"]}}],
+{"i":95366,"m":0,"set":{"n":5,"q":"An ideal gas is contained in a cylindrical container. The initial volume is 3 L, the initial pressure is 1 atm, and the initial temperature is 27°C. The gas is then compressed isothermally to a volume of 1 L. What is the change in internal energy of the gas?","a.t":"0 J","a.ac":["0","Nothing"],"a.ax":["ZERO","NO CHANGE"]}}],
 [
 {"i":95367,"m":0,"set":{"n":6,"a.ax":["dihydric alcohol"]}}],
 [
@@ -780,7 +786,7 @@
 [
 {"i":96142,"m":0,"set":{"n":8}}],
 [
-{"i":95384,"m":0,"set":{"n":9,"q":"This is a process by which Nickel can be extracted from its tetracarbonylnickel form. First a nickel oxide is reacted with a syngas to form an impure nickel sample. This is then reacted in excess with carbon monoxide to form tetracarbonylnickel, which can then be broken down into its pure form."},"sub":{"a":["t","l"]}}],
+{"i":95384,"m":0,"set":{"n":9,"q":"This is a process by which Nickel can be extracted from its tetracarbonylnickel form. First a nickel oxide is reacted with a syngas to form an impure nickel sample. This is then reacted in excess with carbon monoxide to form tetracarbonylnickel, which can then be broken down into its pure form.","c.Z":"Haber-Bosch Process"},"sub":{"a":["t","l"]}}],
 [
 {"i":95385,"m":0,"set":{"n":10,"a.t":"THYROID-STIMULATING IMMUNOGLOBULIN","a.ac":["IGG"],"a.ax":["TSI","TSH RECEPTOR ANTIBODY"]}}],
 [
@@ -788,7 +794,7 @@
 [
 {"i":96143,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
 [
-{"i":95387,"m":0,"set":{"n":3,"q":"What type of glass are most beakers made of?","a.t":"BOROSILICATE GLASS","a.ax":["BOROSILICATE","PYREX"]}}],
+{"i":95387,"m":0,"set":{"n":3,"a.t":"BOROSILICATE GLASS","a.ax":["BOROSILICATE","PYREX"]}}],
 [
 {"i":95388,"m":0,"set":{"n":4,"q":"More highly reactive than others of its kind, what is a cyclic ether with a three atom ring called in organic chemistry?","a.t":"EPOXIDE","a.ac":["EPOXIDES"],"a.ax":["OXIRANE"]}}],
 [
@@ -858,7 +864,7 @@
 [
 {"i":96145,"m":0,"set":{"n":7},"sub":{"a":["t","l"]}}],
 [
-{"i":95421,"m":0,"set":{"n":8,"q":"What NASA spacecraft entered orbit around Jupiter in 2016?","a.ax":["juno probe"]}}],
+{"i":95421,"m":0,"set":{"n":8,"a.ax":["juno probe"]}}],
 [
 {"i":95422,"m":0,"set":{"n":9,"a.ax":["gamma radiation","gamma photons","gamma"]}}],
 [
@@ -920,7 +926,7 @@
 [
 {"i":95447,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
-{"i":95448,"m":0,"set":{"n":7,"q":"What is the long branching structure in fungi that is responsible for vegetative growth?","a.ax":["hypha"]}}],
+{"i":95448,"m":0,"set":{"n":7,"a.ax":["hypha"]}}],
 [
 {"i":96151,"m":0,"set":{"n":8,"c.Z":"A protein structure on chromatids used to pull sister chromatids apart","a.t":"A protein structure on chromatids used to pull sister chromatids apart"},"sub":{"a":["t","l"]}}],
 [
@@ -956,7 +962,7 @@
 [
 {"i":95462,"m":0,"set":{"n":6,"q":"Quarks contain the following properties: isospin, strangeness, charm, bottomness, and topness. All of these are examples of what type of quantum numbers?","a.ax":["flavour quantum numbers","flavour"]}}],
 [
-{"i":95463,"m":0,"set":{"n":7,"q":"What moon of Saturn has a tidally heated subsurface ocean that vents through plumes near its south pole?"}}],
+{"i":95463,"m":0,"set":{"n":7}}],
 [
 {"i":95464,"m":0,"set":{"n":8,"c.W":"tan^-1(1) and sin^-1(√3/2)","c.X":"cos^-1(2/3) and cos^-1(-2/3)","c.Y":"sin^-1(1/3) and cos^-1(1/3)","c.Z":"tan^-1(1/5) and cos^-1(4/5)","a.t":"sin^-1(1/3) and cos^-1(1/3)"},"sub":{"a":["t","l"]}}],
 [
@@ -1044,7 +1050,7 @@
 [
 {"i":95501,"m":0,"set":{"n":10,"a.t":"Transposons","a.ac":["transposable elements"],"a.ax":["jumping genes"]}}],
 [
-{"i":95502,"m":0,"set":{"n":1,"q":"Which type of leukocyte is the most common in human blood?","a.t":"NEUTROPHILS","a.ax":["NEUTROPHIL"]}}],
+{"i":95502,"m":0,"set":{"n":1,"a.t":"NEUTROPHILS","a.ax":["NEUTROPHIL"]}}],
 [
 {"i":95503,"m":0,"set":{"n":2,"a.ax":["greenhouse gas effect"]}}],
 [
@@ -1072,7 +1078,7 @@
 [
 {"i":95514,"m":0,"set":{"n":4,"a.ax":["radio","radio frequency"]}}],
 [
-{"i":95515,"m":0,"set":{"n":5,"q":"What caused the gravitational waves announced by LIGO in February of 2016?"},"sub":{"a":["t","l"]}}],
+{"i":95515,"m":0,"set":{"n":5},"sub":{"a":["t","l"]}}],
 [
 {"i":95516,"m":0,"set":{"n":6,"a.ax":["Lorentz gamma","relativistic gamma"]}}],
 [
@@ -1090,7 +1096,7 @@
 [
 {"i":95520,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
-{"i":96165,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
+{"i":96165,"m":0,"set":{"n":3,"c.Z":"Komatiite"},"sub":{"a":["t","l"]}}],
 [
 {"i":95522,"m":0,"set":{"n":4,"a.t":"PYROXENE","a.ax":["OLIVINE"]}}],
 [
@@ -1108,7 +1114,7 @@
 [
 {"i":96166,"m":0,"set":{"n":11}}],
 [
-{"i":95529,"m":0,"set":{"n":1,"q":"What molecule can cause the splitting of alkenes at their double bond locations, forming an intermediate with a five member ring?"},"sub":{"a":["t","l"]}}],
+{"i":95529,"m":0,"set":{"n":1},"sub":{"a":["t","l"]}}],
 [
 {"i":95530,"m":0,"set":{"n":2,"a.ax":["homolytic cleavage","homolytic fission"]}}],
 [
@@ -1140,7 +1146,7 @@
 [
 {"i":95543,"m":0,"set":{"n":5},"sub":{"a":["t","l"]}}],
 [
-{"i":96168,"m":0,"set":{"n":6,"q":"What is the name for the process that alters rocks due to magma?","a.ax":["thermal metamorphism"]}}],
+{"i":96168,"m":0,"set":{"n":6,"a.ax":["thermal metamorphism"]}}],
 [
 {"i":95544,"m":0,"set":{"n":7,"a.ax":["-i+2j-2k"]}}],
 [
@@ -1150,7 +1156,7 @@
 [
 {"i":95547,"m":0,"set":{"n":10,"q":"Hydra belong to which of the following phyla?"},"sub":{"a":["t","l"]}}],
 [
-{"i":95548,"m":0,"set":{"s":"phys","n":11,"q":"Joe pushes a box straight up, against gravity, accelerating at 2 m/s^2. If the box has a mass of 10 kg, how much work, in joules, has Joe done in moving the box 20 meters?","a.ax":["2360 J"]}}],
+{"i":95548,"m":0,"set":{"s":"phys","n":11,"q":"Joe pushes a box up, against gravity, accelerating at 2 m/s^2. If the box has a mass of 10 kg, how much work has Joe done in moving the box 20 meters in 5 seconds?","a.ax":["2360 J"]}}],
 [
 {"i":95549,"m":0,"set":{"n":12}}],
 [
@@ -1166,7 +1172,7 @@
 [
 {"i":95555,"m":0,"set":{"n":6,"q":"Which of the following countries leads in usage of hydroelectric power?","a.t":"China","a.l":"W"},"sub":{"a":["t","l"]}}],
 [
-{"i":95556,"m":0,"set":{"s":"ess","n":7,"q":"What device is used to measure wind speed?"}}],
+{"i":95556,"m":0,"set":{"s":"ess","n":7}}],
 [
 {"i":95557,"m":0,"set":{"n":8,"q":"What is the limiting reactant in the following chemical reaction if you have 12 g of Mg(OH)2 and 42 g of HCl? Mg(OH)2 + 2HCl → MgCl2 + 2H2O","a.t":"Mg(OH)2","a.ax":["MAGNESIUM HYDROXIDE"]}}],
 [
@@ -1186,7 +1192,7 @@
 [
 {"i":95563,"m":0,"set":{"n":7,"a.ax":["snRNP"]}}],
 [
-{"i":95564,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
+{"i":95564,"m":0,"set":{"n":8,"c.Y":"Accommodation"},"sub":{"a":["t","l"]}}],
 [
 {"i":95565,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
 [
@@ -1194,7 +1200,7 @@
 [
 {"i":95567,"m":0,"set":{"n":11}}],
 [
-{"i":95568,"m":0,"set":{"n":12,"a.ax":["T2 phage, sulfur-35 and phosphorus-32","T2, 35S and 32P"]},"sub":{"a":["t","ax","rj"]}}],
+{"i":95568,"m":0,"set":{"n":12,"a.ax":["T2 phage, sulfur-35 and phosphorus-32","T2, 35S and 32P"]}}],
 [
 {"i":95569,"m":0,"set":{"n":13},"sub":{"a":["t","l"]}}],
 [
@@ -1234,7 +1240,7 @@
 [
 {"i":96173,"m":0,"set":{"n":31},"sub":{"a":["t","l"]}}],
 [
-{"i":95585,"m":0,"set":{"n":32,"q":"Who developed the first successful polio vaccine?"}}],
+{"i":95585,"m":0,"set":{"n":32}}],
 [
 {"i":95586,"m":0,"set":{"n":33},"sub":{"a":["t","l"]}}],
 [
@@ -1300,9 +1306,9 @@
 [
 {"i":95614,"m":0,"set":{"n":65,"q":"What hormone is an antioxidant, binds cadmium and other metals, and is produced to help regulate the circadian cycle for animals?"},"sub":{"a":["t","l"]}}],
 [
-{"i":95615,"m":0,"set":{"n":66,"q":"Myasthenia gravis is a disease characterized by muscle weakness and fatigue, and is caused when antibodies block the receptors for a neurotransmitter. What is this neurotransmitter?"}}],
+{"i":95615,"m":0,"set":{"n":66}}],
 [
-{"i":95616,"m":0,"set":{"n":67,"q":"If the recessive allele of gene A is epistatic to gene B, what is the expected phenotypic ratio in the F2 of a dihybrid cross?"},"sub":{"a":["t","l"]}}],
+{"i":95616,"m":0,"set":{"n":67},"sub":{"a":["t","l"]}}],
 [
 {"i":95617,"m":0,"set":{"n":68,"a.ax":["lactose operon"]}}],
 [
@@ -1310,7 +1316,7 @@
 [
 {"i":95619,"m":0,"set":{"n":70}}],
 [
-{"i":96178,"m":0,"set":{"n":71},"sub":{"a":["t","l"]}}],
+{"i":96178,"m":0,"set":{"n":71,"c.X":"Georges Cuvier","c.Z":"Auguste Comte","a.t":"Georges Cuvier"},"sub":{"a":["t","l"]}}],
 [
 {"i":95620,"m":0,"set":{"n":72,"a.ax":["DOMAIN, KINGDOM, PHYLUM, CLASS, ORDER, FAMILY, GENUS, SPECIES"]}}],
 [
@@ -1366,6 +1372,8 @@
 [
 {"i":95646,"m":0,"set":{"n":98,"a.ax":["L-tryptophan"]}}],
 [
+{"i":96176,"m":0,"set":{"n":41,"a.t":"MICROTUBULES"}}],
+[
 {"i":95647,"m":0,"set":{"n":1,"c.W":"sp^3","c.X":"sp^3d^2","c.Y":"sp^3d^3","a.t":"sp^3d^2","a.l":"X"},"sub":{"a":["t","l"]}}],
 [
 {"i":96179,"m":0,"set":{"n":2,"c.Z":"Lysine"},"sub":{"a":["t","l"]}}],
@@ -1398,7 +1406,7 @@
 [
 {"i":95659,"m":0,"set":{"n":16}}],
 [
-{"i":95660,"m":0,"set":{"n":17,"q":"Naphthalene is the classic active ingredient in what household products, which share its smell?","a.t":"MOTHBALLS","a.ax":["MOTH BALLS"]}}],
+{"i":95660,"m":0,"set":{"n":17,"q":"What does naphthalene smell like?","a.t":"MOTHBALLS","a.ax":["MOTH BALLS"]}}],
 [
 {"i":95661,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
@@ -1482,7 +1490,7 @@
 [
 {"i":96194,"m":0,"set":{"n":58,"a.t":"sp^3"}}],
 [
-{"i":95689,"m":0,"set":{"n":59,"a.t":"SALT BRIDGE","a.ax":["POROUS BARRIER"],"a.rj":["STANDARD HYDROGEN ELECTRODE"]},"del":["a.ac"]}],
+{"i":95689,"m":0,"set":{"n":59,"a.t":"SALT BRIDGE","a.rj":["STANDARD HYDROGEN ELECTRODE"],"a.ax":["POROUS BARRIER"]},"del":["a.ac"]}],
 [
 {"i":95690,"m":0,"set":{"n":60,"a.ax":["16 h"]}}],
 [
@@ -1520,7 +1528,7 @@
 [
 {"i":95701,"m":0,"set":{"n":78},"sub":{"a":["t","l"]}}],
 [
-{"i":95702,"m":0,"set":{"n":79,"q":"Name all of the following properties that a superfluid exhibits: 1) extreme surface tension, 2) near-zero viscosity, 3) high electrical conductivity, 4) high thermal conductivity.","a.t":"2 AND 4","a.ax":["NEAR-ZERO VISCOSITY AND HIGH THERMAL CONDUCTIVITY"]}}],
+{"i":95702,"m":0,"set":{"n":79,"q":"Superfluidity is a state of matter which exhibits which of the following properties: 1) Extreme surface tension 2) Near-zero viscosity 3) High electrical conductivity 4) High thermal conductivity","a.t":"2 AND 4","a.ax":["NEAR-ZERO VISCOSITY AND HIGH THERMAL CONDUCTIVITY"]}}],
 [
 {"i":95703,"m":0,"set":{"s":"energy","n":80},"sub":{"a":["t","l"]}}],
 [
@@ -1616,7 +1624,7 @@
 [
 {"i":95740,"m":0,"set":{"n":135}}],
 [
-{"i":95741,"m":0,"set":{"n":136,"q":"The formula for the combustion of methane is CH4 + 2O2 yields CO2 + 2H2O. Given that the heat of formation of methane gas is -75 kilojoules per mole, the heat of formation of carbon dioxide is -400 kilojoules per mole, and the heat of formation of water is -300 kilojoules per mole, find the heat of combustion for methane.","a.t":"−925 KJ/MOL","a.ax":["-925","925 KJ/MOL RELEASED"],"a.rj":["+925 kj/mol"]}}],
+{"i":95741,"m":0,"set":{"n":136,"q":"The formula for the combustion of methane is CH4 + 2O2 yields CO2 + 2H2O. Given that the heat of formation of methane gas is -75 kilojoules per mole, the heat of formation of carbon dioxide is -400 kilojoules per mole, and the heat of formation of water is -300 kilojoules per mole, find the heat of combustion for methane.","a.t":"−925 KJ/MOL","a.rj":["+925 kj/mol"],"a.ax":["-925","925 KJ/MOL RELEASED"]}}],
 [
 {"i":95742,"m":0,"set":{"n":137,"q":"Which of the following compounds is responsible for the browning of pretzels?"},"sub":{"a":["t","l"]}}],
 [
@@ -1628,7 +1636,7 @@
 [
 {"i":95746,"m":0,"set":{"n":141},"sub":{"a":["t","l"]}}],
 [
-{"i":95747,"m":0,"set":{"n":142,"c.W":"when [HA] = [A^-]","a.t":"when [HA] = [A^-]"},"sub":{"a":["t","l"]}}],
+{"i":95747,"m":0,"set":{"n":142,"c.W":"when [HA] = [A^-]","c.Z":"in the Henderson-Hasselbalch equation","a.t":"when [HA] = [A^-]"},"sub":{"a":["t","l"]}}],
 [
 {"i":95748,"m":0,"set":{"n":143},"sub":{"a":["t","l"]}}],
 [
@@ -1656,6 +1664,28 @@
 [
 {"i":124936,"m":0,"set":{"f":"SA","qt":"bonus","n":158,"q":"What does naphthalene smell like?","a.t":"MOTHBALLS","a.ax":["Mothball","insect killer","mold killer"]},"del":["c","c.W","c.X","c.Y","c.Z","a.l"],"order":["qt","n","s","f","q","a"]}],
 [
+{"i":96196,"m":0,"set":{"n":63,"a.t":"PENTANE","a.ax":["n-pentane"]}}],
+[
+{"i":96206,"m":0,"set":{"n":97,"a.t":"COPPER; CHLORINE","a.ac":["CHLORINE GAS","Cl2"]}}],
+[
+{"i":95717,"m":0,"set":{"n":101,"a.t":"ETHYLENE; PROPYLENE","a.ac":["ETHENE","PROPENE"],"a.ax":["C2H4 and C3H6"]}}],
+[
+{"i":96209,"m":0,"set":{"n":102}}],
+[
+{"i":96210,"m":0,"set":{"n":103,"q":"What is the general name for a hypothetical gas that obeys Boyle’s law at all temperatures and pressures?","a.t":"IDEAL GAS","a.ac":["IDEAL"],"a.ax":["perfect gas"]}}],
+[
+{"i":96211,"m":0,"set":{"n":104}}],
+[
+{"i":96212,"m":0,"set":{"n":106}}],
+[
+{"i":96213,"m":0,"set":{"n":107,"c.Z":"methanol"},"sub":{"a":["t","l"]}}],
+[
+{"i":96215,"m":0,"set":{"n":109,"c.X":"Cl^-","c.Z":"a mixture of PbSO4 and H2O"},"sub":{"a":["t","l"]}}],
+[
+{"i":96221,"m":0,"set":{"n":145,"c.X":"metallocene catalysis polymerization"},"sub":{"a":["t","l"]}}],
+[
+{"i":96222,"m":0,"set":{"n":146,"a.t":"DIAMAGNETIC","a.ax":["diamagnet"]}}],
+[
 {"i":95759,"m":0,"set":{"n":1,"a.ax":["cassini orbiter"]}}],
 [
 {"i":95760,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
@@ -1668,11 +1698,11 @@
 [
 {"i":95764,"m":0,"set":{"n":6,"a.ax":["grbs","grb"]}}],
 [
-{"i":95765,"m":0,"set":{"n":7,"a.ax":["o b a k"],"a.rj":["1,3,4,2","2,3,4,1"]}}],
+{"i":95765,"m":0,"set":{"n":7,"a.rj":["1,3,4,2","2,3,4,1"],"a.ax":["o b a k"]}}],
 [
 {"i":95766,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
-{"i":95767,"m":0,"set":{"n":9,"q":"At the boundary between which two geologic periods did the largest number of species of marine and terrestrial organisms die off?","a.t":"PERMIAN AND TRIASSIC"}}],
+{"i":95767,"m":0,"set":{"n":9,"q":"During which two geologic period did the largest number of species of marine and terrestrial organisms die off?","a.t":"PERMIAN AND TRIASSIC"}}],
 [
 {"i":95768,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
@@ -1686,7 +1716,7 @@
 [
 {"i":96226,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
 [
-{"i":96227,"m":0,"set":{"n":19,"q":"What is the 29½ days it takes the Moon to complete its cycle of phases called?"}}],
+{"i":96227,"m":0,"set":{"n":19,"q":"What is the 29½ days it takes the Moon to complete an orbit around the Earth called?"}}],
 [
 {"i":96228,"m":0,"set":{"n":20},"sub":{"a":["t","l"]}}],
 [
@@ -1700,7 +1730,7 @@
 [
 {"i":96233,"m":0,"set":{"n":25}}],
 [
-{"i":95773,"m":0,"set":{"n":26,"q":"Most of Saturn's moons are composed predominantly of what substance?","a.ax":["water ice","frozen water"]}}],
+{"i":95773,"m":0,"set":{"n":26,"a.ax":["water ice","frozen water"]}}],
 [
 {"i":95774,"m":0,"set":{"n":30},"sub":{"a":["t","l"]}}],
 [
@@ -1728,7 +1758,7 @@
 [
 {"i":95786,"m":0,"set":{"n":42},"sub":{"a":["t","l"]}}],
 [
-{"i":95787,"m":0,"set":{"n":43,"q":"By about 3000 AD, Errai (Gamma Cephei) will be closer to the north celestial pole than Polaris. What phenomenon is mostly responsible for this?","a.ac":["PRECESSION"],"a.ax":["AXIAL PRECESSION","precession of earth's axis"]}}],
+{"i":95787,"m":0,"set":{"n":43,"q":"Polaris will be further to the north celestial pole in 3000 AD than Alrai. What phenomenon is mostly responsible for this?","a.ac":["PRECESSION"],"a.ax":["AXIAL PRECESSION","precession of earth's axis"]}}],
 [
 {"i":95788,"m":0,"set":{"n":44,"c.W":"Class A","c.X":"Class B","c.Y":"Class M","c.Z":"Class O","a.t":"Class O"},"sub":{"a":["t","l"]}}],
 [
@@ -1758,7 +1788,7 @@
 [
 {"i":95799,"m":0,"set":{"n":58},"sub":{"a":["t","l"]}}],
 [
-{"i":95800,"m":0,"set":{"n":59,"q":"An amateur astronomer observes a star over the course of a year and finds that from January 1 to July 1, the star's position on the celestial sphere shifts by 3 arcseconds. How far is the star from the Earth, to the nearest tenth of a parsec?"},"sub":{"a":["t","l"]}}],
+{"i":95800,"m":0,"set":{"n":59},"sub":{"a":["t","l"]}}],
 [
 {"i":96240,"m":0,"set":{"n":60}}],
 [
@@ -1766,7 +1796,7 @@
 [
 {"i":95802,"m":0,"set":{"n":62}}],
 [
-{"i":95803,"m":0,"set":{"n":63,"a.t":"THE ION TAIL","a.ac":["ION TAIL"],"a.ax":["GAS TAIL","PLASMA TAIL"],"a.rj":["DUST TAIL"]}}],
+{"i":95803,"m":0,"set":{"n":63,"a.t":"THE ION TAIL","a.ac":["ION TAIL"],"a.rj":["DUST TAIL"],"a.ax":["GAS TAIL","PLASMA TAIL"]}}],
 [
 {"i":95804,"m":0,"set":{"n":64,"a.t":"IO","a.ax":["jupiter's moon io"]}}],
 [
@@ -1774,7 +1804,7 @@
 [
 {"i":95806,"m":0,"set":{"n":66,"a.ax":["perihelion precession","precession of the perihelion","orbital precession"]}}],
 [
-{"i":95807,"m":0,"set":{"s":"energy","n":67,"q":"The space race between the United States and the Soviet Union was a big deal for the two nations in the 1960's and early 1970's. In 1971, NASA deployed the first spacecraft ever to orbit another planet, and beat the USSR's deployment by about two weeks. What planet did the NASA mission orbit?"}}],
+{"i":95807,"m":0,"set":{"s":"energy","n":67,"q":"The space race between the United States and the Soviet Union was a big deal for the two nations in the 1960's and early 1970's. In 1971, NASA deployed the first spacecraft ever to orbit another planet, and beat the USSR's deployment by a month. What planet did the NASA mission orbit?"}}],
 [
 {"i":95808,"m":0,"set":{"n":68},"sub":{"a":["t","l"]}}],
 [
@@ -1808,7 +1838,7 @@
 [
 {"i":95824,"m":0,"set":{"n":84},"sub":{"a":["t","l"]}}],
 [
-{"i":95825,"m":0,"set":{"n":85}}],
+{"i":95825,"m":0,"set":{"n":85,"q":"What is the time from when a star crosses an observer’s meridian until the same star next crosses the observer's meridian called?"}}],
 [
 {"i":95826,"m":0,"set":{"n":86,"c.Z":"Different star constellations are seen from Earth at different times of the year","a.t":"Different star constellations are seen from Earth at different times of the year"},"sub":{"a":["t","l"]}}],
 [
@@ -1850,7 +1880,7 @@
 [
 {"i":95844,"m":0,"set":{"n":105,"a.t":"2, 4, 3, 1","a.ax":["HYDROGEN, HELIUM, OXYGEN, CARBON"]}}],
 [
-{"i":95845,"m":0,"set":{"n":106,"q":"As of 2016, what is the innermost planet that has an orbital period longer than the average human lifespan?"}}],
+{"i":95845,"m":0,"set":{"n":106}}],
 [
 {"i":95846,"m":0,"set":{"n":107},"sub":{"a":["t","l"]}}],
 [
@@ -1872,7 +1902,7 @@
 [
 {"i":95854,"m":0,"set":{"n":116,"a.t":"POPULATION II","a.ax":["POPULATION 2","POP II","pop 2"]},"del":["a.ac"]}],
 [
-{"i":95855,"m":0,"set":{"n":117,"q":"In 2013, NASA announced that Voyager 1 had left the Solar System in August 2012. What boundary did the spacecraft cross to merit this announcement?"},"sub":{"a":["t","l"]}}],
+{"i":95855,"m":0,"set":{"n":117},"sub":{"a":["t","l"]}}],
 [
 {"i":95856,"m":0,"set":{"n":118},"sub":{"a":["t","l"]}}],
 [
@@ -1892,7 +1922,7 @@
 [
 {"i":96243,"m":0,"set":{"n":4,"a.t":"France","a.l":"W"}}],
 [
-{"i":95864,"m":0,"set":{"n":5,"q":"List the operating temperatures from lowest to highest of these types of fuel cells: 1) PEMFC, 2) PAFC, 3) MCFC, 4) SOFC","a.t":"1, 2, 3, 4","a.ax":["PEMFC, PAFC, MCFC, SOFC"],"a.rj":["4, 3, 2, 1"]}}],
+{"i":95864,"m":0,"set":{"n":5,"q":"List the operating temperatures from lowest to highest of these types of fuel cells: 1) PEMFC, 2) PAFC, 3) MCFC, 4) SOFC","a.t":"1, 2, 3, 4","a.rj":["4, 3, 2, 1"],"a.ax":["PEMFC, PAFC, MCFC, SOFC"]}}],
 [
 {"i":95865,"m":0,"set":{"s":"chem","n":6,"q":"Which uranium oxide is most commonly used in light water reactors?","a.t":"uranium(IV) oxide","a.l":"W"}}],
 [
@@ -1902,15 +1932,15 @@
 [
 {"i":96247,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
 [
-{"i":95867,"m":0,"set":{"n":12,"q":"In a gasoline internal combustion engine, what is the name of the device that ignites the fuel?"}}],
+{"i":95867,"m":0,"set":{"n":12}}],
 [
-{"i":95868,"m":0,"set":{"n":13,"q":"As of 2016, from what country did the US import the most coal?","a.t":"COLOMBIA"}}],
+{"i":95868,"m":0,"set":{"n":13,"a.t":"COLOMBIA"}}],
 [
 {"i":95869,"m":0,"set":{"n":14,"q":"Rank the 2015 coal production of these states from lowest to highest: Wyoming, West Virginia, Illinois, Pennsylvania.","a.t":"Pennsylvania, Illinois, West Virginia, Wyoming"}}],
 [
 {"i":95870,"m":0,"set":{"n":15},"sub":{"a":["t","l"]}}],
 [
-{"i":95871,"m":0,"set":{"s":"ess","n":16},"sub":{"a":["t","l"]}}],
+{"i":95871,"m":0,"set":{"s":"ess","n":16,"q":"A permeable rock that contains hydrocarbon fluids and gases is called:"},"sub":{"a":["t","l"]}}],
 [
 {"i":95872,"m":0,"set":{"n":17,"a.t":"THE MIDDLE EAST","a.ac":["MIDDLE EAST"],"a.ax":["PERSIAN GULF"]}}],
 [
@@ -1922,13 +1952,18 @@
 [
 {"i":95876,"m":0,"set":{"n":22},"sub":{"a":["t","l"]}}],
 [
+{"i":96244,"m":0,"set":{"s":"phys","n":8,"c.X":"Plastic coin"},"sub":{"a":["t","l"]}}],
+[
+{"i":96245,"m":0,"set":{"s":"phys","n":9,"a.t":"INSULATOR"}}],
+[
 {"i":95877,"m":0,"set":{"n":1}}],
 [
 {"i":95878,"m":0,"set":{"n":2,"c.W":"3^x","c.X":"10(3/2)^x","c.Y":"x^2","c.Z":"2^(2x)","a.t":"2^(2x)"},"sub":{"a":["t","l"]}}],
 [
 {"i":95879,"m":0,"set":{"n":3,"q":"Given 504 = 2^3 × 3^2 × 7, compute the sum of the positive divisors of 504"}}],
 [
-{"i":95880,"m":0,"set":{"n":4,"q":"Simplify (sin15° cos75° − cos15° sin75°)/(cos15° cos75° + sin15° sin75°)","c.W":"−√3","c.Z":"(√6 − √2)/2","a.t":"−√3"},"sub":{"a":["t","l"]}}],
+{"i":124937,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":93,"q":"Simplify (sin 15 cos 75 - cos 15 sin 75)/(cos 15 cos 75 + sin 15 sin 75).","c":true,"c.W":"-√3","c.X":"1/2","c.Y":"-1/2","c.Z":"(√6 - √2)/2","a":true,"a.t":"-√3","a.l":"W"},"order":["qt","n","s","f","q","c","a"]},
+{"i":95880,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":4,"q":"Simplify (sin15° cos75° − cos15° sin75°)/(cos15° cos75° + sin15° sin75°)","c":true,"c.W":"−√3","c.X":"1/2","c.Y":"-1/2","c.Z":"(√6 − √2)/2","a":true,"a.t":"−√3","a.l":"W"},"order":["s","f","qt","n","q","c","a"]}],
 [
 {"i":95881,"m":0,"set":{"n":5,"q":"Compute (2 + 2√3 i)^6."}}],
 [
@@ -1966,7 +2001,7 @@
 [
 {"i":95898,"m":0,"set":{"n":22}}],
 [
-{"i":95899,"m":0,"set":{"n":23,"q":"Fermat's Last Theorem conjectures that no three positive integers a,b, and c can satisfy the equation a^n + b^n = c^n for any integer value of n greater than 2. It went unproved for more than 300 years until it was finally proved in 1994 by a mathematician who received the Abel Prize for it in 2016. What is the name of this mathematician?"},"sub":{"a":["t","l"]}}],
+{"i":95899,"m":0,"set":{"n":23,"q":"Fermat's Last Theorem conjectures that no three positive integers a,b, and c can satisfy the equation a^n + b^n = c^n for any integer value of n greater than 2. It went unproved for more than 300 years until it was finally proved in 1994 by a mathematician who received a substantial monetary prize only this year. What is the name of this mathematician?"},"sub":{"a":["t","l"]}}],
 [
 {"i":95900,"m":0,"set":{"n":24,"q":"Prime numbers of the form 2^(2^n) + 1, where n is a non-negative integer, are known as this.","a.t":"FERMAT PRIMES","a.ax":["FERMAT PRIME"]}}],
 [
@@ -2020,7 +2055,8 @@
 [
 {"i":95923,"m":0,"set":{"n":51},"sub":{"a":["t","l"]}}],
 [
-{"i":95924,"m":0,"set":{"n":52,"q":"Given two attempts, what are the odds of guessing a multiple choice question with 5 choices correctly, if you never repeat a guess?"},"sub":{"a":["t","l"]}}],
+{"i":95924,"m":0,"set":{"n":52},"sub":{"a":["t","l"]}},
+{"i":123262,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":92,"q":"Given two attempts, what is the probability in a ratio of getting a multiple choice question correct, if there are 5 choices?","c":true,"c.W":"1:3","c.X":"1:4","c.Y":"2:3","c.Z":"2:4","a":true,"a.t":"2:3","a.l":"Y"},"order":["qt","n","s","f","q","c","a"]}],
 [
 {"i":95925,"m":0,"set":{"n":53},"sub":{"a":["t","l"]}}],
 [
@@ -2072,7 +2108,7 @@
 [
 {"i":95946,"m":0,"set":{"n":78}}],
 [
-{"i":95947,"m":0,"set":{"n":79,"q":"What is the smallest positive integer with 5 distinct prime factors?","a.t":"2310"}}],
+{"i":95947,"m":0,"set":{"n":79,"a.t":"2310"}}],
 [
 {"i":95948,"m":0,"set":{"n":80,"q":"What is the geometric mean of the roots of the polynomial 2x^3 − 2x^2 − 228x − 432?"},"sub":{"a":["t","l"]}}],
 [
@@ -2096,8 +2132,6 @@
 [
 {"i":95959,"m":0,"set":{"n":91,"q":"In triangle ABC, AB=14, AC=13, and BC=15. Let the incenter be I. Compute CI in simplest radical form.","a.t":"√65"}}],
 [
-{"i":124937,"m":0,"set":{"n":93,"q":"Simplify (sin 15 cos 75 - cos 15 sin 75)/(cos 15 cos 75 + sin 15 sin 75).","c.W":"-√3","c.Z":"(√6 - √2)/2","a.t":"-√3"},"order":["qt","n","s","f","q","c","a"],"sub":{"a":["t","l"]}}],
-[
 {"i":95960,"m":0,"set":{"n":1,"a.t":"SCHRÖDINGER EQUATION","a.ac":["SCHRODINGER'S"],"a.ax":["SCHRODINGER EQUATION"]}}],
 [
 {"i":95961,"m":0,"set":{"n":2},"sub":{"a":["t","l"]}}],
@@ -2108,17 +2142,17 @@
 [
 {"i":95964,"m":0,"set":{"n":5,"q":"In the capacitor discharge formula q = q_0 e^(−t/(RC)) the term RC is more commonly referred to as:","a.t":"The time constant","a.l":"Y"},"sub":{"a":["t","l"]}}],
 [
-{"i":95965,"m":0,"set":{"n":6,"q":"Resistor 1 has twice the resistance of resistor 2. They are connected in parallel to a battery. The ratio of the thermal energy generation rate in 1 to that in 2 is:","a.ax":["0.5"],"a.rj":["2:1"]}}],
+{"i":95965,"m":0,"set":{"n":6,"q":"Resistor 1 has twice the resistance of resistor 2. They are connected in parallel to a battery. The ratio of the thermal energy generation rate in 1 to that in 2 is:","a.rj":["2:1"],"a.ax":["0.5"]}}],
 [
 {"i":95966,"m":0,"set":{"n":7,"q":"What is the equivalent capacitance in microfarads of two capacitors connected in series, one with a capacitance of 4 microfarads and the other with a capacitance of 2 microfarads?","a.t":"4/3 microfarads","a.ac":["4/3"],"a.ax":["1.33 MICROFARADS","1.3333","1 1/3"]}}],
 [
-{"i":95967,"m":0,"set":{"n":8,"q":"What is the approximate capacitance, in farads, between two parallel plates of area 10 cm^2 separated by 1 meter in vacuum? Give your answer in scientific notation to two significant figures.","a.t":"8.9 × 10^-15","a.ax":["8.9 × 10^-15 F"]}}],
+{"i":95967,"m":0,"set":{"n":8,"a.t":"8.9 × 10^-15","a.ax":["8.9 × 10^-15 F"]}}],
 [
 {"i":95968,"m":0,"set":{"n":9,"q":"By name or number, list all of the following elements that are ferromagnetic: 1) Cobalt, 2) Manganese, 3) Cadmium, 4) Silver","a.t":"COBALT","a.ac":["1"],"a.ax":["CO"]}}],
 [
 {"i":95969,"m":0,"set":{"n":10,"q":"When charging or discharging a capacitor, what is the quantity RC known as?","a.ax":["tau","rc time constant"]}}],
 [
-{"i":95970,"m":0,"set":{"n":11},"sub":{"a":["t","l"]}}],
+{"i":95970,"m":0,"set":{"n":11,"q":"At point 'A' on a circuit the wire is grounded. At point 'B' on the same circuit there is an emf of 30 volts. If there are two identical resistors with resistance of 10 ohms in parallel, between point 'A' and point 'B', what is the current in ampere flowing through either resistor?"},"sub":{"a":["t","l"]}}],
 [
 {"i":95971,"m":0,"set":{"n":12},"sub":{"a":["t","l"]}}],
 [
@@ -2178,7 +2212,7 @@
 [
 {"i":95997,"m":0,"set":{"n":42,"a.t":"ULTRAVIOLET CATASTROPHE","a.ax":["rayleigh-jeans catastrophe"]}}],
 [
-{"i":95998,"m":0,"set":{"n":43,"c.Y":"Planck's Law"},"sub":{"a":["t","l"]}}],
+{"i":95998,"m":0,"set":{"n":43,"c.Y":"Planck's Law","c.Z":"Kirchhoff’s Law"},"sub":{"a":["t","l"]}}],
 [
 {"i":96261,"m":0,"set":{"n":44,"a.ax":["gauss's law of electricity","Gauss's law for electricity","Gauss's law for electric fields"]}}],
 [
@@ -2188,7 +2222,7 @@
 [
 {"i":96001,"m":0,"set":{"n":47},"sub":{"a":["t","l"]}}],
 [
-{"i":96002,"m":0,"set":{"n":48,"q":"What is the first derivative of velocity with respect to time?"}}],
+{"i":96002,"m":0,"set":{"n":48}}],
 [
 {"i":96003,"m":0,"set":{"n":49,"a.ax":["0.5 s","1/2 second","half a second"]}}],
 [
@@ -2238,7 +2272,7 @@
 [
 {"i":96024,"m":0,"set":{"n":73,"q":"What is the torque in newton-meters acting on a disk with radius of 3 meters, mass of 5kg, and rotating with an angular acceleration of 10 rad/s^2?","a.t":"225 N·m","a.ac":["225"],"a.ax":["225 newton-meters"]}}],
 [
-{"i":96025,"m":0,"set":{"n":74,"a.t":"4, 2, 1, 3","a.ax":["RADIO, YELLOW, BLUE, X-RAYS"],"a.rj":["3,1,2,4","1,2,3,4"]},"del":["a.ac"]}],
+{"i":96025,"m":0,"set":{"n":74,"a.t":"4, 2, 1, 3","a.rj":["3,1,2,4","1,2,3,4"],"a.ax":["RADIO, YELLOW, BLUE, X-RAYS"]},"del":["a.ac"]}],
 [
 {"i":96026,"m":0,"set":{"n":75,"q":"The work function for a certain sample is 2.3 eV. The stopping potential for electrons ejected from the sample by 7.0 × 10^14 Hz electromagnetic radiation is:","a.t":"0.6 V","a.l":"X"},"sub":{"a":["t","l"]}}],
 [
@@ -2246,19 +2280,19 @@
 [
 {"i":96028,"m":0,"set":{"n":77}}],
 [
-{"i":96029,"m":0,"set":{"n":78,"q":"What is the name of the five points in a two body system where a small object can stay in equilibrium relative to the two bodies?","a.t":"LAGRANGE POINTS","a.ax":["LAGRANGIAN POINTS","L-POINTS"]}}],
+{"i":96029,"m":0,"set":{"n":78,"a.t":"LAGRANGE POINTS","a.ax":["LAGRANGIAN POINTS","L-POINTS"]}}],
 [
 {"i":96030,"m":0,"set":{"n":79},"sub":{"a":["t","l"]}}],
 [
 {"i":96031,"m":0,"set":{"n":80,"a.ac":["100 RPM CLOCKWISE"],"a.ax":["clockwise at 100 rpm","100 clockwise","100 rev/min clockwise"]}}],
 [
-{"i":96032,"m":0,"set":{"n":81,"q":"A diverging lens produces an image of a real object that is:","c.Z":"real, larger, and upright","a.t":"virtual, smaller, and upright","a.l":"W"}}],
+{"i":96032,"m":0,"set":{"n":81,"c.Z":"real, larger, and upright","a.t":"virtual, smaller, and upright","a.l":"W"}}],
 [
 {"i":96033,"m":0,"set":{"n":82}}],
 [
 {"i":96034,"m":0,"set":{"n":83,"q":"A Carnot refrigerator runs between a cold reservoir at temperature T_C and a hot reservoir at temperature T_H. You want to increase its coefficient of performance. Of the following, which change results in the greatest increase in the coefficient? The value of ΔT is the same for all changes.","c.W":"Raise the temperature of the hot reservoir by ΔT","c.X":"Raise the temperature of the cold reservoir by ΔT","c.Y":"Lower the temperature of the hot reservoir by ½ΔT and raise the temperature of the cold reservoir by ½ΔT","c.Z":"Lower the temperature of the cold reservoir by ΔT","a.t":"Raise the temperature of the cold reservoir by ΔT"},"sub":{"a":["t","l"]}}],
 [
-{"i":96035,"m":0,"set":{"n":84,"a.t":"1/4","a.l":"W"}}],
+{"i":96035,"m":0,"set":{"n":84,"q":"Find the angular frequency of oscillations in an LC circuit if the total inductance is 2 henry and the total capacitance is 8 farad.","a.t":"1/4","a.l":"W"}}],
 [
 {"i":96036,"m":0,"set":{"n":85,"a.t":"4.9 × 10^-7","a.ax":["4.9 × 10^-7 J"]},"del":["a.ac"]}],
 [
@@ -2276,7 +2310,7 @@
 [
 {"i":96043,"m":0,"set":{"n":92}}],
 [
-{"i":96044,"m":0,"set":{"n":93,"q":"In a well-known physical experiment, two small masses were suspended by a thread, each positioned near two much larger stationary masses. A mirror was used to measure the angle through which the thread twists due to the rotation of the small masses' movement. Which physicist conducted this experiment, and what constant did he derive from it?","a.t":"HENRY CAVENDISH; THE UNIVERSAL GRAVITATIONAL CONSTANT","a.ac":["CAVENDISH; BIG G"],"a.ax":["CAVENDISH; G","cavendish, gravitational constant"],"a.rj":["GRAVITY","LITTLE G"]}}],
+{"i":96044,"m":0,"set":{"n":93,"q":"In a well-known physical experiment, two small masses were suspended by a thread, each positioned near two much larger stationary masses. A mirror was used to measure the angle through which the thread twists due to the rotation of the small masses' movement. Which physicist conducted this experiment, and what constant did he derive from it?","a.t":"HENRY CAVENDISH; THE UNIVERSAL GRAVITATIONAL CONSTANT","a.ac":["CAVENDISH; BIG G"],"a.rj":["GRAVITY","LITTLE G"],"a.ax":["CAVENDISH; G","cavendish, gravitational constant"]}}],
 [
 {"i":96045,"m":0,"set":{"n":94,"a.ax":["8/3"]}}],
 [
@@ -2286,11 +2320,35 @@
 [
 {"i":96048,"m":0,"set":{"n":97,"q":"If the force of a non-linear spring is defined as F(x) = 3x^2+2x+5, what is the work done on the spring if it's stretched to 3 meters from equilibrium?"}}],
 [
+{"i":96257,"m":0,"set":{"n":18},"sub":{"a":["t","l"]}}],
+[
+{"i":96260,"m":0,"set":{"n":32,"a.t":"NEWTON","a.ax":["N","kg m/s^2"]}}],
+[
+{"i":96263,"m":0,"set":{"n":58,"a.t":"constant acceleration","a.l":"W"}}],
+[
 {"i":95815,"m":0,"set":{"n":75,"a.t":"The radius which, if all of the mass of the body were contained within it, the body would become a black hole","a.ac":["RADIUS OF THE EVENT HORIZON"],"a.ax":["THE RADIUS WITHIN WHICH THE BODY'S MASS WOULD HAVE TO BE COMPRESSED TO FORM A BLACK HOLE","EVENT HORIZON","EVENT HORIZON RADIUS","RADIUS AT WHICH ESCAPE VELOCITY EQUALS THE SPEED OF LIGHT"]}}],
+[
+{"i":96223,"m":0,"set":{"n":13,"a.ac":["GULF OF MEXICO, GULF OF ST. LAWRENCE, PACIFIC OCEAN","GULF OF MEXICO, ATLANTIC OCEAN, SEA OF CORTEZ","GULF OF MEXICO, ATLANTIC OCEAN, GULF OF CALIFORNIA"],"a.ax":["GULF OF MEXICO, GULF OF ST. LAWRENCE, PACIFIC OCEAN","GULF OF MEXICO, ATLANTIC OCEAN, SEA OF CORTEZ","GULF OF MEXICO, ATLANTIC OCEAN, GULF OF CALIFORNIA"]}}],
+[
+{"i":96224,"m":0,"set":{"n":16,"c.X":"Sea ice is as salty as seawater while continental ice is fresh"},"sub":{"a":["t","l"]}}],
+[
+{"i":96234,"m":0,"set":{"n":27,"a.t":"UMBRA AND PENUMBRA"}}],
+[
+{"i":96235,"m":0,"set":{"n":28,"a.t":"METEOR SHOWERS"}}],
+[
+{"i":96236,"m":0,"set":{"n":29,"q":"What substance is responsible for Neptune’s blue-green color?","a.t":"METHANE GAS","a.ac":["METHANE","CH4"]}}],
+[
+{"i":96239,"m":0,"set":{"n":54,"q":"What star has the greatest apparent magnitude?","a.t":"SUN","a.ax":["sol","our sun"]}}],
 [
 {"i":95521,"m":0,"set":{"n":2,"a.ac":["STRAINS: MUSCLES; SPRAINS: LIGAMENTS"],"a.ax":["STRAIN IS A MUSCLE INJURY; SPRAIN IS A LIGAMENT INJURY","STRAINS INVOLVE MUSCLES AND SPRAINS INVOLVE LIGAMENTS","STRAINS ARE MUSCLES OR TENDONS; SPRAINS ARE LIGAMENTS","STRAINS ARE STRETCHED MUSCLES; SPRAINS ARE STRETCHED LIGAMENTS","strains are muscles, sprains are ligaments","strains affect muscles and sprains affect ligaments"]}}],
 [
-{"i":95114,"m":0,"set":{"n":10,"q":"Which of the following digits cannot be the last digit of a nonnegative integer power of 4?"},"sub":{"a":["t","l"]}}],
+{"i":95114,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [
-{"i":95958,"m":0,"set":{"n":90,"q":"In Triangle ABC the angle bisector of A intersects BC at D. Given AB=9, AC=21, and DB=6, compute DC.","a.t":"14"}}]
+{"i":95958,"m":0,"set":{"n":90,"q":"In Triangle ABC the angle bisector of A intersects BC at D. Given AB=9, AC=21, and DB=6, compute DC.","a.t":"14"}}],
+[
+{"i":96250,"m":0,"set":{"n":34,"c.W":"Half a kilometer"},"sub":{"a":["t","l"]}}],
+[
+{"i":96251,"m":0,"set":{"n":35,"a.t":"TRANSVERSAL"}}],
+[
+{"i":96253,"m":0,"set":{"n":62,"a.t":"(4/3)πR^3","a.ac":["4/3 π R^3"],"a.ax":["4/3 π R^3"]}}]
 ]

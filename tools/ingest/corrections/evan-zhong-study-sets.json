@@ -161,7 +161,7 @@
 {"i":117433,"m":0,"sub":{"a":["t","l"]}},
 {"i":117434,"m":1,"set":{"s":"chem"},"sub":{"a":["t","l"]}},
 {"i":117435,"m":2,"set":{"a.ax":["1 and 3","1, 3","1,3"]}},
-{"i":117436,"m":3,"set":{"q":"Which of the following is closest to the heat of vaporization of one gram of water at its boiling point?","c.Z":"540 calories","a.t":"540 calories"},"sub":{"a":["t","l"]}},
+{"i":117436,"m":3,"sub":{"a":["t","l"]}},
 {"i":117437,"m":4,"sub":{"a":["t","l"]}},
 {"i":117438,"m":5,"set":{"a.t":"relatively high vapor pressure","a.l":"W"},"sub":{"a":["t","l"]}},
 {"i":117439,"m":6,"sub":{"a":["t","l"]}},
@@ -172,5 +172,5 @@
 {"i":117444,"m":11,"sub":{"a":["t","l"]}},
 {"i":117445,"m":12},
 {"i":117446,"m":13,"set":{"s":"chem","c.W":"1 × 10^-14","c.Y":"1 × 10^-7","a.t":"1 × 10^-7"},"sub":{"a":["t","l"]}},
-{"i":117447,"m":14,"set":{"s":"chem","c.X":"The product of the concentration of OH-and H^+ is always equal to 1 × 10^-14"},"sub":{"a":["t","l"]}}]
+{"i":117447,"m":14,"set":{"s":"chem","c.X":"The product of the concentration of OH-and H^+ is always equal to 1 × 10^-14","c.Z":"Adding an acid to a solution will increase its pH","a.t":"Adding an acid to a solution will increase its pH"},"sub":{"a":["t","l"]}}]
 ]
