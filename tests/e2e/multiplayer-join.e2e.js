@@ -5,7 +5,7 @@
 // settings are kept for the next time it opens.
 const test = require('node:test');
 const assert = require('node:assert');
-const { chromium, startServer, newContext, joinRoom, unfocus } = require('./helpers');
+const { chromium, startServer, newContext, joinRoom, untilReading, unfocus } = require('./helpers');
 
 let server; let browser;
 test.before(async () => { server = await startServer(); browser = await chromium.launch(); });
@@ -22,6 +22,7 @@ test('someone who comes in while the clock is paused sees the time left, not 0',
   const a = await joinRoom(ctx, server.url, r);
   const g = await joinRoom(ctx, server.url, r);
   await press(a, 'n');
+  await untilReading(a, g);
   await press(g, ' ');
   await g.waitForSelector('#mpAnswerInput:visible');
   await g.waitForTimeout(800);
@@ -93,6 +94,7 @@ test('a newcomer sees the room\'s past chat, buzzes and question cards, in order
   const g = await joinRoom(ctx, server.url, r);
   await press(g, 'Enter'); await g.keyboard.type('first chat'); await g.keyboard.press('Enter'); await g.waitForTimeout(400);
   await press(a, 'n');
+  await untilReading(a, g);
   await press(g, ' ');
   await g.waitForSelector('#mpAnswerInput:visible');
   await g.keyboard.type('zzzz'); await g.keyboard.press('Enter'); await g.waitForTimeout(700);
@@ -124,6 +126,7 @@ test('your own live answer doesn\'t jump back to older text when the runner is s
   const a = await joinRoom(ctx, server.url, r);
   const g = await joinRoom(ctx, server.url, r);
   await press(a, 'n');
+  await untilReading(a, g);
   await press(g, ' ');
   await g.waitForSelector('#mpAnswerInput:visible');
   // Watch g's own live line for any moment it shows less than was typed.
