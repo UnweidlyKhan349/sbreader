@@ -113,6 +113,12 @@ test('what is marked is what was found', () => {
   assert.deepStrictEqual(marks('capillary waves, P-waves', 'p waves', true, true), ['waves', 'P', 'waves']);
 });
 
+test('√3 and sqrt(3) find the same questions', () => {
+  const a = q('What is tan 60 degrees over 3?', '√3/3', 'T', { accept: ['1/sqrt(3)'] });
+  for (const typed of ['1/√3', '1/sqrt(3)', '√3/3', 'sqrt(3)/3', 'sqrt', 'sqrt(', 'SQRT 3']) assert.ok(match(a, typed, true), typed);
+  assert.ok(!match(a, 'sqrt(5)', true));
+});
+
 test('a misspelling gets the nearest word of the bank', async () => {
   for (const [typed, meant] of [['photosythesis', 'photosynthesis'], ['mitocondria', 'mitochondria'], ['sodiumchloride', 'sodium chloride'], ['"dna polymeraze"', '"dna polymerase"'], ['newtins third law', 'newtons third law'], ['noble gass', 'noble gases'],
     ['mitochondria', null], ['newtons third law', null], ['qwxzvbn', null]]) assert.strictEqual(await SBData.searchSuggestion(typed), meant, typed);

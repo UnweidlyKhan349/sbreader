@@ -557,7 +557,10 @@ body { overflow-wrap: break-word; }
 /* A buzz line keeps its Toggle Correct badge inside it however the line
    wraps on a phone. */
 .room-history li[data-buzz-player], .room-history li[data-buzz-q], #questionLog > li.answer-line { display: flow-root; }
-.room-history .mp-inline-override, .room-history .mp-past-override, .room-history #overrideBtn { margin-left: .25rem; }
+/* The gap between its parts is after each one, not before the next, so a
+   part that wraps to a new line starts at the line's edge (since January 1,
+   2027; the chip was set in a little). */
+.room-history .live-answer, .room-history .user-answer, .room-history .close-hint, .room-history .live-answer + .badge { margin-right: .25rem; }
 /* Hidden rooms (empty ones, or "No public rooms." while there are rooms)
    are still in the list, so Bootstrap's sibling rule takes the top border
    and corners off whichever item shows first. Put them back on the first
@@ -776,6 +779,10 @@ html.mp-direct #lobbyScreen { display: none !important; }
   .statline-row #questionMetadata { padding-left: 0 !important; text-align: left !important; }
   #mpQuestionMetadata { margin-left: 0 !important; text-align: left !important; }
   .statline-row #statline { white-space: normal; }
+  /* Always two lines, the counts and then the points and celerity: one line
+     or two, by how long the numbers were, moved the question up and down
+     from one to the next (until January 1, 2027). */
+  #statline .statline-points { display: block; }
 }
 /* Phones: the Set List leaves out its Type and packet-count columns (a
    set's own page lists its packets), says "HS"/"MS" for the difficulty, and

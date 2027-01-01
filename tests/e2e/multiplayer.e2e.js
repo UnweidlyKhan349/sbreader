@@ -744,3 +744,24 @@ test('another player\'s ▾ arrow is outlined only while pointed at, pressed or 
   assert.deepStrictEqual(a.errors, []);
   await ctx.close();
 });
+
+test('on a phone, a chip that wraps to a new line starts at the edge', async () => {
+  const ctx = await newContext(browser, { viewport: { width: 390, height: 780 } });
+  const page = await joinRoom(ctx, server.url, room());
+  await page.evaluate(() => document.getElementById('mpNextBtn').click());
+  await untilReading(page);
+  await page.click('#mpBuzzBtn');
+  await page.keyboard.type('an answer long enough to fill the line');
+  await page.keyboard.press('Enter');
+  await page.waitForSelector('#mpHistory li[data-buzz-player] .badge:nth-of-type(3)');
+  const rows = await page.evaluate(() => {
+    const li = document.querySelector('#mpHistory li[data-buzz-player]');
+    const edge = li.getBoundingClientRect().left;
+    const first = {};
+    li.querySelectorAll('.badge').forEach((b) => { const r = b.getBoundingClientRect(); const k = Math.round(r.top / 10); first[k] = Math.min(first[k] === undefined ? Infinity : first[k], r.left - edge); });
+    return Object.values(first);
+  });
+  assert.ok(rows.length > 1, 'it wraps');
+  assert.ok(rows.slice(0, 1).concat(rows.slice(1).filter((x) => x < 20)).every((x) => Math.abs(x) < 0.6), JSON.stringify(rows));
+  await ctx.close();
+});

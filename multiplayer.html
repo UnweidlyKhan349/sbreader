@@ -22,8 +22,8 @@
 <meta property="og:url" content="https://sbreader.org/multiplayer" />
 <meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="css/bootstrap.min.css?v=8f8173cb2d" />
-<link rel="stylesheet" href="css/style.css?v=a4bb6faa17" />
-<script src="js/site.js?v=6d04e450e5"></script>
+<link rel="stylesheet" href="css/style.css?v=b8bbae40f9" />
+<script src="js/site.js?v=4d57089248"></script>
 <link rel="preload" href="data/meta.json" as="fetch" crossorigin />
 <link rel="icon" href="favicon.ico" sizes="32x32" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -37,7 +37,7 @@
      nothing needs it until you join a room, so there it's fetched at low
      priority, behind the lobby's own files and the room list; a link
      straight into a room (?room= or ?lobby=) fetches it as Play does. -->
-<script src="js/data.js?v=4c2060c032"></script>
+<script src="js/data.js?v=77bf0f3c48"></script>
 <script>if (!/[?&](room|lobby)=/.test(location.search)) SBData.load({ lowPriority: true });</script>
 <!-- A link straight into a room (?room= or ?lobby=) shows the room at once,
      with "Connecting…", instead of the lobby first. -->
@@ -269,6 +269,6 @@
 <script src="js/question-stats.js?v=8e8b07c891"></script>
 <script src="js/rooms.js?v=3e17ac435a"></script>
 <script src="js/play-common.js?v=fe39d6ee10"></script>
-<script src="js/multiplayer.js?v=e7f84a0d38"></script>
+<script src="js/multiplayer.js?v=e7f5cf87e6"></script>
 </body>
 </html>

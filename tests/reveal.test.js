@@ -164,3 +164,17 @@ test('nested and unbalanced groups render in one quick pass (December 16, 2026)'
   render('^{'.repeat(20000));
   assert.ok(Date.now() - t0 < 1000, `${Date.now() - t0} ms`);
 });
+
+test('a root typed "sqrt" is shown as √, and its brackets stay when they matter', () => {
+  for (const [typed, shown] of [
+    ['4/sqrt(3)', '4/√3'], ['SQRT(6/5)', '√(6/5)'], ['sqrt(4g/(3L))', '√(4g/(3L))'], ['2 sqrt (10) m/s', '2 √10 m/s'],
+    ['10 sqrt 3', '10 √3'], ['sqrt(2) E', '√2 E'], ['sqrt(2)E', '√(2)E'], ['sqrt(3)^2', '√(3)<sup>2</sup>'],
+    ['2^sqrt(2)', '2<sup>√2</sup>'], ['sqrt(sqrt(2))', '√(√2)'], ['sqrt(3', 'sqrt(3'], ['sqrt', 'sqrt'],
+  ]) assert.strictEqual(render(typed), shown, typed);
+  // Accepts that look the same once drawn show once.
+  assert.match(SBData.altListsHTML(['2/sqrt(3)', '2/√3'], []), /\(ACCEPT: 2\/√3\)/);
+  // Thousands of unclosed ones (a hostile room) take no time.
+  const started = Date.now();
+  render('sqrt('.repeat(20000));
+  assert.ok(Date.now() - started < 2000);
+});

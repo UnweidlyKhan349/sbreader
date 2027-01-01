@@ -2,7 +2,7 @@
 // sideways on a phone.
 const test = require('node:test');
 const assert = require('node:assert');
-const { chromium, startServer, newContext } = require('./helpers');
+const { chromium, startServer, newContext, openPage } = require('./helpers');
 
 const PAGES = ['', 'about', 'tips', 'solo', 'multiplayer', 'database', 'database?answer=mitochondria', 'set-list', 'sets/lost-3-hs/', 'sets/lost-3-ms/10', 'frequency-list', 'frequency-list/biology', 'login', 'signup', 'forgot-password', 'account', 'stats', 'graphs', 'stars', 'edit-profile', 'edit-password', 'offline'];
 
@@ -275,4 +275,45 @@ test('the navbar\'s Database and theme buttons show in full black (full white in
     }
   }
   await ctx.close();
+});
+
+test('on a phone, one tap works on what is under the open Database menu', async () => {
+  const ctx = await newContext(browser, { viewport: { width: 390, height: 780 } });
+  const page = await openPage(ctx, server.url + 'about');
+  const openMenus = () => page.evaluate(() => [...document.querySelectorAll('.navbar .dropdown-menu')].map((m) => m.classList.contains('show')));
+  await page.click('.navbar-toggler');
+  await page.waitForTimeout(500);
+  await page.click('.navbar [data-sb-dropdown] >> nth=0');
+  assert.deepStrictEqual(await openMenus(), [true, false]);
+  await page.click('#bd-theme');
+  assert.deepStrictEqual(await openMenus(), [false, true]);
+  await page.click('.navbar [data-sb-dropdown] >> nth=0');
+  await page.click('#login-link');
+  await page.waitForURL(/\/login$/, { timeout: 5000 });
+  // From the keyboard a menu still closes when Tab leaves it.
+  await page.click('.navbar-toggler');
+  await page.waitForTimeout(500);
+  await page.focus('.navbar [data-sb-dropdown] >> nth=0');
+  await page.keyboard.press('ArrowDown');
+  assert.deepStrictEqual(await openMenus(), [true, false]);
+  for (let i = 0; i < 4; i++) await page.keyboard.press('Tab');
+  assert.deepStrictEqual(await openMenus(), [false, false]);
+  await ctx.close();
+});
+
+test("on a phone, Play's statline keeps its height whatever the numbers", async () => {
+  for (const width of [320, 390, 430]) {
+    const ctx = await newContext(browser, { viewport: { width, height: 780 } });
+    const page = await openPage(ctx, server.url + 'solo');
+    const heights = await page.evaluate(() => {
+      const el = document.getElementById('statline');
+      return ['0/0 with 0 questions seen |(0 pts, celerity: 0.000)', '0/1 with 1 question seen |(-4 pts, celerity: 0.000)', '123/45 with 200 questions seen |(-120 pts, celerity: 0.512)'].map((t) => {
+        const [a, b] = t.split('|');
+        el.firstChild.textContent = a; el.lastChild.textContent = b;
+        return el.offsetHeight;
+      });
+    });
+    assert.strictEqual(new Set(heights).size, 1, width + ': ' + heights);
+    await ctx.close();
+  }
 });

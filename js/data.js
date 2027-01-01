@@ -127,7 +127,7 @@
   // pronunciation guides are shown.
   const packetText = (s) => fixSpacedApostrophes(fixSpacedHyphens(s || '')).trim();
 
-  // There's no real LaTeX markup anywhere in the bank (no \frac, \sqrt or
+  // There's no real LaTeX markup anywhere in the bank (no \frac, \sqrt{} or
   // similar commands; the "$" signs that appear are prices). What questions DO
   // sometimes have is plain-text "^" and "_" exponent/subscript notation
   // ("e^x", "K_c", "S_(n-1)"), carried over from however the original
@@ -260,9 +260,44 @@
         ? before + run.replace(/([A-Za-z)])(\d+)/g, '$1<sub class="chem">$2</sub>') : m));
   }
   SBData.subscriptFormulas = subscriptFormulas;
+  // A root typed as on a keyboard ("4/sqrt(3)", "sqrt 3", "sqrt(4g/(3L))")
+  // is shown as √3, or √(4g/(3L)) when what's under it is more than a number
+  // or one letter, or something follows it that would read as part of it
+  // ("sqrt(2)x" is √(2)x). Answers are stored and graded as typed, and a
+  // search finds either way of writing it. A bracket that's never closed is left as text. (Since
+  // January 1, 2027; 70 questions showed "sqrt".)
+  function drawRoots(s) {
+    if (!/sqrt/i.test(s)) return s;
+    const closeAt = new Map();
+    const open = [];
+    for (let k = 0; k < s.length; k++) {
+      if (s[k] === '(') open.push(k);
+      else if (s[k] === ')' && open.length) closeAt.set(open.pop(), k);
+    }
+    let out = '';
+    const gone = new Set(); // where a bracket that isn't needed closes
+    for (let k = 0; k < s.length; k++) {
+      if (gone.has(k)) continue;
+      const root = /^sqrt\s{0,2}(?=[(\d])/i.exec(s.substr(k, 7));
+      const from = root ? k + root[0].length : 0;
+      const to = closeAt.get(from);
+      if (!root || (s[from] === '(' && to === undefined)) { out += s[k]; continue; }
+      out += '√';
+      k = from - 1;
+      if (s[from] !== '(') continue;
+      const under = to - from < 20 ? s.slice(from + 1, to).trim() : '';
+      if (/^(?:\d+(?:\.\d+)?|[A-Za-z\u0370-\u03FF])$/.test(under) && !/[A-Za-z0-9\u0370-\u03FF(^]/.test(s[to + 1] || '')) {
+        // (An exponent, "2^sqrt(2)", is raised as a group: "2^(√2)".)
+        if (s[k - root[0].length] === '^') { out = out.slice(0, -1) + `(√${under})`; k = to; continue; }
+        gone.add(to);
+        k = from;
+      }
+    }
+    return out;
+  }
   function renderMathHTML(s) {
     if (!s) return '';
-    let out = renderParenGroups(escapeHtml(s));
+    let out = renderParenGroups(escapeHtml(drawRoots(s)));
     out = out.replace(MATH_SUP_BARE_RE, unlessDoubled('^', 'sup'));
     out = out.replace(MATH_SUB_BARE_RE, unlessDoubled('_', 'sub'));
     return subscriptFormulas(out);
@@ -383,8 +418,10 @@
   }
   function altListsHTML(acceptList, rejectList) {
     const list = (x) => (Array.isArray(x) ? x.filter((v) => typeof v === 'string') : []);
-    acceptList = list(acceptList);
-    rejectList = list(rejectList);
+    // (Two that look the same once drawn, "2/sqrt(3)" and "2/√3", show once.)
+    const once = (x) => [...new Map(x.map((v) => [drawRoots(v), v])).values()];
+    acceptList = once(list(acceptList));
+    rejectList = once(list(rejectList));
     let s = '';
     if (acceptList.length) s += ' <span class="also-accept">(ACCEPT: ' + renderMathHTML(altListText(acceptList)) + ')</span>';
     if (rejectList.length) s += ' <span class="do-not-accept">(DO NOT ACCEPT: ' + renderMathHTML(altListText(rejectList)) + ')</span>';
@@ -1810,7 +1847,8 @@
 
   // The query as one folded phrase.
   SBData.searchPhrase = function (search) {
-    return searchKey(search || '').trim();
+    // ("sqrt" is √, as the questions show it, also with its bracket half typed)
+    return searchKey(drawRoots(search || '').replace(/sqrt(?![a-z])\s?\(?/gi, '√')).trim();
   };
 
   // Where `term` next stands in `text` as a whole word (or run of words), at
@@ -1853,7 +1891,7 @@
     if (!texts) { texts = {}; searchTexts.set(q, texts); }
     let text = texts[type];
     if (text === undefined) {
-      const fields = SEARCH_FIELDS[type](q).filter(Boolean).map(searchKey);
+      const fields = SEARCH_FIELDS[type](q).filter(Boolean).map((t) => searchKey(drawRoots(t)));
       text = fields.join('\0');
       const plain = fields.map(unmarkExponents).join('\0');
       if (plain !== text) text += '\0' + plain;

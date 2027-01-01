@@ -818,12 +818,12 @@
     li.querySelector('.badge').className = cls;
     li.querySelector('.live-answer').textContent = userText || '';
     const second = document.createElement('span');
-    second.className = cls + ' ms-1';
+    second.className = cls;
     second.textContent = correct ? 'Correct' : 'Incorrect';
     li.appendChild(second);
     if (!correct && close) {
       const hint = document.createElement('span');
-      hint.className = 'close-hint ms-2';
+      hint.className = 'close-hint';
       hint.textContent = 'Close';
       li.appendChild(hint);
     }
@@ -837,12 +837,12 @@
   function pastBuzzLine(a, qtype, qIndex) {
     const li = document.createElement('li');
     const cls = a.correct ? 'badge text-white bg-success' : 'badge text-white bg-danger';
-    li.innerHTML = `<span class="${cls}">${buzzLabel(!!a.early)}</span> <b></b> <span class="live-answer"></span><span class="${cls} ms-1">${a.correct ? 'Correct' : 'Incorrect'}</span>`;
+    li.innerHTML = `<span class="${cls}">${buzzLabel(!!a.early)}</span> <b></b> <span class="live-answer"></span><span class="${cls}">${a.correct ? 'Correct' : 'Incorrect'}</span>`;
     li.querySelector('b').textContent = a.playerName || '?';
     li.querySelector('.live-answer').textContent = a.userText || '';
     if (!a.correct && a.close) {
       const hint = document.createElement('span');
-      hint.className = 'close-hint ms-2';
+      hint.className = 'close-hint';
       hint.textContent = 'Close';
       li.appendChild(hint);
     }
