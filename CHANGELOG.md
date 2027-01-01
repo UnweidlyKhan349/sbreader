@@ -636,3 +636,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Play on a phone: the line of counts, points and celerity always takes two lines, so the question no longer moves up and down between questions.
 - Multiplayer and Play on a phone: a Correct, Incorrect or Toggle Correct chip that wraps to a new line starts at the edge.
 - The Account page says "toss-ups", like the rest of the site.
+- Multiplayer on an iPhone with iOS 26: joining a room that someone is already in no longer fails now and then with "Could not reach the connection service".
