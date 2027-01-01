@@ -29,8 +29,9 @@ jobs:
           mkdir -p "$RUNNER_TEMP/before" "$RUNNER_TEMP/after"
           git archive 867b09d | tar x -C "$RUNNER_TEMP/before"
           git archive 81c31d1 | tar x -C "$RUNNER_TEMP/after"
-          # (leaving the browser for a minute isn't what's in question)
-          sed -i '' 's/for (const secs of \[10, 45\])/for (const secs of [])/' tests/phones/run.js
+          # (a third: no zoom on a double tap anywhere on the page)
+          cp -R "$RUNNER_TEMP/after" "$RUNNER_TEMP/fix"
+          echo 'html { touch-action: manipulation; }' >> "$RUNNER_TEMP/fix/css/style.css"
       - name: Start the iPhone
         run: |
           defaults write com.apple.iphonesimulator ConnectHardwareKeyboard -bool false
@@ -43,14 +44,4 @@ jobs:
           xcrun simctl bootstatus "$udid"
       - run: npm install -g appium@4.1.0 && appium driver install xcuitest@13.13.0
       - name: Before and after, in turn
-        run: |
-          order="before after"; [ $(( ${{ matrix.phone }} % 2 )) = 0 ] && order="after before"
-          end=$(( $(date +%s) + 2700 ))
-          for round in 1 2 3 4 5 6; do for v in $order; do
-            [ $(date +%s) -gt $end ] && break 2
-            echo "@@ $v round $round"
-            SB_ROOT="$RUNNER_TEMP/$v" SB_APPIUM_LOG="$RUNNER_TEMP/appium.log" node tests/phones/run.js iphone --only Play,Multiplayer --shots "shots/$round-$v" || true
-          done; done
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with: { name: 'compare-${{ matrix.phone }}', path: shots }
+        run: SB_APPIUM_LOG="$RUNNER_TEMP/appium.log" node tests/phones/compare.js iphone 40 before="$RUNNER_TEMP/before" after="$RUNNER_TEMP/after" fix="$RUNNER_TEMP/fix"
