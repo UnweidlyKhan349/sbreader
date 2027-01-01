@@ -42,6 +42,7 @@
             ${REASONS.map(([v, label], i) => `<div class="form-check"><input class="form-check-input" type="radio" name="reportReason" id="reportReason${i}" value="${v}"${i === 0 ? ' checked' : ''}><label class="form-check-label" for="reportReason${i}">${label}</label></div>`).join('')}
             <label class="form-label mt-3" for="reportNote">What's wrong? (optional)</label>
             <textarea class="form-control" id="reportNote" rows="3" maxlength="500" placeholder="e.g. the key should be W, or ${'“'}5 meters${'”'} should be accepted"></textarea>
+            <div class="alert mt-3 mb-0" id="reportStatus" role="status" hidden></div>
           </div>
           <div class="modal-footer">
             <button type="button" class="btn btn-secondary" data-sb-dismiss>Cancel</button>
@@ -52,16 +53,11 @@
     document.body.appendChild(modal);
     modal.querySelector('#reportForm').addEventListener('submit', (e) => { e.preventDefault(); send(); });
   }
-  // What happened to the report, in a browser alert as on QB Reader (since
-  // December 31, 2026; before, a popup on the page, or a line in the form).
-  // A browser alert stops its whole tab until OK is pressed, so while this
-  // tab runs a Multiplayer game other people are in (SBReports.runsRoom, set
-  // by js/multiplayer.js) it's the popup on the page instead: the game would
-  // stop for all of them.
-  function say(text) {
-    if (window.SBReports.runsRoom && window.SBReports.runsRoom()) SBSite.alert(text);
-    // (A moment later, so the form has gone from the screen by then.)
-    else setTimeout(() => window.alert(text), 50);
+  function status(text, kind) {
+    const el = modal.querySelector('#reportStatus');
+    el.hidden = !text;
+    el.className = 'alert mt-3 mb-0 alert-' + (kind || 'secondary');
+    el.textContent = text || '';
   }
 
   function open(q) {
@@ -72,30 +68,39 @@
     modal.querySelector('#reportNote').value = '';
     modal.querySelector('#reportReason0').checked = true;
     modal.querySelector('#reportSend').disabled = false;
+    status('');
     SBSite.showModal(modal);
   }
 
   async function send() {
     const q = current;
     const btn = modal.querySelector('#reportSend');
-    if (sent.has(q.id)) { say('You already reported this question. Thanks!'); return; }
-    if (sent.size >= MAX_PER_PAGE) { say('Thanks for all the reports! Reload the page to send more.'); return; }
+    if (sent.has(q.id)) { status('You already reported this question. Thanks!', 'secondary'); return; }
+    if (sent.size >= MAX_PER_PAGE) { status('Thanks for all the reports! Reload the page to send more.', 'secondary'); return; }
     const c = await client();
-    if (!c) { say("Reports aren't switched on for this copy of SB Reader."); return; }
+    if (!c) { status("Reports aren't switched on for this copy of SB Reader.", 'warning'); return; }
     btn.disabled = true;
     const reason = (modal.querySelector('input[name="reportReason"]:checked') || {}).value || 'other';
     const note = modal.querySelector('#reportNote').value.trim().slice(0, 500);
     const { error } = await c.from('question_reports').insert({ question_id: q.id, reason, note: note || null, page: page().slice(0, 40) });
     if (error) {
       btn.disabled = false;
-      say(missingTable(error) ? "Reports aren't set up on this site yet." : SBAccount.friendlyError(error));
+      status(missingTable(error) ? "Reports aren't set up on this site yet." : SBAccount.friendlyError(error), 'danger');
       return;
     }
     sent.add(q.id);
-    // As QB Reader: the form closes and an alert says the report went in.
-    // After a problem the form stays open, to try again.
+    // As QB Reader: the form closes and a popup says the report went in.
+    // Unlike QB Reader's, the popup also closes by itself after 2 seconds,
+    // so it needn't cost a click. (Until December 14, 2026 a thank-you
+    // showed in the form, which then closed on its own.) Problems still
+    // show in the form, to try again.
     SBSite.hideModal(modal);
-    say(REPORTED);
+    SBSite.alert(REPORTED);
+    const popup = document.getElementById('alert-modal');
+    setTimeout(() => {
+      // Only if it's still this popup, not one opened since.
+      if (popup.classList.contains('show') && popup.querySelector('#alert-modal-text').textContent === REPORTED) SBSite.hideModal(popup);
+    }, 2000);
   }
 
   // A "Report" link for a card footer.
@@ -119,5 +124,5 @@
     client().then((c) => c && c.from('answer_overrides').insert({ question_id: q.id, typed: text, answer_key: key, mode })).catch(() => {});
   }
 
-  window.SBReports = { open, link, logOverride, runsRoom: null };
+  window.SBReports = { open, link, logOverride };
 })();

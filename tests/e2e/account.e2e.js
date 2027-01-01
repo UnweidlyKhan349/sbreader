@@ -198,11 +198,11 @@ test('stats: a line per subject and a Total for tossups and bonuses together, fi
   // Best Buzz: the right answer with the highest celerity.
   await page.click('#best-buzz-tab');
   await page.waitForFunction(() => /Celerity: 0\.900/.test(document.getElementById('best-buzz').textContent));
-  // Recent: the chip is on the line under the answer, in place of the word.
+  // Recent: the grey line under the answer says how it went, with no chip.
   await page.click('#recent-tab');
   await page.waitForSelector('#recent .q-card');
-  const notes = await page.$$eval('#recent .q-card', (els) => els.map((c) => [c.querySelectorAll('.card-header .grade-badge').length, (c.querySelector('.small-note .grade-badge') || {}).textContent || '', c.querySelector('.small-note').textContent.replace(/,.*/, '')]));
-  assert.deepStrictEqual(notes.slice(0, 5), [[0, 'Correct', 'Correct (+4) in Play'], [0, 'Correct', 'Correct (+4) in Play'], [0, '', 'No answer (0) in Play'], [0, 'Incorrect', 'Incorrect (0) in Play'], [0, 'Incorrect', 'Incorrect (-4) in Multiplayer']]);
+  const notes = await page.$$eval('#recent .q-card', (els) => els.map((c) => [c.querySelectorAll('.grade-badge').length, c.querySelector('.small-note').textContent.replace(/,.*/, '')]));
+  assert.deepStrictEqual(notes.slice(0, 5), [[0, 'Correct (+4) in Play'], [0, 'Correct (+4) in Play'], [0, 'No answer (0) in Play'], [0, 'Incorrect (0) in Play'], [0, 'Incorrect (-4) in Multiplayer']]);
   await ctx.close();
 });
 
@@ -439,27 +439,21 @@ test('Reset stats asks in a dialog on the page: Cancel keeps the answers, the re
   await ctx.close();
 });
 
-test('reporting a question closes the form and says so in a browser alert, or in a popup on the page while this tab runs a room others are in', async () => {
+test('reporting a question closes the form and says so in a popup that closes by itself, with no browser alert', async () => {
   const q = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'bank', 'lost-3-ms.json'), 'utf8'))[0].q[0].i;
   const { ctx, page } = await signedIn('stars', { fn: (ids) => { localStorage.setItem('sb_bookmarks_v1', JSON.stringify(ids)); }, arg: [q] });
   const popups = [];
-  page.on('dialog', async (d) => { popups.push([d.type(), d.message()]); await d.accept(); });
+  page.on('dialog', (d) => { popups.push(d.message()); d.dismiss(); });
   await page.waitForSelector('#question-list .q-card');
   await page.click('#question-list .q-card .q-card-links a:text("Report")');
   await page.waitForSelector('#reportForm');
   await page.click('#reportSend');
-  await page.waitForSelector('#reportForm', { state: 'hidden', timeout: 5000 }); // the form closed
-  await page.waitForTimeout(300);
-  assert.deepStrictEqual(popups, [['alert', 'Question has been reported.']]);
-  assert.deepStrictEqual(await page.evaluate(() => __db.question_reports.map((r) => r.question_id)), [q]);
-  // A browser alert would stop the game for everyone in the room.
-  await page.evaluate(() => { SBReports.runsRoom = () => true; });
-  await page.click('#question-list .q-card .q-card-links a:text("Report")');
-  await page.waitForSelector('#reportForm');
-  await page.click('#reportSend');
   await page.waitForSelector('#alert-modal.show');
-  assert.match(await page.textContent('#alert-modal-text'), /already reported/);
-  assert.strictEqual(popups.length, 1);
+  assert.strictEqual(await page.textContent('#alert-modal-text'), 'Question has been reported.');
+  await page.waitForSelector('#reportForm', { state: 'hidden', timeout: 2000 }); // the form closed
+  await page.waitForSelector('#alert-modal', { state: 'hidden', timeout: 5000 });
+  assert.deepStrictEqual(await page.evaluate(() => __db.question_reports.map((r) => r.question_id)), [q]);
+  assert.deepStrictEqual(popups, []);
   await ctx.close();
 });
 

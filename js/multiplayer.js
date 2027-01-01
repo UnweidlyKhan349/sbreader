@@ -3370,10 +3370,6 @@
   let lobbyList = [];
   let joining = false;
 
-  // A question reported while this player runs a game others are in: see
-  // js/reports.js's say().
-  if (window.SBReports) SBReports.runsRoom = () => myState.role === 'host' && game.players.length > 1;
-
   function lobbyLabel(lobby) {
     return lobby.key === 'all' ? 'General' : labelFor(lobby.key);
   }

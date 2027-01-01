@@ -102,6 +102,7 @@
     const aliases = SBData.idAliases || {};
     return SBData.byId.get(id) || SBData.byId.get(aliases[id]);
   }
+  const RESULT = { correct: 'Correct', incorrect: 'Incorrect', neg: 'Incorrect', dead: 'No answer' };
   let cardsFor = null; // what the open card tab was last built from
   async function renderCards(pane) {
     const box = $(pane === 'best-buzz-tab-pane' ? 'best-buzz' : 'recent');
@@ -146,9 +147,7 @@
       box.appendChild(SBData.questionCard(q, {
         // Best Buzz marks where you buzzed, as QB Reader does.
         buzzAt: best ? 1 - r.celerity : undefined,
-        grade: best ? null : (r.outcome === 'correct' ? 'correct' : r.outcome === 'dead' ? 'skipped' : 'incorrect'),
-        // (A right or wrong answer's line starts with its chip: SBData.questionCard.)
-        note: best ? '' : `${r.outcome === 'dead' ? 'No answer ' : ''}(${r.points > 0 ? '+' : ''}${r.points}) in ${where}, ${new Date(r.created_at).toLocaleString()}`,
+        note: best ? '' : `${RESULT[r.outcome]} (${r.points > 0 ? '+' : ''}${r.points}) in ${where}, ${new Date(r.created_at).toLocaleString()}`,
       }));
     });
   }

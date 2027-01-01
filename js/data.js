@@ -777,11 +777,10 @@
   //   footer - the packet and question number, and the packet link
   // Used by the Database and the Stats page.
   // opts: {
-  //   grade: 'correct'|'incorrect'|'skipped'  badge before the source label
   //   answer: reveal data for answerBlock (multiplayer; default the question's own)
   //   sourceUrl: packet link (default the question's own)
   //   hideAnswer: start with the answer hidden behind a "Show answer" link
-  //   note: an extra line under the answer ("You answered: ...")
+  //   note: an extra line under the answer ("Correct (+4) in Play, ...")
   //   buzzAt: how much had been read at a buzz to mark with "(#)" (0 to 1)
   //   onBookmark(isBookmarked)
   // }
@@ -854,16 +853,7 @@
     if (opts.note) {
       const note = document.createElement('div');
       note.className = 'small-note mt-1';
-      // Stats' Recent: "[Correct] (+4) in Play, ...", the chip starting the
-      // line (until December 31, 2026 it was before the title, and the line
-      // had the word again).
-      if (opts.grade && opts.grade !== 'skipped') {
-        const badge = document.createElement('span');
-        badge.className = 'grade-badge me-1 ' + opts.grade;
-        badge.textContent = GRADE_LABELS[opts.grade];
-        note.append(badge, ' ');
-      }
-      note.append(opts.note);
+      note.textContent = opts.note;
       body.appendChild(note);
     }
     card.appendChild(body);
