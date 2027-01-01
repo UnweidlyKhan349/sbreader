@@ -156,7 +156,7 @@
 {"i":23175,"m":1,"set":{"q":"In triangle ABC, AD is the angle bisector of angle A which splits BC into BD of length 2 and CD of length 3. Given that AD has length 6, what is the length of the longest side of triangle ABC?","a.t":"3√7"}},
 {"i":23176,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23177,"m":3},
-{"i":23178,"m":4},
+{"i":23178,"m":4,"set":{"q":"Relative to the wind, an atmospheric Rossby wave always moves towards what cardinal direction?","a.t":"West"}},
 {"i":69321,"m":5,"set":{"q":"In the 2021 eruption of Cumbre Vieja, new vents were often preceded by explosions of groundwater heated by rising magma. What type of eruption were these events?","a.ax":["phreatic explosions"]}},
 {"i":69322,"m":6,"set":{"q":"Increased sympathetic input to contractile cardiomyocytes would most likely cause which of the following effects?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23181,"m":7,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

@@ -143,7 +143,7 @@
 {"i":26772,"m":4,"set":{"a.t":"2,3,1"}},
 {"i":26773,"m":5,"set":{"a.ax":["formate ion","HCOO-"]}},
 {"i":26774,"m":6,"set":{"s":"bio","a.ax":["PDE"]}},
-{"i":26776,"m":8,"set":{"a.t":"√3 - 1.5","a.ax":["sqrt(3)-3/2"]}},
+{"i":26776,"m":8,"set":{"a.t":"SQRT(3) - 1.5","a.ax":["sqrt(3)-3/2"]}},
 {"i":26778,"m":10,"set":{"q":"According to Hawking’s theory of Hawking radiation, a black hole that is 3 times as large will have how many times the lifespan?"}},
 {"i":26780,"m":12},
 {"i":125676,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":4,"q":"What is the oxidation state of the ruthenium atom in the complex [Ru(NH3)4Cl(SO2)]Cl, where SO2 is a neutral ligand?","a":true,"a.t":"+2","a.ax":["2"],"pg":2},"order":["qt","n","s","f","q","a","pg"]},
@@ -598,7 +598,7 @@
 {"i":69577,"m":35,"set":{"q":"What is the smallest value of x greater than 2 such that x^2 + 20x + 4 is divisible by 24?"}},
 {"i":125669,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":23,"q":"Consider the graph of the multivariable function f(x, y) = y^2/9 − x^2. Answer the following 3 questions about the function: 1) What is the name of the figure formed by the graph; 2) What is the name for the critical value found on the graph when both x and y are equal to 0; 3) What is the value of the Laplacian throughout the entire function?","a":true,"a.t":"1) HYPERBOLIC PARABOLOID; 2) SADDLE POINT; 3) -16/9","a.ac":["MINIMAX"],"pg":12},"order":["qt","n","s","f","q","a","pg"]}],
 [
-{"i":69579,"m":39,"set":{"q":"The electric potential is given by V=xyz^3, where V is in volts and x, y, and z are in meters. What is the magnitude of the force on a particle of charge 3 coulombs at the position, (1,1,1)?","a.t":"3√11"}}],
+{"i":69579,"m":39,"set":{"q":"The electric potential is given by V=xyz^3, where V is in volts and x, y, and z are in meters. What is the magnitude of the force on a particle of charge 3 coulombs at the position, (1,1,1)?"}}],
 [
 {"i":69580,"m":9,"set":{"q":"How many thirteenth-order partial derivatives of x^(11)y^(11)z^11 are equal to zero?"}},
 {"i":69581,"m":43,"set":{"q":"What is the value of the double integral of the function x^(2)y taken over the region of space bounded by the x-axis, the line x = 1, and the line y = 2x?"}},

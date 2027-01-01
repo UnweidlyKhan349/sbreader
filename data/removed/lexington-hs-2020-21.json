@@ -4,5 +4,7 @@
 {"rl":"Round 8","r":8,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%208.pdf","q":[
 {"i":55752,"s":"math","f":"SA","qt":"tossup","n":11,"q":"friends are solving the following problem where each person will give an","a":{"t":"to this question and they are the only individuals answering this question"},"x":"Wrong or unusable: a wrong key, broken text or no single right answer","pg":6}]},
 {"rl":"Round 11","r":11,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%2011.pdf","q":[
-{"i":125063,"qt":"bonus","n":9,"s":"phys","f":"SA","q":"If Winston Churchill likes to make speeches at 1000000 kHz, and his microphone dies, which of the following frequencies should he talk at to make money","a":{"t":""},"x":"A joke question","pg":4}]}
+{"i":125063,"qt":"bonus","n":9,"s":"phys","f":"SA","q":"If Winston Churchill likes to make speeches at 1000000 kHz, and his microphone dies, which of the following frequencies should he talk at to make money","a":{"t":""},"x":"A joke question","pg":4}]},
+{"rl":"Round 3","r":3,"u":"https://oly.mehvix.com/pdfs/scibowl/Round%20Share/Lex%20Rounds/Round%203.pdf","q":[
+{"i":55566,"s":"phys","f":"SA","qt":"tossup","n":11,"q":"For a charge moving with a constant velocity away from a viewer’s perspective, in what direction will the magnetic force vector and magnetic field vector point, respectively?","a":{"t":"UPWARD AND LEFTWARD"},"pg":6,"x":"The sign of the charge and the field's direction are not given"}]}
 ]

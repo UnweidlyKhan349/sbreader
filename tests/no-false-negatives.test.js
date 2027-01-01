@@ -90,6 +90,30 @@ test('part of a name is right when the question says the rest, or it can only be
   ]) right(sa(key, q, accept || []), typed);
 });
 
+test('a key whose packet types "sqrt" grades as if it had the √', () => {
+  const q = 'What is the exact value?';
+  for (const [typed, signed, answers] of [
+    ['sqrt(3)/2', '√3/2', ['root 3/2', 'sqrt3/2', '√3/2', 'sqrt(3)/2', 'square root of 3/2', '2√3/2', '√5/2', 'sqrt(3/2)']],
+    ['2 SQRT(6)', '2 √6', ['2root 6', '2 root 6', '2sqrt6', '2√6', '-2√6', '3√6', '√6']],
+    ['-sqrt(350)', '-√350', ['-root 350', '-sqrt350', '√350', 'sqrt(350)']],
+    ['sqrt(1/(3-2O))', '√(1/(3-2O))', ['root (1/(3-2O))', '√(1/(3-2O))']],
+  ]) for (const t of answers) {
+    const a = A.checkAnswer(sa(typed, q, []), t), b = A.checkAnswer(sa(signed, q, []), t);
+    assert.deepEqual([a.correct, !!a.close], [b.correct, !!b.close], `${typed}: ${t}`);
+  }
+  right(sa('sqrt(3)/2', q, []), 'root 3/2');
+  right(sa('50,000√10 WATTS', q, []), '50,000sqrt(10) watts');
+  for (const key of ['25√2', '25*sqrt(2)']) {
+    right(sa(key, q, []), "it's 25 sqrt(2).");
+    for (const t of ['25-sqrt(2)', '25-√2', '25+sqrt(2)']) assert.equal(A.checkAnswer(sa(key, q, []), t).correct, false, `${key}: ${t}`);
+  }
+  right(sa('x = -1, x = -1/2 ± sqrt(5)/2', q, []), 'x = -1, x = -1/2 ± sqrt(5)/2');
+  for (const key of ['5 SQRT(2)', '5√2']) for (const t of ['5 sqrt(2).', '5√2.', "it's 5√2", 'is it 5 sqrt(2)?']) right(sa(key, q, []), t);
+  right({ ...sa('5 SQRT(2)', q, []), answer: { text: '5 SQRT(2)', accept: [], reject: ['5/SQRT(2)'] } }, "it's 5 sqrt(2).");
+  assert.equal(A.checkAnswer({ ...sa('5 SQRT(2)', q, []), answer: { text: '5 SQRT(2)', accept: [], reject: ['5/SQRT(2)'] } }, "5/sqrt(2).").correct, false);
+  for (const t of ['E-sqrt(3)', 'E-√3', 'E*sqrt(3)^2']) assert.equal(A.checkAnswer(sa('E*sqrt(3)', q, []), t).correct, false, t);
+});
+
 test('stored accepts: no two answers stored as one', () => {
   const bad = [];
   for (const q of loadCorpus().questions) {

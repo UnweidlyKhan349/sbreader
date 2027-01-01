@@ -8,7 +8,6 @@
  "98529": "Energy",
  "98758": "Biology",
  "98759": "Biology",
- "99016": "Chemistry",
  "99065": "Chemistry",
  "99273": "Earth and Space Science",
  "99274": "Earth and Space Science",
@@ -680,6 +679,7 @@
  "99977": "Mathematics",
  "99978": "Mathematics",
  "99979": "Mathematics",
+ "99980": "Mathematics",
  "99981": "Mathematics",
  "99982": "Mathematics",
  "99983": "Mathematics",
@@ -737,7 +737,6 @@
  "100239": "Physics",
  "100242": "Physics",
  "100259": "Physics",
- "100273": "Physics",
  "100373": "Physics",
  "100398": "Physics"
 }

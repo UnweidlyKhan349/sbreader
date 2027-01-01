@@ -62,7 +62,7 @@
 "34292":{"al":"Fermat's principle (of least time)"},
 "34300":{"al":"(Ethmoidal) Infundibulum"},
 "34310":{"al":"4.5 A"},
-"34311":{"c":{"W":"C is greater than L.","X":"ω is less than 1/√(LC)","Y":"L is greater than C.","Z":"ω is greater than 1/√(LC)"},"al":"X) ω is less than 1/sqrt(LC)."},
+"34311":{"c":{"W":"C is greater than L.","X":"ω is less than 1/sqrt(LC)","Y":"L is greater than C.","Z":"ω is greater than 1/sqrt(LC)"},"al":"X) ω is less than 1/sqrt(LC)."},
 "34312":{"al":"Maximum parsimony (accept Theory of…, Tree of… )"},
 "34313":{"al":"Cranial/Caudal (must have both to get points, accept any form of conjunction between two words but make sure to specify correspondence)"},
 "34329":{"q":"Coulomb's law predicts that the force of attraction between 2 ions in the gas phase decreases inversely proportionally to r^2 (read as: r squared). The force of attraction between an ion and a polar molecule decreases inversely proportionally to r to what power?"},

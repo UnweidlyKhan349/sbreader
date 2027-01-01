@@ -4982,7 +4982,51 @@
     }
     return out;
   }
+  // A question whose packet types a root as "sqrt(3)" is graded as if it had
+  // √3, so how the packet writes it never changes what is right (since January
+  // 1, 2027, when such questions began to show the packet's "sqrt"). Before
+  // it, "12 * sqrt(3)" and "12 sqrt(3)" are 12√3.
+  const TYPED_ROOT_RE = /sqrt(?![a-z])/i;
+  const rootSigns = (t) => (typeof t !== 'string' || !TYPED_ROOT_RE.test(t) ? t : t
+    .replace(/(\d)\s*\*?\s*(?=sqrt(?![a-z]))/gi, '$1').replace(/([a-zπ])\s\*\s(?=sqrt(?![a-z]))/gi, '$1')
+    .replace(/sqrt\s*\(\s*(?:(\d+(?:\.\d+)?)\s*\)(?!\.?\d)|([a-zα-ω])\s*\)(?![a-z0-9(]))/gi, (m, n, letter) => '√' + (n || letter))
+    .replace(/sqrt\s*(?=[\d(\[])|sqrt(?![a-z])/gi, '√'));
+  const signed = new WeakMap();
+  function withRootSigns(question) {
+    const a = question && question.answer;
+    if (!a) return question;
+    const choices = question.choices ? Object.values(question.choices) : [];
+    if (![question.question, a.text, ...(a.accept || []), ...(a.reject || []), ...choices].some((t) => TYPED_ROOT_RE.test(String(t)))) return question;
+    let q = signed.get(question);
+    if (!q) {
+      q = { ...question, question: rootSigns(question.question), answer: { ...a, text: rootSigns(a.text) } };
+      if (a.accept) q.answer.accept = a.accept.map(rootSigns);
+      if (a.reject) q.answer.reject = a.reject.map(rootSigns);
+      if (question.choices) q.choices = Object.fromEntries(Object.entries(question.choices).map(([k, v]) => [k, rootSigns(v)]));
+      signed.set(question, q);
+    }
+    return q;
+  }
   function checkAnswer(question, userInput) {
+    const signs = withRootSigns(question);
+    const graded = checkTyped(signs, userInput);
+    // ("25-sqrt(2)" for 25√2 was right until January 1, 2027, though "25-√2"
+    // wasn't; so were "E-sqrt(3)" for E*sqrt(3) and "sqrt(6)^2" for sqrt(6))
+    if (graded.correct && question && question.format !== 'MC' && /(?:[\d)]|(?:^|[^a-z])[a-z])\s*[-−–+]\s*sqrt(?![a-z])|sqrt\s*\(?\w+\)?\s*(?:\^|squared)/i.test(String(userInput))) {
+      const asSigns = checkTyped(signs, rootSigns(userInput));
+      if (!asSigns.correct) return asSigns;
+    }
+    // ("sqrt" typed where the √ would be right: "50,000sqrt(10) watts"; and a
+    // root with a full stop after it or "it's" before it: "it's 5√2.")
+    if (!question || graded.correct) return graded;
+    const typed = String(userInput == null ? '' : userInput);
+    if (typed.length > MAX_ANSWER_LENGTH || !/√/.test(typed) && !TYPED_ROOT_RE.test(typed)) return graded;
+    const bare = typed.replace(/^\s*(?:it'?s|it is|is it|is)\s+/i, '').replace(/\s*[.?]\s*$/, '');
+    if (graded.rejected && bare === typed) return graded;
+    const again = checkTyped(signs, rootSigns(bare));
+    return again.correct || again.close && !graded.close ? again : graded;
+  }
+  function checkTyped(question, userInput) {
     const r = checkAnswerUnmarked(question, userInput);
     if (r.correct || r.rejected || r.empty || !question || !question.answer || !question.answer.text || question.format === 'MC') return r;
     // (a dash or an apostrophe left out: see withKeyMarks)

@@ -1,0 +1,4 @@
+[
+{"rl":"CLASH DE 8","r":13,"u":"https://docs.google.com/document/d/1nbrVH0zNwCJS8x7IPPyrJAgfWeVxS-HTPA2jqSd5lfw/edit","q":[
+{"i":46095,"s":"math","f":"SA","qt":"tossup","n":17,"q":"Let there be a polynomial with integer coefficients that is being evaluated in the modular ring of a prime p to some positive power. Order the following 3 circumstances of f and its derivative by increasing amount of roots in the modular ring p^(k+1) for integer n: 1) Neither f nor f prime of n are congruent to 0 mod p and f(n) is not 0 mod p^(k+1) 2) Both f and f prime of n are congruent to 0 mod p 3) f'(n) is 0 mod p to the k, but f of n is not","a":{"t":"1, 2, 3"},"x":"The three cases to rank are garbled, and two of them contradict each other"}]}
+]

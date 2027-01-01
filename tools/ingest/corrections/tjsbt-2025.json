@@ -246,7 +246,7 @@
 {"i":45430,"m":8,"set":{"q":"By name or number, identify all of the following 3 actions that would reduce the period of oscillation for a simple pendulum: 1. Decreasing the length of the string 2. Releasing the pendulum closer to its resting position 3. Putting the pendulum in an accelerating car","a.ax":["decreasing the length and putting in accelerating car"]}},
 {"i":45431,"m":9,"set":{"a.ax":["5/6 J/K"]}},
 {"i":45432,"m":10,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":45433,"m":11,"set":{"s":"math","q":"Gabriel has a hash table with a size of 10^9 and inserts 10^5 elements into this table. Gabriel’s hash function is good, but he is surprised to see that there are still quite a few collisions in his table. What probabilistic phenomenon explains this, where in a hash table with size M, one would expect to find collisions after inserting only around √M elements?","a.ax":["birthday problem"]}},
+{"i":45433,"m":11,"set":{"s":"math","a.ax":["birthday problem"]}},
 {"i":45434,"m":12,"set":{"a.ax":["ecological character displacement"]}},
 {"i":45435,"m":13},
 {"i":45436,"m":14,"set":{"a.ax":["KIE"]}},

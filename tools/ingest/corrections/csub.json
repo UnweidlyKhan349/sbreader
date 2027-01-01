@@ -1143,7 +1143,7 @@
 {"i":49608,"m":38,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49658,"m":88,"set":{"c.W":"WAN","c.Y":"LAN"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49708,"m":138,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":49758,"m":188,"set":{"s":"bio"}},
+{"i":49758,"m":188},
 {"i":49808,"m":238,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49858,"m":288,"set":{"s":"phys","a.ax":["mhz"]}},
 {"i":49908,"m":338,"set":{"a.ax":["isaac newton and gottfried leibniz","NEWTON AND LEIBNITZ"]}},

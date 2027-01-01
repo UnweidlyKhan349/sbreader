@@ -61,7 +61,7 @@
 {"i":5049,"m":14,"set":{"q":"If a particle has position x(t)=12cos(t) - 3sin(t), then what is its instantaneous acceleration at time π/2?","a.ax":["3 m/s^2"]}},
 {"i":5050,"m":15,"set":{"a.ax":["1/2 m"]}},
 {"i":5051,"m":16,"set":{"q":"Evaluate 69^2 - 31^2."}},
-{"i":5052,"m":17,"set":{"q":"Evaluate (1+√2)^3+(1 - √2)^3."}},
+{"i":5052,"m":17,"set":{"q":"Evaluate (1+sqrt(2))^3+(1 - sqrt(2))^3."}},
 {"i":123263,"m":18,"set":{"s":"chem"},"order":["qt","n","s","f","q","c","a","pg"],"sub":{"a":["t","l"]}},
 {"i":5053,"m":19,"set":{"s":"chem","q":"Researchers at Argonne National Laboratory are researching how to make more efficient batteries. In a standard copper-zinc voltaic cell, what is the effect o f increasing the size of the copper anode on electric potential?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5054,"m":20},

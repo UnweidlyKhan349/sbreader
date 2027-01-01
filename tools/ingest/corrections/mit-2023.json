@@ -550,7 +550,7 @@
 {"i":16192,"m":2,"set":{"s":"bio","q":"MIT undergrads working at the Griffith Lab have been studying fibronectin derived adhesion peptides and how they can form a synthetic extracellular matrix. Fibronectin is a protein in the ECM known to bind to which cell surface receptors that bind to microfilaments in the cytoplasm?"}},
 {"i":16193,"m":3,"set":{"s":"bio","q":"The Weissman Lab at MIT is using methods such as ribosome profiling to determine the levels of mRNA that are bound to ribosomes and are therefore destined for protein synthesis. Ribosome profiling is used as an alternative to what technique that measures the levels of ALL cytosolic mRNA molecules?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16194,"m":4,"set":{"a.ax":["statement 1"]}},
-{"i":16195,"m":5,"set":{"q":"A ladder weighing 60 newtons leans against a frictionless wall, forming an angle of 60 degrees with the horizontal. What is the magnitude of the force exerted by the ladder against the wall in newtons? Assume g = 10 meters per second squared.","a.t":"10√3","a.rj":["10sqrt(3)/3"],"a.ax":["10sqrt(3)","10*sqrt(3)"]}},
+{"i":16195,"m":5,"set":{"q":"A ladder weighing 60 newtons leans against a frictionless wall, forming an angle of 60 degrees with the horizontal. What is the magnitude of the force exerted by the ladder against the wall in newtons? Assume g = 10 meters per second squared.","a.t":"10√3","a.ax":["10sqrt(3)","10*sqrt(3)"],"a.rj":["10√3/3"]}},
 {"i":16196,"m":6},
 {"i":16197,"m":7,"set":{"q":"Ne is using Tollen’s reagent in his UROP. Which of the following molecules will produce a characteristic “silver mirror” when he adds Tollens reagent?","c.X":"Acetaldehyde"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16198,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -610,7 +610,7 @@
 {"i":70475,"m":32,"set":{"q":"x and y satisfy the equation log_12(x+y)+log_12(x−y) = 2. Given that y = 5, what is the value of x?","c.W":"119","c.Y":"√14","c.Z":"197"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":70480,"m":20,"set":{"q":"What is the value of x^4 + 1/x^4 given that x + 1/x = 3?"}},
-{"i":70481,"m":43,"set":{"a.t":"(1 − √3, 1 + √3)","a.rj":["(1+sqrt(3), 1-sqrt(3))"]}}],
+{"i":70481,"m":43,"set":{"a.t":"(1 − √3, 1 + √3)","a.rj":["(1+√3, 1-√3)"]}}],
 [
 {"i":70484,"m":11,"set":{"q":"The vector (a, a^2, 2) is orthogonal to the vector (a, a^2, −3). What is the largest possible real value of a?","a.t":"√2"}},
 {"i":70486,"m":18,"set":{"q":"For what value of a are the vectors aî + 2ĵ − 9k̂ and 3î − 4k̂ orthogonal?"}}],

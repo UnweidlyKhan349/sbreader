@@ -181,7 +181,7 @@
 {"i":19595,"m":28,"set":{"c.W":"when an inferior planet is at superior conjunction.","a.t":"when a superior planet is at opposition."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19596,"m":29,"set":{"a.t":"The southern hemisphere has a greater ratio of ocean to land"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19597,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":19598,"m":31,"set":{"s":"chem","a.t":"free radicals."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":19598,"m":31,"set":{"a.t":"free radicals."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19599,"m":32,"set":{"a.t":"dissolution."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19600,"m":33,"set":{"c.X":"Le Chatelier","c.Y":"Arrhenius","c.Z":"Guldberg and Waage"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":19601,"m":34,"set":{"a.t":"basalt."},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

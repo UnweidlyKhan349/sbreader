@@ -16,7 +16,7 @@
 {"i":53589,"s":"math","f":"SA","qt":"bonus","n":24,"q":"How many lattice points are contained within or lie on the graph of |x|+|y| = 10?","a":{"t":"221"},"x":"Also asked in this set, where it is played (question 8660)","pg":20}]},
 {"rl":"Round 9","r":9,"u":"https://lebot.djiang.xyz/packets/FE%21M-2025/DE4.pdf","q":[
 {"i":53593,"s":"phys","f":"SA","qt":"bonus","n":12,"q":"The charge passing through an inductor with inductance 10 H can be modeled by the function Q(t) = 8t^3 + 6t^2 + 2. In volts, what is the voltage across the inductor at time t = 0.25 seconds?","a":{"t":"45"},"x":"Also asked in this set, where it is played (question 8686)","pg":12},
-{"i":53598,"s":"math","f":"SA","qt":"bonus","n":19,"q":"What is the area bounded by the curves y = √(16 − x^2) and y = |x| − 4?","a":{"t":"8π + 16"},"x":"Also asked in this set, where it is played (question 8699)","pg":17}]},
+{"i":53598,"s":"math","f":"SA","qt":"bonus","n":19,"q":"What is the area bounded by the curves y = sqrt(16 − x^2) and y = |x| − 4?","a":{"t":"8π + 16"},"x":"Also asked in this set, where it is played (question 8699)","pg":17}]},
 {"rl":"Round 10","r":10,"u":"https://lebot.djiang.xyz/packets/FE%21M-2025/DE5.pdf","q":[
 {"i":53602,"s":"math","f":"SA","qt":"bonus","n":9,"q":"Let z_1 and z_2 be two twelfth roots of unity. What is the minimum possible distance between z_1 and z_2 in the complex plane?","a":{"t":"(√6 − √2)/2"},"x":"Also asked in this set, where it is played (question 8729)","pg":8}]},
 {"rl":"Round 11","r":11,"u":"https://lebot.djiang.xyz/packets/FE%21M-2025/DE6.pdf","q":[

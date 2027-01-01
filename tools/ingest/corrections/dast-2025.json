@@ -46,7 +46,7 @@
 {"i":32650,"m":8,"set":{"a.ac":["COLUMBIA, RODINIA, GONDWANA"]}},
 {"i":32651,"m":9},
 {"i":32652,"m":10},
-{"i":32653,"m":11,"set":{"a.t":"4√5","a.ax":["sqrt(80)"]}},
+{"i":32653,"m":11,"set":{"a.ax":["sqrt(80)"]}},
 {"i":32654,"m":12,"set":{"q":"Which of the following is not a coupling agent that could be used in amide synthesis?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32655,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32656,"m":14},
@@ -265,7 +265,7 @@
 {"i":32872,"m":4,"set":{"c.W":"1:1","c.X":"2:1","c.Y":"3:1","c.Z":"4:1"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32873,"m":5,"set":{"a.ax":["josephson tunnel junction"]}},
 {"i":32874,"m":6,"set":{"c.W":"3 × 10^-38 meters","c.X":"7 × 10^-38 meters","c.Y":"8 × 10^-38 meters","c.Z":"10 × 10^-38 meters","a.t":"8 × 10^-38 meters"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":32875,"m":7,"set":{"a.t":"2√10","a.ax":["sqrt(40)"]}},
+{"i":32875,"m":7,"set":{"a.ax":["sqrt(40)"]}},
 {"i":32876,"m":8},
 {"i":32877,"m":9},
 {"i":32878,"m":10},
@@ -308,7 +308,7 @@
 {"i":32916,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32917,"m":11,"set":{"a.t":"Electromagnetic Waves","a.ac":["EM Waves","Light","Radiation","BREMSSTRAHLUNG RADIATION","BRAKING RADIATION"],"a.ax":["electromagnetic radiation"]}},
 {"i":32918,"m":12,"set":{"q":"What is the sum of the coefficients of the binomial expansion of (x + 2y)^4?"}},
-{"i":32919,"m":13,"set":{"a.t":"52√3"}},
+{"i":32919,"m":13},
 {"i":32921,"m":15},
 {"i":123406,"m":16,"set":{"f":"SA","q":"The Tolman-Oppenheimer-Volkoff limit, or TOV limit, denotes the maximum mass a cold, non-rotating neutron star can have. One of the steps in calculating the TOV limit is finding the pressure needed to resist gravity. What theorem relates the average total kinetic energy of a system of particles bound by gravity to its potential energy, which finds the pressure needed to resist gravity?"},"order":["qt","n","s","f","q","a","pg"]},
 {"i":32923,"m":18,"set":{"a.t":"PATTERN-TRIGGERED IMMUNITY","a.ac":["PAMP/MAMP-TRIGGERED IMMUNITY"],"a.ax":["pti","pamp-triggered immunity","mamp-triggered immunity"]}},
@@ -377,10 +377,10 @@
 {"i":32984,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32985,"m":6,"set":{"q":"What type of stars show helium but no hydrogen absorption lines when they are classed as type DB?"}},
 {"i":32986,"m":7},
-{"i":32987,"m":8,"set":{"a.t":"√2"}},
+{"i":32987,"m":8},
 {"i":32988,"m":9,"set":{"a.ax":["d'alembert operator","wave operator"]}},
 {"i":32989,"m":10,"set":{"q":"The jerk of a particle is defined the third derivative of the position of the particle with respect to time. The acceleration of a particle is described by a(x) = 3x^2 + 4x and its velocity at x = 1 is 4 meters per second. What is the jerk the particle experiences at x = 1, in SI units?","a.t":"40 m/s^3","a.ac":["40"],"a.ax":["40 m/s3"]}},
-{"i":32990,"m":11,"set":{"q":"What is the maximum value of the function f(x) = 4 sin x + 5 cos x as x varies over all possible reals?","a.t":"√41"}},
+{"i":32990,"m":11,"set":{"q":"What is the maximum value of the function f(x) = 4 sin x + 5 cos x as x varies over all possible reals?"}},
 {"i":32991,"m":12,"set":{"q":"The binary operation “pound” for integers a and b is defined as the reciprocal of the sum of the reciprocals of a and b. Let f(n) = n pound f(n - 1) for n > 0 and f(1) = 1. If f(10) is expressed in simplest form, what is its numerator?"}},
 {"i":32992,"m":13},
 {"i":32993,"m":14,"set":{"q":"For the reaction A yields B, at high temperatures the ratio of B to A approaches 20. To two significant figures and in J/mol K, what is the change in entropy for this reaction?"}},
@@ -410,7 +410,7 @@
 {"i":33017,"m":35}],
 [
 {"i":33018,"m":0,"set":{"q":"What is the volume of the solid obtained by rotating the graph of y = 2/(x + 1) for x ≥ 0 around the x-axis?"}},
-{"i":33019,"m":1,"set":{"a.t":"1 + √2"}},
+{"i":33019,"m":1,"set":{"a.t":"1 + sqrt2"}},
 {"i":33020,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":33021,"m":3},
 {"i":33022,"m":-1,"set":{"s":"chem","f":"SA","qt":"tossup","n":3,"q":"Benzene reacts with nitric acid in the presence of sulfuric acid to form what major product","a":true,"a.t":"Nitrobenzene","a.ac":["C6H5NO2"],"pg":2},"order":["s","f","qt","n","q","a","pg"]},
@@ -504,5 +504,5 @@
 [
 {"i":87000,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":12,"q":"Which statement regarding stable heteronuclear diatomic molecules is false?","c":true,"c.W":"All have bond orders greater than zero","c.X":"The antibonding molecular orbitals have more of the character of the more electropositive element than of the more electronegative element","c.Y":"Their molecular orbital diagrams are more symmetrical than those of homonuclear diatomic molecules","c.Z":"The bonding molecular orbitals have more of the character of the more electronegative element than of the less electronegative element","a":true,"a.t":"Their molecular orbital diagrams are more symmetrical than those of homonuclear diatomic molecules","a.l":"Y","pg":6},"order":["s","f","qt","n","q","a","c","pg"]}],
 [
-{"i":32663,"m":20,"set":{"a.t":"2√15 meters per second","a.ax":["2√15"]}}]
+{"i":32663,"m":20,"set":{"a.t":"2 sqrt(15) meters per second","a.ax":["2√15"]}}]
 ]

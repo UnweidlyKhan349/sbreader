@@ -747,7 +747,7 @@
 {"i":123042,"m":30},
 {"i":123043,"m":31},
 {"i":123044,"m":32,"set":{"q":"Let f(x) be defined as the 7th degree monic polynomial with integer roots from 1 to 7. What is the value of f′(7)?"}},
-{"i":123045,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":17,"q":"Your next bonus is visual. Displayed in the image is the snub square tiling of the plane, which consists entirely of squares and equilateral triangles. In this tiling, what fraction of the plane’s area is taken up by triangles?","a":true,"a.t":"2√3 − 3","a.ac":["sqrt(3)/(sqrt(3)+2)"],"im":[{"f":"mit-2026/123045.webp","w":1168,"h":1126}]},"order":["s","f","qt","n","q","a","im"]},
+{"i":123045,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":17,"q":"Your next bonus is visual. Displayed in the image is the snub square tiling of the plane, which consists entirely of squares and equilateral triangles. In this tiling, what fraction of the plane’s area is taken up by triangles?","a":true,"a.t":"2√3 − 3","a.ac":["√3/(√3+2)"],"im":[{"f":"mit-2026/123045.webp","w":1168,"h":1126}]},"order":["s","f","qt","n","q","a","im"]},
 {"i":123046,"m":34,"set":{"s":"phys"},"sub":{"a":["t","l"]}},
 {"i":123047,"m":35,"sub":{"a":["t","l"]}},
 {"i":123048,"m":36,"set":{"a.ac":["ALPHA LADDER"],"a.rj":["TRIPLE ALPHA PROCESS"]}},

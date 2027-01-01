@@ -3987,7 +3987,7 @@
 "126395":{"q":"A wind from the west in the Northern Hemisphere blowing steadily for 12 hours at a speed of 100 centimeters per hour would produce an ocean current of what speed and from which direction?","c":{"W":"2 cm/h, west","X":"2 cm/h, north","Y":"100 cm/h, west","Z":"100 cm/h, north"},"al":"2 cm/h, north"},
 "126396":{"al":"movement of glaciers","q":"Vagn Walfrid Ekman discovered the Ekman spiral while observing what phenomenon?","c":{"W":"movement of glaciers","X":"movement of sailboat","Y":"movement of small bottles","Z":"movement of coastline"}},
 "126397":{"al":"Carnot cycle"},
-"126398":{"al":"10 Sqrt (2","q":"Bob pushes a 5 N block up a 45-degree ramp with a constant force of 10 N. If the ramp has a height of 4 meters, and the block travels up the ramp with a constant velocity of 2 m/s, what's the power of Bob in watts?","c":{"W":"5","X":"5 Sqrt (2)","Y":"10 Sqrt (2)","Z":"10"}},
+"126398":{"c":{"W":"5","X":"5 Sqrt (2)","Y":"10 Sqrt (2)","Z":"10"},"al":"10 Sqrt (2","q":"Bob pushes a 5 N block up a 45-degree ramp with a constant force of 10 N. If the ramp has a height of 4 meters, and the block travels up the ramp with a constant velocity of 2 m/s, what's the power of Bob in watts?"},
 "126399":{"q":"Filtration of blood in the kidneys occurs in the________","al":"Bowmans Capsule","c":{"W":"Glomerulus","X":"Bowmans Capsule","Y":"Loop of Henle","Z":"Distal tubule"}},
 "126400":{"al":"France"},
 "126401":{"al":"1983"},

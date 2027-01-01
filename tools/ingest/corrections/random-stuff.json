@@ -328,7 +328,7 @@
 {"i":24921,"m":7},
 {"i":24922,"m":8,"set":{"a.ax":["end moraine"]}},
 {"i":24923,"m":9,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":24924,"m":10,"set":{"q":"Given log_3(a)=c and log_3(b)=2c, what is a in terms of b?","a.t":"a = √b"}},
+{"i":24924,"m":10,"set":{"q":"Given log_3(a)=c and log_3(b)=2c, what is a in terms of b?"}},
 {"i":24925,"m":11},
 {"i":24926,"m":12,"set":{"a.ax":["condenser"]}},
 {"i":24927,"m":13,"set":{"q":"By name or number, list all of the following statements which are true about Gauss’s law: 1) The electric field outside any spherically symmetric distribution of charge is equal to that of an equivalent point charge at its geometric center, 2) The flux through a closed surface by a point charge outside the surface is equal to its quantity of charge divided by the electric permittivity constant, 3) The flux through a closed surface of arbitrary shape or size is the same as that through a spherical surface, as long as the enclosed charge is the same."}},
@@ -360,7 +360,7 @@
 [
 {"i":85894,"m":32,"set":{"q":"This type of fluorescent protein is red and excites at 583 nm. What protein is this?","c.W":"GFP","c.X":"mCherry","c.Y":"mRaspberry","c.Z":"OFP"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":85895,"m":34,"set":{"f":"SA","a.t":"√2"}}],
+{"i":85895,"m":34,"set":{"f":"SA"}}],
 [
 {"i":85973,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":20,"q":"Light travels from Pyrex glass into vegetable oil. Assuming that the index of refraction for both media is 1.47, what is Brewster’s Angle in degrees?","a":true,"a.t":"45","pg":9},"order":["s","f","qt","n","q","a","pg"]}],
 [

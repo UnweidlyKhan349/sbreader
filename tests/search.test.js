@@ -123,3 +123,11 @@ test('a packet page\'s Source packet link is to the packet, without a question\'
   assert.strictEqual(SBData.packetSourceUrl({ questions: [{ sourceUrl: 'https://github.com/a/b/blob/main/r1.txt#L120' }] }), 'https://github.com/a/b/blob/main/r1.txt');
   assert.match(SBData.packetSourceHTML(packet), /href="https:\/\/example\.org\/p\/round3\.pdf"/);
 });
+
+test('√3, sqrt(3) and sqrt3 find each other', () => {
+  for (const key of ['7/√3', '7/sqrt(3)', '7/sqrt3']) {
+    const item = q('What is it?', key, 'T');
+    for (const typed of ['7/√3', '7/sqrt(3)', '7/sqrt3', '√3', 'SQRT(3)', 'sqrt', 'sqrt(']) for (const any of [true, false]) assert.ok(match(item, typed, any), `${typed} for ${key}`);
+    assert.ok(!match(item, 'sqrt(5)', true));
+  }
+});

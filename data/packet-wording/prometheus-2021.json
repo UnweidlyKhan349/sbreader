@@ -74,7 +74,7 @@
 "23171":{"al":"3Rln3","q":"In terms of the ideal gas constant R, what is the entropy of mixing three separate, identical samples of 1 mole of an ideal gas at constant pressure?"},
 "23173":{"al":"Convention on Certain Conventional Weapons (ACCEPT: CC W)"},
 "23175":{"q":"[Read slowly] In triangle ABC, AD is the angle bisector of angle A which splits BC into BD of length 2 and CD of length 3. Given that AD has length 6, what is the length of the longest side of triangle ABC?"},
-"23178":{"al":"East"},
+"23178":{"q":"An atmospheric Rossby wave always moves towards what cardinal direction?","al":"East"},
 "23181":{"q":"Which of the following animals would a cetacean [see-TAY-shun], such as a whale, be least closely related to?"},
 "23182":{"c":{"W":"Entropy is conserved in a reversible adiabatic expansion","X":"Entropy increases in the adiabatic expansion into vacuum","Y":"Reversible adiabatic expansion results in a macrostate that cannot be created through successive irreversible expansions","Z":"Reversible adiabatic expansion yields a lower final pressure than isothermal expansion to the same volume"},"t":"Entropy increases in the adiabatic expansion into vacuum"},
 "23184":{"al":"Chaperone protein inhibitors"},

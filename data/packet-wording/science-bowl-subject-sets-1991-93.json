@@ -2154,7 +2154,7 @@
 "92694":{"al":"GRAVITON (for gravity), PHOTON (for electromagnetiy), (ELECTROMAGNETIC), GLUON (STRONG), W AND Z BOSONS (WEAK)"},
 "92695":{"cl":"wxyz","al":"X -- ZERO"},
 "92696":{"cl":"wxyz","al":"Y -- MOMENTUM"},
-"92697":{"cl":"wxyz","al":"Z -- NONE OF THESE"},
+"92697":{"c":{"W":"moving the arms closer to the body","X":"moving the arms farther from the body","Y":"moving one arm farther from the body and the other arm closer to the body with spastic repetition","Z":"none of these"},"cl":"wxyz","al":"Z -- NONE OF THESE"},
 "92698":{"al":"THEY ARE INVERSES OF EACH OTHER"},
 "92699":{"q":"For the hydrogen atom, which series describes electron transitions to the N = 2 orbit? Is it the:","cl":"wxyz","al":"Y -- BALMER SERIES"},
 "92700":{"cl":"wxyz","al":"Y -- SLUG"},

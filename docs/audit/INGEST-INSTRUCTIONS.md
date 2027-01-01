@@ -19,6 +19,7 @@ A JSON file: a list of records like
 1. **Math and formulas in notation** (the PDF lost superscripts, radicals and fraction bars):
    - Where a spoken reading is given — "(read: …)" or "[…]" spelling out math — use it to write the math correctly, then delete the reading. "f (x) = √ 7x + 11 (read: f of x equals the square root of the quantity seven times x plus eleven)" becomes `f(x) = √(7x + 11)`.
    - Exponents and subscripts use `^` and `_`: `x^2`, `10^-3`, `e^(-2t)`, `log_2 x`, `∫_0^1`. A bare exponent ends where its digits end, so a longer one needs brackets.
+   - A root is written as the packet writes it: keep `sqrt(3)` where the packet types "sqrt"; `√3` where it has the symbol (look at the page: the PDF's text often loses it), LaTeX `\sqrt`, or only the words ("the square root of 3"). An accept you add follows its question.
    - Chemical formulas use plain digits (`H2SO4`, `CaCO3 · H2O`); ion charges are superscripts: `Na^+`, `Ca^(2+)`, `Mg^(2+)`, `NO3^-`, `SO4^(2-)`.
    - Electron configurations and hybridizations too: `1s^2 2s^2 2p^6`, `sp^3d^2`.
    - Only where exactly one reading fits the words, the numbers and the answer. If you can't tell, leave it and say so in `note`.

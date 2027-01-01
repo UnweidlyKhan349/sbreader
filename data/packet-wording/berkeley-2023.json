@@ -175,6 +175,7 @@
 "50832":{"q":"If the second derivative of a function with respect to x is 4x^2 + 2x, and the original function only has two terms, what is the value of the original function when x = 4?"},
 "50835":{"al":"W) CINNABAR"},
 "50838":{"q":"Two integers a and b are independently selected from the set of integers between –5 and 5, inclusive, with replacement. What is the probability that the quantity a plus b cubed equals a cubed plus b cubed?"},
+"50840":{"q":"A spring-mass system with a damping force is stretched past its equilibrium position and released from rest. Rank the following three damping situations from first to cross through the equilibrium position to last: 1) Underdamped; 2) Overdamped; 3) Critically damped.","t":"1, 2, 3"},
 "50842":{"al":"X) TRANSCRIPTION FACTORS CAN ACT AS BOTH REPRESSORS AND ACTIVATORS OF TRANSCRIPTION"},
 "50843":{"al":"ALPHA-1,4 (DO NOT ACCEPT: ALPHA; BETA-1,4)"},
 "50844":{"al":"X) COMPLEX II"},

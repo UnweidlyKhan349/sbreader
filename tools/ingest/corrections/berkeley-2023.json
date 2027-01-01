@@ -431,7 +431,7 @@
 {"i":50838,"m":5,"set":{"q":"Two integers a and b are independently selected from the set of integers between –5 and 5, inclusive, with replacement. What is the probability that (a + b)^3 = a^3 + b^3?"}},
 {"i":50839,"m":6,"set":{"a.ax":["compton effect"]}},
 {"i":50841,"m":8,"set":{"s":"phys","a.ax":["uncertainty principle","time-energy uncertainty principle"]}},
-{"i":50840,"m":7},
+{"i":50840,"m":7,"set":{"q":"A spring-mass system with a damping force is stretched past its equilibrium position and released from rest. Identify all of the following three damping situations in which the mass crosses the equilibrium position: 1) Underdamped; 2) Overdamped; 3) Critically damped.","a.t":"1","a.ax":["UNDERDAMPED"]}},
 {"i":50842,"m":9,"set":{"s":"bio","a.t":"Transcription factors can act as both repressors and activators of transcription"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50843,"m":10},
 {"i":50844,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

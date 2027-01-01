@@ -1590,18 +1590,23 @@
   // Folded text with its spacing evened out and any loose accent marks
   // dropped (a hat written after its letter, "k̂", rather than as one
   // character): what the search compares. Not position for position.
-  const searchKey = (text) => SBData.searchFold(text).replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ');
+  // A root reads the same however it's typed, √3, sqrt(3) or sqrt3, since each
+  // question shows the one its packet uses (since January 1, 2027).
+  const searchKey = (text) => {
+    const s = SBData.searchFold(text).replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ');
+    return /√|sqrt/.test(s) ? s.replace(/sqrt(?![a-z]) ?/g, '√').replace(/√\((\d+(?:\.\d+)?|[a-zα-ω])\)/g, '√$1') : s;
+  };
 
   // The query as one folded phrase.
   SBData.searchPhrase = function (search) {
-    return searchKey(search || '').trim();
+    return searchKey(search || '').trim().replace(/√\($/, '√');
   };
 
   // A search is a list of words, each of which must appear somewhere in the
   // searched text; they needn't be next to each other or in the typed
   // order. Folded, with repeats dropped.
   SBData.searchWords = function (search) {
-    return Array.from(new Set(searchKey(search || '').split(' ').filter(Boolean)));
+    return Array.from(new Set(SBData.searchPhrase(search).split(' ').filter(Boolean)));
   };
 
   // Where `term` next stands in `text` as a whole word (or run of words), at
