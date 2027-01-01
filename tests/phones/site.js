@@ -7,6 +7,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { startServer, ROOT: HERE } = require('../e2e/helpers');
+const GOOGLE_TAG = require('./tag');
 
 // (SB_ROOT: another copy of the site to serve, such as an older version)
 const ROOT = process.env.SB_ROOT || HERE;
@@ -65,7 +66,7 @@ function copySite() {
     // Google Analytics out, the recorder in its place: the whole tag, from its
     // comment to the end of the script (tests/page-heads.test.js keeps it alike on every page)
     change(f, (s) => {
-      const out = s.replace(/<!-- Google tag[\s\S]*?-->\s*<script>[\s\S]*?<\/script>/, () => `<script>
+      const out = s.replace(GOOGLE_TAG, () => `<script>
 window.__errors = [];
 addEventListener('error', (e) => { __errors.push(e.message || 'could not load ' + ((e.target && (e.target.src || e.target.href)) || '?')); }, true);
 addEventListener('unhandledrejection', (e) => __errors.push('promise: ' + (e.reason && e.reason.message || e.reason)));
