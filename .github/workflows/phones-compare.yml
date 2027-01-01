@@ -1,0 +1,56 @@
+name: Phones, two versions compared
+
+# Temporary (January 1, 2027): the version before PR 101 and the one after,
+# in turn on the same iOS 26 simulator, to see whether the zoom on a double
+# tap and the room that doesn't open came with it. Not for main.
+on:
+  push:
+    paths: ['.github/workflows/phones-compare.yml']
+jobs:
+  compare:
+    strategy:
+      fail-fast: false
+      matrix:
+        phone: [1, 2, 3, 4]
+    name: iOS 26, phone ${{ matrix.phone }}
+    runs-on: macos-26
+    timeout-minutes: 75
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.2.app/Contents/Developer
+      SB_IOS: '26.2'
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: npm install --no-save playwright@1.63.0 peer@1.0.2 && npx playwright install chromium
+      - name: The two versions
+        run: |
+          mkdir -p "$RUNNER_TEMP/before" "$RUNNER_TEMP/after"
+          git archive 867b09d | tar x -C "$RUNNER_TEMP/before"
+          git archive 81c31d1 | tar x -C "$RUNNER_TEMP/after"
+          # (leaving the browser for a minute isn't what's in question)
+          sed -i '' 's/for (const secs of \[10, 45\])/for (const secs of [])/' tests/phones/run.js
+      - name: Start the iPhone
+        run: |
+          defaults write com.apple.iphonesimulator ConnectHardwareKeyboard -bool false
+          runtime=$(xcrun simctl list runtimes -j | jq -r '.runtimes[] | select(.isAvailable and (.version | startswith("26.2")) and (.identifier | contains("iOS"))) | .identifier' | head -1)
+          type=$(xcrun simctl list devicetypes -j | jq -r '.devicetypes[] | select(.name == "iPhone 17") | .identifier')
+          udid=$(xcrun simctl create sbreader "$type" "$runtime")
+          echo "SB_UDID=$udid" >> "$GITHUB_ENV"
+          xcrun simctl boot "$udid"
+          open -a "$DEVELOPER_DIR/Applications/Simulator.app"
+          xcrun simctl bootstatus "$udid"
+      - run: npm install -g appium@4.1.0 && appium driver install xcuitest@13.13.0
+      - name: Before and after, in turn
+        run: |
+          order="before after"; [ $(( ${{ matrix.phone }} % 2 )) = 0 ] && order="after before"
+          end=$(( $(date +%s) + 2700 ))
+          for round in 1 2 3 4 5 6; do for v in $order; do
+            [ $(date +%s) -gt $end ] && break 2
+            echo "@@ $v round $round"
+            SB_ROOT="$RUNNER_TEMP/$v" SB_APPIUM_LOG="$RUNNER_TEMP/appium.log" node tests/phones/run.js iphone --only Play,Multiplayer --shots "shots/$round-$v" || true
+          done; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'compare-${{ matrix.phone }}', path: shots }

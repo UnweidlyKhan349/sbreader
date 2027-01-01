@@ -3,7 +3,7 @@
    Safari in Apple's iOS Simulator, Chrome on an Android emulator or phone)
    or one with a phone's screen (Playwright's), and says what broke:
 
-     node tests/phones/run.js iphone|safari|android|chromium|webkit [--shots dir]
+     node tests/phones/run.js iphone|safari|android|chromium|webkit [--shots dir] [--only Play,Multiplayer]
 
    Every page (errors, anything wider than the screen, text boxes that make
    an iPhone zoom in), the menu, Play by touch with the on-screen keyboard,
@@ -23,6 +23,9 @@ const at = process.argv.indexOf('--shots');
 if (kind === 'iphone' || kind === 'bridge') process.env.SB_BRIDGE = '1';
 const shots = at > 0 ? process.argv[at + 1] : path.join(require('os').tmpdir(), 'phone-shots');
 fs.mkdirSync(shots, { recursive: true });
+// (only these parts, by their names below: to repeat one that failed)
+const onlyAt = process.argv.indexOf('--only');
+const only = onlyAt > 0 ? process.argv[onlyAt + 1].split(',') : null;
 
 const PAGES = ['', 'solo', 'multiplayer', 'database', 'set-list', 'sets/sbst/', 'sets/sbst/1', 'frequency-list/', 'frequency-list/biology', 'stars', 'stats', 'graphs',
   'about', 'tips', 'login', 'signup', 'account', 'edit-profile', 'edit-password', 'forgot-password', 'offline', 'no-such-page'];
@@ -48,7 +51,7 @@ const note = (what) => console.log(`note ${what}`);
   };
   const errors = async (where) => { const e = await b.eval(() => (window.__errors || ['errors were not kept']).splice(0)); say(!e.length, `${where}: no script errors`, e.join(' | ')); };
   // One part of the run: a failure in it is told, and the next part runs.
-  const part = async (name, fn) => { try { await fn(); } catch (e) { say(false, name, String(e.message || e).split('\n')[0]); await shot(`failed-${name.replace(/\W+/g, '-')}`, true); } };
+  const part = async (name, fn) => { if (only && !only.includes(name)) return; try { await fn(); } catch (e) { say(false, name, String(e.message || e).split('\n')[0]); await shot(`failed-${name.replace(/\W+/g, '-')}`, true); } };
   // Anything sticking out past the screen's right edge.
   const fits = async (where) => {
     const r = await b.eval(() => {
@@ -86,6 +89,7 @@ const note = (what) => console.log(`note ${what}`);
     });
   }
 
+  if (b.twice && only) { await b.goto(url('tap-test')); await b.aim(); } // (every touch needs it)
   if (b.twice) await part('a bare button on an empty page', async () => { await b.goto(url('tap-test')); await b.aim(); await b.tap('#bare'); say(true, 'a bare button on an empty page is tapped'); });
 
   // (Safari on the Mac has no phone's menu or settings panel)
@@ -235,6 +239,7 @@ const note = (what) => console.log(`note ${what}`);
         note(`the computer's links: ${await p2.evaluate(links)}`);
         note(`the phone's page: ${await b.eval(() => document.querySelector('main, .container, body').innerText.replace(/\s+/g, ' ').slice(0, 300))}`);
         note(`the computer's page: ${await p2.evaluate(() => (document.querySelector('main') || document.body).innerText.replace(/\s+/g, ' ').slice(0, 300))}`);
+        note(`the connection server's last messages:\n${site.peerLog.slice(-60).join('\n')}`);
         throw e;
       };
       await until('the room', roomUp, 60000).catch((e) => went(e).catch(async () => {
