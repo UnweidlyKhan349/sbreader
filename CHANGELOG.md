@@ -623,11 +623,24 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Multiplayer: the arrow beside a player's name is no longer left outlined after you press Votekick or Ban and close the message.
 - The Google tag is the default one again on every page: visits that say they come from aocr.org are counted like any other (they were left out from December 24, 2026).
 - Set and packet pages: a multiple-choice answer from isobowl.com shows its letter, as the printed packet does ("ANSWER: Y) PARASITIC PLANT"). 1,182 answers had lost it.
+- Stats and Graphs have three choices, **All stats**, **Multiplayer only** and **Singleplayer only**, in place of the four switches for tossups, bonuses, multiplayer and singleplayer.
+- Graphs: point anywhere on a chart (or tap it) to see that day's numbers for every line. You no longer have to be right on a point.
+- Stats, Recent: no Correct or Incorrect chip on the cards; the grey line under the answer says it, with the points.
+- Database: dragging the Years and Rounds sliders no longer stutters, however much is picked, and changing a filter or page is quicker. Play's and Multiplayer's round sliders are smoother too.
+- Multiplayer: a room shows its players, subjects and other settings while it connects, and says "Connecting to …" until you're really in.
+- Logging in, signing up and resetting a password say what happened in a browser alert, as QB Reader does. A wrong password says "Invalid email or password."
+- Night: a subject that's on has white text, and the reading speed's handle stays blue while you drag it (it turned almost white).
+- Multiplayer's room name box has round corners on the left as well.
+- Square roots show as the packet writes them: "sqrt(3)" where the packet types that, √3 where it has the symbol (about 390 questions changed). Typing either is graded the same ("25-sqrt(2)" no longer passes for 25√2), and searching the Database for either finds both.
+- On a phone, with the Database menu open, one tap on the theme button or Log in is enough (the first only closed the menu).
+- Play on a phone: the line of counts, points and celerity always takes two lines, so the question no longer moves up and down between questions.
+- Multiplayer and Play on a phone: a Correct, Incorrect or Toggle Correct chip that wraps to a new line starts at the edge.
+- The Account page says "toss-ups", like the rest of the site.
+- Multiplayer on an iPhone with iOS 26: joining a room that someone is already in no longer fails now and then with "Could not reach the connection service".
 - Questions follow their packets again: every one was read from its source anew and set beside the packet, and a change stays only where the packet's version can't be answered. About 3,350 questions have their packet's words back.
 - New: all the ISOBowl Invitational 2026 rounds, high school and middle school (1,152 questions), and 300 questions from packets we already had that had never been added.
 - A practice-set question that repeats another is played in both places again (about 2,300 questions). Only a whole packet that is a copy is left out.
 - Trio Online Math Bowl 2026 links to the writers' own documents.
 - Short answers: leaving out a dash or an apostrophe counts as right, even with the words run together ("herbigharo objects", "2butene", "fe56", "3 end"). A misspelling is Close.
 - 120 questions are back under the subject their packet prints, such as nuclear reactors under Physics and seawater chemistry under Chemistry.
-- Square roots show as the packet writes them: "sqrt(3)" where the packet types that, √3 where it has the symbol. Typing either is graded the same. A Database search for either finds both.
 - Short answers: math that isn't simplified is Close, such as 1/√2 for √2/2 or √12 for 2√3, unless the packet accepts it.

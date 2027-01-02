@@ -103,6 +103,9 @@ test('a key whose packet types "sqrt" grades as if it had the √', () => {
   }
   right(sa('sqrt(3)/2', q, []), 'root 3/2');
   right(sa('50,000√10 WATTS', q, []), '50,000sqrt(10) watts');
+  const refused = { question: q, format: 'SA', choices: null, answer: { text: '5 SQRT(2)', accept: [], reject: ['5/SQRT(2)'] } };
+  right(refused, "it's 5 SQRT(2).");
+  assert.equal(A.checkAnswer(refused, '5/sqrt(2)').correct, false);
   for (const key of ['25√2', '25*sqrt(2)']) {
     right(sa(key, q, []), "it's 25 sqrt(2).");
     for (const t of ['25-sqrt(2)', '25-√2', '25+sqrt(2)']) assert.equal(A.checkAnswer(sa(key, q, []), t).correct, false, `${key}: ${t}`);

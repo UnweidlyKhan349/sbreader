@@ -1,16 +1,12 @@
 // login.html, signup.html and forgot-password.html, laid out like QB
-// Reader's: one form each, an eye button to show the password, and a
-// message line above the form. Logging in (or signing up when the project
-// doesn't ask for email confirmation) goes back to the page you came from.
+// Reader's: one form each, an eye button to show the password, and what
+// happened in a browser alert, as QB Reader says it (until December 31, 2026
+// it was a coloured box above the form). Logging in (or signing up when the
+// project doesn't ask for email confirmation) goes back to the page you came
+// from.
 (function () {
   const $ = (id) => document.getElementById(id);
   const form = document.querySelector('[data-auth-form]');
-  const msg = $('authMsg');
-  function message(text, kind) {
-    msg.textContent = text;
-    msg.className = 'alert alert-' + (kind || 'info');
-    msg.hidden = !text;
-  }
 
   // Show / hide the password, as on QB Reader: the eye (Bootstrap Icons'
   // eye) shows it and turns into a crossed-out eye (eye-slash), which hides
@@ -47,7 +43,7 @@
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     busy(true);
-    message('');
+    let text = ''; // what the alert says, once the form works again
     try {
       if (form.id === 'loginForm') {
         await SBAccount.signIn($('loginEmail').value.trim(), $('loginPassword').value);
@@ -61,21 +57,25 @@
         // link that never comes.
         const taken = res && res.user && Array.isArray(res.user.identities) && res.user.identities.length === 0;
         if (taken) {
-          msg.innerHTML = 'That email already has an account. <a href="login" class="alert-link">Log in</a>, or <a href="forgot-password" class="alert-link">reset your password</a> if you\'ve forgotten it.';
-          msg.className = 'alert alert-warning';
-          msg.hidden = false;
+          text = 'That email already has an account. Log in instead. If you\'ve forgotten your password, you can reset it from the log in page.';
         } else if (res && res.session) goBack();
-        else message('Check your email for a link to confirm your account, then log in.', 'success');
+        else text = 'Check your email for a link to confirm your account, then log in.';
       } else if (form.id === 'forgotForm') {
         const email = $('forgotEmail').value.trim();
         await SBAccount.resetPassword(email);
-        message(`A link to reset your password has been sent to ${email}.`, 'success');
+        text = `A link to reset your password has been sent to ${email}.`;
       }
     } catch (err) {
-      message(SBAccount.friendlyError(err), 'danger');
-    } finally {
-      busy(false);
+      text = SBAccount.friendlyError(err);
+      // The account service's "Invalid login credentials", in QB Reader's
+      // words (you log in by email here), with the password emptied as there.
+      if (form.id === 'loginForm' && /invalid login credentials/i.test(text)) {
+        text = 'Invalid email or password.';
+        $('loginPassword').value = '';
+      }
     }
+    busy(false);
+    if (text) window.alert(text);
   });
 
   if (!SBAccount.enabled) {

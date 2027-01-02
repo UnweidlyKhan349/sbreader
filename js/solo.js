@@ -307,8 +307,10 @@
   function celerityText(sum, count) { return (count ? 1 - sum / count : 0).toFixed(3); }
   function updateCounters() {
     const seen = session.correct + session.incorrect + session.skipped;
-    document.getElementById('statline').textContent =
-      `${session.correct}/${session.incorrect} with ${seen} question${seen === 1 ? '' : 's'} seen (${session.points} pts, celerity: ${celerityText(session.celeritySum, session.celerityCount)})`;
+    const points = document.createElement('span');
+    points.className = 'statline-points'; // a line of its own on a phone
+    points.textContent = `(${session.points} pts, celerity: ${celerityText(session.celeritySum, session.celerityCount)})`;
+    document.getElementById('statline').replaceChildren(`${session.correct}/${session.incorrect} with ${seen} question${seen === 1 ? '' : 's'} seen `, points);
   }
 
   // Clear stats, as on QB Reader: the session's counts, points and celerity
@@ -478,7 +480,7 @@
     if (hint && (correct || !close)) hint.remove();
     if (!correct && close && !hint) {
       const h = document.createElement('span');
-      h.className = 'close-hint ms-2';
+      h.className = 'close-hint';
       h.textContent = 'Close';
       li.querySelector('.user-answer').after(h);
     }

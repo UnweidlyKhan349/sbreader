@@ -7,6 +7,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { startServer, ROOT: HERE } = require('../e2e/helpers');
+const GOOGLE_TAG = require('./tag');
 
 // (SB_ROOT: another copy of the site to serve, such as an older version)
 const ROOT = process.env.SB_ROOT || HERE;
@@ -65,7 +66,7 @@ function copySite() {
     // Google Analytics out, the recorder in its place: the whole tag, from its
     // comment to the end of the script (tests/page-heads.test.js keeps it alike on every page)
     change(f, (s) => {
-      const out = s.replace(/<!-- Google tag[\s\S]*?-->\s*<script>[\s\S]*?<\/script>/, () => `<script>
+      const out = s.replace(GOOGLE_TAG, () => `<script>
 window.__errors = [];
 addEventListener('error', (e) => { __errors.push(e.message || 'could not load ' + ((e.target && (e.target.src || e.target.href)) || '?')); }, true);
 addEventListener('unhandledrejection', (e) => __errors.push('promise: ' + (e.reason && e.reason.message || e.reason)));
@@ -87,9 +88,17 @@ ${REPORT}${BRIDGE()}</script>`);
 
 async function startSite() {
   const { PeerServer } = require('peer');
-  await new Promise((resolve) => PeerServer({ host: '127.0.0.1', port: PEER_PORT, path: '/' }, resolve));
+  // (what it's told, kept so a room that doesn't open can say why: who came
+  // and went, and which offers and answers it was given to pass on)
+  const peerLog = [], t0 = Date.now();
+  const log = (what) => { if (peerLog.push(`  ${((Date.now() - t0) / 1000).toFixed(1)} s ${what}`) > 400) peerLog.shift(); };
+  const peers = await new Promise((resolve) => { const app = PeerServer({ host: '127.0.0.1', port: PEER_PORT, path: '/' }, () => resolve(app)); });
+  peers.on('connection', (c) => log(`${c.getId()} came`));
+  peers.on('disconnect', (c) => log(`${c.getId()} went`));
+  peers.on('error', (e) => log(`error: ${e.message}`));
+  peers.on('message', (c, m) => { if (!/HEARTBEAT|CANDIDATE/.test(m.type)) log(`${m.type} from ${c.getId()} to ${m.dst}`); });
   const server = await startServer(copySite());
-  return { url: server.url, port: Number(new URL(server.url).port), peerPort: PEER_PORT };
+  return { url: server.url, port: Number(new URL(server.url).port), peerPort: PEER_PORT, peerLog };
 }
 
 module.exports = { startSite, PEER_PORT, REPORT_PORT, BRIDGE_PORT };

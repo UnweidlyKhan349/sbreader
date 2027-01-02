@@ -419,8 +419,16 @@
     });
     // A menu closes when focus moves out of it and its toggle (Tab past its
     // last item), as with Bootstrap's script (December 16, 2026; it stayed
-    // open before).
+    // open before). Only from the keyboard: a press elsewhere moves focus
+    // before it clicks, and closing the menu then moved what was under the
+    // finger, so on a phone, with Database open, the first tap on the theme
+    // button or Log in did nothing (fixed January 1, 2027). The click
+    // itself closes the menu, above.
+    let pressed = false;
+    document.addEventListener('mousedown', () => { pressed = true; }, true);
+    document.addEventListener('keydown', () => { pressed = false; }, true);
     document.addEventListener('focusin', (e) => {
+      if (pressed) return;
       document.querySelectorAll('.dropdown-menu.show').forEach((menu) => {
         if (menu.parentElement && !menu.parentElement.contains(e.target)) closeDropdown(menu);
       });

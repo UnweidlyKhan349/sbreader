@@ -127,7 +127,10 @@ test('a packet page\'s Source packet link is to the packet, without a question\'
 test('√3, sqrt(3) and sqrt3 find each other', () => {
   for (const key of ['7/√3', '7/sqrt(3)', '7/sqrt3']) {
     const item = q('What is it?', key, 'T');
-    for (const typed of ['7/√3', '7/sqrt(3)', '7/sqrt3', '√3', 'SQRT(3)', 'sqrt', 'sqrt(']) for (const any of [true, false]) assert.ok(match(item, typed, any), `${typed} for ${key}`);
+    for (const typed of ['7/√3', '7/sqrt(3)', '7/sqrt3', '√3', 'SQRT(3)', 'sqrt', 'sqrt(']) {
+      for (const order of [true, false]) assert.ok(match(item, typed, order), `${typed} for ${key}`);
+      assert.ok(SBData.rootForms(SBData.searchPhrase(typed)).some((f) => SBData.searchFold(key).includes(f)), `${typed} marked in ${key}`);
+    }
     assert.ok(!match(item, 'sqrt(5)', true));
   }
 });

@@ -177,17 +177,16 @@ test('stats: a line per subject and a Total for tossups and bonuses together, fi
   assert.deepStrictEqual(await cells(page, '#subject-stats tbody tr:nth-child(1) > *'), ['Biology', '4', '2', '1', '0', '0.550', '8', '2.00']);
   assert.deepStrictEqual(await cells(page, '#subject-stats tbody tr:nth-child(2) > *'), ['Physics', '2', '1', '0', '1', '0.800', '0', '0.00']);
   assert.deepStrictEqual(await cells(page, '#subject-stats tfoot th'), ['Total', '6', '3', '1', '1', '0.633', '8', '1.33']);
-  // Tossups alone, then bonuses alone.
-  await page.uncheck('#include-bonuses');
-  assert.deepStrictEqual(await cells(page, '#subject-stats tfoot th'), ['Total', '5', '2', '1', '1', '0.500', '4', '0.80']);
-  await page.check('#include-bonuses');
-  await page.uncheck('#include-tossups');
-  assert.deepStrictEqual(await cells(page, '#subject-stats tfoot th'), ['Total', '1', '1', '0', '0', '0.900', '4', '4.00']);
-  await page.check('#include-tossups');
+  // One of three: all stats (to start with), multiplayer only, singleplayer
+  // only. (No switches for tossups and bonuses since December 31, 2026.)
+  assert.deepStrictEqual(await page.$$eval('#statsMode label', (els) => els.map((e) => e.textContent)), ['All stats', 'Multiplayer only', 'Singleplayer only']);
+  assert.strictEqual(await page.locator('#form input[type=checkbox]').count(), 0);
+  await page.check('#statsModeMp');
+  assert.deepStrictEqual(await cells(page, '#subject-stats tfoot th'), ['Total', '1', '0', '0', '1', '0.000', '-4', '-4.00']);
   // Singleplayer only: the multiplayer neg goes.
-  await page.uncheck('#include-multiplayer');
+  await page.check('#statsModeSolo');
   assert.deepStrictEqual(await cells(page, '#subject-stats tfoot th'), ['Total', '5', '3', '1', '0', '0.633', '12', '2.40']);
-  await page.check('#include-multiplayer');
+  await page.check('#statsModeAll');
   // The Set tab, sorted by name when its heading is clicked.
   await page.click('#set-tab');
   assert.strictEqual(await page.isVisible('#set-stats'), true);
@@ -199,12 +198,11 @@ test('stats: a line per subject and a Total for tossups and bonuses together, fi
   // Best Buzz: the right answer with the highest celerity.
   await page.click('#best-buzz-tab');
   await page.waitForFunction(() => /Celerity: 0\.900/.test(document.getElementById('best-buzz').textContent));
-
-  // An old link to the bonus stats opens with only bonuses switched on.
-  await page.goto(server.url + 'stats?type=bonus', { waitUntil: 'load' });
-  await page.waitForSelector('#subject-stats tbody tr');
-  assert.strictEqual(await page.isChecked('#include-tossups'), false);
-  assert.deepStrictEqual(await cells(page, '#subject-stats tfoot th'), ['Total', '1', '1', '0', '0', '0.900', '4', '4.00']);
+  // Recent: the grey line under the answer says how it went, with no chip.
+  await page.click('#recent-tab');
+  await page.waitForSelector('#recent .q-card');
+  const notes = await page.$$eval('#recent .q-card', (els) => els.map((c) => [c.querySelectorAll('.grade-badge').length, c.querySelector('.small-note').textContent.replace(/,.*/, '')]));
+  assert.deepStrictEqual(notes.slice(0, 5), [[0, 'Correct (+4) in Play'], [0, 'Correct (+4) in Play'], [0, 'No answer (0) in Play'], [0, 'Incorrect (0) in Play'], [0, 'Incorrect (-4) in Multiplayer']]);
   await ctx.close();
 });
 
@@ -234,9 +232,17 @@ test('graphs plot a point per day, leaving out thin days until the switch is tur
   await page.check('#cumulative');
   assert.deepStrictEqual((await points())[0], ['Total', [2, 4, 6]]);
   assert.deepStrictEqual(await page.evaluate(() => Chart.getChart('ppq').data.datasets[0].data.map((p) => p.y)), [0, 0, 4]);
-  // Tossups alone: the bonus leaves the third day.
-  await page.uncheck('#include-bonuses');
-  assert.deepStrictEqual((await points())[0], ['Total', [2, 4, 5]]);
+  // Pointing between points, away from every line, shows the nearest day's
+  // numbers for all the lines at once.
+  const at = await page.evaluate(() => { const c = Chart.getChart('question-count'); const r = c.canvas.getBoundingClientRect(); const x = c.getDatasetMeta(0).data.map((p) => p.x); return { x: r.x + x[1] + (x[2] - x[1]) * 0.3, y: r.y + c.chartArea.top + 3 }; });
+  await page.mouse.move(at.x, at.y);
+  await page.waitForFunction(() => Chart.getChart('question-count').tooltip.opacity > 0);
+  const tip = await page.evaluate(() => { const t = Chart.getChart('question-count').tooltip; return [t.title[0], t.dataPoints.map((p) => p.dataset.label + ' ' + p.parsed.y)]; });
+  assert.match(tip[0], /\b2\b.*2026/);
+  assert.deepStrictEqual(tip[1], ['Total 4', '4s 1', '0s 1', 'Dead 1', 'Negs 1']);
+  // Multiplayer only: one answer, on the first day.
+  await page.check('#statsModeMp');
+  assert.deepStrictEqual((await points())[0], ['Total', [1]]);
   // Every chart is a modest height, on a phone too.
   const heights = () => page.$$eval('.chart-box', (els) => els.map((e) => Math.round(e.getBoundingClientRect().height)));
   assert.deepStrictEqual(await heights(), [280, 280, 280, 280]);
@@ -378,22 +384,32 @@ test('signing up with an email that already has an account says so; a reset says
   await ctx.route(/supabase-js@[^/]+\/dist\/umd\/supabase\.js/, (r) => r.fulfill({ contentType: 'text/javascript', body: '' }));
   await ctx.route(/supabase\.co/, (r) => r.abort());
   const page = await ctx.newPage();
+  // Each is said in a browser alert, as on QB Reader.
+  const said = [];
+  page.on('dialog', (d) => { said.push([d.type(), d.message()]); d.accept(); });
+  const heard = async (re) => { for (let i = 0; i < 50 && !said.length; i++) await page.waitForTimeout(100); const [kind, text] = said.shift() || []; assert.strictEqual(kind, 'alert'); assert.match(text, re); };
+  await page.goto(server.url + 'login', { waitUntil: 'load' });
+  await page.fill('#loginEmail', 'someone@example.com');
+  await page.fill('#loginPassword', 'wrong');
+  await page.click('#loginForm button[type=submit]');
+  await heard(/^Invalid email or password\.$/);
+  assert.strictEqual(await page.inputValue('#loginPassword'), '');
+  assert.strictEqual(await page.isEnabled('#loginForm button[type=submit]'), true);
   await page.goto(server.url + 'signup', { waitUntil: 'load' });
   await page.fill('#signupName', 'Dup');
   await page.fill('#signupEmail', 'taken@example.com');
   await page.fill('#signupPassword', 'long-enough-1');
   await page.click('#signupForm button[type=submit]');
-  await page.waitForFunction(() => /already has an account/.test(document.getElementById('authMsg').textContent));
-  assert.deepStrictEqual(await page.$$eval('#authMsg a', (as) => as.map((a) => a.getAttribute('href'))), ['login', 'forgot-password']);
+  await heard(/already has an account\. Log in instead/);
   // A new email still gets "check your email".
   await page.fill('#signupEmail', 'new@example.com');
   await page.click('#signupForm button[type=submit]');
-  await page.waitForFunction(() => /Check your email for a link to confirm/.test(document.getElementById('authMsg').textContent));
+  await heard(/Check your email for a link to confirm/);
 
   await page.goto(server.url + 'forgot-password', { waitUntil: 'load' });
   await page.fill('#forgotEmail', 'someone@example.com');
   await page.click('#forgotForm button[type=submit]');
-  await page.waitForFunction(() => /A link to reset your password has been sent to someone@example\.com/.test(document.getElementById('authMsg').textContent));
+  await heard(/A link to reset your password has been sent to someone@example\.com/);
   await ctx.close();
 });
 

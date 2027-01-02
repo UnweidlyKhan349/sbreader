@@ -1,6 +1,8 @@
 // Shared by stats.html and graphs.html, as on QB Reader's user stats pages:
 // the account's answers and the filter form above the tables and charts
-// (tossups / bonuses, multiplayer / singleplayer). Until November 29, 2026
+// (all stats, multiplayer only or singleplayer only). Until December 31, 2026
+// it was four switches, tossups and bonuses among them, and an old link's
+// ?type=bonus or ?type=tossup opened with that type alone. Until November 29
 // the form had a level menu and a set name box; then a tournaments picker
 // (with a round slider until December 1), and start and end dates, both
 // removed on December 13, 2026.
@@ -9,9 +11,9 @@
 // they were then. Once the answers are in, the tournament files holding
 // their questions are loaded and those fields are taken from the bank as it
 // is now (December 13, 2026), so a question moved to another subject or a
-// renamed set counts where it is today, and the tables are drawn again. Tossups and bonuses are on one page, since Science Bowl
-// scores them alike here; the two switches show either alone. (An old
-// link's ?type=bonus or ?type=tossup opens with just that type on.)
+// renamed set counts where it is today, and the
+// tables are drawn again. Tossups and bonuses are counted together, since
+// Science Bowl scores them alike here.
 //
 //   SBUserStats.init(onData)    onData(rows, all) runs with the filtered
 //                               answers (and all of them) once they've
@@ -19,7 +21,6 @@
 (function () {
   const $ = (id) => document.getElementById(id);
   const core = window.SBAccountCore;
-  const preset = new URLSearchParams(location.search).get('type');
   const page = /graphs/.test(location.pathname) ? 'graphs' : 'stats';
   let all = null; // every answer, normalized
   let onData = null;
@@ -34,12 +35,7 @@
   }
 
   function filters() {
-    return {
-      tossups: $('include-tossups').checked,
-      bonuses: $('include-bonuses').checked,
-      mp: $('include-multiplayer').checked,
-      solo: $('include-singleplayer').checked,
-    };
+    return { mp: !$('statsModeSolo').checked, solo: !$('statsModeMp').checked };
   }
   function apply() {
     if (all && onData) onData(core.filterAnswers(all, filters()), all);
@@ -88,10 +84,8 @@
   function init(fn) {
     onData = fn;
     markNav();
-    if (preset === 'bonus') $('include-tossups').checked = false;
-    if (preset === 'tossup') $('include-bonuses').checked = false;
     $('form').addEventListener('submit', (e) => { e.preventDefault(); apply(); });
-    ['include-tossups', 'include-bonuses', 'include-multiplayer', 'include-singleplayer'].forEach((id) => $(id).addEventListener('change', apply));
+    ['statsModeAll', 'statsModeMp', 'statsModeSolo'].forEach((id) => $(id).addEventListener('change', apply));
     let shownFor;
     const show = (u) => {
       const id = u ? u.id : null;

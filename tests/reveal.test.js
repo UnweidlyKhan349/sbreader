@@ -164,3 +164,13 @@ test('nested and unbalanced groups render in one quick pass (December 16, 2026)'
   render('^{'.repeat(20000));
   assert.ok(Date.now() - t0 < 1000, `${Date.now() - t0} ms`);
 });
+
+test('a root is shown as its packet writes it', () => {
+  for (const s of ['4/sqrt(3)', 'SQRT(6/5)', '10 sqrt 3', '4/√3', '√(6/5)']) assert.strictEqual(render(s), s);
+});
+
+test('a typed "sqrt" is no topic on the frequency lists', () => {
+  const key = (text) => SBData.answerKey({ format: 'SA', answer: { text, accept: [], reject: [] } });
+  for (const t of ['sqrt(3)/2', 'SQRT(2)', '5 sqrt(2)', 'sqrt(1/(3-2O))', '√3/2']) assert.equal(key(t), '', t);
+  assert.equal(key('SQUARE ROOT'), 'square root');
+});

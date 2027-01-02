@@ -147,7 +147,6 @@
       box.appendChild(SBData.questionCard(q, {
         // Best Buzz marks where you buzzed, as QB Reader does.
         buzzAt: best ? 1 - r.celerity : undefined,
-        grade: best ? null : (r.outcome === 'correct' ? 'correct' : r.outcome === 'dead' ? 'skipped' : 'incorrect'),
         note: best ? '' : `${RESULT[r.outcome]} (${r.points > 0 ? '+' : ''}${r.points}) in ${where}, ${new Date(r.created_at).toLocaleString()}`,
       }));
     });

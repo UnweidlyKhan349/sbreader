@@ -462,7 +462,7 @@ test('Database: one menu each for type, format, difficulty and visual, in the ad
   await page.locator('#clearFilters').click();
   assert.deepStrictEqual(await picked(page), ['All questions', 'All formats', 'All difficulties', 'Visual and text']);
   assert.strictEqual(await results(page), all);
-  await page.evaluate(() => { const el = document.getElementById('roundMax'); el.value = 2; el.dispatchEvent(new Event('input')); });
+  await page.evaluate(() => { const el = document.getElementById('roundMax'); el.value = 2; el.dispatchEvent(new Event('input')); el.dispatchEvent(new Event('change')); });
   assert.strictEqual(await results(page), await page.evaluate(() => SBData.questions.filter((q) => q.round === 1 || q.round === 2).length));
   assert.deepStrictEqual([...page.errors, ...again.errors, ...old.errors], []);
   await ctx.close();
@@ -562,5 +562,58 @@ test('Database: a search made while the page is still loading is done once the b
   await page.waitForFunction(() => /results \(\d/.test(document.getElementById('resultCount').textContent));
   assert.strictEqual(await page.evaluate(() => document.getElementById('resultCount').textContent.match(/of (\d+)/)[1]), early[0]);
   assert.deepStrictEqual(errors, []);
+  await ctx.close();
+});
+
+test('Database: a dragged slider keeps up, and the questions and the address follow when it rests', async () => {
+  const ctx = await newContext(browser);
+  const page = await openPage(ctx, server.url + 'database?query=energy');
+  await page.waitForFunction(() => /seconds\)/.test(document.getElementById('resultCount').textContent), null, { timeout: 40000 });
+  const total = () => page.evaluate(() => Number(document.getElementById('resultCount').textContent.match(/of (\d+)/)[1]));
+  const all = await total();
+  // Making the same search again shows the time it took, not 0.00 seconds.
+  await page.press('#searchBox', 'Enter');
+  assert.doesNotMatch(await page.textContent('#resultCount'), /\(0\.00 seconds/);
+  await page.evaluate(() => { window.__drawn = 0; new MutationObserver(() => { window.__drawn++; }).observe(document.getElementById('results'), { childList: true }); });
+  const box = await page.locator('#yearSlider').boundingBox();
+  const y = box.y + box.height / 2;
+  await page.mouse.move(box.x + 8, y);
+  await page.mouse.down();
+  for (let i = 1; i <= 30; i++) await page.mouse.move(box.x + 8 + (box.width - 60) * i / 30, y);
+  await page.waitForFunction((n) => Number(document.getElementById('resultCount').textContent.match(/of (\d+)/)[1]) < n, all);
+  await page.mouse.up();
+  const year = await page.evaluate(() => Number(document.getElementById('yearMin').value));
+  assert.strictEqual(new URL(page.url()).search, `?query=energy&minYear=${year}`);
+  assert.ok(await page.evaluate(() => window.__drawn) < 15, 'not drawn at every step');
+  // The same as filtering the whole bank for it.
+  const want = await page.evaluate((lo) => SBData.sortByPacketOrder(SBData.filterQuestions({ search: 'energy', yearRange: [lo, 9999] }), { recent: true }).map((q) => String(q.id)), year);
+  assert.strictEqual(await total(), want.length);
+  assert.deepStrictEqual(await page.$$eval('#results .q-card', (els) => els.map((e) => e.dataset.qid)), want.slice(0, 40));
+  // A filter changed under the same search, and then the search itself.
+  await page.click('#subjectChips .chip[data-subject="bio"]');
+  assert.strictEqual(await total(), await page.evaluate((lo) => SBData.filterQuestions({ search: 'energy', yearRange: [lo, 9999], subjects: ['bio'] }).length, year));
+  await page.click('#clearFilters');
+  assert.strictEqual(await total(), await page.evaluate(() => SBData.questions.length));
+  assert.deepStrictEqual(page.errors, []);
+  await ctx.close();
+});
+
+test('Night: a subject that is on has white text, and one that is off is red', async () => {
+  const ctx = await newContext(browser);
+  await ctx.addInitScript(() => localStorage.setItem('sb_theme', 'dark'));
+  const color = (page, sel) => page.locator(sel).first().evaluate((el) => getComputedStyle(el).color);
+  const play = await openPage(ctx, server.url + 'solo');
+  await play.click('#subjectButtons .btn-subject[data-subject="bio"]');
+  await play.mouse.move(2, 2);
+  await play.waitForTimeout(400);
+  assert.strictEqual(await color(play, '#subjectButtons .btn-subject.active'), 'rgb(255, 255, 255)');
+  assert.strictEqual(await color(play, '#subjectButtons .btn-subject[data-subject="bio"]'), 'rgb(231, 76, 60)');
+  const db = await openPage(ctx, server.url + 'database');
+  await db.click('#subjectChips .chip[data-subject="bio"]');
+  await db.waitForTimeout(400);
+  assert.strictEqual(await color(db, '#subjectChips .chip.active'), 'rgb(255, 255, 255)');
+  await db.mouse.move(2, 2);
+  await db.waitForTimeout(400);
+  assert.strictEqual(await color(db, '#subjectChips .chip:not(.active)'), 'rgb(231, 76, 60)');
   await ctx.close();
 });

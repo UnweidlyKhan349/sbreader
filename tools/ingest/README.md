@@ -55,8 +55,10 @@ For a new tournament, then write what its set and packet pages show, and check i
 node tools/packet-wording.js merge report.json --only <slug>   # read the report: every place the words differ
 node tools/packet-subjects.js
 node tools/link-check.js --only <slug>                         # --write fixes the sure ones, --urls tries each address
-node tools/meta-counts.js
+node tools/meta-counts.js                                      # counts, stamps and the frequency lists
 ```
+
+Every ingestion updates the frequency lists (the owner's rule, December 31, 2026). `meta-counts.js` does it (`data/frequency.json` and the pages in `frequency-list/`), so run it again after the audit's last fixes, and commit both.
 
 `tools/keycheck.js apply` writes the corrections for the tournaments it changed (with `--only`, since December 17, 2026: it used to rebuild every tournament, which records the questions of any tournament whose packets aren't downloaded as kept whole).
 
