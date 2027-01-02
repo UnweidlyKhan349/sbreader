@@ -356,3 +356,38 @@ test('if the player handed the game never takes it, someone else does', async ()
   assert.deepStrictEqual([...a.errors, ...g.errors, ...b.errors], []);
   await ctx.close();
 });
+
+// Safari on iOS 26 can miss the service's "taken" and see only that it hung
+// up, which PeerJS tells as a lost connection.
+async function hungUpOn(ctx, base, r, offline) {
+  const p = await ctx.newPage();
+  p.errors = [];
+  p.on('pageerror', (e) => p.errors.push(e.message));
+  await p.addInitScript((off) => {
+    const wrap = () => {
+      const emit = window.Peer.prototype.emit;
+      window.Peer.prototype.emit = function (what, v, ...more) {
+        if (off && what === 'open') this.disconnected = true;
+        if (what === 'error' && v && v.type === 'unavailable-id') { window.__hungUp = true; v = { type: 'network', message: 'Lost connection to server.' }; }
+        return emit.call(this, what, v, ...more);
+      };
+    };
+    if (window.Peer) wrap(); else document.addEventListener('DOMContentLoaded', wrap);
+  }, !!offline);
+  await p.goto(`${base}multiplayer?room=${r}`, { waitUntil: 'domcontentloaded' });
+  return p;
+}
+test('a phone the connection service hangs up on, without hearing the room is taken, still gets in', async () => {
+  const ctx = await newContext(browser);
+  const r = room();
+  const a = await joinRoom(ctx, server.url, r);
+  const b = await hungUpOn(ctx, server.url, r);
+  await b.waitForFunction(() => document.querySelectorAll('.mp-player-row:not(.offline)').length >= 2, null, { timeout: 15000 });
+  assert.ok(await b.evaluate(() => window.__hungUp), 'the claim on the room was hung up on');
+  await a.waitForFunction(() => document.querySelectorAll('.mp-player-row:not(.offline)').length >= 2, null, { timeout: 15000 });
+  // with its own connection gone too, it's told so, as before
+  const c = await hungUpOn(ctx, server.url, r, true);
+  await c.waitForFunction(() => /Could not reach the connection service/.test(document.body.innerText), null, { timeout: 15000 });
+  assert.deepStrictEqual([...a.errors, ...b.errors, ...c.errors], []);
+  await ctx.close();
+});

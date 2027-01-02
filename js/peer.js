@@ -589,7 +589,20 @@
         d.on('open', resolve);
         d.on('error', reject);
       }), CONNECT_TIMEOUT_MS, 'Timed out setting up the room. Check your internet connection and try again.')
-        .catch((err) => { if (door === d) door = null; try { d.destroy(); } catch (e) { /* never opened */ } throw err; });
+        .catch(async (err) => {
+          if (door === d) door = null;
+          try { d.destroy(); } catch (e) { /* never opened */ }
+          // For an ID someone holds, the service says "taken" and hangs up
+          // at once. Safari on iOS 26 can miss the message and see only the
+          // hang-up, which looks like a lost connection; but while this
+          // player's own connection is fine, it can only mean taken. (Until
+          // January 1, 2027 such a player was told the connection service
+          // couldn't be reached, when the room was there to join.)
+          if (err && err.type === 'network' && (await ready.then(() => !self.disconnected, () => false))) {
+            throw Object.assign(new Error(`ID "${roomId}" is taken`), { type: 'unavailable-id' });
+          }
+          throw err;
+        });
     }
     function releaseDoor() {
       if (door) { try { door.destroy(); } catch (e) { /* gone */ } }

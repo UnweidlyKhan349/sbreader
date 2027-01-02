@@ -38,6 +38,12 @@ test('every page has the shared head tags', () => {
   assert.deepStrictEqual(missing, []);
 });
 
+test('the phone tests can take the whole Google tag out of every page', () => {
+  const tag = require('./phones/tag.js');
+  const left = pages.filter((f) => { const h = head(f); return !tag.test(h) || /googletagmanager|gtag\(/.test(h.replace(tag, '')); });
+  assert.deepStrictEqual(left, []);
+});
+
 test('every indexable page has a description, a canonical address and link-preview tags', () => {
   const missing = [];
   // set.html and packet.html are templates: their canonical is the static page (js/set-pages.js).
