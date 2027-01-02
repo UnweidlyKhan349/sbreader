@@ -776,7 +776,7 @@
 {"rl":"Jun 30 · WWP South","r":null,"u":"https://scibowldb.com/tossup/4792","q":[
 {"i":95380,"s":"phys","f":"MC","qt":"tossup","n":3,"q":"Which of the following is a quasiparticle consisting of the lack of an electron in a state; it is most commonly used in the context of empty states in the valence band of a semiconductor.","c":{"W":"Phonon","X":"Soliton","Y":"Roton","Z":"Hole"},"a":{"t":"Hole","l":"Z"}}]},
 {"rl":"Jun 30 · WWP South","r":null,"u":"https://scibowldb.com/bonus/4792","q":[
-{"i":95381,"s":"phys","f":"SA","qt":"bonus","n":4,"q":"A block is stationary on an inclined plane with an angle of inclination of 30 degrees. Find the minimum coefficient of static friction between the plane and the block. Give an exact answer.","a":{"t":"√3/3","ax":["1/√3","TAN 30°"]}}]},
+{"i":95381,"s":"phys","f":"SA","qt":"bonus","n":4,"q":"A block is stationary on an inclined plane with an angle of inclination of 30 degrees. Find the minimum coefficient of static friction between the plane and the block. Give an exact answer.","a":{"t":"√3/3","ax":["TAN 30°"]}}]},
 {"rl":"Jun 30 · WWP South","r":null,"u":"https://scibowldb.com/tossup/4793","q":[
 {"i":95382,"s":"chem","f":"SA","qt":"tossup","n":5,"q":"A property of superconductors is that they completely lack electrical resistance. Superfluids completely lack what analogous fundamental property of liquids?","a":{"t":"Viscosity"}}]},
 {"rl":"Jun 30 · WWP South","r":null,"u":"https://scibowldb.com/bonus/4793","q":[

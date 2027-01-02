@@ -26,11 +26,14 @@ const right = (id, typed) => SBAnswer.checkAnswer(byId.get(id), typed).correct;
 
 test('a "do not accept" that is itself the right answer is taken (the owner, December 23, 2026)', () => {
   for (const [id, typed] of [
-    [64789, '2i-2'], [64789, '2i – 2'], [64789, '-2+2i'], [45033, 'i+7'], [78429, 'y=-x/5+0.7'], [73570, '-1/√3'],
+    [64789, '2i-2'], [64789, '2i – 2'], [64789, '-2+2i'], [45033, 'i+7'], [78429, 'y=-x/5+0.7'],
     [63575, '1x10^-3'], [3336, '20 8/10'], [2710, '14,641'], [80486, 'gross primary productivity'], [81333, '1st law of thermodynamics'],
     [55386, 'Ca'], [83896, 'little bear'], [38890, 'tetrahedron'], [68212, 'end-cretaceous'],
     [53431, 'curie'], [77782, 'curie'], [125598, 'curie'], [106734, 'schwann'], [106851, 'milankovic'],
   ]) assert.ok(right(id, typed), `${id} should take ${typed}`);
+  // (-1/√3 for -(√3)/3, which its packet refuses, was taken until January 2,
+  // 2027: math that isn't simplified is Close)
+  assert.deepStrictEqual([right(73570, '-1/√3'), SBAnswer.checkAnswer(byId.get(73570), '-1/√3').close], [false, true]);
   for (const [id, typed] of [[64789, '2-2i'], [83896, 'little dipper'], [66600, 'nonpolar'], [45033, '7-i'], [125598, 'pierre curie'], [99871, 'descartes']]) assert.ok(!right(id, typed), `${id} should not take ${typed}`);
 });
 

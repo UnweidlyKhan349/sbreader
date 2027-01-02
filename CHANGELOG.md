@@ -630,3 +630,4 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Short answers: leaving out a dash or an apostrophe counts as right, even with the words run together ("herbigharo objects", "2butene", "fe56", "3 end"). A misspelling is Close.
 - 120 questions are back under the subject their packet prints, such as nuclear reactors under Physics and seawater chemistry under Chemistry.
 - Square roots show as the packet writes them: "sqrt(3)" where the packet types that, √3 where it has the symbol. Typing either is graded the same. A Database search for either finds both.
+- Short answers: math that isn't simplified is Close, such as 1/√2 for √2/2 or √12 for 2√3, unless the packet accepts it.

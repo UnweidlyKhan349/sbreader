@@ -907,7 +907,7 @@
 {"rl":"Round 12","r":12,"u":"https://drive.google.com/file/d/1RMwQoiYpxPYcxPxMT-TZWm5VscbTD3EL/view","q":[
 {"i":69042,"s":"math","f":"SA","qt":"bonus","n":19,"q":"If the five by five matrix M has a determinant of 3, what is the determinant of the matrix 2M?","a":{"t":"96"}}]},
 {"rl":"Round 13","r":13,"u":"https://lebot.djiang.xyz/packets/MIT-2025/Round%2013.pdf","q":[
-{"i":69043,"s":"math","f":"SA","qt":"bonus","n":13,"q":"Vectors a and b have magnitudes 6 and 8, respectively, and their dot product is 16. What is the magnitude of the vector a + b?","a":{"t":"2√33","ax":["sqrt(132)"]},"pg":7}]},
+{"i":69043,"s":"math","f":"SA","qt":"bonus","n":13,"q":"Vectors a and b have magnitudes 6 and 8, respectively, and their dot product is 16. What is the magnitude of the vector a + b?","a":{"t":"2√33"},"pg":7}]},
 {"rl":"Round 14","r":14,"u":"https://lebot.djiang.xyz/packets/MIT-2025/Round%2014.pdf","q":[
 {"i":69048,"s":"math","f":"MC","qt":"bonus","n":1,"q":"Colin is standing on a 2-dimensional plane at the point (0, 1) facing in the positive x direction. He steps forwards 1 unit, and then turns 90 degrees clockwise. He then steps forwards 2 units, turns 90 degrees clockwise, and continues this process, where the distance he steps each turn is equal to the sum of the distances traveled in his two previous steps. Which of the following is the closest to the number of turns Colin has taken by the time he reaches a distance 1000 units from the origin?","a":{"t":"15","l":"X"},"c":{"W":"5","X":"15","Y":"25","Z":"35"},"pg":1},
 {"i":69051,"s":"math","f":"MC","qt":"bonus","n":15,"q":"The polynomial x^4 − 2x^2 = a, where a is a real number, has n distinct real roots. What is the sum of all possible values of n?","a":{"t":"9","l":"Z"},"c":{"W":"2","X":"4","Y":"6","Z":"9"},"pg":10},
@@ -944,7 +944,7 @@
 {"i":69096,"s":"math","f":"SA","qt":"bonus","n":5,"q":"Two concentric circles O1 and O2 are drawn with O1 having a smaller radius. Chord AB of circle O2 is drawn such that AB is tangent to O1. Given that AB = 12, what is the difference between the areas of the two circles?","a":{"t":"36π"}}]},
 {"rl":"Round 7","r":7,"u":"https://lebot.djiang.xyz/packets/MIT-2025/Round%207.pdf","q":[
 {"i":69099,"s":"math","f":"MC","qt":"tossup","n":12,"q":"An unfair coin has a probability p of landing heads on each flip. If the coin is flipped three times, the probability of landing three heads is the same as the probability of landing two heads. Which of the following is the value of p?","a":{"t":"3/4","l":"Y"},"c":{"W":"5/8","X":"2/3","Y":"3/4","Z":"5/6"},"pg":7},
-{"i":69101,"s":"math","f":"SA","qt":"bonus","n":16,"q":"What is the minimum positive value of a such that the graph x + y = a does NOT pass through the region x^2 + y^2 < 2025?","a":{"t":"45√2","ax":["sqrt(4050)"]},"pg":9}]},
+{"i":69101,"s":"math","f":"SA","qt":"bonus","n":16,"q":"What is the minimum positive value of a such that the graph x + y = a does NOT pass through the region x^2 + y^2 < 2025?","a":{"t":"45√2"},"pg":9}]},
 {"rl":"Round 8","r":8,"u":"https://lebot.djiang.xyz/packets/MIT-2025/Round%208.pdf","q":[
 {"i":69103,"s":"math","f":"SA","qt":"tossup","n":4,"q":"The sum of the first n terms of an infinite geometric sequence with first three terms 1/4, 1/8, and 1/16 is 63/128. What is the value of n?","a":{"t":"6"},"pg":3}]},
 {"rl":"Round 2","r":2,"u":"https://lebot.djiang.xyz/packets/MIT-2025/Wildcard%20Round%202.pdf","q":[

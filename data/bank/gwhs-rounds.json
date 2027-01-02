@@ -209,7 +209,7 @@
 {"i":9290,"s":"chem","f":"SA","qt":"tossup","n":10,"q":"What is the maximum number of orbitals allowed when l = 6?","a":{"t":"13"},"pg":7},
 {"i":9291,"s":"chem","f":"SA","qt":"bonus","n":10,"q":"In the following three ions, what are the highest energy sublevels, respectively, that contain electrons: 1) Cu^(+), 2) Sn^(4+), 3) N^(3-)?","a":{"t":"1) 3d, 2) 4d, 3) 2p"},"pg":7},
 {"i":85864,"s":"math","f":"MC","qt":"tossup","n":11,"q":"A triangle with which of the following side lengths is obtuse?","a":{"t":"2, 3, 4","l":"X"},"c":{"W":"3, 4, 7","X":"2, 3, 4","Y":"7, 23, 24","Z":"4, 6, 7"},"pg":7},
-{"i":9292,"s":"math","f":"SA","qt":"bonus","n":11,"q":"What is the circumradius of a triangle with sides of length 5, 6, and 9?","a":{"t":"27√2/8","ax":["27/(4sqrt(2))"]},"pg":8},
+{"i":9292,"s":"math","f":"SA","qt":"bonus","n":11,"q":"What is the circumradius of a triangle with sides of length 5, 6, and 9?","a":{"t":"27√2/8"},"pg":8},
 {"i":9293,"s":"ess","f":"SA","qt":"tossup","n":12,"q":"What type of hydrothermal vent is generally found away from mid-ocean ridges and emits fluids with high pH?","a":{"t":"WHITE SMOKER","ax":["ALKALINE VENT"]},"pg":8},
 {"i":9294,"s":"ess","f":"SA","qt":"bonus","n":12,"q":"What term is used to describe the fluid coming from hydrothermal vents that exists as both a gas and a liquid?","a":{"t":"SUPERCRITICAL","ax":["supercritical fluid"]},"pg":8},
 {"i":9295,"s":"bio","f":"SA","qt":"tossup","n":13,"q":"What is the name of the type of cell in sponges that uses pseudopodia to travel across the mesohyl?","a":{"t":"AMOEBOCYTES","ax":["amebocytes"]},"pg":9},
@@ -468,7 +468,7 @@
 {"i":9526,"s":"bio","f":"SA","qt":"tossup","n":22,"q":"What is the waxy coating on the epidermal surface of leaves that helps to prevent water loss?","a":{"t":"CUTICLE"},"pg":12},
 {"i":9527,"s":"bio","f":"MC","qt":"bonus","n":22,"q":"Which is not one of the main floral organs?","a":{"t":"Receptacles","l":"Z"},"c":{"W":"Carpels","X":"Stamens","Y":"Sepals","Z":"Receptacles"},"pg":12},
 {"i":9528,"s":"math","f":"SA","qt":"tossup","n":23,"q":"How many platonic solids are there?","a":{"t":"5"},"pg":13},
-{"i":9529,"s":"math","f":"SA","qt":"bonus","n":23,"q":"What is the height of an equilateral triangle with side length 4?","a":{"t":"2√3","ax":["sqrt(12)"]},"pg":13}]},
+{"i":9529,"s":"math","f":"SA","qt":"bonus","n":23,"q":"What is the height of an equilateral triangle with side length 4?","a":{"t":"2√3"},"pg":13}]},
 {"rl":"Round 3","r":3,"u":"https://lebot.djiang.xyz/packets/GWHS%20Rounds/Round%203.pdf","q":[
 {"i":9530,"s":"phys","f":"MC","qt":"tossup","n":1,"q":"To the nearest 1,000, how many gauss are in 0.2 teslas?","a":{"t":"2,000 Gauss","l":"X"},"c":{"W":"1,000 Gauss","X":"2,000 Gauss","Y":"3,000 Gauss","Z":"4,000 Gauss"},"pg":1},
 {"i":9531,"s":"phys","f":"MC","qt":"bonus","n":1,"q":"Which of the following is a non-conservative force?","a":{"t":"Friction","l":"Z"},"c":{"W":"Gravity","X":"Electrostatic force","Y":"The restoring force of a Hooke's Law spring","Z":"Friction"},"pg":1},

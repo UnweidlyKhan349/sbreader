@@ -3497,6 +3497,76 @@
   function unsimplifiedForm(t, k) {
     return (rootInDenominator(t) && !rootInDenominator(k)) || (unsimplifiedRoot(t) && !unsimplifiedRoot(k));
   }
+  // The whole number that divides all of an expression: 2 for 2√3 and for
+  // 4 + 2√5, 1 for √2.
+  function wholeFactor(n) {
+    if (!n) return 1n;
+    if (n.t === 'leaf') return /^\d{1,15}$/.test(n.v) ? BigInt(n.v) : 1n;
+    if (n.t === 'neg') return wholeFactor(n.x);
+    if (n.t === 'mul') return wholeFactor(n.a) * wholeFactor(n.b);
+    if (n.t === 'add' || n.t === 'sub') return gcd(wholeFactor(n.a), wholeFactor(n.b));
+    return 1n;
+  }
+  function unreducedAnywhere(n) {
+    if (!n) return false;
+    if (n.t === 'div' && gcd(wholeFactor(n.a), wholeFactor(n.b)) > 1n) return true;
+    return unreducedAnywhere(n.a) || unreducedAnywhere(n.b) || unreducedAnywhere(n.x);
+  }
+  // (√(1/2), √0.5)
+  function fractionUnderRoot(n) {
+    if (!n) return false;
+    if (n.t === 'fn' && (n.name === 'SQRT' || n.name === 'CBRT') && n.x && !exprVars([n.x]).size
+      && (n.x.t === 'div' || (n.x.t === 'leaf' && /^\d*\.\d+$/.test(n.x.v)))) return true;
+    return fractionUnderRoot(n.a) || fractionUnderRoot(n.b) || fractionUnderRoot(n.x);
+  }
+  // (a key that has the root below the line in its own way, "x^(-1/2)" or
+  // "√(1/(3-2O))", is no simpler than "1/√x")
+  function rootBelow(n) {
+    if (!n) return false;
+    if (n.t === 'pow' && n.b && n.b.t === 'neg' && n.b.x && n.b.x.t === 'div') return true;
+    if (n.t === 'pow' && n.b && n.b.t === 'div' && n.b.a && n.b.a.t === 'neg') return true;
+    if (n.t === 'fn' && (n.name === 'SQRT' || n.name === 'CBRT') && n.x && n.x.t === 'div') return true;
+    return rootInDenominator(n) || rootBelow(n.a) || rootBelow(n.b) || rootBelow(n.x);
+  }
+  const UNSIMPLIFIED = [[unreducedAnywhere, unreducedAnywhere], [rootInDenominator, rootBelow], [unsimplifiedRoot, unsimplifiedRoot], [fractionUnderRoot, rootBelow]];
+  // One value typed without simplifying it: 'same' when it's written as the
+  // key is, 'unsimplified' when it's the key's value with a fraction or a
+  // root left unsimplified that the key has simplified, else null.
+  function unsimplifiedValue(typed, key) {
+    const bare = (s) => String(s).trim().replace(/^[A-Za-z]\s*=\s*/, '').replace(/[.?]$/, '');
+    const ta = parseExpression(mathText(bare(typed))), kb = parseExpression(mathText(bare(key)));
+    if (!ta || !kb || ta.length !== 1 || kb.length !== 1) return null;
+    const [x, k] = [ta[0], kb[0]];
+    if (canonExpression(ta) === canonExpression(kb)) return 'same';
+    if (!UNSIMPLIFIED.some(([typedHas, keyHas]) => typedHas(x) && !keyHas(k))) return null;
+    const vx = exprVars([x]), vk = exprVars([k]);
+    if (!sameSet(vx, vk)) return null;
+    return sameValues((env) => evalNode(k, env), (env) => evalNode(x, env), vk, false) ? 'unsimplified' : null;
+  }
+  // Math with the key's value but not simplified is Close, not right and not
+  // wrong: "1/√2" for √2/2, "√12" for 2√3, "6π/8" for 3π/4 (the owner,
+  // January 2, 2027), unless the key or an accept is written that way. A
+  // question that asks for the simplest form, or that prints what was typed
+  // ("Simplify √48"), takes neither.
+  function unsimplifiedMath(question, typed) {
+    if (!/[\/√∛]|\b(?:sqrt|cbrt|root|over)/i.test(typed) || typed.length > 120) return null;
+    const q = question.question || '';
+    const flat = (s) => rootSigns(String(s)).toLowerCase().replace(/[\s()*]/g, '').replace(/[−–]/g, '-');
+    if (FORM_ASKED_RE.test(q) || (flat(typed).length > 2 && flat(q).includes(flat(typed)))) return null;
+    const split = (s) => String(s).split(/\s*[;,]\s*|\s+and\s+/i).map((x) => x.replace(/^\s*(?:\(?\d\)|[IV]+\))\s*/, '').trim()).filter(Boolean);
+    let found = null;
+    for (const key of [question.answer.text, ...(question.answer.accept || [])]) {
+      const one = unsimplifiedValue(typed, key);
+      if (one === 'same') return null;
+      if (one) { found = 'close'; continue; }
+      const t = split(typed), k = split(key);
+      if (t.length < 2 || t.length !== k.length) continue;
+      const parts = t.map((x, i) => unsimplifiedValue(x, k[i]) || (normEqual(x, k[i]) || mathEquivalent(x, k[i], '') ? 'same' : null));
+      if (parts.every((x) => x === 'same')) return null;
+      if (parts.every(Boolean)) found = 'close';
+    }
+    return found;
+  }
   function mathEquivalent(typed, key, questionText) {
     // the same expression in other notation ("sqrt(42)/3" for "√42/3"),
     // which is fine even when a form is asked for
@@ -5028,6 +5098,9 @@
   }
   function checkTyped(question, userInput) {
     const r = checkAnswerUnmarked(question, userInput);
+    if (!r.rejected && !r.empty && !r.close && question && question.answer && question.answer.text && question.format !== 'MC' && unsimplifiedMath(question, String(userInput == null ? '' : userInput))) {
+      return { correct: false, matched: null, rejected: false, close: true };
+    }
     if (r.correct || r.rejected || r.empty || !question || !question.answer || !question.answer.text || question.format === 'MC') return r;
     // (a dash or an apostrophe left out: see withKeyMarks)
     const typed = String(userInput == null ? '' : userInput);
@@ -5432,6 +5505,7 @@
     extractPureNumbers,
     extractLeadingNumbers,
     checkAnswer,
+    unsimplifiedMath,
     canonicalUnits,
     isNote,
   };

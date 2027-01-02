@@ -241,3 +241,15 @@ test('reading an answer again in plainer writing lets nothing wrong in', () => {
   wrong(sa('ΔG = ΔH-TΔS'), 'ΔG = ΔHTΔS');
   right(sa('ΔG = ΔH-TΔS'), 'delta G = delta H - T delta S');
 });
+
+// (the owner, January 2, 2027: "unsimplified math, like 1 over square root 2,
+// is generally considered close but not correct, unless the packet also accepts it")
+test('math that is not simplified is Close, unless the key or an accept is written that way', () => {
+  const grade = (key, typed, question, accept) => { const r = A.checkAnswer(sa(key, question, accept), typed); return r.correct ? 'right' : r.close ? 'close' : 'wrong'; };
+  for (const [key, typed] of [['√2/2', '1/√2'], ['√2/2', '√(1/2)'], ['√2/2', '2/(2√2)'], ['2√2', '√8'], ['2√3/3', '2/sqrt(3)'], ['3/4 π', '6π/8'], ['1/2', '2/4'], ['5', '√25'], ['5; √2/2', '5, 1/√2']]) assert.equal(grade(key, typed), 'close', `${typed} for ${key}`);
+  for (const [key, typed] of [['1/√2', '√2/2'], ['1/√2', '1/sqrt(2)'], ['√2/2', 'sqrt(2)/2'], ['1/2', '0.5']]) assert.equal(grade(key, typed), 'right', `${typed} for ${key}`);
+  assert.equal(grade('√2/2', '1/√2', 'Q?', ['1/√2']), 'right');
+  assert.equal(grade('√2/2', '1/√3'), 'wrong');
+  assert.equal(grade('4√3', '√48', 'Simplify √48.'), 'wrong');
+  assert.equal(grade('√2/2', '1/√2', 'What is sin 45° in simplest form?'), 'wrong');
+});
