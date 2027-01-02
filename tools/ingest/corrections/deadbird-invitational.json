@@ -82,7 +82,7 @@
 {"i":7085,"m":34},
 {"i":7086,"m":35,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":7087,"m":36},
-{"i":7088,"m":37,"set":{"q":"Which of the following celestial bodies shares its orbit with the most known Trojan asteroids?","a.t":"Jupiter","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":7088,"m":37,"set":{"q":"Which of the following celestial bodies has the most Trojan asteroids?","a.t":"Jupiter","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":7089,"m":38},
 {"i":7090,"m":39},
 {"i":7091,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

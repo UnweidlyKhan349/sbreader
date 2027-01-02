@@ -118,7 +118,6 @@
 {"i":98451,"s":"bio","f":"MC","qt":"bonus","n":35,"q":"What is the main structure that connects the left and right hemispheres of the brain?","c":{"W":"corpus callosum","X":"thalamus","Y":"superior colliculus","Z":"amygdala"},"a":{"t":"corpus callosum","l":"W"},"pg":107}]},
 {"rl":"Biology","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":98083,"s":"bio","f":"MC","qt":"tossup","n":36,"q":"Mutation in which of the following types of genes is least likely to result in higher chances of developing cancer?","c":{"W":"oncogene","X":"tumor suppressor gene","Y":"proto-oncogene","Z":"tumor necrosis factor gene"},"a":{"t":"tumor necrosis factor gene","l":"Z"},"pg":246},
-{"i":98082,"s":"bio","f":"SA","qt":"bonus","n":34,"q":"Maternally inherited diabetes and deafness is caused by a mutation in mitochondrial DNA. If every mitochondrion of a mother carries the mutation and the father does not have it, what is the probability that their child will inherit it?","a":{"t":"100%"},"pg":269},
 {"i":98084,"s":"bio","f":"SA","qt":"bonus","n":36,"q":"Rearrange the following list of the structures of a nephron in the order in which filtrate flows through them: 1. proximal convoluted tubule 2. ascending limb of Loop of Henle 3. distal convoluted tubule 4. collecting duct 5. Bowman's capsule 6. descending limb of Loop of Henle","a":{"t":"5, 1, 6, 2, 3, 4"},"pg":246},
 {"i":98085,"s":"bio","f":"SA","qt":"tossup","n":37,"q":"Which process is complementary to hydrolysis?","a":{"t":"Dehydration synthesis","ac":["condensation","condensation reaction","dehydration reaction"]},"pg":98},
 {"i":98086,"s":"bio","f":"MC","qt":"bonus","n":37,"q":"Which of the following inhibits carbonic anhydrase?","c":{"W":"Erythromycin","X":"Imipramine","Y":"Acetazolamide","Z":"Ambylmycin"},"a":{"t":"Acetazolamide","l":"Y"},"pg":98}]},
@@ -133,7 +132,6 @@
 {"rl":"Biology","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/pre-parsing/Questions.csv?plain=1","q":[
 {"i":98454,"s":"bio","f":"SA","qt":"tossup","n":41,"q":"Where was GFP originally isolated?","a":{"t":"Jellyfish","ac":["Aequorea victoria"]},"pg":143},
 {"i":98559,"s":"bio","f":"SA","qt":"tossup","n":42,"q":"What is the smallest and simplest amino acid called?","a":{"t":"Glycine","ac":["GLY"]},"pg":150},
-{"i":98455,"s":"bio","f":"MC","qt":"bonus","n":41,"q":"In which of the following organisms were the cell death genes ced-3 and ced-4 first found?","c":{"W":"C. elegans","X":"Salmonella","Y":"E. coli","Z":"Petromyzon"},"a":{"t":"C. elegans","l":"W"},"pg":143},
 {"i":98560,"s":"bio","f":"SA","qt":"bonus","n":42,"q":"What is the R group of the amino acid glycine?","a":{"t":"a single hydrogen","ac":["H","hydrogen","a hydrogen atom"]},"pg":150}]},
 {"rl":"Biology","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
 {"i":98652,"s":"bio","f":"MC","qt":"tossup","n":43,"q":"Tetrachromacy is the condition of possessing how many types of cone cells?","c":{"W":"1","X":"2","Y":"3","Z":"4"},"a":{"t":"4","l":"Z"},"pg":122},
@@ -205,7 +203,6 @@
 {"i":98460,"s":"bio","f":"SA","qt":"tossup","n":72,"q":"What is the powerhouse of the cell?","a":{"t":"Mitochondria!!!"},"pg":661}]},
 {"rl":"Biology","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/pre-parsing/Questions.csv?plain=1","q":[
 {"i":98462,"s":"bio","f":"SA","qt":"tossup","n":73,"q":"What are the 5 senses?","a":{"t":"Taste smell sight hearing touch"},"pg":265},
-{"i":98461,"s":"bio","f":"SA","qt":"bonus","n":72,"q":"What human organ has rods and cones?","a":{"t":"EYE","ax":["RETINA"]},"pg":264},
 {"i":98463,"s":"bio","f":"SA","qt":"bonus","n":73,"q":"What is an important component to \"taste\"?","a":{"t":"Smell!","ax":["olfaction"]},"pg":265},
 {"i":98464,"s":"bio","f":"SA","qt":"tossup","n":74,"q":"What is the material that makes up part of your nose and ears?","a":{"t":"Cartilage"},"pg":266}]},
 {"rl":"Biology","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
@@ -270,7 +267,6 @@
 {"i":98148,"s":"bio","f":"SA","qt":"bonus","n":98,"q":"Which human body system is attacked by AIDS?","a":{"t":"Immune system"},"pg":151}]},
 {"rl":"Biology","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
 {"i":98679,"s":"bio","f":"MC","qt":"tossup","n":99,"q":"Which pair of organisms is correctly matched with the interspecific interaction?","c":{"W":"Commensalism: Clownfish and sea anemone","X":"Parasitism: Whales and barnacles","Y":"Mutualism: Oxpecker and rhino","Z":"Predation: Apes and bees"},"a":{"t":"Mutualism: Oxpecker and rhino","l":"Y"},"pg":148},
-{"i":98680,"s":"bio","f":"SA","qt":"bonus","n":99,"q":"Which type of interaction between two species harms both of them?","a":{"t":"COMPETITION","ax":["INTERSPECIFIC COMPETITION"]},"pg":148},
 {"i":98682,"s":"bio","f":"SA","qt":"bonus","n":100,"q":"How many ATP are used in the Calvin cycle to make one glucose molecule?","a":{"t":"18"},"pg":120}]},
 {"rl":"Biology","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":98149,"s":"bio","f":"MC","qt":"tossup","n":101,"q":"The phenomenon by which diploid cells cease to divide is known as","c":{"W":"parthenogenesis","X":"alternation of generations","Y":"cellular senescence","Z":"lysis"},"a":{"t":"cellular senescence","l":"Y"},"pg":156},
@@ -434,7 +430,6 @@
 {"i":98481,"s":"bio","f":"SA","qt":"bonus","n":179,"q":"What hormone maintains the thick lining of the uterus?","a":{"t":"Progesterone"},"pg":696},
 {"i":98482,"s":"bio","f":"SA","qt":"tossup","n":180,"q":"What do CFC's do to the environment?","a":{"t":"THEY DESTROY THE OZONE LAYER","ac":["DESTROY THE OZONE LAYER","OZONE DEPLETION","DEPLETE THE OZONE LAYER"]},"pg":697},
 {"i":98483,"s":"bio","f":"SA","qt":"bonus","n":180,"q":"Name three structures that are in plant cells but not animal cells.","a":{"t":"Chloroplasts, cell wall, and central vacuole"},"pg":697},
-{"i":98484,"s":"bio","f":"SA","qt":"tossup","n":181,"q":"What pair of structures, set at right angles to each other in the centrosome, do animal cells have but the cells of flowering plants lack?","a":{"t":"CENTRIOLES"},"pg":699},
 {"i":98486,"s":"bio","f":"SA","qt":"tossup","n":182,"q":"Name three structures in cells that have double membranes.","a":{"t":"Chloroplasts, mitochondria, and the nucleus"},"pg":700},
 {"i":98487,"s":"bio","f":"SA","qt":"bonus","n":182,"q":"What do we call bacteria with double membranes?","a":{"t":"Gram-negative bacteria"},"pg":700},
 {"i":98488,"s":"bio","f":"SA","qt":"tossup","n":183,"q":"What hormone is released from the thyroid?","a":{"t":"Thyroxin"},"pg":702},
@@ -954,7 +949,7 @@
 {"i":99060,"s":"chem","f":"SA","qt":"tossup","n":192,"q":"What is the empirical formula of glucose?","a":{"t":"CH2O"},"pg":358},
 {"i":99062,"s":"chem","f":"SA","qt":"tossup","n":193,"q":"What two chemical elements are found in sphalerite?","a":{"t":"ZINC AND SULFUR","ac":["ZnS","Zn AND S"],"ax":["ZnS","Zn AND S","zinc and sulphur"]},"pg":496},
 {"i":99065,"s":"energy","f":"SA","qt":"bonus","n":194,"q":"Who patented the common dry cell?","a":{"t":"GEORGES LECLANCHÉ","ac":["LECLANCHE","LECLANCHÉ"],"ax":["LECLANCHE","LECLANCHÉ","CARL GASSNER"]},"pg":361},
-{"i":99066,"s":"chem","f":"SA","qt":"tossup","n":195,"q":"What is the common oxidation state of Radium?","a":{"t":"+2","ac":["2"],"ax":["2"]},"pg":438},
+{"i":99066,"s":"chem","f":"SA","qt":"tossup","n":195,"q":"What is the common oxidation state of Radium?","a":{"t":"+2","rj":["2"]},"pg":438},
 {"i":99067,"s":"chem","f":"SA","qt":"bonus","n":195,"q":"List the following atoms in order of increasing electron affinity: oxygen, boron, and fluorine.","a":{"t":"BORON, OXYGEN, FLUORINE","ac":["B, O, F"],"ax":["B, O, F"]},"pg":307},
 {"i":99071,"s":"chem","f":"SA","qt":"bonus","n":197,"q":"What naturally occurring radioactive element is so common in homes that testing for its presence is often advisable?","a":{"t":"RADON","ax":["radon gas"]},"pg":382}]},
 {"rl":"Chemistry","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
@@ -971,7 +966,6 @@
 {"rl":"Chemistry","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":98819,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"What is the fourth most abundant element in the universe?","c":{"W":"Oxygen","X":"Carbon","Y":"Sulfur","Z":"Argon"},"a":{"t":"Carbon","l":"X"},"pg":493},
 {"i":98821,"s":"chem","f":"MC","qt":"tossup","n":6,"q":"How many electrons occupy the bonding molecular orbitals of a CN triple bond?","c":{"W":"2","X":"4","Y":"6","Z":"8"},"a":{"t":"6","l":"Y"},"pg":447},
-{"i":98820,"s":"chem","f":"SA","qt":"bonus","n":2,"q":"What toxic metal is in the white pigment 2PbCO3·Pb(OH)2?","a":{"t":"Lead"},"pg":493},
 {"i":98822,"s":"chem","f":"MC","qt":"bonus","n":6,"q":"Which of the following compounds would have the highest boiling point?","c":{"W":"CH3CH2CH2CH3","X":"CH3NH2","Y":"CH2F2","Z":"CH3OH"},"a":{"t":"CH3OH","l":"Z"},"pg":447},
 {"i":98823,"s":"chem","f":"MC","qt":"tossup","n":7,"q":"The H–C–O bond angle in H2C=O (formaldehyde) is approximately","c":{"W":"90","X":"109","Y":"120","Z":"180"},"a":{"t":"120","l":"Y"},"pg":498},
 {"i":98824,"s":"chem","f":"SA","qt":"bonus","n":7,"q":"In which compound does carbon have the highest oxidation state? 1. CH4 2. HCN 3. H2CO 4. CH2Cl2","a":{"t":"2. HCN","ac":["hcn","hydrogen cyanide"]},"pg":498},
@@ -1413,7 +1407,6 @@
 {"i":99085,"s":"chem","f":"SA","qt":"bonus","n":209,"q":"Which single atom is the difference between an organic acid functional group and an aldehyde functional group?","a":{"t":"O","ac":["Oxygen"]},"pg":419},
 {"i":99086,"s":"chem","f":"MC","qt":"tossup","n":210,"q":"Boyle's Law relates","c":{"W":"pressure to volume","X":"pressure to mols","Y":"volume to mols","Z":"temperature to volume"},"a":{"t":"pressure to volume","l":"W"},"pg":365},
 {"i":99087,"s":"chem","f":"SA","qt":"bonus","n":210,"q":"A container holds 500. mL of CO2 at 20.° C and 742 torr. What will be the volume of the CO2 if the pressure is increased to 795 torr?","a":{"t":"467 ml"},"pg":365},
-{"i":99088,"s":"chem","f":"SA","qt":"tossup","n":211,"q":"Write the formula of the strongest of these three acids: phosphoric acid, sulfuric acid, acetic acid.","a":{"t":"H2SO4"},"pg":367},
 {"i":99090,"s":"chem","f":"SA","qt":"tossup","n":212,"q":"Mass spectrometers shoot which subatomic particle at a sample to ionize it?","a":{"t":"electrons","ac":["electron beam"],"ax":["e-"]},"pg":397},
 {"i":99089,"s":"chem","f":"SA","qt":"bonus","n":211,"q":"List the following four acids in order of increasing strength: (1) H3PO4 (2) HBr (3) HCl (4) H2SO4","a":{"t":"1, 4, 3, 2"},"pg":367},
 {"i":99091,"s":"chem","f":"MC","qt":"bonus","n":212,"q":"Radium-226 is most likely to undergo which type of nuclear decay?","c":{"W":"electron capture","X":"alpha","Y":"beta","Z":"positron"},"a":{"t":"alpha","l":"X"},"pg":397},
@@ -1445,7 +1438,6 @@
 {"i":99257,"s":"chem","f":"SA","qt":"bonus","n":225,"q":"What is the formula for sulfuric acid?","a":{"t":"H2SO4"},"pg":434}]},
 {"rl":"Chemistry","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":99105,"s":"chem","f":"MC","qt":"tossup","n":226,"q":"Choose the best choice below to fill in the blanks. When a system reaches equilibrium, the concentrations of the products and reactants are [blank] and the rate of the forward and reverse reactions are [blank].","c":{"W":"constant, equal","X":"equal, constant","Y":"unequal, unconstant","Z":"constant, unequal"},"a":{"t":"constant, equal","l":"W"},"pg":412},
-{"i":99104,"s":"chem","f":"MC","qt":"bonus","n":219,"q":"In a chemical reaction, one mole of gas A reacts with one mole of liquid water to give two moles of gas C. At equilibrium, the concentrations of A and C are 0.1 M and 0.01 M, respectively. What is the value of the equilibrium constant Kc?","c":{"W":"0.0001","X":"0.005","Y":"0.05","Z":"0.001"},"a":{"t":"0.001","l":"Z"},"pg":420},
 {"i":99106,"s":"chem","f":"SA","qt":"bonus","n":226,"q":"Which of the following acids are polyprotic: nitrous acid, nitric acid, sulfurous acid, sulfuric acid and hypochlorous acid.","a":{"t":"3 and 4 (sulfurous acid and sulfuric acid)","ac":["sulfurous acid and sulfuric acid","sulfurous, sulfuric"]},"pg":412},
 {"i":99107,"s":"chem","f":"MC","qt":"tossup","n":227,"q":"Which of these ionic compounds will have the greatest melting point?","c":{"W":"NaCl","X":"NaBr","Y":"NaI","Z":"NaF"},"a":{"t":"NaF","l":"Z"},"pg":470},
 {"i":99108,"s":"chem","f":"MC","qt":"bonus","n":227,"q":"Which of the given compounds exhibit sp^3 hybridization?","c":{"W":"Ozone","X":"Oxygen gas","Y":"Nitrogen gas","Z":"Methane"},"a":{"t":"Methane","l":"Z"},"pg":470},
@@ -1814,7 +1806,6 @@
 {"i":99587,"s":"energy","f":"MC","qt":"tossup","n":9,"q":"In a typical power plant used to generate electricity in the U.S., the percentage of energy in the fuel that is converted to electricity is about","c":{"W":"60%","X":"90%","Y":"20%","Z":"35%"},"a":{"t":"35%","l":"Z"},"pg":656},
 {"i":99589,"s":"energy","f":"MC","qt":"tossup","n":10,"q":"Which of the following is measured by total harmonic distortion, a standard for gauging the quality of power provided to customers?","c":{"W":"How distorted the waveform is from a pure sinusoidal waveform","X":"How distorted the waveform is from a triangular waveform","Y":"The difference between a sinusoidal waveform and a triangular waveform","Z":"the maximum value of a sinusoidal wave form with respect to the reference point of the waveform"},"a":{"t":"How distorted the waveform is from a pure sinusoidal waveform","l":"W"},"pg":669},
 {"i":99590,"s":"energy","f":"MC","qt":"bonus","n":10,"q":"Which of the following is NOT an accurate representation of a limitation on the production and use of bioplastics?","c":{"W":"using crops for plastic diverts plants from the food supply","X":"bioplastics are unlikely to disintegrate in a landfill","Y":"bioplastics produce a variety of pollutants when burned","Z":"Individuals at home would find it more difficult to compost bioplastics"},"a":{"t":"bioplastics produce a variety of pollutants when burned","l":"Y"},"pg":669},
-{"i":99591,"s":"energy","f":"MC","qt":"tossup","n":12,"q":"Which of the following fuels generates the most of the world's electricity?","c":{"W":"Coal","X":"Natural Gas","Y":"Petroleum","Z":"Surface Oil"},"a":{"t":"Coal","l":"W"},"pg":661},
 {"i":99593,"s":"ess","f":"SA","qt":"tossup","n":13,"q":"Which of the following, by name or number, are not considered to be a greenhouse gas: Nitrous Oxide, Water Vapor, Methane, and Nitrogen gas.","a":{"t":"Nitrogen Gas, 4","ac":["nitrogen","4","N2"]},"pg":655},
 {"i":99594,"s":"energy","f":"SA","qt":"bonus","n":13,"q":"What are the two most used fuels for nuclear reactors?","a":{"t":"Plutonium and Uranium"},"pg":655}]},
 {"rl":"Energy","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
@@ -1912,7 +1903,6 @@
 {"i":99631,"s":"math","f":"SA","qt":"bonus","n":13,"q":"In a 15-75-90 degrees right triangle with hypotenuse 4, what are the lengths of the shorter and longer leg, respectively? Exact answers please.","a":{"t":"√6 - √2, √6 + √2","ac":["radical 6 - radical 2, radical 6 + radical 2"]},"pg":790},
 {"i":99632,"s":"math","f":"SA","qt":"tossup","n":14,"q":"If the first term in an arithmetic sequence is 2 and the third term is 6, find the 10th term.","a":{"t":"20"},"pg":791},
 {"i":99639,"s":"math","f":"SA","qt":"bonus","n":17,"q":"What is the sums of all the terms in the seventh row of Pascal's triangle?","a":{"t":"128"},"pg":768},
-{"i":99642,"s":"math","f":"MC","qt":"tossup","n":19,"q":"What kind of number is e, the base of the natural logarithm?","c":{"W":"Rational","X":"Algebraic irrational","Y":"Transcendental","Z":"Imaginary"},"a":{"t":"Transcendental","l":"Y"},"pg":769},
 {"i":99644,"s":"math","f":"SA","qt":"tossup","n":20,"q":"What is the limit as x approaches 0 of x^x?","a":{"t":"1"},"pg":770},
 {"i":99645,"s":"math","f":"SA","qt":"bonus","n":20,"q":"Let f(x) be a function with no real roots. If f(3) = 4, then in what quadrants can f(x) be?","a":{"t":"ALL FOUR QUADRANTS"},"pg":770},
 {"i":99646,"s":"math","f":"MC","qt":"tossup","n":21,"q":"What statistical average is most appropriate to use when the quantities being averaged when one or more of the quantities are not necessarily bounded?","c":{"W":"Geometric mean","X":"median","Y":"Harmonic mean","Z":"Arithmetic mean"},"a":{"t":"Harmonic mean","l":"Y"},"pg":792},
@@ -2283,7 +2273,6 @@
 {"i":100022,"s":"math","f":"MC","qt":"tossup","n":219,"q":"Solve the following equation for x: 3|x-3| = 6","c":{"W":"1","X":"5","Y":"1 and 5","Z":"0"},"a":{"t":"1 and 5","l":"Y"},"pg":755},
 {"i":100023,"s":"math","f":"SA","qt":"bonus","n":219,"q":"Three times a number is 6 less than 4 times the same number. What is the number?","a":{"t":"6"},"pg":783}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/pre-parsing/Questions.csv?plain=1","q":[
-{"i":100031,"s":"math","f":"SA","qt":"tossup","n":195,"q":"A hole measures 2 meters by 2 meters by 2 meters. In cubic meters, how much of it is still empty after 1 cubic meter of dirt has been put into it?","a":{"t":"7"},"pg":1062},
 {"i":100032,"s":"math","f":"SA","qt":"tossup","n":220,"q":"Solve for x in the equation: log_2 64 = x","a":{"t":"6"},"pg":1358},
 {"i":100033,"s":"math","f":"SA","qt":"bonus","n":220,"q":"If 3x/4 +5x/8 = 10, what is x?","a":{"t":"80/11"},"pg":1358}]},
 {"rl":"Mathematics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
@@ -2418,7 +2407,6 @@
 {"i":100091,"s":"phys","f":"SA","qt":"bonus","n":34,"q":"What is the unit of charge?","a":{"t":"Coulomb","ac":["C"]},"pg":940},
 {"i":100092,"s":"phys","f":"MC","qt":"tossup","n":35,"q":"An electron is placed in a horizontally hollow cylindrical solenoid with the current moving clockwise around the solenoid. The electron is released from rest in the middle of the solenoid. What direction will the electron move in?","c":{"W":"To the left","X":"To the right","Y":"Stays in the same place","Z":"Oscillates between both ends"},"a":{"t":"Stays in the same place","l":"Y"},"pg":1043},
 {"i":100094,"s":"phys","f":"MC","qt":"tossup","n":36,"q":"What type of radiation is both the most penetrating and the most effectively stopped if blocked by a hydrogen-rich material?","c":{"W":"Alpha","X":"Beta","Y":"Gamma","Z":"Neutron"},"a":{"t":"Neutron","l":"Z"},"pg":1066},
-{"i":100093,"s":"phys","f":"SA","qt":"bonus","n":35,"q":"There are two charges, one with charge +2Q and one with charge −4Q, a distance of 2 meters from each other. In terms of Q and Coulomb's constant k, what is the magnitude of the force between them, in newtons?","a":{"t":"2kQ^2"},"pg":1043},
 {"i":100095,"s":"phys","f":"MC","qt":"bonus","n":36,"q":"What type of radiation originates from the electron cloud?","c":{"W":"Alpha","X":"Beta","Y":"X-Ray","Z":"Gamma"},"a":{"t":"X-Ray","l":"Y"},"pg":1066},
 {"i":100096,"s":"phys","f":"SA","qt":"tossup","n":37,"q":"What law most directly states that the total of the electric flux out of a closed surface is equal to the charge enclosed divided by the permittivity?","a":{"t":"Gauss's Law","ac":["Gauss's law for electricity"],"ax":["gauss's law of electricity","Gauss's law for electric fields"]},"pg":1050},
 {"i":100097,"s":"phys","f":"SA","qt":"bonus","n":37,"q":"When a magnet is moved into a coil of wire, changing the magnetic field and magnetic flux through the coil, a voltage will be generated in the coil according to which law?","a":{"t":"Faraday's Law","ac":["Faraday's law of induction","Faraday's law of electromagnetic induction"]},"pg":1050},
@@ -2455,7 +2443,6 @@
 {"i":100140,"s":"phys","f":"SA","qt":"bonus","n":62,"q":"Will a projectile fired at a 30 degree angle at 55 m/s clear a 25-meter fence located 50 meters away?","a":{"t":"No"},"pg":1104},
 {"i":100141,"s":"phys","f":"MC","qt":"tossup","n":63,"q":"There is a 4kg block at rest. It spontaneously explodes into two pieces traveling in opposite directions. One piece weighing 1 kilogram travels to the left at 4 m/s. What direction and speed was the other block traveling in?","c":{"W":"4/3 m/s to the left","X":"3/4 m/s to the right","Y":"4/3 m/s to the right","Z":"4 m/s to the left"},"a":{"t":"4/3 m/s to the right","l":"Y"},"pg":971},
 {"i":100143,"s":"phys","f":"MC","qt":"tossup","n":64,"q":"What is the magnitude of a vector 4 meters in the x direction, 1 meter in the y direction, and 8 meters in the z direction?","c":{"W":"7 meters","X":"9 meters","Y":"11 meters","Z":"13 meters"},"a":{"t":"9 meters","l":"X"},"pg":893},
-{"i":100142,"s":"phys","f":"MC","qt":"bonus","n":63,"q":"What happens to the kinetic energy that is lost when two objects collide and stick together?","c":{"W":"It turns into other forms of energy, such as heat","X":"It is destroyed","Y":"It turns into momentum","Z":"It turns into electric charge"},"a":{"t":"It turns into other forms of energy, such as heat","l":"W"},"pg":971},
 {"i":100144,"s":"phys","f":"SA","qt":"bonus","n":64,"q":"Unit X equals \"sqrt(A / B)\" and is in units \"(Mass*Time) / Length^2\". If A has units \"Length / Time\", what are the units of B?","a":{"t":"Length^5 / (Mass^2 * Time^3)","ac":["L^5/(M^2*T^3)"]},"pg":893},
 {"i":100145,"s":"phys","f":"MC","qt":"tossup","n":65,"q":"Which of the following quantities are vector?","c":{"W":"Work","X":"Speed","Y":"Torque","Z":"Power"},"a":{"t":"Torque","l":"Y"},"pg":932},
 {"i":100146,"s":"phys","f":"MC","qt":"bonus","n":65,"q":"Which of the following terms is NOT commonly used to represent a higher-order derivative of displacement?","c":{"W":"Acceleration","X":"Jounce","Y":"Lock","Z":"Spin"},"a":{"t":"Spin","l":"Z"},"pg":932},
@@ -2744,8 +2731,7 @@
 {"i":100334,"s":"phys","f":"MC","qt":"tossup","n":204,"q":"Whose law defines the relationship between angle of incidence and of refraction?","c":{"W":"Snell's","X":"DeBroglie's","Y":"Kepler's","Z":"Carnot's"},"a":{"t":"Snell's","l":"W"},"pg":1060},
 {"i":100335,"s":"phys","f":"SA","qt":"bonus","n":204,"q":"What are the names of Hydrogen's three isotopes?","a":{"t":"Protium, Deuterium, Tritium"},"pg":1060}]},
 {"rl":"Physics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/old2/Questions.csv?plain=1","q":[
-{"i":100461,"s":"phys","f":"SA","qt":"tossup","n":205,"q":"Given that the acceleration due to gravity on earth is 9.8 m/s^2, what is the velocity of a ball 1 second after it is dropped (neglect air resistance)?","a":{"t":"9.8 m/s"},"pg":1014},
-{"i":100462,"s":"phys","f":"SA","qt":"bonus","n":205,"q":"Given that the acceleration due to gravity on earth is 9.8 m/s^2, if a ball is thrown directly upwards with a velocity of 49 m/s, after how many seconds will the ball be at the top of its path?","a":{"t":"5 seconds"},"pg":1014}]},
+{"i":100461,"s":"phys","f":"SA","qt":"tossup","n":205,"q":"Given that the acceleration due to gravity on earth is 9.8 m/s^2, what is the velocity of a ball 1 second after it is dropped (neglect air resistance)?","a":{"t":"9.8 m/s"},"pg":1014}]},
 {"rl":"Physics","r":null,"u":"https://github.com/Stuyvesant-Science-Bowl/ScienceBowl/blob/801ec3afbe5937022a1664333999b0933c498944/Questions.csv?plain=1","q":[
 {"i":100336,"s":"phys","f":"SA","qt":"tossup","n":206,"q":"By name or number, which of these is a non-newtonian fluid? 1. Ketchup 2. Water 3. Custard 4. Toothpaste","a":{"t":"1,3,4"},"pg":1113},
 {"i":100337,"s":"phys","f":"MC","qt":"bonus","n":206,"q":"What two parts comprise a semiconductor crystal?","c":{"W":"Lattice and Symmetry","X":"Motif and Basis","Y":"Motif and Symmetry","Z":"Basis and Lattice"},"a":{"t":"Basis and Lattice","l":"Z"},"pg":1117}]},

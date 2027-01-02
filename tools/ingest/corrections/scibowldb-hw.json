@@ -4103,8 +4103,6 @@
 [
 {"i":94473,"m":0,"set":{"n":1240,"q":"A 10 m plank is moving lengthwise at 0.8 times the speed of light past a stationary observer. What is the Planck length according to the observer?"},"sub":{"a":["t","l"]}}],
 [
-{"i":94719,"m":0,"set":{"n":1506,"q":"A projectile is launched from level ground at 20 meters per second, at an angle of 30 degrees above the horizontal. In seconds and to 1 decimal place, how long is it in the air (taking g = 10 m/s^2)?","a.t":"2.0","a.ax":["2"]}}],
-[
 {"i":96298,"m":0,"set":{"n":6},"sub":{"a":["t","l"]}}],
 [
 {"i":96296,"m":0,"set":{"s":"ess","n":4},"sub":{"a":["t","l"]}}],

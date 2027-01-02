@@ -972,7 +972,7 @@
 "94716":{"al":"Z) INCREASE ITS VELOCITY"},
 "94717":{"al":"X) PROTON"},
 "94718":{"q":"The maximum height of a projectile with an initial speed of 20.0m/s and a launch angle of 30.0 degrees is how many meters?","al":"Y) 50/G"},
-"94719":{"q":"How long is this projectile in the air? to 1 decimal place (taking g = 10 m/s^2)?","al":"2.0 SECONDS"},
+"94719":{"al":"2.0 SECONDS"},
 "94720":{"q":"A metal ball on an insulated stand is touched by a positively charged glass rod. Which of the following is correct","al":"W) THE BALL LOSES ELECTRONS AND THE ROD GAINS electron"},
 "94721":{"q":"If a 0.44m long guitar string is tuned to an A note at 440Hz above middle C, what is the wavelength in cm of the fundamental in cm (2 sig fig)"},
 "94722":{"q":"A ball of mass 2.0Kg is thrown vertically into the air with an initial velocity of 12m/s. How high will the ball travel","al":"X) 7.2M"},

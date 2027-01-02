@@ -4102,8 +4102,6 @@
 {"i":93990,"s":"phys","f":"MC","qt":"bonus","n":739,"q":"Bob is tumbling at 4 m/s when he starts down a frictionless ramp with a height of 2.4 meters. Using g = 10 m/s^2, what is his final speed at the bottom of the ramp?","c":{"W":"4 M/S","X":"6 M/S","Y":"8 M/S","Z":"10 M/S"},"a":{"t":"8 M/S","l":"Y"}}]},
 {"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7376","q":[
 {"i":94473,"s":"phys","f":"MC","qt":"bonus","n":1240,"q":"A 10 m plank is moving lengthwise at 0.8 times the speed of light past a stationary observer. What is the Planck length according to the observer?","c":{"W":"3 m","X":"6 m","Y":"9 m","Z":"10 m"},"a":{"t":"6 m","l":"X"}}]},
-{"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7520","q":[
-{"i":94719,"s":"phys","f":"SA","qt":"bonus","n":1506,"q":"A projectile is launched from level ground at 20 meters per second, at an angle of 30 degrees above the horizontal. In seconds and to 1 decimal place, how long is it in the air (taking g = 10 m/s^2)?","a":{"t":"2.0","ax":["2"]}}]},
 {"rl":"Energy","r":null,"u":"https://scibowldb.com/tossup/6454","q":[
 {"i":96298,"s":"energy","f":"MC","qt":"tossup","n":6,"q":"Electric power is less expensive at night because:","c":{"W":"more hydroelectric generation is brought on line at night","X":"there is less demand at night","Y":"pollution control is less stringent at night","Z":"power plants are more efficient at night"},"a":{"t":"there is less demand at night","l":"X"}}]},
 {"rl":"Energy","r":null,"u":"https://scibowldb.com/bonus/6451","q":[

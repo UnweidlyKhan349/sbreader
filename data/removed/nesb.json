@@ -1,12 +1,20 @@
 [
-{"rl":"rr_2","r":2,"u":"https://lebot.djiang.xyz/packets/NESB/rr_2.pdf","q":[
-{"i":20005,"s":"energy","f":"SA","qt":"bonus","n":21,"q":"Within one year, in what year did Rosalind Franklin demonstrate through X-ray crystallography that DNA is a double helix?","a":{"t":"1952","ac":["1951-1953"]},"pg":11,"x":"Energy trivia left out on December 13, 2026 (owner rule): what year Franklin X-ray, bare year fact"}]},
-{"rl":"rr_3","r":3,"u":"https://lebot.djiang.xyz/packets/NESB/rr_3.pdf","q":[
-{"i":20054,"s":"energy","f":"SA","qt":"tossup","n":21,"q":"What is another name for the Paleolithic Age?","a":{"t":"THE STONE AGE"},"pg":11,"x":"Energy trivia left out on December 13, 2026 (owner rule): Paleolithic age name, history with no science"}]},
-{"rl":"de_1","r":10,"u":"https://lebot.djiang.xyz/packets/NESB/de_1.pdf","q":[
-{"i":19444,"s":"energy","f":"MC","qt":"bonus","n":14,"q":"As of 1996, approximately what percentage of the electricity generated in the U.S. was produced by nuclear power plants?","a":{"t":"20%","l":"Y"},"c":{"W":"5%","X":"10%","Y":"20%","Z":"40%"},"pg":7,"x":"Dated: the answer has changed or may change"}]},
-{"rl":"de_2","r":11,"u":"https://lebot.djiang.xyz/packets/NESB/de_2.pdf","q":[
-{"i":19545,"s":"energy","f":"MC","qt":"tossup","n":15,"q":"As of 2010, coal is the energy source that produces the highest percentage of electricity in the United States. What energy source produces the second highest percentage?","a":{"t":"nuclear energy","l":"Y"},"c":{"W":"hydropower","X":"oil","Y":"nuclear energy","Z":"solar energy"},"pg":8,"x":"Dated: the answer has changed or may change"}]},
-{"rl":"extra","r":null,"u":"https://lebot.djiang.xyz/packets/NESB/extra.PDF","q":[
-{"i":19916,"s":"energy","f":"MC","qt":"bonus","n":1,"q":"About what year was the investigation of the pressure and temperature of air at high altitudes in manned balloons first done?","a":{"t":"1800","l":"Y"},"c":{"W":"1400","X":"1600","Y":"1800","Z":"1900"},"pg":1,"x":"Energy trivia left out on December 13, 2026 (owner rule): what year balloon pressure research, bare year fact"}]}
+{"rl": "rr_2", "r": 2, "u": "https://lebot.djiang.xyz/packets/NESB/rr_2.pdf","q":[
+{"i":20005,"s":"energy","f":"SA","qt":"bonus","n":21,"q":"Within one year, in what year did Rosalind Franklin demonstrate through X-ray crystallography that DNA is a double helix?","a":{"t":"1952","ac":["1951-1953"]},"pg":11,"x":"Energy trivia left out on December 13, 2026 (owner rule): what year Franklin X-ray, bare year fact"}
+]},
+{"rl": "rr_3", "r": 3, "u": "https://lebot.djiang.xyz/packets/NESB/rr_3.pdf","q":[
+{"i":20054,"s":"energy","f":"SA","qt":"tossup","n":21,"q":"What is another name for the Paleolithic Age?","a":{"t":"THE STONE AGE"},"pg":11,"x":"Energy trivia left out on December 13, 2026 (owner rule): Paleolithic age name, history with no science"}
+]},
+{"rl": "de_1", "r": 10, "u": "https://lebot.djiang.xyz/packets/NESB/de_1.pdf","q":[
+{"i":19444,"s":"energy","f":"MC","qt":"bonus","n":14,"q":"As of 1996, approximately what percentage of the electricity generated in the U.S. was produced by nuclear power plants?","a":{"t":"20%","l":"Y"},"c":{"W":"5%","X":"10%","Y":"20%","Z":"40%"},"pg":7,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "de_2", "r": 11, "u": "https://lebot.djiang.xyz/packets/NESB/de_2.pdf","q":[
+{"i":19545,"s":"energy","f":"MC","qt":"tossup","n":15,"q":"As of 2010, coal is the energy source that produces the highest percentage of electricity in the United States. What energy source produces the second highest percentage?","a":{"t":"nuclear energy","l":"Y"},"c":{"W":"hydropower","X":"oil","Y":"nuclear energy","Z":"solar energy"},"pg":8,"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "de_5", "r": 14, "u": "https://lebot.djiang.xyz/packets/NESB/de_5.pdf","q":[
+{"i":19712,"s":"bio","f":"SA","qt":"tossup","n":24,"q":"Marsupials did not experience a great adaptive radiation on what continent?","a":{"t":"EUROPE"},"pg":12,"x":"Can't be corrected without writing a new question (owner, January 2, 2027)"}
+]},
+{"rl": "extra", "r": null, "u": "https://lebot.djiang.xyz/packets/NESB/extra.PDF","q":[
+{"i":19916,"s":"energy","f":"MC","qt":"bonus","n":1,"q":"About what year was the investigation of the pressure and temperature of air at high altitudes in manned balloons first done?","a":{"t":"1800","l":"Y"},"c":{"W":"1400","X":"1600","Y":"1800","Z":"1900"},"pg":1,"x":"Energy trivia left out on December 13, 2026 (owner rule): what year balloon pressure research, bare year fact"}
+]}
 ]

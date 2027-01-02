@@ -358,7 +358,7 @@
 {"i":10526,"m":9},
 {"i":10527,"m":-1,"set":{"s":"math","f":"MC","qt":"tossup","n":7,"q":"If the goal of a medical diagnosis is to identify the percentage of people highly likely to have a given condition, then the number of false negatives should be very low. Which of the following describes this situation?","c":true,"c.W":"High sensitivity","c.X":"High specificity","c.Y":"Low sensitivity","c.Z":"Low specificity","a":true,"a.t":"High sensitivity","a.l":"W","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":10528,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":7,"q":"Scientists are studying the virulence of different influenza strains, especially H5N1 as it continues to evolve in birds. These flu strains all belong to what family of viruses?","a":true,"a.t":"Orthomyxoviridae","a.ac":["orthomyxovirus","orthomyxoviruses"],"pg":8},"order":["s","f","qt","n","q","a","pg"]},
-{"i":10529,"m":10,"set":{"a.t":"6√2","a.ax":["sqrt(72)"]}},
+{"i":10529,"m":10,"set":{"a.t":"6√2"}},
 {"i":10530,"m":11},
 {"i":10531,"m":12,"set":{"a.t":"3,2,1"}},
 {"i":10532,"m":13,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

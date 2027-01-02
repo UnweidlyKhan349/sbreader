@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* Stress-tests the grader (js/answer-check.js) against the bank. For each
    question (a random sample, or every one with --all) it types variants of
-   the key and reports any graded against the principle in the README
+   the key and reports any graded against the principle in docs/GRADING.md
    (Answer grading):
      should pass   the key in lower or upper case, with spaces around it, a
                    closing full stop or "the ..." in front; every accept

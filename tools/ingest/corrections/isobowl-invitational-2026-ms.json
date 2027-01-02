@@ -360,7 +360,7 @@
 {"i":128303,"m":14},
 {"i":128304,"m":15},
 {"i":128305,"m":16},
-{"i":128306,"m":17,"set":{"q":"An object falls under the influence of gravity and drag. The drag force is given by 4v^2. Assuming g = 10 meters per second squared, if the object is 8 kg, in meters per second, what is the terminal velocity?","a.ax":["sqrt(20)"]}},
+{"i":128306,"m":17,"set":{"q":"An object falls under the influence of gravity and drag. The drag force is given by 4v^2. Assuming g = 10 meters per second squared, if the object is 8 kg, in meters per second, what is the terminal velocity?"}},
 {"i":128307,"m":18,"order":["s","f","qt","n","q","a","c"]},
 {"i":128308,"m":19},
 {"i":128309,"m":20,"order":["s","f","qt","n","q","a","c"]},

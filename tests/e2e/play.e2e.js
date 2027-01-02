@@ -748,3 +748,35 @@ test('opening a dialog doesn\'t move the Buzz button', async () => {
     await ctx.close();
   } finally { await shown.close(); }
 });
+
+// Some old packets print three choices. None is made up (the owner, January 2, 2027).
+test('a question with three choices shows no empty Z, and the next one shows its Z again', async () => {
+  const fs = require('fs');
+  const path = require('path');
+  const bank = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'bank', 'science-bowl-subject-sets-1991-93.json'), 'utf8'));
+  const all = bank.flatMap((p) => p.q);
+  const three = all.find((q) => q.i === 126555);
+  const four = all.find((q) => q.c && q.c.Z);
+  const ctx = await newContext(browser);
+  let served = false;
+  await ctx.route(/\/data\/bank\/[^/?]+\.json/, (route) => {
+    if (/aliases|index/.test(route.request().url())) return route.continue();
+    const q = served ? [] : [three, four];
+    served = true;
+    return route.fulfill({ json: q.length ? [{ ...bank[0], q }] : [] });
+  });
+  const page = await openPage(ctx, server.url + 'solo');
+  await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
+  await page.locator('#nextBtn').click();
+  const seen = {};
+  for (let k = 0; k < 2; k++) {
+    await page.waitForTimeout(500);
+    await page.keyboard.press('s');
+    await page.waitForTimeout(300);
+    const isThree = /LEAST source of energy/.test(await page.locator('#qDisplay').innerText());
+    seen[isThree ? 'three' : 'four'] = await page.locator('#choicesDisplay .choice-box:visible').count();
+    if (k === 0) await page.keyboard.press('n');
+  }
+  assert.deepStrictEqual(seen, { three: 3, four: 4 });
+  await ctx.close();
+});

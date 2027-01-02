@@ -898,7 +898,7 @@
   // packets, each carrying the fields its questions share (`rl` round label,
   // `r` round, `u` packet URL) and the questions under `q`. The tournament's
   // name and slug come from meta.json. tools/bank.js converts to and from
-  // the flat one-record-per-question form; see the README's Data format.
+  // the flat one-record-per-question form; see docs/REFERENCE.md, Data format.
   const BANK_DIR = 'data/bank/';
   const PACKET_KEYS = ['rl', 'r', 'u'];
 

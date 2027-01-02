@@ -177,7 +177,7 @@
 {"i":29072,"m":13,"set":{"a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29073,"m":14},
 {"i":29074,"m":15,"set":{"c.Z":"S waves can pass through it"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29075,"m":16,"set":{"a.ax":["1/sqrt(3)"]}},
+{"i":29075,"m":16},
 {"i":29076,"m":17},
 {"i":29077,"m":18,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29078,"m":19,"set":{"s":"bio"}},
@@ -515,7 +515,7 @@
 {"i":70208,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":18,"q":"Peter is studying the use of N-bromosuccinimide, also known as NBS, a common reagent but useful compound for donating a bromine radical in solution. NBS is used as a reagent in what reaction, known to directly compete against the ionic addition of bromine across a pi bond in the presence of diatomic bromine?","a":true,"a.t":"Bromination","pg":9},"order":["s","f","qt","n","q","a","pg"]},
 {"i":70209,"m":42,"set":{"s":"chem"}}],
 [
-{"i":70214,"m":19,"set":{"a.ax":["5/sqrt(119)","5/√119"]}},
+{"i":70214,"m":19},
 {"i":70215,"m":26,"set":{"q":"Stellar isochrones on a Hertzsprung-Russell diagram represent a population of stars with a similar value of what property?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":70216,"m":31,"set":{"q":"Consider the reaction in the Haber-Bosch process, N2 + 3H2 → 2NH3. Identify all of the following three changes that would shift the reaction to the right. 1. Addition of NH3, 2. Increase in pressure, 3. Increase in temperature"}},
 {"i":70217,"m":39,"set":{"q":"How many perfect cube divisors does 12^22 have?"}},

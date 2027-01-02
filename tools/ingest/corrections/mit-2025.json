@@ -907,7 +907,7 @@
 [
 {"i":69042,"m":37}],
 [
-{"i":69043,"m":25,"set":{"a.t":"2√33","a.ax":["sqrt(132)"]}}],
+{"i":69043,"m":25,"set":{"a.t":"2√33"}}],
 [
 {"i":69048,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":69051,"m":29,"set":{"q":"The polynomial x^4 − 2x^2 = a, where a is a real number, has n distinct real roots. What is the sum of all possible values of n?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -944,7 +944,7 @@
 {"i":69096,"m":9}],
 [
 {"i":69099,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":69101,"m":31,"set":{"q":"What is the minimum positive value of a such that the graph x + y = a does NOT pass through the region x^2 + y^2 < 2025?","a.t":"45√2","a.ax":["sqrt(4050)"]}}],
+{"i":69101,"m":31,"set":{"q":"What is the minimum positive value of a such that the graph x + y = a does NOT pass through the region x^2 + y^2 < 2025?","a.t":"45√2"}}],
 [
 {"i":69103,"m":6}],
 [

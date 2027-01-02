@@ -733,7 +733,6 @@
 {"i":23734,"m":28,"set":{"q":"A person spinning on a rotating disk drops an apple from their outstretched hand. Identify all of the following three quantities that are conserved in this situation: 1) Kinetic energy of the system; 2) Angular momentum of the system; 3) Linear momentum of the apple."}},
 {"i":23735,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23737,"m":-1,"set":{"s":"energy","f":"SA","qt":"bonus","n":19,"q":"What term describes the ability of machines to perform several tasks on different processors at once?","a":true,"a.t":"Parallelization","pg":19},"order":["s","f","qt","n","q","a","pg"]},
-{"i":23736,"m":-1,"set":{"s":"energy","f":"SA","qt":"tossup","n":19,"q":"What was, at the end of 2020, the largest non-sparse natural language processing model in existence?","a":true,"a.t":"GPT-3","pg":19},"order":["s","f","qt","n","q","a","pg"]},
 {"i":23738,"m":30,"set":{"q":"Express the following as the log of a single quantity: log 120 − log 108 + log 144.","a.t":"log 160"}},
 {"i":23739,"m":31,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":23740,"m":32},

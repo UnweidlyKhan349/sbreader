@@ -205,7 +205,7 @@
 {"i":6019,"m":3,"set":{"a.t":"2-METHYLCYCLOBUTANONE","a.ax":["2-methyl cyclobutanone"]}},
 {"i":6020,"m":4,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6021,"m":5,"set":{"f":"MC","q":"Pyramid Lake is an endorheic lake located east of Reno, Nevada. Near the lake, there are many calcium carbonate deposits near areas that would have been underwater thousands of years ago during the existence of the larger Lake Lahontan. Knowing that there is no geothermal heating in the Pyramid Lake area, what is the identity of those calcium carbonate deposits?","c":true,"c.W":"Travertine","c.X":"Oolite","c.Y":"Chalk","c.Z":"Tufa","a.t":"Tufa","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":69454,"m":6,"set":{"a.ax":["sqrt(50)"]}},
+{"i":69454,"m":6},
 {"i":6023,"m":7,"set":{"q":"How many integers n from 3 to 1000 inclusive are there such that the number of diagonals in an n - gon is a multiple of 10?"}},
 {"i":6024,"m":8,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6025,"m":9,"set":{"q":"Griffin has stayed up all night and is now imagining things that break the laws of physics. He sees a slightly lubricated cantaloupe flying past him faster than the speed of light and draws its world line on a spacetime diagram from his own reference frame. If the angle between the world line and the time axis is 60 degrees, how fast was the cantaloupe going, in meters per second and to two sig figs?","a.t":"5.2 × 10^8"}},

@@ -219,7 +219,7 @@
 {"i":15854,"m":31,"set":{"q":"Viraj takes a sample of zinc sulfide and fills all of its empty tetrahedral holes with manganese atoms. What is the molar ratio of manganese to zinc in his product?","a.t":"1"},"del":["a.ac"]},
 {"i":15856,"m":33,"set":{"s":"phys","q":"Researchers in the Choi Group at MIT are looking at ways to flip off-resonance qubits with composite NMR pulses. When a non-composite, single NMR pulse is applied to a qubit, the qubit precesses in the rotating frame. What is the name of the frequency at which the qubit precesses?"}},
 {"i":15857,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":15858,"m":35,"set":{"a.t":"7√2","a.ax":["sqrt(98)"]}},
+{"i":15858,"m":35,"set":{"a.t":"7√2"}},
 {"i":15859,"m":36,"set":{"a.t":"Location of HI regions","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":15860,"m":37},
 {"i":15861,"m":38},

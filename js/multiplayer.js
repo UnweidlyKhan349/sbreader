@@ -907,7 +907,12 @@
     const choicesDisplay = document.getElementById('mpChoicesDisplay');
     if (q.choices) {
       choicesDisplay.style.display = '';
-      LETTERS.forEach((L) => boxSegments.push({ html: SBData.renderMathHTML(q.choices[L] || ''), el: document.getElementById('mpChoiceText' + L) }));
+      LETTERS.forEach((L) => {
+        const el = document.getElementById('mpChoiceText' + L);
+        // Some old packets print three choices, not four.
+        el.parentElement.style.display = q.choices[L] ? '' : 'none';
+        boxSegments.push({ html: SBData.renderMathHTML(q.choices[L] || ''), el });
+      });
     } else {
       choicesDisplay.style.display = 'none';
     }

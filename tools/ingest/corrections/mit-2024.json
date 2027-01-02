@@ -337,7 +337,7 @@
 {"i":16591,"m":34,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16592,"m":35},
 {"i":16593,"m":36,"set":{"q":"For what value of x will the vectors 22î + xĵ and 21î + 33ĵ + 9k̂ be orthogonal?"}},
-{"i":16594,"m":37,"set":{"a.t":"1/4","a.ax":["15/60"]}},
+{"i":16594,"m":37,"set":{"a.t":"1/4","a.rj":["15/60"]}},
 {"i":16595,"m":38,"set":{"c.W":"Parenchyma","c.X":"Collenchyma","c.Y":"Sclerenchyma","c.Z":"Aerenchyma","a.t":"Collenchyma"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":16596,"m":39},
 {"i":16598,"m":41,"set":{"q":"When hydrogen and oxygen reacts to form water in an adiabatic rigid container, which of the following state functions remains constant?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

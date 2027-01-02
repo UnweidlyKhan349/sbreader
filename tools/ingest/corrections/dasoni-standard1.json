@@ -333,7 +333,6 @@
 {"i":55009,"m":24},
 {"i":55010,"m":25},
 {"i":55011,"m":26,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":55012,"m":27,"set":{"q":"A conductivity meter reads 2 millisiemens per centimeter in a solution that contains only table salt. If each millisiemens per centimeter stands for 640 milligrams of salt per kilogram, how many milligrams of NaCl are present in every kg of this solution, to two sig figs?","a.t":"1300"}},
 {"i":55013,"m":28,"set":{"a.ax":["Ca^(2+) AND Na^+","Ca AND Na"]}},
 {"i":55014,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":55015,"m":30},

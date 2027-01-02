@@ -45,7 +45,7 @@ Picture a good high-school Science Bowl player typing fast. For each SA question
 
 ### Job 3: subject
 
-The site's subjects are `bio`, `chem`, `phys`, `math`, `ess` (Earth and Space) and `energy`, the catch-all for what isn't one of the five sciences. The rule is in the README ("A question's subject matches what its packet prints", and the Energy rules 6–8 of the Inclusion and duplicate policy):
+The site's subjects are `bio`, `chem`, `phys`, `math`, `ess` (Earth and Space) and `energy`, the catch-all for what isn't one of the five sciences. The rule is in docs/TEXT-CONVENTIONS.md ("A question's subject matches what its packet prints", and the Energy rules 6–8 of the Inclusion and duplicate policy):
 
 - The packet's science is kept whenever the question fits it at all, including questions between two sciences (Kepler's third law in a physics packet, gas laws in a chemistry one). Propose a move only when the question is plainly another science (Olbers' paradox filed under Physics, Hund's rule under Biology, ocean salinity under Chemistry). For a reputable tournament, trust its printed science even more: move it only when it is unmistakably wrong.
 - `energy` holds geography and minor history, non-science (laws, agencies, companies, products, acronyms), computer science (programming, algorithms, hardware), the scientific method, questions that need two subjects about equally, and real energy science and technology. A question filed under `energy` that plainly tests one of the five sciences moves to it; one filed under a science that is really trivia, geography or computer science moves to `energy`.

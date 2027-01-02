@@ -396,7 +396,10 @@
     if (q.choices) {
       choicesDisplay.style.display = '';
       LETTERS.forEach((L) => {
-        boxSegments.push({ html: SBData.renderMathHTML(q.choices[L] || ''), el: document.getElementById('choiceText' + L) });
+        const el = document.getElementById('choiceText' + L);
+        // Some old packets print three choices, not four.
+        el.parentElement.style.display = q.choices[L] ? '' : 'none';
+        boxSegments.push({ html: SBData.renderMathHTML(q.choices[L] || ''), el });
       });
     } else {
       choicesDisplay.style.display = 'none';

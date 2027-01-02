@@ -14,7 +14,7 @@
   };
 
   // TURN: when the site's Supabase project has the turn-credentials Edge
-  // Function (supabase/functions/turn-credentials, README "Multiplayer relay
+  // Function (supabase/functions/turn-credentials, docs/REFERENCE.md "Multiplayer relay
   // (TURN)"), its short-lived Cloudflare TURN logins are added to the list
   // above, so players whose networks block a direct connection get a proper
   // relay. They're fetched straight from the function (not through the

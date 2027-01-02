@@ -776,7 +776,7 @@
 [
 {"i":95380,"m":0,"set":{"n":3},"sub":{"a":["t","l"]}}],
 [
-{"i":95381,"m":0,"set":{"n":4,"q":"A block is stationary on an inclined plane with an angle of inclination of 30 degrees. Find the minimum coefficient of static friction between the plane and the block. Give an exact answer.","a.t":"√3/3","a.ax":["1/√3","TAN 30°"]}}],
+{"i":95381,"m":0,"set":{"n":4,"q":"A block is stationary on an inclined plane with an angle of inclination of 30 degrees. Find the minimum coefficient of static friction between the plane and the block. Give an exact answer.","a.t":"√3/3","a.ax":["TAN 30°"]}}],
 [
 {"i":95382,"m":0,"set":{"n":5}}],
 [

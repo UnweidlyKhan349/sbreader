@@ -150,7 +150,7 @@
 {"i":97164,"m":18,"set":{"a.ax":["dewpoint temperature"]},"order":["s","qt","n","f","q","a"]},
 {"i":97165,"m":19,"order":["s","qt","n","f","q","c","a"],"sub":{"a":["t","l"]}},
 {"i":97176,"m":20,"set":{"q":"Identify all of the following three options that are true: 1) The gravitational potential energy of an object is independent of its mass; 2) The gravitational acceleration of an object is proportional to its mass; 3) The orbital period of an object is inversely proportional to its mass","a.t":"0","a.ac":["none"]},"order":["s","qt","n","f","q","a"]},
-{"i":97177,"m":21,"set":{"q":"A solid sphere with radius of R and mass of 5 kilograms is rotating at an angular speed of 3 radians per second. In meters, what is the radius of the sphere if it has a total rotational kinetic energy of 180 joules?","a.ax":["sqrt(20)"]},"order":["s","qt","n","f","q","a"]},
+{"i":97177,"m":21,"set":{"q":"A solid sphere with radius of R and mass of 5 kilograms is rotating at an angular speed of 3 radians per second. In meters, what is the radius of the sphere if it has a total rotational kinetic energy of 180 joules?"},"order":["s","qt","n","f","q","a"]},
 {"i":97178,"m":22,"set":{"q":"A geometric sequence has first term -8 and second term 32. What is the ratio of the 5th term to the 6th term?","a.t":"-1/4"},"order":["s","qt","n","f","q","a"]},
 {"i":97179,"m":23,"order":["s","qt","n","f","q","a"]},
 {"i":97180,"m":24,"set":{"q":"Identify all of the following four choices that are prezygotic barriers: 1) Reduced hybrid viability; 2) Habitat isolation; 3) Temporal isolation; 4) Gametic isolation","a.t":"2, 3, 4"},"order":["s","qt","n","f","q","a"]},

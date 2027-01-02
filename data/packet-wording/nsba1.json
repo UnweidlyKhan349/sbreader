@@ -603,7 +603,7 @@
 "68943":{"al":"2 [GW, Sequences]"},
 "68944":{"al":"3 ONLY [BZ, orgo]"},
 "68945":{"al":"25/12 [BZ, thermo]"},
-"68946":{"al":"1 AND 2 [GW, Applied CS]"},
+"68946":{"al":"1 AND 2 [GW, Applied CS]","q":"Suppose that you declare an const int array in java called x, which is initialized to a length of 10 and contains all 0s. Identify all of the following four operations on x that are valid: 1) Changing the value of the first element to 5; 2) Copying the values of another int array of length 10 into x; 3) Reassigning x to a new int array of length 5; 4) Reassigning x to a new int array of length 10."},
 "68947":{"al":"Y) LINEAR, THEN APPROACHES A HORIZONTAL ASYMPTOTE [GW, Relativity]"},
 "68949":{"al":"1, 2, 3 [BZ, orgo]"},
 "68950":{"al":"1 AND 3 [LY, R10]"},

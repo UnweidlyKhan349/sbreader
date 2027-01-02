@@ -44,7 +44,6 @@
 "42597":{"al":"Y)"},
 "42603":{"q":"What is lim_(x→2) (x^6 − 64)/(x^2 − 4) [the limit as x approaches 2 of the fraction with numerator x to the sixth minus 64 and denominator x squared minus 4]?"},
 "42615":{"al":"1.6 (ACCEPT: 8 5)"},
-"42638":{"q":"Identify all of the following three compounds that are interstitial alloys: [in-tur-STICH-ul] 1) Steel; 2) Brass; 3) Bronze.","al":"1 only"},
 "42639":{"q":"AIBN is a commonly used initiator in free radical polymerization. Which of the following polymers would not use AIBN as an initiator during synthesis?"},
 "42649":{"q":"Kamy constructs a ”gravity train” by drilling a frictionless tunnel through the center of the Earth. Any object inside will behave as a simple harmonic oscillator with force F = −kr. In terms of the gravitational constant G and the density of the Earth ρ [rho], what is k?","c":{"W":"(1/3)πGρ [one third pi g rho]","X":"(2/3)πGρ [two thirds pi g rho]","Y":"(4/3)πGρ [four thirds pi g rho]","Z":"(8/3)πGρ [eight thirds pi g rho]"},"al":"Y) (4/3)πGρ"},
 "42652":{"c":{"W":"2^n","X":"n!","Y":"2^(C(n, 2)) [two to the power of n choose 2]","Z":"C(n, 2) [n choose 2]"}},

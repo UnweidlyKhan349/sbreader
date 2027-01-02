@@ -21,7 +21,7 @@
 {"i":22148,"m":20},
 {"i":22150,"m":22,"set":{"s":"phys"}},
 {"i":22151,"m":24,"set":{"a.t":"It inhibits ATP production by binding to cytochromes in the mitochondrial electron transport chain"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":22149,"m":21,"set":{"q":"A positive integer x has exactly two distinct prime factors, neither of which is 3, 7, or 11. If 7x^2 has 70 factors, how many factors does 99x^3 have?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":22149,"m":21,"set":{"q":"If 7x^2 has 70 factors, how many factors could 99x^3 have?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22152,"m":25,"set":{"a.ax":["etbr"]}},
 {"i":22153,"m":26,"set":{"c.W":"CoCl6^(3-)","c.X":"Co(H2O)6^(3+)","c.Y":"Co(CN)6^(4-)","c.Z":"Co(NH3)6^(3+)","a.t":"CoCl6^(3-)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22154,"m":27,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -87,7 +87,7 @@
 {"i":22213,"m":15,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22214,"m":16},
 {"i":22215,"m":17,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":22216,"m":18,"set":{"a.t":"4,1,2,3"}},
+{"i":22216,"m":18,"set":{"q":"By name or number, rank the following four colors by increasing amount of bending in normal glass: 1) Blue, 2) Yellow, 3) Red, 4) Violet"}},
 {"i":22217,"m":19},
 {"i":22218,"m":20,"set":{"a.t":"1568"}},
 {"i":22219,"m":22,"set":{"s":"chem"}},
@@ -245,7 +245,7 @@
 {"i":22374,"m":34,"set":{"s":"ess","q":"Scientists at Niskayuna Newtons Lab are researching the various layers of the earth. What is the approximate depth of the Earth’s D'’ layer?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22375,"m":35,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
-{"i":45188,"m":21,"set":{"f":"SA","q":"What is the shortest distance between the point (4,3) and the equation 3y=5x+1?","a.t":"6sqrt(34)/17","a.ax":["12/sqrt(34)"]}}],
+{"i":45188,"m":21,"set":{"f":"SA","q":"What is the shortest distance between the point (4,3) and the equation 3y=5x+1?","a.t":"6sqrt(34)/17"}}],
 [
 {"i":45189,"m":26,"set":{"q":"What is the lowest unoccupied molecular orbital in a molecule of O2?","c":true,"c.W":"Sigma 2p","c.X":"Pi 2p","c.Y":"Pi 2p star","c.Z":"Sigma 2p star","a.t":"Sigma 2p star","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]}],
 [

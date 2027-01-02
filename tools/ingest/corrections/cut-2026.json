@@ -297,7 +297,6 @@
 {"i":37954,"m":47}],
 [
 {"i":37955,"m":0,"set":{"a.ax":["NER"]}},
-{"i":37956,"m":1,"set":{"q":"Which of the following groups is monophyletic?","c.X":"Protists","c.Y":"Prokaryotes","c.Z":"Algae"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":37957,"m":2,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":37958,"m":3},
 {"i":37959,"m":4,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

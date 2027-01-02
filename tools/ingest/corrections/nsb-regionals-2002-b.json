@@ -486,7 +486,7 @@
 {"i":88663,"m":29,"set":{"q":"Which famous primatologist, a protégé of Louis Leakey, dedicated her life to research of gorillas and was most likely murdered by poachers in 1985:"},"sub":{"a":["t","l"]}},
 {"i":88664,"m":30,"sub":{"a":["t","l"]}},
 {"i":88665,"m":33,"set":{"a.ax":["$0.48","0.48 dollars"]}},
-{"i":125637,"m":32,"set":{"a.t":"violet","a.l":"W"},"order":["qt","n","s","f","q","c","a","pg"],"sub":{"a":["t","l"]}},
+{"i":125637,"m":32,"set":{"q":"Which of the following colors of light is bent the LEAST by normal glass:"},"order":["qt","n","s","f","q","c","a","pg"],"sub":{"a":["t","l"]}},
 {"i":88666,"m":34,"sub":{"a":["t","l"]}},
 {"i":88667,"m":35,"del":["a.ac"]},
 {"i":88668,"m":36},

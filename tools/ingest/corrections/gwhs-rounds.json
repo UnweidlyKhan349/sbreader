@@ -209,7 +209,7 @@
 {"i":9290,"m":18,"set":{"q":"What is the maximum number of orbitals allowed when l = 6?"}},
 {"i":9291,"m":19,"set":{"q":"In the following three ions, what are the highest energy sublevels, respectively, that contain electrons: 1) Cu^(+), 2) Sn^(4+), 3) N^(3-)?"}},
 {"i":85864,"m":20,"set":{"q":"A triangle with which of the following side lengths is obtuse?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":9292,"m":21,"set":{"a.t":"27√2/8","a.ax":["27/(4sqrt(2))"]}},
+{"i":9292,"m":21,"set":{"a.t":"27√2/8"}},
 {"i":9293,"m":22,"set":{"a.ax":["ALKALINE VENT"]}},
 {"i":9294,"m":23,"set":{"a.ax":["supercritical fluid"]}},
 {"i":9295,"m":24,"set":{"a.ax":["amebocytes"]}},
@@ -468,7 +468,7 @@
 {"i":9526,"m":42},
 {"i":9527,"m":43,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9528,"m":44},
-{"i":9529,"m":45,"set":{"a.ax":["sqrt(12)"]}}],
+{"i":9529,"m":45}],
 [
 {"i":9530,"m":0,"set":{"q":"To the nearest 1,000, how many gauss are in 0.2 teslas?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":9531,"m":1,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

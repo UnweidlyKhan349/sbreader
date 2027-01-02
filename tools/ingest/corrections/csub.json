@@ -621,7 +621,7 @@
 {"i":49386,"m":15,"set":{"a.ax":["network interface controller"]}},
 {"i":49387,"m":16,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49388,"m":17},
-{"i":49389,"m":18,"set":{"a.t":"red","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":49389,"m":18,"set":{"q":"Which of the following colors of light is bent the MOST by normal glass:"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":49390,"m":19,"set":{"q":"Ignoring friction and assuming g = 9.8 m/sec^2, how high will a stone reach, in meters rounded to the nearest whole number, if launched vertically at 25 m/sec:"}},
 {"i":49391,"m":20,"set":{"q":"What gland is located in the mediastinum and after puberty continues to diminish in size and function until it is mostly fatty connective tissue at age 50 in humans?"}},
 {"i":49392,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

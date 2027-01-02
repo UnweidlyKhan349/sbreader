@@ -1,6 +1,6 @@
 # Second reading of source questions about to be played
 
-A first reader found these questions in a tournament's source packets, cleaned them and judged that the site's rules let them be played. You are the second reader. Before you start, read the **Inclusion and duplicate policy** and **Text and notation conventions** sections of `/home/user/sbreader/README.md`.
+A first reader found these questions in a tournament's source packets, cleaned them and judged that the site's rules let them be played. You are the second reader. Before you start, read `/home/user/sbreader/docs/POLICIES.md` and `/home/user/sbreader/docs/TEXT-CONVENTIONS.md`.
 
 ## Input
 
@@ -10,7 +10,7 @@ JSON lines, one question each: `{"k": "g0042", "set": "…", "s": "bio", "f": "M
 
 - **The key is right.** Work out every calculation and check every fact. For multiple choice, exactly one choice is right and it is the keyed one.
 - **The question can be played as it stands**: it reads as a complete question, it doesn't need a figure it doesn't describe ("shown in the diagram"), its answer doesn't depend on when it was written, and the key is something a player can type (not an explanation sentence).
-- **The subject** follows the README's placement rules (Energy for computer science, non-science, geography and minor history).
+- **The subject** follows the rules in docs/POLICIES.md (Energy for computer science, non-science, geography and minor history).
 
 ## Output
 

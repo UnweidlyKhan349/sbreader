@@ -16,7 +16,7 @@ Only what both readers agree on is applied:
 - a finding the verifier drops is not applied;
 - an `alt` the verifier confirms becomes an accepted alternate (`ac`); a `not` it confirms goes on the reject list (`rj`); a wrong accept entry is removed (`rmac`).
 
-The `alt` answers are also how grader gaps are found: a kind of answer refused again and again is fixed in `js/answer-check.js` (see "A second look" in the README's grading section), not accept by accept.
+The `alt` answers are also how grader gaps are found: a kind of answer refused again and again is fixed in `js/answer-check.js` (see "A second look" in docs/GRADING.md), not accept by accept.
 
 ## State
 
@@ -82,10 +82,10 @@ Limits: about 15–20 reviewer chunks fit in one five-hour usage window. An agen
 
 ## When all chunks are done
 
-1. Update `README.md` (headline counts, subject table, grading section), `docs/tournaments.md`, `docs/data-history.md` (a dated section: questions read, findings, agreed, removed, accepts added, sample checks, what was not verified), `CHANGELOG.md`.
+1. Update `README.md` (headline counts and subject table, with `tools/doc-counts.py`), `docs/GRADING.md` if grading changed, `docs/tournaments.md`, `docs/data-history.md` (a dated section: questions read, findings, agreed, removed, accepts added, sample checks, what was not verified), `CHANGELOG.md`.
 2. `npm test` and `node --test --test-concurrency=4 tests/e2e/*.e2e.js`.
 3. Merge `origin/main` normally (never force-push; other sessions land changes there; `CHANGELOG.md` conflicts keep both sides, then re-run `python3 tools/keycheck_sync.py`, `node tools/meta-counts.js`, `node tools/stamp-assets.js`).
-4. Tell the owner which grading policies changed (listed under "A second look" in the README) and what was and wasn't verified. Do not open a pull request unless asked.
+4. Tell the owner which grading policies changed (listed under "A second look" in docs/GRADING.md) and what was and wasn't verified. Do not open a pull request unless asked.
 
 ## New ingestions
 
@@ -97,7 +97,7 @@ Since December 8, 2026, every ingestion gets this full audit before it is finish
 4. Subjects too (since December 20, 2026, the owner's rule): the reviewer checks each question's subject and proposes a move with an `id|s|SUBJECT|reason` line, the verifier agrees with `id|s|SUBJECT` or drops it, and `apply` files the question there through `tools/subject-apply.js`, which writes the `"printed→filed"` override when the packet printed another science. A reputable tournament's printed science (isobowl.com's, MIT's, Stanford's, the DOE's) is trusted unless the question is unmistakably another science.
 5. **Wrong questions: try to fix them first** (the owner's rule, December 23, 2026): no question is dropped as wrong until its original packet has been read (page image, picture, the questions around it) and a repair of its words, choices or key has been tried. Say in its `x` what makes a repair impossible. Easy, obvious fixes are made, not left out: a wrong key with one clear right answer is corrected (`a`), a slip in the wording repaired (`q`). A corrected key does not keep the old answer as an accept when that is obviously wrong (the owner's rule, December 21, 2026).
 6. **Scan the answers both ways** (the owner's rule, December 23, 2026): after `node tools/meta-counts.js`, run `node tools/answer-scan.js <slug>` on every set that gained questions. It types right answers and lists the ones refused, and wrong answers and lists the ones taken. Read every line. A mistake is fixed in the grader (when other questions could have it) or in the question's accepts; the rest is the same answer in other words, or Close or wrong on purpose (README, Answer grading). Then `node tools/answer-scan.js read <slug>`; `npm test` fails until the set is noted.
-7. **Scan the text** (December 23, 2026): `node tools/question-scan.js <slug>` lists known misspellings, two choices that read the same and leftover labels. Add any other misspelling a reader finds to `tools/misspellings.json`, so the whole bank is checked for it. Read each "do not accept" too: one that is itself the right answer (2i – 2 for –2 + 2i) is an accept, unless the question asks for one form.
+7. **Scan the text** (December 23, 2026): `node tools/question-scan.js <slug>` lists known misspellings, two choices that read the same and leftover labels. Add any other misspelling a reader finds to `tools/misspellings.json`, so the whole bank is checked for it. Read each "do not accept" too: the packet's refusal is followed, except for an answer that is the very same thing (2i – 2 for –2 + 2i).
 8. Add the wave to the trail files and a sentence to the ingestion's entry in `docs/data-history.md` (questions read, removed, keys fixed, accepts added, subjects moved), and tell the owner every judgment call: each subject move, each key changed on a reader's reasoning, each question left as it was although a reader doubted it.
 
 ## Repo rules
@@ -105,5 +105,5 @@ Since December 8, 2026, every ingestion gets this full audit before it is finish
 - Work on the given branch only. No model names in commits, PRs or code.
 - Never edit `data/bank/` by hand; use `tools/keycheck.js apply` or `tools/bank.js unpack`/`pack`.
 - Never hand-edit `meta.json` counts; `tools/meta-counts.js` rebuilds them, and the frequency lists with them. Run it last in every ingestion, so the lists count the new questions (the owner's rule, December 31, 2026).
-- The README's inclusion rules apply to anything touched ("Inclusion and duplicate policy"). Dated facts are removed, not repaired. Place-name geography, minor history and non-science are no longer removed for that reason (rules 6 and 7, since November 24, 2026): they stay under Energy, except the Energy trivia rule 8 leaves out. (Until December 20, 2026 this line still said they were removed.)
+- The rules in docs/POLICIES.md apply to anything touched. Dated facts are removed, not repaired. Place-name geography, minor history and non-science are no longer removed for that reason (rules 6 and 7, since November 24, 2026): they stay under Energy, except the Energy trivia rule 8 leaves out. (Until December 20, 2026 this line still said they were removed.)
 - Visual questions are read with their pictures (step 3 under New ingestions). (Until December 20, 2026 this line still said they were skipped.)

@@ -1,7 +1,7 @@
 // "Report" on a question: a short form (what's wrong, an optional note) that
 // saves a row to the Supabase project's question_reports table, and a quiet
 // log of "I was right" overrides (answer_overrides) - both read in the
-// project's dashboard (README, Reports). Without a project the form says
+// project's dashboard (docs/REFERENCE.md, Reports). Without a project the form says
 // reports aren't switched on. Needs site.js (SBSite.showModal) and account.js.
 (function () {
   const REASONS = [

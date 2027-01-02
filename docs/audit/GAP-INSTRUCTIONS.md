@@ -2,7 +2,7 @@
 
 You are helping a Science Bowl practice website keep every question its source packets hold. A script parsed each tournament's source files and listed the parsed questions it could not find among the questions the site stores for that tournament (played or not). Some are real questions the site is missing; many are not: the parser is imperfect, so a "question" can be a page header or instructions, two questions run together, half of a question, a question read twice, or a stored question whose text the parser garbled (math especially) so the script didn't recognise it. Your job is to read each one and say which it is.
 
-Before you start, read these sections of `/home/user/sbreader/README.md`: **Inclusion and duplicate policy** (the numbered rules: what the site leaves out of play and why) and **Text and notation conventions** (how question text, math and keys are written). Also read `/home/user/sbreader/docs/audit/INGEST-INSTRUCTIONS.md` (how to clean a scraped question, and how to choose its subject).
+Before you start, read `/home/user/sbreader/docs/POLICIES.md` (the numbered rules: what the site leaves out of play and why) and `/home/user/sbreader/docs/TEXT-CONVENTIONS.md` (how question text, math and keys are written). Also read `/home/user/sbreader/docs/audit/INGEST-INSTRUCTIONS.md` (how to clean a scraped question, and how to choose its subject).
 
 ## Input
 
@@ -24,7 +24,7 @@ Write exactly one JSON line per input line, in the same order, with the same `k`
 - `{"k": "g0042", "v": "COPY", "i": 5521}`: it is the same question (same answer, same thing asked) as one stored in another set. It is added to this set's list as not played, pointing to that copy.
 - `{"k": "g0042", "v": "NOISE", "why": "…"}`: not a question of its own: a header, instructions, a fragment of a neighbouring question, a question run together with another (when the other is stored), answer text read as a question, or the same question twice in this file. Say what it is in a few words.
 - `{"k": "g0042", "v": "KEEP", "s": "bio", "f": "SA", "q": "…", "a": {"t": "…", "ac": […], "rj": […]}, "play": true}`: a real question this set has and the site lacks. Clean it as INGEST-INSTRUCTIONS.md says (fix what conversion damaged, never the content; MC: `"c": {"W": …}` and `"a": {"t": <the keyed choice's text>, "l": "X"}`). Choose the subject by the README's rules (Energy for computer science, non-science, geography and minor history, which are kept and played since November 24, 2026). Then:
-  - `"play": true` when the README's rules let it be played. **Work out every calculation and check every fact**; a key that is wrong but clearly fixable is fixed (and say so in `"note"`).
+  - `"play": true` when `docs/POLICIES.md` lets it be played. **Work out every calculation and check every fact**; a key that is wrong but clearly fixable is fixed (and say so in `"note"`).
   - otherwise `"x": "<why it isn't played>"` instead of `play`, using one of these reasons where it fits, word for word:
     - `Wrong or unusable: a wrong key, broken text or no single right answer`
     - `Dated: the answer has changed or may change`

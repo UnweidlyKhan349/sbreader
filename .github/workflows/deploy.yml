@@ -1,6 +1,6 @@
 # Publishes the site to https://sbreader.org/ with this repo's own GitHub
 # Pages (Settings -> Pages: Source "GitHub Actions", custom domain
-# sbreader.org; see README, Deploying). The old project address,
+# sbreader.org; see docs/REFERENCE.md, Deploying). The old project address,
 # https://unweidlykhan349.github.io/sbreader/, redirects there by itself.
 #
 # It waits for CI (ci.yml: the unit and browser tests) to pass on a push to

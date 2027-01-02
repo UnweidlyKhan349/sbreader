@@ -297,7 +297,6 @@
 {"i":19709,"s":"phys","f":"SA","qt":"tossup","n":22,"q":"The SI unit of pressure is the","a":{"t":"PASCAL","ax":["pa","n/m^2"]},"pg":11},
 {"i":19710,"s":"phys","f":"MC","qt":"bonus","n":22,"q":"An electroscope charged WITHOUT contacting a charged body is charged by","a":{"t":"induction.","l":"W"},"c":{"W":"induction.","X":"conduction.","Y":"convection.","Z":"insulation."},"pg":11},
 {"i":19711,"s":"math","f":"SA","qt":"bonus","n":23,"q":"If a $1000 item is marked down by 10%, then 5% sales tax is added on, what is the total cost to be paid for that item?","a":{"t":"$945","ax":["945 dollars"]},"pg":12},
-{"i":19712,"s":"bio","f":"SA","qt":"tossup","n":24,"q":"From North America, marsupials spread by way of Greenland to what continent, where they died out without a great adaptive radiation?","a":{"t":"EUROPE"},"pg":12},
 {"i":19713,"s":"bio","f":"MC","qt":"bonus","n":24,"q":"The animal that is least closely related to the others is the","a":{"t":"rabbit.","l":"X"},"c":{"W":"mouse.","X":"rabbit.","Y":"beaver.","Z":"porcupine."},"pg":12},
 {"i":19714,"s":"chem","f":"SA","qt":"tossup","n":25,"q":"What shape does a water molecule have?","a":{"t":"BENT","ax":["angular","v-shaped","v shaped"]},"pg":13},
 {"i":19715,"s":"chem","f":"MC","qt":"bonus","n":25,"q":"The methane molecule has an approximate bond angle of","a":{"t":"109.5 degrees.","l":"X"},"c":{"W":"103 degrees.","X":"109.5 degrees.","Y":"120 degrees.","Z":"180 degrees."},"pg":13}]},

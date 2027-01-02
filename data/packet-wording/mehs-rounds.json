@@ -98,7 +98,7 @@
 "12407":{"q":"Identify all of the following 3 statements regarding rayleigh waves that are true: 1) Rayleigh waves travel as ripples through liquids; 2) They are body waves that have a similar wavelength to love waves; 3) They have a distinct transverse wave motion that decreases in amplitude as the distance from the surface increases."},
 "12408":{"q":"What is the sum of log base 3 of 243 plus log base 25 of one-fifth?"},
 "12409":{"q":"Calculate the average value of the function f of x equals 5 x to the fourth plus 3 x over the interval 0 to 3.","al":"31.5 (ACCEPT: 63/2)"},
-"12410":{"q":"Which of the following elements has their highest energy electron with angular momentum quantum number of 2 and magnetic quantum number of -3?","c":{"W":"Chromium","X":"Molybdenum","Y":"Indium","Z":"Tantalum"},"al":"Z) TANTALUM"},
+"12410":{"al":"Z) TANTALUM"},
 "12411":{"q":"What is the product that forms as a result of the hydroboration-oxidation of 2-pentyne?","t":"2-PENTANAL"},
 "12413":{"al":"X) OBERTH EFFECT"},
 "12417":{"al":"40"},

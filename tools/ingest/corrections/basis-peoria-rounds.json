@@ -537,7 +537,7 @@
 {"i":1612,"m":14,"set":{"f":"MC","q":"For which of the following objects would Gauss’ Law apply?","c":true,"c.W":"Klein bottle","c.X":"Möbius strip","c.Y":"Röman surface","c.Z":"Torus","a.t":"Torus","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":1613,"m":15,"set":{"q":"Suppose that an infinitely long straight current-carrying wire has a uniform linear charge density λ. Let this wire be on the y - axis of the xy-plane, and let x > 0 be the distance between the y - axis and a point P on the xy-plane. What is the strength of the electric field at the point P?","a.t":"λ/(2πε_0 x)","a.ax":["2kλ/x"]}},
 {"i":1614,"m":16,"set":{"a.t":"(x cos(x) − sin(x))/x^2"}},
-{"i":1615,"m":17,"set":{"f":"SA","q":"Find the equation of the normal line to y = x^2 at x = √3.","a.t":"y = −(√3/6)x + 7/2","a.ax":["y = −√3x/6 + 7/2","y = -(1/(2sqrt(3)))x + 7/2"]},"del":["c","c.W","c.X","c.Y","c.Z","a.l"]},
+{"i":1615,"m":17,"set":{"f":"SA","q":"Find the equation of the normal line to y = x^2 at x = √3.","a.t":"y = −(√3/6)x + 7/2","a.ax":["y = −√3x/6 + 7/2"]},"del":["c","c.W","c.X","c.Y","c.Z","a.l"]},
 {"i":1616,"m":18},
 {"i":1617,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":1618,"m":20,"set":{"s":"chem"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

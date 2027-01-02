@@ -166,7 +166,6 @@
 [
 {"i":52410,"m":0,"set":{"q":"Which of the following is equivalent to !(x>y & y<=0)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52412,"m":2,"set":{"f":"MC","q":"An asteroid traveling around the Sun has a perihelion of 2 AU and an aphelion of 4 AU. What is the ratio of the asteroid's speed at perihelion to its speed at aphelion?","c":true,"c.W":"1/4","c.X":"1/2","c.Y":"2","c.Z":"4","a.t":"2","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":52411,"m":1,"set":{"q":"What is the area, in square units, of the quadrilateral whose vertices are, in order, (5,7), (7,-2), (-6,0) and (-5,6)?","a.t":"86"},"del":["a.ac"]},
 {"i":52413,"m":3,"set":{"f":"MC","q":"Which of the following temperatures is closest to the maximum temperature, in Kelvin, at which a star's peak wavelength of emission will still be in the visible spectrum?","c":true,"c.W":"8,000","c.X":"16,000","c.Y":"32,000","c.Z":"64,000","a.t":"8,000","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":52414,"m":4,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52448,"m":33,"set":{"s":"bio"}},

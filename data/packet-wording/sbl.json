@@ -104,7 +104,7 @@
 "25076":{"q":"[9] In order to make calculations in quantum electrodynamics more accurate, higher-order terms are summed up. However, these terms, represented graphically as Feynman diagrams, contribute exponentially less to the final result. This approximation series i s expanded in terms of powers of what physical constant?","al":"FINE STRUCTURE CONSTANT [Quantum, DK]"},
 "25077":{"q":"[8] How many integers between 1 and 8 inclusive are quadratic residues mod 8?","al":"3 [NT - Mod, CT]"},
 "25079":{"q":"[9] What term is used to refer to the basal thrust fault that separates a large allochthon that has moved on top of an autochthon?","al":"DÉCOLLEMENT (ACCEPT: DETACHMENT FAULT or BASAL DETACHMENT FAULT) [Geology - Structural, YL]"},
-"25081":{"q":"Identify all of the following 3 functional groups that can be produced in the Corey - Chaykovsky reaction: 1)","al":"SP2 [DJ]"},
+"25081":{"al":"SP2 [DJ]"},
 "25082":{"al":"Y) IT IS EVEN [DJ]"},
 "25083":{"al":"ASPARAGINE [SF]"},
 "25084":{"al":"2 AND 3 [SF]"},

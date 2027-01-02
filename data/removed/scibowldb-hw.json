@@ -1,20 +1,32 @@
 [
-{"rl":"Energy","r":null,"u":"https://scibowldb.com/tossup/6451","q":[
-{"i":93200,"s":"energy","f":"MC","qt":"tossup","n":3,"q":"The Ruhr, a region heavily dependent on its vast coal reserves is located in which of the following countries?","c":{"W":"France","X":"Germany","Y":"Poland","Z":"Vatican City"},"a":{"t":"Germany","l":"X"},"x":"Energy trivia left out on December 13, 2026 (owner rule): marked remove by the owner"}]},
-{"rl":"Energy","r":null,"u":"https://scibowldb.com/bonus/6455","q":[
-{"i":93201,"s":"energy","f":"MC","qt":"bonus","n":8,"q":"What percent of U.S. electricity is generated from nuclear power?","c":{"W":"5%","X":"10%","Y":"20%","Z":"45%"},"a":{"t":"20%","l":"Y"},"x":"Dated: the answer has changed or may change"}]},
-{"rl":"Energy","r":null,"u":"https://scibowldb.com/bonus/6469","q":[
-{"i":93208,"s":"energy","f":"MC","qt":"bonus","n":21,"q":"What country generates the most electricity from nuclear power?","c":{"W":"Japan","X":"United States","Y":"France","Z":"Russia"},"a":{"t":"United States","l":"X"},"x":"Dated: the answer has changed or may change"}]},
-{"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6791","q":[
-{"i":93397,"s":"energy","f":"MC","qt":"bonus","n":119,"q":"Johannes Stark won a nobel prize for his discovery in which year?","c":{"W":"1914","X":"1919","Y":"1929","Z":"1942"},"a":{"t":"1919","l":"X"},"x":"Energy trivia left out on December 13, 2026 (owner rule): what year Nobel prize"}]},
-{"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/6967","q":[
-{"i":93724,"s":"phys","f":"SA","qt":"bonus","n":459,"q":"Why does the Sun appear red as it grows closer to the horizon?","a":{"t":"ITS LIGHT CROSSES MORE AIR, SO MORE OF THE SHORTER WAVELENGTHS ARE SCATTERED AWAY","ac":["RAYLEIGH SCATTERING THROUGH MORE AIR","RAYLEIGH SCATTERING","MORE RAYLEIGH SCATTERING","MORE ATMOSPHERE SCATTERS THE SHORTER WAVELENGTHS"],"ax":["MORE ATMOSPHERE SCATTERS AWAY BLUE LIGHT","LIGHT PASSES THROUGH MORE ATMOSPHERE","MORE SCATTERING OF SHORT WAVELENGTHS","SCATTERING","more scattering of blue light"]},"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): why: mechanism"}]},
-{"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/6994","q":[
-{"i":93772,"s":"phys","f":"SA","qt":"tossup","n":508,"q":"Time travel to the past is believed to be impossible because of the existence of temporal paradoxes. Describe the most famous of these paradoxes, the grandfather paradox.","a":{"t":"A TIME TRAVELER KILLS HIS GRANDFATHER, SO HE IS NEVER BORN AND COULD NOT GO BACK","ac":["IF A MAN WENT BACK IN TIME AND ACCIDENTALLY (OR NOT) KILLED HIS GRANDFATHER BEFORE MEETING HIS GRANDMOTHER, THEN HE WOULD HAVE NEVER BEEN CONCEIVED AND WOULD HAVE NEVER BEEN ABLE TO GO BACK IN TIME AND KILL HIS GRANDFATHER","A TIME TRAVELER WHO KILLS HIS GRANDFATHER WOULD NEVER BE BORN, SO COULD NOT GO BACK TO KILL HIM"],"ax":["GRANDFATHER PARADOX","KILLING YOUR GRANDFATHER IN THE PAST PREVENTS YOUR OWN BIRTH","IF YOU KILL YOUR GRANDFATHER BEFORE YOUR PARENT IS CONCEIVED YOU COULD NEVER EXIST TO TRAVEL BACK"]},"x":"Asks the player to explain a process or phenomenon (owner, December 17, 2026): Player must narrate a cause-and-effect chain to describe the paradox."}]},
-{"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7169","q":[
-{"i":96355,"s":"phys","f":"SA","qt":"bonus","n":847,"q":"State the Zeroth Law of Thermodynamics.","a":{"t":"IF TWO SYSTEMS ARE EACH IN THERMAL EQUILIBRIUM WITH A THIRD, THEY ARE IN THERMAL EQUILIBRIUM WITH EACH OTHER","ac":["SYSTEMS IN THERMAL EQUILIBRIUM WITH A THIRD SYSTEM ARE IN THERMAL EQUILIBRIUM WITH EACH OTHER"],"ax":["IF A AND B ARE EACH IN THERMAL EQUILIBRIUM WITH C, A AND B ARE IN THERMAL EQUILIBRIUM","THERMAL EQUILIBRIUM IS TRANSITIVE","two systems in thermal equilibrium with a third are in thermal equilibrium with each other","if a and c are in thermal equilibrium and b and c are, then a and b are"]},"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): long law statement; varied wording"}]},
-{"rl":"Physics","r":null,"u":"https://scibowldb.com/bonus/7195","q":[
-{"i":94143,"s":"energy","f":"MC","qt":"bonus","n":897,"q":"Who is the grandfather of Olivia Newton John and a Nobel Physics laureate?","c":{"W":"Isaac Newton","X":"Max Born","Y":"Gilbert Lewis","Z":"Edwin Thall"},"a":{"t":"Max Born","l":"X"},"x":"Energy trivia left out on December 13, 2026 (owner rule): random trivia about a singer's grandfather"}]},
-{"rl":"Physics","r":null,"u":"https://scibowldb.com/tossup/7567","q":[
-{"i":94793,"s":"energy","f":"MC","qt":"tossup","n":1590,"q":"How many feet in a furlong?","c":{"W":"660","X":"250","Y":"100","Z":"8"},"a":{"t":"660","l":"W"},"x":"Energy trivia left out on December 13, 2026 (owner rule): furlong unit trivia"}]}
+{"rl": "Energy", "r": null, "u": "https://scibowldb.com/tossup/6451","q":[
+{"i":93200,"s":"energy","f":"MC","qt":"tossup","n":3,"q":"The Ruhr, a region heavily dependent on its vast coal reserves is located in which of the following countries?","c":{"W":"France","X":"Germany","Y":"Poland","Z":"Vatican City"},"a":{"t":"Germany","l":"X"},"x":"Energy trivia left out on December 13, 2026 (owner rule): marked remove by the owner"}
+]},
+{"rl": "Energy", "r": null, "u": "https://scibowldb.com/bonus/6455","q":[
+{"i":93201,"s":"energy","f":"MC","qt":"bonus","n":8,"q":"What percent of U.S. electricity is generated from nuclear power?","c":{"W":"5%","X":"10%","Y":"20%","Z":"45%"},"a":{"t":"20%","l":"Y"},"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Energy", "r": null, "u": "https://scibowldb.com/bonus/6469","q":[
+{"i":93208,"s":"energy","f":"MC","qt":"bonus","n":21,"q":"What country generates the most electricity from nuclear power?","c":{"W":"Japan","X":"United States","Y":"France","Z":"Russia"},"a":{"t":"United States","l":"X"},"x":"Dated: the answer has changed or may change"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/6791","q":[
+{"i":93397,"s":"energy","f":"MC","qt":"bonus","n":119,"q":"Johannes Stark won a nobel prize for his discovery in which year?","c":{"W":"1914","X":"1919","Y":"1929","Z":"1942"},"a":{"t":"1919","l":"X"},"x":"Energy trivia left out on December 13, 2026 (owner rule): what year Nobel prize"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/6967","q":[
+{"i":93724,"s":"phys","f":"SA","qt":"bonus","n":459,"q":"Why does the Sun appear red as it grows closer to the horizon?","a":{"t":"ITS LIGHT CROSSES MORE AIR, SO MORE OF THE SHORTER WAVELENGTHS ARE SCATTERED AWAY","ac":["RAYLEIGH SCATTERING THROUGH MORE AIR","RAYLEIGH SCATTERING","MORE RAYLEIGH SCATTERING","MORE ATMOSPHERE SCATTERS THE SHORTER WAVELENGTHS"],"ax":["MORE ATMOSPHERE SCATTERS AWAY BLUE LIGHT","LIGHT PASSES THROUGH MORE ATMOSPHERE","MORE SCATTERING OF SHORT WAVELENGTHS","SCATTERING","more scattering of blue light"]},"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): why: mechanism"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/6994","q":[
+{"i":93772,"s":"phys","f":"SA","qt":"tossup","n":508,"q":"Time travel to the past is believed to be impossible because of the existence of temporal paradoxes. Describe the most famous of these paradoxes, the grandfather paradox.","a":{"t":"A TIME TRAVELER KILLS HIS GRANDFATHER, SO HE IS NEVER BORN AND COULD NOT GO BACK","ac":["IF A MAN WENT BACK IN TIME AND ACCIDENTALLY (OR NOT) KILLED HIS GRANDFATHER BEFORE MEETING HIS GRANDMOTHER, THEN HE WOULD HAVE NEVER BEEN CONCEIVED AND WOULD HAVE NEVER BEEN ABLE TO GO BACK IN TIME AND KILL HIS GRANDFATHER","A TIME TRAVELER WHO KILLS HIS GRANDFATHER WOULD NEVER BE BORN, SO COULD NOT GO BACK TO KILL HIM"],"ax":["GRANDFATHER PARADOX","KILLING YOUR GRANDFATHER IN THE PAST PREVENTS YOUR OWN BIRTH","IF YOU KILL YOUR GRANDFATHER BEFORE YOUR PARENT IS CONCEIVED YOU COULD NEVER EXIST TO TRAVEL BACK"]},"x":"Asks the player to explain a process or phenomenon (owner, December 17, 2026): Player must narrate a cause-and-effect chain to describe the paradox."}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7169","q":[
+{"i":96355,"s":"phys","f":"SA","qt":"bonus","n":847,"q":"State the Zeroth Law of Thermodynamics.","a":{"t":"IF TWO SYSTEMS ARE EACH IN THERMAL EQUILIBRIUM WITH A THIRD, THEY ARE IN THERMAL EQUILIBRIUM WITH EACH OTHER","ac":["SYSTEMS IN THERMAL EQUILIBRIUM WITH A THIRD SYSTEM ARE IN THERMAL EQUILIBRIUM WITH EACH OTHER"],"ax":["IF A AND B ARE EACH IN THERMAL EQUILIBRIUM WITH C, A AND B ARE IN THERMAL EQUILIBRIUM","THERMAL EQUILIBRIUM IS TRANSITIVE","two systems in thermal equilibrium with a third are in thermal equilibrium with each other","if a and c are in thermal equilibrium and b and c are, then a and b are"]},"x":"Not something a player can realistically answer in a few words, unambiguously (owner, December 17, 2026): long law statement; varied wording"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7195","q":[
+{"i":94143,"s":"energy","f":"MC","qt":"bonus","n":897,"q":"Who is the grandfather of Olivia Newton John and a Nobel Physics laureate?","c":{"W":"Isaac Newton","X":"Max Born","Y":"Gilbert Lewis","Z":"Edwin Thall"},"a":{"t":"Max Born","l":"X"},"x":"Energy trivia left out on December 13, 2026 (owner rule): random trivia about a singer's grandfather"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/bonus/7520","q":[
+{"i":94719,"s":"phys","f":"SA","qt":"bonus","n":1506,"q":"How long is this projectile in the air? to 1 decimal place (taking g = 10 m/s^2)?","a":{"t":"2.0 SECONDS"},"x":"Its picture was never published, and the question needs it"}
+]},
+{"rl": "Physics", "r": null, "u": "https://scibowldb.com/tossup/7567","q":[
+{"i":94793,"s":"energy","f":"MC","qt":"tossup","n":1590,"q":"How many feet in a furlong?","c":{"W":"660","X":"250","Y":"100","Z":"8"},"a":{"t":"660","l":"W"},"x":"Energy trivia left out on December 13, 2026 (owner rule): furlong unit trivia"}
+]}
 ]

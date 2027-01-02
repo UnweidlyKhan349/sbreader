@@ -97,7 +97,7 @@
 {"i":41182,"m":4,"set":{"a.t":"LEVEE","a.ax":["natural levee","natural levees"]}},
 {"i":41183,"m":5,"set":{"a.t":"COSMOLOGICAL CONSTANT","a.ax":["Einstein's cosmological constant","cosmological constant lambda"]}},
 {"i":41184,"m":6,"set":{"q":"What is the derivative with respect to x of the function (sin(x))^3?","c.W":"3 sin(x)^2","c.X":"3 sin(x^2)","c.Y":"3 sin(x)^2 cos x","c.Z":"3 sin(x^2) cos x","a.t":"3 sin(x)^2 cos x"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":41185,"m":7,"set":{"a.t":"2 sqrt(3)/3","a.ax":["2/sqrt(3)"]}},
+{"i":41185,"m":7,"set":{"a.t":"2 sqrt(3)/3"}},
 {"i":41186,"m":8,"set":{"q":"Given that all objects are identical and in the same star system, order the following three orbits in terms of increasing total mechanical energy: 1) Circular orbit with radius R 2) Elliptical orbit with periapsis R/4 and apoapsis R/2 3) Hyperbolic orbit with periapsis R/8","a.t":"2, 1, 3"}},
 {"i":41187,"m":9,"set":{"a.t":"Proportional to distance"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":41188,"m":10,"set":{"s":"bio","a.t":"Palisade"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

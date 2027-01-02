@@ -370,7 +370,7 @@
 {"i":40651,"m":5,"set":{"f":"MC","q":"A tennis ball container is in the shape of a cylinder, containing a total of 3 spherical tennis balls. The three tennis balls are aligned from top to bottom, and the top of the container is tangent to the highest tennis ball. If the tennis balls each have radius 3, then what is the volume of the space in the container outside of the tennis balls?","c":true,"c.W":"108π","c.X":"81π","c.Y":"54π","c.Z":"36π","a.t":"54π","a.l":"Y"},"order":["s","f","qt","n","q","a","c"]},
 {"i":40652,"m":6},
 {"i":40653,"m":7},
-{"i":40654,"m":8,"set":{"a.ax":["E/sqrt(2)"]}},
+{"i":40654,"m":8},
 {"i":40655,"m":9,"set":{"a.ax":["Lagrangian points","L-POINTS","l points"]}},
 {"i":40656,"m":10,"set":{"q":"Learning rate, number of hidden layers, and optimizer choice are best described as which of the following?","c":true,"c.W":"Parameters","c.X":"Hyperparameters","c.Y":"Objects","c.Z":"Biases","a.t":"Hyperparameters","a.l":"X"},"order":["s","f","qt","n","q","a","c"]},
 {"i":40657,"m":11,"set":{"s":"chem","a.ax":["simplified molecular-input line-entry system","simplified molecular input line entry system"]}},

@@ -490,7 +490,7 @@
 {"i":44929,"s":"math","f":"SA","qt":"tossup","n":15,"q":"If the second derivative of a function is 4x, f’(0) = ⅓, and f(0) = 6, calculate f(3).","a":{"t":"25"}},
 {"i":44930,"s":"chem","f":"MC","qt":"tossup","n":17,"q":"Which of the following compounds contains the shortest average bond length?","a":{"t":"H2O","l":"X"},"c":{"W":"CH4","X":"H2O","Y":"NH3","Z":"CCl4"}},
 {"i":44931,"s":"phys","f":"MC","qt":"tossup","n":19,"q":"The Pauli exclusion principle restricts fermion wave functions to be which of the following under particle exchange?","a":{"t":"Antisymmetric","l":"Z"},"c":{"W":"Linear","X":"Exponential","Y":"Symmetric","Z":"Antisymmetric"}},
-{"i":44932,"s":"bio","f":"SA","qt":"tossup","n":21,"q":"Type specimens are used to model a species. What species went without a type specimen until Carl Linnaeus himself was named as one in 1959?","a":{"t":"HOMO SAPIENS","ac":["HUMANS"]}},
+{"i":44932,"s":"bio","f":"SA","qt":"tossup","n":21,"q":"Type specimens are used to model a species. What species did not have a type specimen until 1959?","a":{"t":"HOMO SAPIENS","ac":["HUMANS"]}},
 {"i":44933,"s":"chem","f":"SA","qt":"tossup","n":23,"q":"Given that the pKa1 of H3PO4 is 2.1, the pKa2 is 7.2, and the pKa3 is 12.3, what is the pH of a 1 molar solution of H2PO4^(-) to two significant figures?","a":{"t":"4.7"}}]},
 {"rl":"Fall Round 11","r":11,"u":"https://drive.google.com/file/d/18jNZbFgkqJnr_y2XchQp2GEIQRM1i4WZ/view","q":[
 {"i":44934,"s":"phys","f":"SA","qt":"tossup","n":3,"q":"A 1-kilogram rubber ball falls 5 meters before bouncing elastically off the ground, making contact with the ground for 0.25 seconds. Given g = 10 meters per second squared, what is the average net force in newtons on the ball?","a":{"t":"80"}},

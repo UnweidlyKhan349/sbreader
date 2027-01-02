@@ -309,7 +309,7 @@
 {"i":8266,"m":22},
 {"i":8267,"m":23},
 {"i":8268,"m":24},
-{"i":8269,"m":25,"set":{"a.ax":["9/21"]}},
+{"i":8269,"m":25},
 {"i":8270,"m":26,"set":{"a.t":"15/(4c)","a.ax":["3.75/c"]}},
 {"i":8271,"m":27,"set":{"a.t":"0.06 Joules","a.rj":["60 J"]}},
 {"i":8272,"m":28,"set":{"q":"Identify all of the following 3 immunoglobulins that have non-monomeric forms: I) IgA II) IgD III) IgM"}},

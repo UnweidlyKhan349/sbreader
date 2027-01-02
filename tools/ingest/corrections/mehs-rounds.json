@@ -197,7 +197,6 @@
 {"i":12407,"m":7,"set":{"q":"Identify all of the following 3 statements regarding rayleigh waves that are true: 1) Rayleigh waves travel as ripples through liquids; 2) They are body waves that have a similar wavelength to love waves; 3) They have a purely transverse wave motion that decreases in amplitude as the distance from the surface increases."}},
 {"i":12408,"m":8,"set":{"q":"What is the sum of log_3 243 + log_25 (1/5)?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12409,"m":9,"set":{"q":"Calculate the average value of the function f(x) = 5x^4 + 3x over the interval 0 to 3.","a.t":"171/2","a.ax":["85.5"]},"del":["a.ac"]},
-{"i":12410,"m":10,"set":{"q":"Which of the following elements has an atom whose highest energy electrons can have an angular momentum quantum number of 3 and a magnetic quantum number of -3?","c.Z":"Europium","a.t":"Europium"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":12412,"m":12},
 {"i":12411,"m":11,"set":{"q":"What is the product that forms as a result of the hydroboration-oxidation of 1-pentyne?","a.t":"PENTANAL"}},
 {"i":12413,"m":13,"set":{"q":"A satellite burning at the periapsis of its’ orbit will gain more speed than if it burned at the apoapsis of its’ orbit. This phenomena is best explained by which of the following?","a.t":"Oberth effect","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

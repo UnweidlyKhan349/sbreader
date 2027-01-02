@@ -429,7 +429,7 @@
 {"i":53428,"m":16,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53429,"m":17,"set":{"a.ac":["animal","animals"],"a.ax":["METAZOA"]}},
 {"i":53430,"m":18},
-{"i":53431,"m":19,"set":{"q":"Which chemist, known for pioneering research on radioactivity, earned a Nobel Prize for her discovery of the elements polonium and radium?","a.ax":["Curie","MADAM CURIE","madame curie","marie sklodowska curie"]},"del":["a.rj"]},
+{"i":53431,"m":19,"set":{"q":"Which chemist, known for pioneering research on radioactivity, earned a Nobel Prize for her discovery of the elements polonium and radium?","a.ax":["MADAM CURIE","madame curie","marie sklodowska curie"]}},
 {"i":53432,"m":20,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":53433,"m":21,"set":{"q":"Rank the following four objects in terms by increasing momentum. 1. A 9 kilogram ball rolling at 5 meters per second 2. A parked car 3. A 50 kg person crawling at 1 meter per second 4. A 5 gram grenade fragment traveling at 1000 meters per second"}},
 {"i":53434,"m":22},

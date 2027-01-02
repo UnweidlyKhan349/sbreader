@@ -20,8 +20,7 @@
 {"i":12119,"m":34,"set":{"q":"Researchers at Idaho National Labs are studying how to implement solar energy in the US. By name or number, order the following 3 layers from furthest to exposed sunlight to closest to exposed sunlight in a solar panel: 1) Silicon layer; 2) N type semiconductor; 3) P type semiconductor."}},
 {"i":12123,"m":38,"set":{"a.t":"3,1,2","a.ax":["most probable, average, rms"]}}],
 [
-{"i":12151,"m":20,"set":{"s":"ess","a.t":"VINE-MATTHEWS-MORLEY HYPOTHESIS","a.ac":["MORLEY-VINE-MATTHEWS HYPOTHESIS"],"a.ax":["vine-matthews hypothesis"]}},
-{"i":12156,"m":25,"set":{"q":"A compound with chemical formula C10H12 has two rings and three carbon-carbon double bonds. Hot acidic potassium permanganate cleaves every double bond, turning each molecule into two molecules of a single organic product that contains one ketone and two carboxylic acids. What is the chemical formula of this product?","a.t":"C5H6O5"}}],
+{"i":12151,"m":20,"set":{"s":"ess","a.t":"VINE-MATTHEWS-MORLEY HYPOTHESIS","a.ac":["MORLEY-VINE-MATTHEWS HYPOTHESIS"],"a.ax":["vine-matthews hypothesis"]}}],
 [
 {"i":12195,"m":21},
 {"i":12203,"m":30,"set":{"s":"chem","a.t":"1,2,3"}},

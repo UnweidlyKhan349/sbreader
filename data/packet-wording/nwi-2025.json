@@ -63,7 +63,7 @@
 "52408":{"al":"X) BODY CENTERED CUBIC"},
 "52409":{"al":"X) [Cu^(2+)] = 3M, = 1M"},
 "52410":{"q":"Which of the following is equivalent to !(x>y & y<=0) (Read as: Not open parenthesis x is greater than y and y is less than or equal to zero close parenthesis)?","c":{"W":"!(x<=y) or (y>0) (Read as: Not open parenthesis x is less than or equal to y close parenthesis or y is larger than 0)","X":"x>y & y<=0 (Read as: x is larger than y and y is less than or equal to 0)","Y":"x<=y or y>0 (Read as: x is less than or equal y or y is larger than 0)","Z":"x>y or y<0 (Read as: x is greater than y or y is less than 0)"}},
-"52411":{"q":"What is the area, in square units, of the pentagon marked by these 4 coordinates: (2,3), (5,7), (7,-2), (-5,6) and (-6,0)?","t":"55/2","ac":["27.5"]},
+"52411":{"ac":["27.5"]},
 "52416":{"al":"Z) PHOSPHODIESTER BONDS"},
 "52417":{"q":"A dihybrid cross between two heterozygous pea plants for two traits is conducted: R (READ AS “Big R”) represents the dominant trait for round peas as opposed to r (READ AS “Little R”) which represents wrinkled peas and Y (READ AS “Big Y”) which represents yellow peas as opposed to y (READ AS “Little y”) which represents green peas. What is the expected phenotypic ratio of the offspring?","al":"9 TO 3 TO 3 TO 1 (ACCEPT 9 DOMINANT DOMINANT, 3 DOMINANT RECESSIVE, 3 RECESSIVE DOMINANT, 1 RECESSIVE RECESSIVE or any order. Do NOT accept any order if the answer is given without stating dominancy)"},
 "52419":{"al":"2, 1, 3"},

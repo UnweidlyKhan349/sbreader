@@ -304,7 +304,7 @@
 {"i":68209,"m":45},
 {"i":68210,"m":46,"set":{"q":"A substance has both its enthalpy and entropy doubled. By what factor does the exergy of the substance change?"}},
 {"i":68211,"m":47,"set":{"q":"A coil has inductance 0.2 henry and internal resistance 4 ohms. The coil is connected directly across a 12 volt ideal battery. After 0.05 seconds, which is closest to the current in amps?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":68212,"m":48,"set":{"a.t":"K-Pg Mass Extinction","a.ax":["K-Pg","cretaceous-paleogene extinction","End-Cretaceous"]}},
+{"i":68212,"m":48,"set":{"a.t":"K-Pg Mass Extinction","a.rj":["End-Cretaceous"],"a.ax":["K-Pg","cretaceous-paleogene extinction"]}},
 {"i":68213,"m":49}],
 [
 {"i":68214,"m":0,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

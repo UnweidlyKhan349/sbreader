@@ -9,7 +9,7 @@
      node tools/answer-scan.js read <slug>… | all      note them as scanned and read
 
    A line is a mistake to fix (the grader, or the question's accepts), or
-   the same answer in other words, or something README's Answer grading says
+   the same answer in other words, or something docs/GRADING.md says
    is Close or wrong on purpose. The note is docs/audit/answer-scans.json:
    each tournament's question count when its scans were last read. */
 const fs = require('fs');

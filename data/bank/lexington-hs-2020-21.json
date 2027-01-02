@@ -414,7 +414,6 @@
 {"i":71498,"s":"bio","f":"SA","qt":"tossup","n":8,"q":"Taq polymerase is derived from what bacterial species?","a":{"t":"Thermus Aquaticus","ax":["T. aquaticus"]},"pg":3},
 {"i":55771,"s":"bio","f":"MC","qt":"bonus","n":8,"q":"Damage to which of the following structures of the Limbic System would lead to anterograde amnesia?","a":{"t":"Hippocampus","l":"X"},"c":{"W":"Amygdala","X":"Hippocampus","Y":"Fornix","Z":"Olfactory Bulb"},"pg":3},
 {"i":71499,"s":"ess","f":"SA","qt":"tossup","n":9,"q":"Indicate, by name or number all of the following 3 planets that are jovian. 1) Mercury 2) Earth 3) Venus","a":{"t":"none","ax":["no planets"]},"pg":3},
-{"i":55772,"s":"ess","f":"SA","qt":"bonus","n":9,"q":"What gas is the main natural source of the sulfate condensation nuclei over the oceans?","a":{"t":"DMS (Dimethyl Sulfide)"},"pg":4},
 {"i":71500,"s":"math","f":"SA","qt":"tossup","n":10,"q":"In scientific notation and with one significant figure, what is the sum of the first billion natural numbers?","a":{"t":"5 × 10^17"},"pg":4},
 {"i":55773,"s":"math","f":"SA","qt":"bonus","n":10,"q":"What is the measure of the angle formed by the hands of an analog clock at 4:22?","a":{"t":"1"},"pg":4},
 {"i":71501,"s":"chem","f":"SA","qt":"tossup","n":11,"q":"What is the term for a reaction that releases heat to its environment and therefore feels warm?","a":{"t":"Exothermic","ax":["exothermic reaction","exothermic process"]},"pg":4},

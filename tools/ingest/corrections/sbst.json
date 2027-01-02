@@ -8,7 +8,6 @@
 {"i":26636,"m":5},
 {"i":26637,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26639,"m":8,"set":{"q":"What is the maximum magnitude of the vector function r(t) = cos(t) i + 2 sin(t) j + 3 sin(t) k?","a.t":"√13","a.ac":["SQUARE ROOT OF 13"]}},
-{"i":125667,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":4,"q":"In what neuromuscular disorder do antibodies attack the nicotinic acetylcholine receptors at the neuromuscular junction?","a":true,"a.t":"MYASTHENIA GRAVIS","pg":2},"order":["qt","n","s","f","q","a","pg"]},
 {"i":26640,"m":9},
 {"i":26641,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26642,"m":11,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -48,7 +47,6 @@
 {"i":26677,"m":1,"set":{"a.ax":["1, 3"]}},
 {"i":26678,"m":2,"set":{"a.ax":["incretin hormones"]}},
 {"i":26680,"m":4},
-{"i":125670,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":2,"q":"Answer the following three questions about the action of a cytotoxic T cell on an infected cell: 1) What protein forms pores in the infected cell's membrane? 2) What enzymes enter the infected cell and start apoptosis? 3) What coreceptor of the T cell binds to the MHC Class I molecule?","a":true,"a.t":"1) PERFORIN; 2) GRANZYMES; 3) CD8"},"order":["qt","n","s","f","q","a"]},
 {"i":26681,"m":5,"set":{"f":"MC","q":"A capacitor consists of two coaxial charged cylinders with radii of 6 meters and 16 meters respectively. The capacitance of the capacitor is measured to be 2 farads. If the smaller cylinder is replaced with an even smaller cylinder of radius 3 meters, in farads, which of the following is closest to the capacitance of the new capacitor?","c":true,"c.W":"0.9","c.X":"1.3","c.Y":"1.7","c.Z":"1.9","a.t":"1.3","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":26682,"m":6,"set":{"s":"phys"}},
 {"i":26683,"m":7,"set":{"s":"phys","a.ax":["auger process","auger decay","AUGER-MEITNER EFFECT"]}},
@@ -76,7 +74,6 @@
 {"i":26705,"m":29},
 {"i":26706,"m":30},
 {"i":26708,"m":32,"set":{"s":"bio"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":125671,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":16,"q":"What U-shaped type of sand dune has arms that are held by plants and point toward the oncoming wind?","a":true,"a.t":"PARABOLIC","pg":8},"order":["qt","n","s","f","q","a","pg"]},
 {"i":26709,"m":33,"set":{"s":"chem"}},
 {"i":26710,"m":34},
 {"i":26711,"m":35,"set":{"q":"Given that sin 19° = 1/3, what is sin 57°?"}},
@@ -93,7 +90,6 @@
 [
 {"i":26722,"m":0,"set":{"s":"phys","a.ax":["debye theory"]}},
 {"i":26724,"m":2},
-{"i":125672,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":1,"q":"What type of reaction swaps the groups at the ends of the double bonds of two olefins?","a":true,"a.t":"METATHESIS","a.ax":["OLEFIN METATHESIS"]},"order":["qt","n","s","f","q","a"]},
 {"i":26725,"m":3,"set":{"q":"In diamagnets and paramagnets, the magnetic flux density can be given by the permeability of free space times (1 + magnetic susceptibility), multiplied by what quantity?","a.ax":["h"]}},
 {"i":26726,"m":4,"set":{"a.ax":["legumes","leguminosae"]}},
 {"i":26727,"m":5},
@@ -121,8 +117,7 @@
 {"i":26750,"m":28,"set":{"q":"According to Ampere’s law, the curl of the magnetic field is equal to the permeability of free space times what quantity?"}},
 {"i":26752,"m":30,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":26754,"m":32,"set":{"s":"ess"}},
-{"i":125674,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":15,"q":"A right cylinder has a radius and a height of 1 meter. One half of it, on one side of a plane through its axis, has a density of 3 kilograms per cubic meter, and the other half has a density of 1 kilogram per cubic meter. In kilogram meters squared and in terms of pi, calculate the moment of inertia of the cylinder about its central axis.","a":true,"a.t":"π","a.ac":["PI"],"pg":8},"order":["qt","n","s","f","q","a","pg"]},
-{"i":125675,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":16,"q":"What is the collective name for the slow periodic cycles in the Earth's orbit and tilt that affect its climate?","a":true,"a.t":"MILANKOVITCH CYCLES","pg":8},"order":["qt","n","s","f","q","a","pg"]},
+{"i":125674,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":15,"q":"A right cylinder has an asymmetric mass distribution, where one half of the cylinder on one side of a plane through its central axis has a density of 3, the other half has a density of 1, and the radius and height of the cylinder are both 1 meter. In kilogram meters squared and in terms of pi, calculate the moment of inertia of the cylinder about its central axis.","a":true,"a.t":"π","a.ac":["PI"],"pg":8},"order":["qt","n","s","f","q","a","pg"]},
 {"i":26755,"m":33,"set":{"s":"phys"}},
 {"i":26756,"m":34,"set":{"q":"Identify all of the following three functions that are never negative: 1) arccos x; 2) ln(sec x); 3) 1 – cos^2 x."}},
 {"i":26757,"m":35,"set":{"q":"Matrix A is defined as having first row √3, -1 and second row 1, √3. When the vector 3 i + 4 j is multiplied by A^6, what is the resulting vector?","a.t":"–192 i – 256 j","a.ax":["(-192, -256)","<-192, -256>"]}},
@@ -146,7 +141,6 @@
 {"i":26776,"m":8,"set":{"a.t":"SQRT(3) - 1.5","a.ax":["sqrt(3)-3/2"]}},
 {"i":26778,"m":10,"set":{"q":"According to Hawking’s theory of Hawking radiation, a black hole that is 3 times as large will have how many times the lifespan?"}},
 {"i":26780,"m":12},
-{"i":125676,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":4,"q":"What is the oxidation state of the ruthenium atom in the complex [Ru(NH3)4Cl(SO2)]Cl, where SO2 is a neutral ligand?","a":true,"a.t":"+2","a.ax":["2"],"pg":2},"order":["qt","n","s","f","q","a","pg"]},
 {"i":125677,"m":11,"set":{"q":"Shown in the image is a multiwavelength image of the spiral galaxy M81. Answer the following three questions concerning this galaxy: 1) This galaxy is part of what subclassification of spiral galaxies with well-defined spiral arms; 2) It is observed that the spiral arms of the galaxy are examples of long term rather than short term structures. What theory correctly explains the perseverance of these spiral arms? 3) Should this galaxy collide with another one, what type of galaxy would the end product be?","a.t":"1) GRAND DESIGN; 2) LIN-SHU DENSITY WAVE THEORY; 3) ELLIPTICAL","a.ac":["SPIRAL DENSITY WAVE THEORY"]},"order":["qt","n","s","f","q","a","pg"]},
 {"i":26781,"m":13,"set":{"q":"Using the spherical polar coordinate system, with r being the point’s distance away from the origin, theta being the angle the particular point projected onto the xy -plane makes with respect to the positive x -axis, and phi being the angle the point makes with respect to the positive z -axis, what is the polar equation describing the angular node of the 2p z orbital?","a.t":"φ = π/2","a.ac":["PHI EQUALS PI OVER 2"],"a.ax":["phi = pi/2","phi = 90 degrees"]}},
 {"i":26782,"m":14,"set":{"q":"Under the assumptions of the Michaelis-Menten model, if the concentration of substrate is equal to two-thirds of the K_m, then in terms of V_max, what is the speed of the reaction?","a.t":"2/5"}},
@@ -571,7 +565,7 @@
 {"i":27222,"m":17,"set":{"q":"A straight infinite wire carrying a current of I amperes is placed pointing in the z - direction, and a particle is placed at the point (5, 12) in the xy-plane. The magnitude of the magnetic field at the point is equal to 10 teslas. If the particle is moved in the positive x - direction by 11 meters, what is the magnetic field in teslas at the new location?"}},
 {"i":27223,"m":18},
 {"i":27225,"m":20,"set":{"a.t":"PANCREAS"}},
-{"i":27226,"m":21,"set":{"a.ax":["guanosine"]},"del":["a.rj"]},
+{"i":27226,"m":21},
 {"i":27227,"m":22,"set":{"s":"chem"}},
 {"i":27228,"m":23,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":27229,"m":24,"set":{"a.t":"A collisional mountain belt","a.l":"Y"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -601,8 +595,7 @@
 {"i":69579,"m":39,"set":{"q":"The electric potential is given by V=xyz^3, where V is in volts and x, y, and z are in meters. What is the magnitude of the force on a particle of charge 3 coulombs at the position, (1,1,1)?"}}],
 [
 {"i":69580,"m":9,"set":{"q":"How many thirteenth-order partial derivatives of x^(11)y^(11)z^11 are equal to zero?"}},
-{"i":69581,"m":43,"set":{"q":"What is the value of the double integral of the function x^(2)y taken over the region of space bounded by the x-axis, the line x = 1, and the line y = 2x?"}},
-{"i":125679,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":23,"q":"What type of ion exchange chromatography has a positively charged resin, which holds on to negatively charged proteins?","a":true,"a.t":"ANION EXCHANGE","pg":12},"order":["qt","n","s","f","q","a","pg"]}],
+{"i":69581,"m":43,"set":{"q":"What is the value of the double integral of the function x^(2)y taken over the region of space bounded by the x-axis, the line x = 1, and the line y = 2x?"}}],
 [
 {"i":69584,"m":20,"set":{"q":"In one step of the proton-proton chain, two protons combine to form deuterium and what two leptons?","a.ax":["POSITRON AND NEUTRINO","e+ and neutrino","e+ and electron neutrino","ANTIELECTRON AND ELECTRON NEUTRINO"]},"del":["a.ac"]}],
 [
@@ -617,7 +610,7 @@
 [
 {"i":69593,"m":13,"set":{"q":"What is the average value of the function f(x) = x^4 over the interval x = 2 to x = 3?"}},
 {"i":69594,"m":41},
-{"i":69595,"m":43,"set":{"a.t":"−√14/35","a.ac":["NEGATIVE SQUARE ROOT OF 14 OVER 35"],"a.ax":["-2/(5sqrt(14))"]}}],
+{"i":69595,"m":43,"set":{"a.t":"−√14/35","a.ac":["NEGATIVE SQUARE ROOT OF 14 OVER 35"]}}],
 [
 {"i":69596,"m":1},
 {"i":69598,"m":9,"set":{"s":"chem","q":"Scientists at Argonne National Lab have recently formed a 2-dimensional diamond-like structure via compression of few-layer graphene samples. Identify all of the following three statements that are true about this diamond structure: 1) It was formed via compression under 4 to 6 megapascals; 2) The material conducts electricity well; 3) The material formed has a greater hardness than the graphene substrate."}},

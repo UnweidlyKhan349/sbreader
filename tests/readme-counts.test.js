@@ -1,4 +1,4 @@
-// The counts written in prose in the README and docs/tournaments.md match the
+// The counts written in prose in the README, docs/REFERENCE.md and docs/tournaments.md match the
 // bank, so they can't drift out of date unnoticed (the visual count read 601
 // for a week after 11 visual questions were removed). Refresh them with
 // `python3 tools/doc-counts.py`.
@@ -28,6 +28,7 @@ for (const t of meta.tournaments) {
   }
 }
 const readme = read('README.md');
+const reference = read('docs/REFERENCE.md');
 
 test('the README headline counts the bank as it is', () => {
   const n = qs.length;
@@ -49,10 +50,10 @@ test('the README subject table counts the bank as it is', () => {
   }
 });
 
-test('the README gives the right number of questions with no round number', () => {
+test('docs/REFERENCE.md gives the right number of questions with no round number', () => {
   const unlabeled = qs.filter((q) => q.r == null).length;
-  assert.ok(readme.includes(`(${fmt(unlabeled)} questions have no round number)`), `the Database's unlabeled count in the README should be ${fmt(unlabeled)}`);
-  assert.ok(readme.includes(`**Rounds still unlabeled on purpose** (${fmt(unlabeled)} questions)`), `Known limitations' unlabeled count should be ${fmt(unlabeled)}`);
+  assert.ok(reference.includes(`(${fmt(unlabeled)} questions have no round number)`), `the Database's unlabeled count in docs/REFERENCE.md should be ${fmt(unlabeled)}`);
+  assert.ok(reference.includes(`**Rounds still unlabeled on purpose** (${fmt(unlabeled)} questions)`), `Known limitations' unlabeled count should be ${fmt(unlabeled)}`);
 });
 
 test('docs/tournaments.md counts every tournament\'s questions and visual questions', () => {

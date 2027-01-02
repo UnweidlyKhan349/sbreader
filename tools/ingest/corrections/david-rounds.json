@@ -178,7 +178,7 @@
 {"i":6874,"m":36,"set":{"q":"A Hertzsprung Russell (HR) diagram plots what quantity on the x and y axis respectively?"}},
 {"i":6875,"m":37},
 {"i":6876,"m":38},
-{"i":125035,"m":39,"set":{"a.t":"(9√2 - 6)/7","a.ax":["3(3√2 - 2)/7","6/(3√2 + 2)"]},"order":["qt","n","s","f","q","a","pg"]}],
+{"i":125035,"m":39,"set":{"a.t":"(9√2 - 6)/7","a.ax":["3(3√2 - 2)/7"]},"order":["qt","n","s","f","q","a","pg"]}],
 [
 {"i":6877,"m":0,"set":{"a.ax":["Lorenz-Mie scattering"]}},
 {"i":6878,"m":1,"set":{"a.ax":["16 times","x16","2^4"]}},
@@ -228,7 +228,6 @@
 {"i":6922,"m":45}],
 [
 {"i":6924,"m":1},
-{"i":6923,"m":0,"set":{"q":"Approximately how many times greater is the mass-to-charge ratio of a helium-4 ion with charge +1 than that of a hydrogen-1 ion with charge +1?","a.t":"4","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6925,"m":2},
 {"i":6926,"m":3,"set":{"q":"White Asbestos, a naturally occurring crystal also known as chrysotile, is known as a cancer inducing agent, especially when inhaled. This is due to it having which of the following structure?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":6927,"m":4,"set":{"c.W":"Pyridinium Chlorochromate"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

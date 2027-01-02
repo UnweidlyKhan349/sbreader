@@ -1,7 +1,7 @@
 // Every page at phone, tablet and computer sizes, logged out and logged in
 // (against tests/e2e/fake-supabase.js): nothing may be wider than the screen
 // or cut off, and no table may need a sideways scroll. (The check of December
-// 25, 2026; what it found is in the README, Mobile.) The computer's own font
+// 25, 2026; what it found is in docs/REFERENCE.md, Mobile.) The computer's own font
 // decides how wide the text is: CI's, DejaVu Sans, is one of the widest.
 const test = require('node:test');
 const assert = require('node:assert');

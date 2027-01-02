@@ -56,7 +56,8 @@ test('every record has the fields and values the site expects', () => {
     'unknown subject': (q) => !meta.subjects.includes(q.s),
     'unknown question type': (q) => !meta.qtypes.includes(q.qt),
     'round not listed in meta.rounds': (q) => q.r != null && !meta.rounds.includes(q.r),
-    'MC without four choices': (q) => q.f === 'MC' && !(q.c && LETTERS.every((L) => typeof q.c[L] === 'string')),
+    // Three when the packet prints three (no choice is made up: the owner, January 2, 2027).
+    'MC without its choices': (q) => q.f === 'MC' && !(q.c && ['W', 'X', 'Y'].every((L) => q.c[L]) && Object.keys(q.c).every((L) => LETTERS.includes(L) && q.c[L]) && q.c[q.a.l]),
     'MC without a W/X/Y/Z answer letter': (q) => q.f === 'MC' && !LETTERS.includes(q.a.l),
     'source URL is not https': (q) => q.u != null && !/^https:\/\//.test(q.u),
     'source URL already has a fragment': (q) => q.u != null && q.u.includes('#'),
@@ -228,7 +229,7 @@ test('data/bank/index.json maps every question id to its own tournament', () => 
 // Energy, General Science and the like (placed by the Energy rule), or null
 // when no source could be checked. A question filed under a different subject
 // than its source prints must be listed in data/subject-overrides.json as
-// "printed→filed", so a mislabel can't slip in unnoticed (README: Placement).
+// "printed→filed", so a mislabel can't slip in unnoticed (docs/TEXT-CONVENTIONS.md: Placement).
 test('every subject matches what its source prints, or is a listed override', () => {
   const fs = require('fs');
   const path = require('path');
@@ -377,7 +378,7 @@ test('shuffle keeps every question once and leaves the list alone', () => {
 });
 
 test('a copy is left out only with its whole packet, or when one question was read twice', () => {
-  // (the owner's rule, December 31, 2026; README, Inclusion and duplicate policy, 4 and 5)
+  // (the owner's rule, December 31, 2026; docs/POLICIES.md, What is left out of play, 4 and 5)
   const fs = require('fs');
   const path = require('path');
   const dir = path.join(__dirname, '..', 'data');

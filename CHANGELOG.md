@@ -644,3 +644,6 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Short answers: leaving out a dash or an apostrophe counts as right, even with the words run together ("herbigharo objects", "2butene", "fe56", "3 end"). A misspelling is Close.
 - 120 questions are back under the subject their packet prints, such as nuclear reactors under Physics and seawater chemistry under Chemistry.
 - Short answers: math that isn't simplified is Close, such as 1/√2 for √2/2 or √12 for 2√3, unless the packet accepts it.
+- About 330 questions are left out of play: those whose picture is lost, and those that could only be fixed by writing a new question. They are still on the set lists.
+- No answer choice is made up: a question whose packet prints three choices shows three.
+- Short answers: a packet's "do not accept" is followed, so "Curie" alone is wrong where the packet asks for more. The same number or expression in another order is still right.

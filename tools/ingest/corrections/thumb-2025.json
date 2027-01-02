@@ -29,7 +29,7 @@
 {"i":47708,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":6,"q":"(STRICTLY ENFORCE STALLS) Providing your answer from 5 prime to 3 prime, what is the mRNA complement of the sequence 3 prime T A C T 5 prime?","a":true,"a.t":"AUGA","pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":47709,"m":5,"set":{"a.ax":["0.1"]}},
 {"i":47710,"m":-1,"set":{"s":"ess","f":"MC","qt":"bonus","n":8,"q":"Malachite primarily derives its green color from which of the following elements?","c":true,"c.W":"Iron","c.X":"Copper","c.Y":"Lead","c.Z":"Magnesium","a":true,"a.t":"Copper","a.l":"X","pg":2},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":47711,"m":7,"set":{"a.ax":["v/sqrt(2)","v/√2"]}},
+{"i":47711,"m":7},
 {"i":47712,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":10,"q":"What is the pH of a 0.01 molar solution of nitric acid, assuming that nitric acid is a monoprotic acid that fully dissociates in water?","a":true,"a.t":"2","pg":2},"order":["s","f","qt","n","q","a","pg"]},
 {"i":47713,"m":9},
 {"i":47714,"m":-1,"set":{"s":"math","f":"SA","qt":"bonus","n":12,"q":"What is the 10th derivative of cos 2x?","a":true,"a.t":"-1024cos(2x)","a.ac":["-2^10 cos(2x)"],"pg":2},"order":["s","f","qt","n","q","a","pg"]},

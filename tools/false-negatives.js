@@ -3,7 +3,7 @@
    the ones the grader doesn't take (the owner, December 23, 2026: scan for
    false negatives too). The other half of tools/false-positives.js. A hit is
    either a right answer refused (fix the grader, or the question's accepts)
-   or one the README says is Close or wrong on purpose; read each.
+   or one docs/GRADING.md says is Close or wrong on purpose; read each.
 
      node tools/false-negatives.js [<check>[,<check>…]] [--shard i/n]
                                    [--only slug,…] [--ids 1,2,…] [--out file]
