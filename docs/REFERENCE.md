@@ -116,6 +116,11 @@ Optional accounts, like QB Reader's (see [Accounts](#accounts) for setting them 
   - The Stats tables fit a phone: smaller text and cells, and the subject, format, difficulty or set may wrap. A table still too wide (a set name with a long word on a 320 px phone) scrolls sideways, with a shadow at the edge that has more.
   - "Earth & Space" stays on one line: in the Play and room sidebars the subject boxes use slightly smaller text where they're narrow, and the Database puts its subjects two to a row under 360 px.
   - The 404 page, the offline page and the Multiplayer lobby use the same width as the other pages, so their content lines up with the navbar.
+- Checked again on January 2, 2027, this time for what the earlier layout fixes had broken elsewhere: every page, in and out of a game, logged in and out, at 31 sizes. What it changed:
+  - Long words break anywhere only in a table's names. The December 25 fix had put it on every cell, and a phone split a row's number ("10") onto two lines on the set pages and the frequency lists.
+  - Play's score and the question's source each have their own line up to 767 px (it was 575): between the two, the source was a strip of three or four short lines.
+  - The Set List says "HS" and "MS" up to 767 px, as its "Diff." heading does (it said "Middle School" under it, and every row took two lines or more).
+  - On a phone the Database's Rounds slider uses the whole line; its label was padded so that it started level with the Years slider.
 - Checked again on December 25, 2026, at 20 sizes from 320 x 568 to 2560 x 1440 (phones held sideways included), logged out and logged in, in the middle of games, and with every question in the bank drawn on a 320 px screen. `tests/e2e/layout.e2e.js` now repeats most of it at twelve sizes. What it changed:
   - A word too long for its line breaks onto the next one, anywhere on the site. Until then one long word typed as an answer or a chat message in Multiplayer made everyone's page scroll sideways, with the Buzz button off a phone's screen, and 125 questions (long chemical names, a long round name in their title) ran past the edge of a 320 px phone.
   - No table scrolls sideways at these sizes: the Set List (576 to 600 px wide), the Stats tables with three-digit counts (320 px), and five sets' pages whose packets have long names, which wrap now.

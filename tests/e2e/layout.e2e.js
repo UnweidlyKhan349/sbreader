@@ -24,6 +24,11 @@ const problems = (page) => page.evaluate(() => {
   document.querySelectorAll('.table-responsive').forEach((t) => { if (t.clientWidth && t.scrollWidth > t.clientWidth) out.push(`a table is ${t.scrollWidth - t.clientWidth} px too wide`); });
   document.querySelectorAll('.btn-subject, #subjectChips .chip').forEach((b) => { if (b.clientHeight > 45) out.push(`"${b.textContent.trim()}" is on two lines`); });
   document.querySelectorAll('.q-card').forEach((c) => { if (c.scrollWidth > c.clientWidth) out.push(`the card of question ${c.dataset.qid} is ${c.scrollWidth - c.clientWidth} px too narrow`); });
+  // A number in a table split over two lines, and the question's source
+  // squeezed beside the score (both January 2, 2027).
+  document.querySelectorAll('td, th[scope=row]').forEach((c) => { if (/^\d+$/.test(c.textContent.trim()) && c.getClientRects().length) { const r = document.createRange(); r.selectNodeContents(c); if (new Set([...r.getClientRects()].map((x) => Math.round(x.top))).size > 1) out.push(`the number ${c.textContent.trim()} is on two lines`); } });
+  const source = document.getElementById('questionMetadata');
+  if (source && source.clientWidth && source.clientWidth < 200) out.push(`the question's source has only ${source.clientWidth} px`);
   return [...new Set(out)];
 });
 async function checkSizes(page, name) {
@@ -73,7 +78,7 @@ test('logged in, the account, stats, graphs and starred pages fit every screen s
         points: [4, -4, 4, 0][i % 4], celerity: [0.8, 0.5, 0.2, null][i % 4], subject: S[i % 6], qtype: i % 3 ? 'tossup' : 'bonus', format: i % 2 ? 'SA' : 'MC', tournament: T[i % 2], mode: i % 2 ? 'solo' : 'mp', created_at: new Date(2026, 10, 1 + (i % 28), 12).toISOString() });
     }
     // Questions with very long words among them.
-    localStorage.setItem('sb_bookmarks_v1', JSON.stringify([69755, 23457, 99092, 12449, 102064, 115392]));
+    localStorage.setItem('sb_bookmarks_v1', JSON.stringify([69755, 23457, 99092, 12449, 115570, 115392]));
   });
   await ctx.addInitScript(fs.readFileSync(path.join(__dirname, 'fake-supabase.js'), 'utf8').replace("username: 'Tester'", `username: '${'W'.repeat(60)}'`));
   await ctx.route(/supabase-js@/, (r) => r.fulfill({ contentType: 'text/javascript', body: '' }));

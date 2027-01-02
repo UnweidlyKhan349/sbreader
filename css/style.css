@@ -284,9 +284,6 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 #tournamentFilterCell { min-height: 2.375rem; }
 @media (min-width: 992px) { #tournamentFilterCell { width: 19rem; } }
 @media (min-width: 1200px) { #tournamentFilterCell { width: 23rem; } }
-/* On a phone, where the sliders sit one above the other, both labels are as
-   wide as the longer one, so the tracks line up. */
-@media (max-width: 575.98px) { #tournamentFilterCell ~ * #roundRangeLabel { min-width: 8.77rem; } }
 /* On a phone the result count takes two lines beside "Clear all filters", and
    has room for both from the start, so the results don't move down when
    "Loading…" becomes the count. */
@@ -393,10 +390,12 @@ input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; bo
 /* A word too long for its line breaks instead of widening the page (December
    25, 2026: one long word typed as an answer in Multiplayer made everyone's
    page scroll sideways on a phone, and took the Buzz button off the screen).
-   In a card's rows, an answer line and a set's packet names "anywhere" also
-   lets the box itself get narrower than the word. */
+   In a card's rows, an answer line and a table's names "anywhere" also
+   lets the box itself get narrower than the word. Only the names: until
+   January 2, 2027 it was every cell, and a phone split a row's number, "10",
+   onto two lines. */
 body { overflow-wrap: break-word; }
-.q-card-title, .q-card .a-text, .q-card .q-text, .q-card .choices, .ans-line, .room-history li, #questionLog > li, #setPage td, #frequency-list td { overflow-wrap: anywhere; }
+.q-card-title, .q-card .a-text, .q-card .q-text, .q-card .choices, .ans-line, .room-history li, #questionLog > li, #setPage td:nth-child(2), #frequency-list td:nth-child(2) { overflow-wrap: anywhere; }
 
 /* ---------------- Question cards (SBData.questionCard) ---------------- */
 .q-card .card-header { padding-top: .35rem; padding-bottom: .35rem; }
@@ -773,10 +772,15 @@ html.mp-direct #lobbyScreen { display: none !important; }
 @media (max-width: 575.98px) { .chart-box { height: 220px; } }
 
 /* Phones: Play's statline and the question's source each on a line of
-   their own, rather than both squeezed into half the width. */
-@media (max-width: 575.98px) {
+   their own, rather than both squeezed into half the width.
+   (Play's up to 768 px since January 2, 2027: between 576 and 767 the score,
+   which keeps to one line, left the source a strip of three or four short
+   lines beside it.) */
+@media (max-width: 767.98px) {
   .statline-row { flex-direction: column; }
   .statline-row #questionMetadata { padding-left: 0 !important; text-align: left !important; }
+}
+@media (max-width: 575.98px) {
   #mpQuestionMetadata { margin-left: 0 !important; text-align: left !important; }
   .statline-row #statline { white-space: normal; }
   /* Always two lines, the counts and then the points and celerity: one line
@@ -799,6 +803,9 @@ html.mp-direct #lobbyScreen { display: none !important; }
 @media (min-width: 576px) and (max-width: 599.98px) { .set-list-table > :not(caption) > * > * { padding-inline: .125rem; } }
 @media (max-width: 399.98px) { .set-list-table > :not(caption) > * > * { padding-inline: .15rem; } }
 @media (max-width: 359.98px) { .set-list-table { font-size: .8125rem; } }
+/* A set's own packets, on the narrowest phones: less padding, so the names
+   have room (January 2, 2027). */
+@media (max-width: 374.98px) { #setPage .table > :not(caption) > * > * { padding-inline: .25rem; } }
 
 /* ---------------- Night: readable text colours ----------------
    Bootstrap keeps its light-theme blue and grey for these in Night, which on

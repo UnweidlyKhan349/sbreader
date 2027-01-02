@@ -63,6 +63,7 @@ function copySite() {
   const change = (file, fn) => { const p = path.join(dir, file); fs.writeFileSync(p, fn(fs.readFileSync(p, 'utf8'))); };
   const pages = [...fs.readdirSync(dir), ...fs.readdirSync(path.join(dir, 'frequency-list')).map((f) => 'frequency-list/' + f)].filter((f) => f.endsWith('.html'));
   for (const f of pages) {
+    if (f === 'solo.html') continue; // Play's old address: it only goes on to play, and has no tag
     // Google Analytics out, the recorder in its place: the whole tag, from its
     // comment to the end of the script (tests/page-heads.test.js keeps it alike on every page)
     change(f, (s) => {

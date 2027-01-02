@@ -1842,9 +1842,9 @@
       const [y, m] = t.date.split('-').map(Number);
       date = m ? new Date(y, m - 1, 1).toLocaleDateString(locale, { year: 'numeric', month: 'short' }) : String(y);
     }
-    // (on a phone, "HS" or "MS")
+    // (on a phone or a small tablet, "HS" or "MS")
     const lv = SET_LEVELS[t.level];
-    const level = lv ? `<span class="d-none d-sm-inline">${lv[0]}</span><span class="d-sm-none">${lv[1]}</span>` : escapeHtml(t.level || '');
+    const level = lv ? `<span class="d-none d-md-inline">${lv[0]}</span><span class="d-md-none">${lv[1]}</span>` : escapeHtml(t.level || '');
     // every question the packets have, played or not (meta.json `all`)
     const all = t.all || t;
     const counts = [all.packets, all.tossups, all.bonuses].map((n) => (n == null ? '-' : n.toLocaleString(locale)));

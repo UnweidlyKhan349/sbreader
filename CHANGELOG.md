@@ -653,3 +653,5 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Eight tournament questions with long answers are played again.
 - In the history under the question, the link to the packet says "Source" instead of "Source packet".
 - On a phone, a long packet name above the question fills the line before going on to the next, instead of breaking halfway.
+- Phones and small tablets: row numbers in tables no longer split onto two lines, the packet name isn't squeezed beside the score, the Set List's rows are shorter, and the Database's Rounds slider uses the whole line.
+- The Database's introduction is shorter.
