@@ -20,7 +20,7 @@ const PEER_PORT = 9000;
 const REPORT_PORT = 9001;
 const REPORT = process.env.SB_REPORT ? `
 addEventListener('load', function () {
-  var id = function (i) { return document.getElementById(i); }, play = /solo/.test(location.pathname), search = /database/.test(location.pathname);
+  var id = function (i) { return document.getElementById(i); }, play = /play/.test(location.pathname), search = /database/.test(location.pathname);
   setTimeout(function () { try { if (play) id('nextBtn').click(); if (search) { id('searchBox').value = 'krebs cycle'; id('searchBtn').click(); } } catch (e) { __errors.push('click: ' + e.message); } }, 6000);
   setTimeout(function tell(late) {
     // (a slow phone gets 40 seconds to load every question)

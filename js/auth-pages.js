@@ -75,7 +75,7 @@
       }
     }
     busy(false);
-    if (text) window.alert(text);
+    if (text) SBSite.alert(text);
   });
 
   if (!SBAccount.enabled) {

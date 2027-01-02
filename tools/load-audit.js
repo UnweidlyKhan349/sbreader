@@ -2,7 +2,7 @@
 /* Measures how long each page takes to load on a first visit, the way
    docs/audit/load-time-2026-11.md was measured.
 
-     node tools/load-audit.js [siteDir] [--profile mobile|desktop] [--runs N] [--pages "solo,database"] [--json out.json]
+     node tools/load-audit.js [siteDir] [--profile mobile|desktop] [--runs N] [--pages "play,database"] [--json out.json]
 
    It serves siteDir (the repository by default; to include the built set
    and packet pages, run node tools/build-pages.js on a copy first) as
@@ -27,12 +27,12 @@ const path = require('path');
 const zlib = require('zlib');
 const crypto = require('crypto');
 
-const PAGES = ['', 'solo', 'multiplayer', 'database', 'set-list', 'sets/lost-3-hs/', 'sets/lost-3-ms/10',
+const PAGES = ['', 'play', 'multiplayer', 'database', 'set-list', 'sets/lost-3-hs/', 'sets/lost-3-ms/10',
   'frequency-list', 'frequency-list/biology', 'about', 'tips', 'login', 'signup', 'forgot-password', 'account',
   'stats', 'graphs', 'stars', 'edit-profile', 'edit-password', 'offline', 'no-such-page'];
 // When each page can be used, as a test run in the page (by its path).
 const USABLE = {
-  solo: () => !document.getElementById('nextBtn').disabled,
+  play: () => !document.getElementById('nextBtn').disabled,
   database: () => /Showing \d/.test(document.getElementById('resultCount').textContent),
   'frequency-list/biology': () => !!document.querySelector('#frequency-list tr'),
 };
@@ -48,7 +48,7 @@ function arg(name, fallback) {
   return i > 0 ? process.argv[i + 1] : fallback;
 }
 
-// GitHub Pages' behaviour, near enough: /solo serves solo.html, folders
+// GitHub Pages' behaviour, near enough: /play serves play.html, folders
 // their index.html, anything else 404.html; text is gzipped.
 function server(root) {
   const zipped = new Map();

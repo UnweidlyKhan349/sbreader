@@ -15,7 +15,7 @@ The owner's rule (December 16, 2026): **consult the documentation before every c
 
 ## Layout
 
-- Pages are top-level `*.html`; links have no `.html` (`solo`, `database?tournament=…`), as GitHub Pages serves them.
+- Pages are top-level `*.html`; links have no `.html` (`play`, `database?tournament=…`), as GitHub Pages serves them.
 - `js/data.js` (`SBData`): loading the bank, question cards, filtering, search, packet order. Shared by every page.
 - `js/answer-check.js` (`SBAnswer`): the grader. `js/mp-rules.js`: multiplayer message validation. Both run under Node for the tests.
 - `js/solo.js` (Play), `js/multiplayer.js` (+ `peer.js`, `rooms.js`), `js/database.js` (Database search), `js/play-common.js` (shared by Play and Multiplayer).

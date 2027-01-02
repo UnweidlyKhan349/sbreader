@@ -6,14 +6,14 @@
 
 Free practice for the **National Science Bowl** and other Science Bowl tournaments, for high school and middle school teams. **[Open SB Reader →](https://sbreader.org/)**
 
-**Current question bank: 113,035 questions from 118 sets** (61,108 tossups / 51,927 bonuses; 69,258 short answer / 43,777 multiple choice), including **632 visual questions** whose figures (638 images) are shown with the question. Every question links to where it's published, and 66,683 of those links open the packet at the question's page or line.
+**Current question bank: 113,043 questions from 118 sets** (61,113 tossups / 51,930 bonuses; 69,266 short answer / 43,777 multiple choice), including **633 visual questions** whose figures (639 images) are shown with the question. Every question links to where it's published, and 66,690 of those links open the packet at the question's page or line.
 
 | Subject | Questions |
 |---|---|
-| Biology | 24,409 |
-| Earth & Space | 23,437 |
-| Physics | 21,451 |
-| Math | 18,145 |
+| Biology | 24,412 |
+| Earth & Space | 23,438 |
+| Physics | 21,454 |
+| Math | 18,146 |
 | Chemistry | 21,088 |
 | Energy | 4,505 |
 

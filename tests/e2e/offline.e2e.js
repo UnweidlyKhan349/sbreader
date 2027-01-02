@@ -58,7 +58,7 @@ async function visitAndSave(ctx, bankShare) {
   const saved = (share) => page.evaluate(async ([want, tournaments]) => {
     const c = await caches.open('sbreader-v1');
     const keys = new Set((await c.keys()).map((r) => r.url));
-    const pages = ['', 'solo', 'database', 'multiplayer', 'offline'].map((p) => location.origin + '/' + p);
+    const pages = ['', 'play', 'database', 'multiplayer', 'offline'].map((p) => location.origin + '/' + p);
     const bank = tournaments.map((t) => new URL('data/bank/' + t.slug + '.json' + (t.v ? '?v=' + t.v : ''), location.href).href);
     return pages.every((p) => keys.has(p)) && bank.filter((u) => keys.has(u)).length >= Math.floor(bank.length * want);
   }, [share, meta.tournaments]);
@@ -107,7 +107,7 @@ test('after one visit, the whole site works offline', async () => {
   }
 
   // Play: the whole bank, a question read, buzzed and graded.
-  await page.goto(base + 'solo', { waitUntil: 'load' });
+  await page.goto(base + 'play', { waitUntil: 'load' });
   await allCounted(page);
   assert.doesNotMatch(await page.locator('#matchCount').innerText(), /saved/);
   await page.locator('#nextBtn').click();
@@ -148,7 +148,7 @@ test('offline with part of the bank saved, Play plays what is saved and says wha
   const ctx = await workerContext();
   const page = await visitAndSave(ctx, 1 / 3);
   await cutNetwork(ctx);
-  await page.goto(base + 'solo', { waitUntil: 'load' });
+  await page.goto(base + 'play', { waitUntil: 'load' });
   await allCounted(page);
   assert.match(await page.locator('#matchCount').innerText(), /\d+ tournaments aren't saved on this device/);
   await page.locator('#nextBtn').click();

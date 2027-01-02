@@ -39,9 +39,9 @@
 const CACHE = 'sbreader-v1';
 
 // The pages saved for offline use, relative to the worker's folder, as the
-// site links them (GitHub Pages serves "solo" from solo.html).
+// site links them (GitHub Pages serves "play" from play.html).
 // tests/sw.test.js checks this against the pages in the repository.
-const PAGES = ['./', 'solo', 'multiplayer', 'database', 'set-list', 'set', 'packet', 'frequency-list/',
+const PAGES = ['./', 'play', 'solo', 'multiplayer', 'database', 'set-list', 'set', 'packet', 'frequency-list/',
   'frequency-list/biology', 'frequency-list/chemistry', 'frequency-list/earth-and-space', 'frequency-list/energy',
   'frequency-list/math', 'frequency-list/physics',
   'stars', 'stats', 'graphs', 'tips', 'about', 'account', 'login', 'signup', 'forgot-password',
@@ -116,7 +116,7 @@ async function cacheFirst(event, request, url) {
 // A page is kept under its address without the query (database?answer=x
 // and database are the same page), so one copy serves them all.
 function pageKey(url) { return url.origin + url.pathname; }
-// Where else the same page may be kept: solo.html is saved as solo,
+// Where else the same page may be kept: play.html is saved as play,
 // index.html as the folder, and a folder asked for without its slash
 // (frequency-list, which GitHub Pages sends on to frequency-list/) as the
 // folder.

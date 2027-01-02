@@ -272,7 +272,7 @@
 {"i":52513,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52514,"m":-1,"set":{"s":"ess","f":"SA","qt":"bonus","n":14,"q":"A wave in the open ocean has a wavelength of 40 meters. In meters, what is the approximate depth of the wave base in this region, to the nearest ten?","a":true,"a.t":"20","pg":7},"order":["s","f","qt","n","q","a","pg"]},
 {"i":52515,"m":20},
-{"i":52516,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":15,"q":"Which mathematical theorem states that legendre (p/q) (said as \"legendre p on q\") times legendre (q/p)=(-1)^(((p-1)/2)((q-1)/2)) where p and q are distinct odd primes?","c":true,"c.W":"Quadratic reciprocity","c.X":"Wilson’s theorem","c.Y":"Primitive root theorem","c.Z":"Legendre’s formula","a":true,"a.t":"Quadratic reciprocity","a.l":"W","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
+{"i":52516,"m":-1,"set":{"s":"math","f":"MC","qt":"bonus","n":15,"q":"Which mathematical theorem states that legendre (p/q) times legendre (q/p)=(-1)^(((p-1)/2)((q-1)/2)) where p and q are distinct odd primes?","c":true,"c.W":"Quadratic reciprocity","c.X":"Wilson’s theorem","c.Y":"Primitive root theorem","c.Z":"Legendre’s formula","a":true,"a.t":"Quadratic reciprocity","a.l":"W","pg":8},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":52517,"m":21,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":52518,"m":22},
 {"i":52519,"m":23,"set":{"a.ax":["ln2/ln4"]}},

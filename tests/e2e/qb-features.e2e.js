@@ -283,7 +283,7 @@ test('Database cards: the title (with round and question) links the source; Stat
 
 test('Play: answers are always typed (no Type to answer switch); an overridden answer is counted for the question\'s stats as it finally stood', async () => {
   const { ctx, plays } = await statsContext({ heard: 0 });
-  const page = await openPage(ctx, server.url + 'solo');
+  const page = await openPage(ctx, server.url + 'play');
   await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
   assert.strictEqual(await page.locator('#toggleTypeToAnswer').count(), 0, 'Type to answer is gone');
   await page.locator('#nextBtn').click();
@@ -315,7 +315,7 @@ test('Play: answers are always typed (no Type to answer switch); an overridden a
 
 test('Play and Multiplayer have no year slider (the Database keeps its own)', async () => {
   const ctx = await newContext(browser);
-  const page = await openPage(ctx, server.url + 'solo');
+  const page = await openPage(ctx, server.url + 'play');
   await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
   assert.strictEqual(await page.locator('#yearSlider, #yearRangeLabel').count(), 0);
   const r = 'e2e' + Math.random().toString(36).slice(2, 8);
@@ -602,7 +602,7 @@ test('Night: a subject that is on has white text, and one that is off is red', a
   const ctx = await newContext(browser);
   await ctx.addInitScript(() => localStorage.setItem('sb_theme', 'dark'));
   const color = (page, sel) => page.locator(sel).first().evaluate((el) => getComputedStyle(el).color);
-  const play = await openPage(ctx, server.url + 'solo');
+  const play = await openPage(ctx, server.url + 'play');
   await play.click('#subjectButtons .btn-subject[data-subject="bio"]');
   await play.mouse.move(2, 2);
   await play.waitForTimeout(400);

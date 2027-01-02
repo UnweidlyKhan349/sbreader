@@ -478,7 +478,7 @@
     markTheme(storedTheme());
 
     // Highlight the link for the current page (and its dropdown parent).
-    // Pages are linked without ".html" ("solo", "./" for the home page);
+    // Pages are linked without ".html" ("play", "./" for the home page);
     // either form of the address counts.
     // A folder's address ("frequency-list/") counts as the folder's name, not
     // the home page: until December 13, 2026 it read as the home page, so

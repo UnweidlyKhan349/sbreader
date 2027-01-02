@@ -4,7 +4,7 @@ const test = require('node:test');
 const assert = require('node:assert');
 const { chromium, startServer, newContext, openPage } = require('./helpers');
 
-const PAGES = ['', 'about', 'tips', 'solo', 'multiplayer', 'database', 'database?answer=mitochondria', 'set-list', 'sets/lost-3-hs/', 'sets/lost-3-ms/10', 'frequency-list', 'frequency-list/biology', 'login', 'signup', 'forgot-password', 'account', 'stats', 'graphs', 'stars', 'edit-profile', 'edit-password', 'offline'];
+const PAGES = ['', 'about', 'tips', 'play', 'multiplayer', 'database', 'database?answer=mitochondria', 'set-list', 'sets/lost-3-hs/', 'sets/lost-3-ms/10', 'frequency-list', 'frequency-list/biology', 'login', 'signup', 'forgot-password', 'account', 'stats', 'graphs', 'stars', 'edit-profile', 'edit-password', 'offline'];
 
 let server; let browser;
 test.before(async () => { server = await startServer(); browser = await chromium.launch(); });
@@ -131,7 +131,7 @@ test('phone layouts: the Set List fits, the frequency list heading and Play stat
   await page.goto(server.url + 'multiplayer', { waitUntil: 'networkidle' });
   const label = await page.evaluate(() => { const l = document.querySelector('label[for="emptyRoomCheckbox"]'); return l.getBoundingClientRect().height / parseFloat(getComputedStyle(l).lineHeight); });
   assert.ok(label < 1.5, 'Show empty rooms is on one line');
-  await page.goto(server.url + 'solo', { waitUntil: 'networkidle' });
+  await page.goto(server.url + 'play', { waitUntil: 'networkidle' });
   await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
   await page.locator('#nextBtn').click();
   await page.waitForFunction(() => document.getElementById('questionInfo').textContent.trim());
@@ -230,7 +230,7 @@ test('the navbar lights up only the current page: nothing on the home page, Freq
   assert.deepStrictEqual(await active(), []);
   await page.goto(server.url + 'frequency-list/biology', { waitUntil: 'load' });
   assert.deepStrictEqual(await active(), ['Database', 'Frequency List']);
-  await page.goto(server.url + 'solo', { waitUntil: 'load' });
+  await page.goto(server.url + 'play', { waitUntil: 'load' });
   assert.deepStrictEqual(await active(), ['Play']);
   await ctx.close();
 });
@@ -305,7 +305,7 @@ test('on a phone, one tap works on what is under the open Database menu', async 
 test("on a phone, Play's statline keeps its height whatever the numbers", async () => {
   for (const width of [320, 390, 430]) {
     const ctx = await newContext(browser, { viewport: { width, height: 780 } });
-    const page = await openPage(ctx, server.url + 'solo');
+    const page = await openPage(ctx, server.url + 'play');
     const heights = await page.evaluate(() => {
       const el = document.getElementById('statline');
       return ['0/0 with 0 questions seen |(0 pts, celerity: 0.000)', '0/1 with 1 question seen |(-4 pts, celerity: 0.000)', '123/45 with 200 questions seen |(-120 pts, celerity: 0.512)'].map((t) => {

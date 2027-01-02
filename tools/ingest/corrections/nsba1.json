@@ -148,7 +148,7 @@
 {"i":21353,"m":8,"set":{"a.t":"3 ONLY"}},
 {"i":21354,"m":9,"set":{"s":"chem","a.t":"TEMPO"},"del":["a.ac"],"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":21355,"m":10,"set":{"q":"Researchers make circuit stuff. Answer the following 2 questions regarding the image shown: 1) What logic gate is shown circled and labeled A? 2) What binary input for 1 and 2 would result in the output 0 from both Q and Q’.","a.t":"1) NOR GATE; 2) 1 AND 1","a.ax":["1) NOR; 2) 1,1","1) NOR gate; 2) both 1"],"im":[{"f":"nsba1/21355.webp","w":1160,"h":727}]},"order":["s","f","qt","n","q","a","im","pg"]},
-{"i":21357,"m":12,"set":{"a.t":"2 ONLY (Note: magnetization is proportional to applied H field)"}},
+{"i":21357,"m":12,"set":{"a.t":"2 ONLY"}},
 {"i":21359,"m":15},
 {"i":21360,"m":16,"set":{"a.t":"North Atlantic drift"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":21361,"m":17,"set":{"q":"The image shows the M-sigma relation, an empirical correlation between the value of sigma for a galactic bulge and the mass of the supermassive black hole at its center. Answer the following two questions about the image: 1) What quantity is represented by sigma, which is usually calculated after repeatedly measuring Doppler shifts for different objects in the galactic bulge? 2) What similar empirical law exists between the value of sigma and the mass of an elliptical galaxy?","a.t":"1) Velocity dispersion; 2) Faber-Jackson law","a.ax":["1) stellar velocity dispersion; 2) Faber-Jackson relation"],"a.rj":["Velocity"],"im":[{"f":"nsba1/21361.webp","w":1266,"h":1215}]},"order":["s","f","qt","n","q","a","im","pg"],"sub":{"a":["t","ax","rj"]}},

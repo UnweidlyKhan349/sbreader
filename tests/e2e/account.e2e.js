@@ -384,10 +384,10 @@ test('signing up with an email that already has an account says so; a reset says
   await ctx.route(/supabase-js@[^/]+\/dist\/umd\/supabase\.js/, (r) => r.fulfill({ contentType: 'text/javascript', body: '' }));
   await ctx.route(/supabase\.co/, (r) => r.abort());
   const page = await ctx.newPage();
-  // Each is said in a browser alert, as on QB Reader.
-  const said = [];
-  page.on('dialog', (d) => { said.push([d.type(), d.message()]); d.accept(); });
-  const heard = async (re) => { for (let i = 0; i < 50 && !said.length; i++) await page.waitForTimeout(100); const [kind, text] = said.shift() || []; assert.strictEqual(kind, 'alert'); assert.match(text, re); };
+  // Each is said in a message on the page (a browser alert, as on QB Reader, until January 2, 2027).
+  const native = [];
+  page.on('dialog', (d) => { native.push(d.message()); d.accept(); });
+  const heard = async (re) => { await page.waitForSelector('#alert-modal.show'); assert.match(await page.textContent('#alert-modal-text'), re); await page.click('#alert-modal-close'); await page.waitForSelector('#alert-modal', { state: 'hidden' }); };
   await page.goto(server.url + 'login', { waitUntil: 'load' });
   await page.fill('#loginEmail', 'someone@example.com');
   await page.fill('#loginPassword', 'wrong');
@@ -410,6 +410,7 @@ test('signing up with an email that already has an account says so; a reset says
   await page.fill('#forgotEmail', 'someone@example.com');
   await page.click('#forgotForm button[type=submit]');
   await heard(/A link to reset your password has been sent to someone@example\.com/);
+  assert.deepStrictEqual(native, []);
   await ctx.close();
 });
 

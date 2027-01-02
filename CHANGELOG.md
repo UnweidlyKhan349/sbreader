@@ -647,3 +647,9 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - About 330 questions are left out of play: those whose picture is lost, and those that could only be fixed by writing a new question. They are still on the set lists.
 - No answer choice is made up: a question whose packet prints three choices shows three.
 - Short answers: a packet's "do not accept" is followed, so "Curie" alone is wrong where the packet asks for more. The same number or expression in another order is still right.
+- Play has moved from sbreader.org/solo to sbreader.org/play. Old links still work.
+- Messages in Play and on the log-in pages are shown in a pop-up on the page, as in Multiplayer, instead of a browser alert.
+- Multiplayer says "No questions found" when no question matches the room's settings, as Play does.
+- Eight tournament questions with long answers are played again.
+- In the history under the question, the link to the packet says "Source" instead of "Source packet".
+- On a phone, a long packet name above the question fills the line before going on to the next, instead of breaking halfway.

@@ -6,8 +6,9 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
-// (Not Google's verification file, which isn't a page people browse.)
-const pages = fs.readdirSync(ROOT).filter((f) => f.endsWith('.html') && !/^google[0-9a-f]+\.html$/.test(f))
+// (Not Google's verification file, which isn't a page people browse, nor
+// solo.html, which only sends Play's old address on to /play.)
+const pages = fs.readdirSync(ROOT).filter((f) => f.endsWith('.html') && !/^google[0-9a-f]+\.html$/.test(f) && f !== 'solo.html')
   // The frequency lists live in a folder of their own (frequency-list/biology, …).
   .concat(fs.readdirSync(path.join(ROOT, 'frequency-list')).filter((f) => f.endsWith('.html')).map((f) => 'frequency-list/' + f));
 const head = (f) => { const s = fs.readFileSync(path.join(ROOT, f), 'utf8'); return s.slice(0, s.indexOf('</head>')); };

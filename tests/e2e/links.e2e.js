@@ -11,7 +11,7 @@ const path = require('path');
 const { chromium, startServer, newContext } = require('./helpers');
 const { buildSite } = require('../../tools/site-links.js');
 
-const PAGES = ['', 'about', 'tips', 'solo', 'multiplayer', 'set-list', 'frequency-list', 'frequency-list/biology', 'login', 'signup', 'forgot-password', 'account', 'stats', 'graphs', 'stars', 'offline', 'no-such-page', 'sets/lost-3-ms/10', 'sets/mira-loma-question-database/1', 'sets/nsb-regs/3', 'database?answer=mitochondria', 'database?tournament=icsbt-2'];
+const PAGES = ['', 'about', 'tips', 'play', 'multiplayer', 'set-list', 'frequency-list', 'frequency-list/biology', 'login', 'signup', 'forgot-password', 'account', 'stats', 'graphs', 'stars', 'offline', 'no-such-page', 'sets/lost-3-ms/10', 'sets/mira-loma-question-database/1', 'sets/nsb-regs/3', 'database?answer=mitochondria', 'database?tournament=icsbt-2'];
 let dir; let server; let browser; let known; let slugs;
 test.before(async () => {
   dir = buildSite();

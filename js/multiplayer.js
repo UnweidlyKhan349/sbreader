@@ -983,7 +983,8 @@
     document.getElementById('mpQuestionPanel').classList.toggle('mp-lobby-compact', game.phase === 'lobby');
     const info = document.getElementById('mpQuestionInfo');
     if (game.question && game.phase === 'reveal' && game.lastRevealData) SBPlay.linkQuestionInfo(info, game.question, game.lastRevealData.sourceUrl || null, labelOpts());
-    else info.textContent = game.question && game.phase !== 'lobby' ? SBPlay.questionInfoLabel(game.question, labelOpts()) : '';
+    else if (game.question && game.phase !== 'lobby') SBPlay.linkQuestionInfo(info, game.question, null, labelOpts());
+    else info.textContent = '';
     document.getElementById('mpTimer').classList.toggle('d-none', !roomSetting('timer', true));
 
     revealBox.style.display = 'none';
@@ -1936,6 +1937,7 @@
     hostEvent(connId, 'cleared their stats');
   }
 
+  function nothingMatches() { return !activeFilterState || !queueFor(activeFilterState).length; }
   function hostNextQuestion() {
     // The bank is still arriving: the game starts on the tournaments already
     // in (the newest come first), and the questions still to come are made
@@ -1987,10 +1989,11 @@
       // set (or the room's questions) again from the top.
       hostGame.phase = 'lobby';
       hostGame.index = -1;
+      // Nothing matched the room's settings at all: it says so, as Play does.
+      const mode = nothingMatches() ? 'none' : roomSetting('mode', 'random');
       hostGame.queue = [];
       hostGame.queueStale = true;
       hostGame.currentFull = null;
-      const mode = roomSetting('mode', 'random');
       host.broadcast({ type: 'endOfQuestions', mode });
       applyEndOfQuestionsLocal(mode);
       return;
@@ -2673,7 +2676,7 @@
     stopClientTickLoop();
     Object.assign(game, { phase: 'lobby', question: null, index: -1, buzzedPlayerId: null, lockedOut: new Set(), lastGrade: null, attempts: [], overrideLocked: false, lastRevealData: null, paused: false, lastTick: null, asked: [] });
     fullRenderFromState();
-    const text = mode === 'set' ? 'You have reached the end of the set' : 'You have reached the end of the questions that match the room\'s settings';
+    const text = mode === 'none' ? 'No questions found' : mode === 'set' ? 'You have reached the end of the set' : 'You have reached the end of the questions that match the room\'s settings';
     // On the page, not window.alert: a browser alert freezes the tab, and
     // when that tab runs the game every timer and message in the room stops
     // with it until OK is clicked.
@@ -3730,7 +3733,7 @@
       return;
     }
     if (msg.type === 'endOfQuestions') {
-      applyEndOfQuestionsLocal(msg.mode === 'set' ? 'set' : 'random');
+      applyEndOfQuestionsLocal(msg.mode);
       return;
     }
     if (msg.type === 'settingsState') {

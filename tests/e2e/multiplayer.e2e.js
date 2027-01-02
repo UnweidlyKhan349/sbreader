@@ -231,6 +231,29 @@ test('reaching the end of the questions says so in a dialog on the page, not a b
   await ctx.close();
 });
 
+test('with no question matching the room\'s settings, everyone is told "No questions found", as in Play', async () => {
+  const ctx = await newContext(browser);
+  const r = room();
+  const a = await joinRoom(ctx, server.url, r);
+  const g = await joinRoom(ctx, server.url, r);
+  // A tournament with no round numbers, and only some of the rounds.
+  await a.evaluate(() => {
+    const t = SBData.meta.tournaments.find((x) => SBData.questions.every((q) => q.tSlug !== x.slug || q.round == null));
+    const s = document.getElementById('mpSettingsTournamentSelect'); s.setMultiValues([t.slug]); s.dispatchEvent(new Event('change', { bubbles: true }));
+    const el = document.getElementById('mpSettingsRoundMax'); el.value = 2; el.dispatchEvent(new Event('input', { bubbles: true })); el.dispatchEvent(new Event('change', { bubbles: true }));
+  });
+  await a.waitForTimeout(800);
+  await a.locator('body').click({ position: { x: 5, y: 300 } });
+  await a.keyboard.press('s');
+  await a.keyboard.press('n');
+  for (const p of [a, g]) {
+    await p.waitForSelector('#alert-modal.show');
+    assert.strictEqual(await p.textContent('#alert-modal-text'), 'No questions found');
+  }
+  assert.deepStrictEqual([...a.errors, ...g.errors], []);
+  await ctx.close();
+});
+
 test('a round change reaches the room as the slider moves, on one line that follows it; another player\'s change gets its own line', async () => {
   const ctx = await newContext(browser);
   const r = room();
@@ -685,6 +708,7 @@ test("the arrow beside a player isn't left outlined after Votekick's message is 
   await g.locator('#alert-modal-close').click();
   await g.locator('#alert-modal').waitFor({ state: 'hidden' });
   await g.mouse.move(2, 2);
+  await g.waitForTimeout(400); // the outline fades out
   const arrow = await row.locator('[data-sb-dropdown]').evaluate((b) => ({ open: b.classList.contains('show'), said: b.getAttribute('aria-expanded'), border: getComputedStyle(b).borderTopColor }));
   assert.deepStrictEqual(arrow, { open: false, said: 'false', border: 'rgba(0, 0, 0, 0)' });
   await ctx.close();

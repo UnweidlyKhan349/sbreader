@@ -61,7 +61,7 @@ test('a stamped file and a page still load when the cache is full', async () => 
   const { response } = await request(onFetch, ORIGIN + '/js/solo.js?v=abc');
   assert.strictEqual(response.status, 200);
   assert.strictEqual(await response.text(), 'body');
-  assert.strictEqual((await request(onFetch, ORIGIN + '/solo.html')).response.status, 200);
+  assert.strictEqual((await request(onFetch, ORIGIN + '/play.html')).response.status, 200);
 });
 
 test('files still load when the cache cannot be opened or read', async () => {
@@ -179,11 +179,11 @@ test('offline, a set or packet page never opened is the saved set or packet page
 });
 
 test('a connection that never answers gets the saved copy', async () => {
-  const w = offlineWorker({ [ORIGIN + '/solo']: 'play page', [ORIGIN + '/data/meta.json']: '{}' });
-  await w.get(ORIGIN + '/solo', 'navigate');
+  const w = offlineWorker({ [ORIGIN + '/play']: 'play page', [ORIGIN + '/data/meta.json']: '{}' });
+  await w.get(ORIGIN + '/play', 'navigate');
   await w.get(ORIGIN + '/data/meta.json');
   w.net.hang = true;
-  assert.strictEqual((await w.get(ORIGIN + '/solo', 'navigate')).body, 'play page');
+  assert.strictEqual((await w.get(ORIGIN + '/play', 'navigate')).body, 'play page');
   assert.strictEqual((await w.get(ORIGIN + '/data/meta.json')).body, '{}');
 });
 
@@ -216,7 +216,7 @@ test('one visit saves every page, the files they load and the bank; a deploy rep
   const w = offlineWorker(site);
   await w.save();
   const saved = () => [...w.cache.store.keys()].filter((k) => !k.includes('__sb')).map((k) => k.replace(ORIGIN, '')).sort();
-  for (const want of ['/', '/solo', '/offline', '/js/site.js?v=a1', '/favicon.ico', '/data/meta.json', '/data/bank/aves.json?v=b1', '/data/bank/lost.json?v=same', '/data/bank/index.json?v=ib1',
+  for (const want of ['/', '/play', '/offline', '/js/site.js?v=a1', '/favicon.ico', '/data/meta.json', '/data/bank/aves.json?v=b1', '/data/bank/lost.json?v=same', '/data/bank/index.json?v=ib1',
     'https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css', 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.115.0/dist/umd/supabase.js']) {
     assert.ok(saved().includes(want), `${want} is saved`);
   }
@@ -263,14 +263,14 @@ test('a new version seen in the middle of a save is saved right after it', async
   const w = offlineWorker(site);
   const ask = (data) => { const waited = []; w.listeners.message({ data: { type: 'sb-save-offline', ...data }, waitUntil: (p) => waited.push(p) }); return Promise.all(waited); };
   await ask({ version: 'one' });
-  assert.match(w.cache.store.get(ORIGIN + '/solo'), /^one/);
+  assert.match(w.cache.store.get(ORIGIN + '/play'), /^one/);
   deploy('two');
   const first = ask({ fresh: true, version: 'one' });
   deploy('three');
   await Promise.all([first, ask({ fresh: true, version: 'two' })]);
-  assert.match(w.cache.store.get(ORIGIN + '/solo'), /^three/);
+  assert.match(w.cache.store.get(ORIGIN + '/play'), /^three/);
   // Within a minute of the last check, a page of a newer version is enough.
   deploy('four');
   await ask({ version: 'four' });
-  assert.match(w.cache.store.get(ORIGIN + '/solo'), /^four/);
+  assert.match(w.cache.store.get(ORIGIN + '/play'), /^four/);
 });

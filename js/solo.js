@@ -1,4 +1,4 @@
-// Play (solo.html), laid out and behaving like QB Reader's play page: a mode
+// Play (play.html), laid out and behaving like QB Reader's play page: a mode
 // (Random Questions, Starred Questions), subject toggles, rebuzz and timer
 // switches, each answer you give logged under the question ("Correct
 // neptune"), and finished questions collapsed into cards there too (k opens
@@ -292,8 +292,9 @@
   function startSession() {
     const pool = buildPool();
     if (!pool.length) {
-      // As on QB Reader, an alert, and nothing starts.
-      window.alert(settings.mode === 'starred' ? 'No starred questions.' : 'No questions found');
+      // A message, and nothing starts. (A browser alert, as on QB Reader,
+      // until January 2, 2027; the ones below too.)
+      SBSite.alert(settings.mode === 'starred' ? 'No starred questions.' : 'No questions found');
       return;
     }
     session.queue = pool;
@@ -348,7 +349,7 @@
       while (next < session.queue.length && !SBData.bookmarks.isBookmarked(session.queue[next].id)) next++;
       if (next >= session.queue.length) {
         const pool = buildPool();
-        if (!pool.length) { window.alert('No starred questions.'); return; }
+        if (!pool.length) { SBSite.alert('No starred questions.'); return; }
         session.queue = pool;
         next = 0;
       }
@@ -356,8 +357,8 @@
     } else if (session.index + 1 >= session.queue.length) {
       // Every question that has arrived has been asked, and more are coming.
       if (!bankComplete() && !bankFailed) { waitForMore(); return; }
-      // As on QB Reader: an alert, and the last question stays where it is.
-      window.alert('You have reached the end of the questions that match your settings');
+      // As on QB Reader: a message, and the last question stays where it is.
+      SBSite.alert('You have reached the end of the questions that match your settings');
       return;
     }
     clearRuntimeTimer();
@@ -387,7 +388,7 @@
     setNextButtonMode('skip');
     setBuzzEnabled(true);
     document.getElementById('pauseBtn').disabled = false;
-    document.getElementById('questionInfo').textContent = SBPlay.questionInfoLabel(q);
+    SBPlay.linkQuestionInfo(document.getElementById('questionInfo'), q, null);
 
     const qDisplay = document.getElementById('qDisplay');
     // Read out as a moderator would: "TOSS-UP Physics Short Answer ...".

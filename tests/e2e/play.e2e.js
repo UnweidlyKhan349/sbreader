@@ -13,7 +13,7 @@ test.after(async () => { await browser.close(); await server.close(); });
 
 async function freshPlay() {
   const ctx = await newContext(browser);
-  const page = await openPage(ctx, server.url + 'solo');
+  const page = await openPage(ctx, server.url + 'play');
   await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
   return { ctx, page };
 }
@@ -111,7 +111,7 @@ test('Play starts on the newest tournaments while the rest of the bank downloads
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
   page.on('dialog', (d) => d.dismiss());
-  await page.goto(server.url + 'solo');
+  await page.goto(server.url + 'play');
   await page.waitForFunction(() => /match your settings so far/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
   assert.strictEqual(await page.locator('#nextBtn').isDisabled(), false, 'Start works before the whole bank is in');
   assert.ok(held.length > 0, 'the older tournaments are still on their way');
@@ -182,7 +182,7 @@ test('Clear all filters puts tournaments and rounds back and deselects every sub
   await ctx.close();
 });
 
-test('history cards: the footer reads "Set / RR 3 / Toss-up 6 / Subject", links "Source packet | Report", one choice or item per line', async () => {
+test('history cards: the footer reads "Set / RR 3 / Toss-up 6 / Subject", links "Source | Report", one choice or item per line', async () => {
   const { ctx, page } = await freshPlay();
   const r = await page.evaluate(async () => {
     await SBData.load();
@@ -201,15 +201,15 @@ test('history cards: the footer reads "Set / RR 3 / Toss-up 6 / Subject", links 
   });
   assert.strictEqual(r.left, r.expected);
   assert.match(r.rr, /^MIT 2020 \/ RR 3 \/ (Toss-up|Bonus|Visual Bonus) \d+ \/ [^/]+$/);
-  assert.match(r.right, /^Source packet \| Report/);
+  assert.match(r.right, /^Source \| Report/);
   assert.ok(r.choiceBreaks >= 3, 'W, X, Y, Z on their own lines');
   assert.match(r.listText, /\n1\. .*\n2\. /);
   await ctx.close();
 });
 
-test('on a phone, a history card footer that wraps keeps "Source packet | Report" inside it, on the right', async () => {
+test('on a phone, a history card footer that wraps keeps "Source | Report" inside it, on the right', async () => {
   const ctx = await newContext(browser, { viewport: { width: 390, height: 800 } });
-  const page = await openPage(ctx, server.url + 'solo');
+  const page = await openPage(ctx, server.url + 'play');
   await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
   const r = await page.evaluate(async () => {
     await SBData.load();
@@ -231,7 +231,7 @@ test('on a phone, a history card footer that wraps keeps "Source packet | Report
 
 test('q is listed among the shortcuts, and flips I was wrong / I was right in Play', async () => {
   const ctx = await newContext(browser);
-  const page = await openPage(ctx, server.url + 'solo');
+  const page = await openPage(ctx, server.url + 'play');
   assert.match(await page.locator('body').innerText(), /q = toggle correct/);
   await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
   await page.keyboard.press('n');
@@ -298,7 +298,15 @@ test('with rebuzzes on, the timer is back at 0 after a wrong interrupt', async (
   await ctx.close();
 });
 
-test('Starred Questions: a near miss just says Close; with every star gone, n alerts and the question stays', async () => {
+// A message on the page (not a browser alert, since January 2, 2027), closed with OK.
+async function says(page, text) {
+  await page.waitForSelector('#alert-modal.show');
+  assert.strictEqual(await page.textContent('#alert-modal-text'), text);
+  await page.click('#alert-modal-close');
+  await page.waitForSelector('#alert-modal', { state: 'hidden' });
+}
+
+test('Starred Questions: a near miss just says Close; with every star gone, n says so and the question stays', async () => {
   const { ctx, page } = await freshPlay();
   // One starred question with a one-word key, so "key + more" is a near miss.
   const q = await page.evaluate(() => {
@@ -308,7 +316,7 @@ test('Starred Questions: a near miss just says Close; with every star gone, n al
   });
   const alerts = [];
   page.on('dialog', (d) => alerts.push(d.message()));
-  await page.goto(server.url + 'solo?mode=starred', { waitUntil: 'networkidle' });
+  await page.goto(server.url + 'play?mode=starred', { waitUntil: 'networkidle' });
   await page.waitForFunction(() => document.getElementById('nextBtn').dataset.mode === 'skip', null, { timeout: 60000 });
   await page.keyboard.press(' ');
   await page.waitForSelector('#answerInput:visible');
@@ -323,8 +331,7 @@ test('Starred Questions: a near miss just says Close; with every star gone, n al
   assert.ok(await page.locator('#nextBtn').isEnabled(), 'Next stays on with no starred question left');
   assert.match(await page.locator('#starredInfo').innerText(), /^No starred questions\.$/);
   await page.keyboard.press('n');
-  await page.waitForTimeout(500);
-  assert.deepStrictEqual(alerts, ['No starred questions.'], 'n says why');
+  await says(page, 'No starred questions.');
   assert.ok(shown.length > 20 && await page.locator('#qDisplay').innerText() === shown, 'the question stays on screen');
   assert.match(await page.locator('#revealBox').innerText(), /ANSWER:/);
   // Starred again, n reads it once more.
@@ -332,14 +339,14 @@ test('Starred Questions: a near miss just says Close; with every star gone, n al
   await page.keyboard.press('n');
   await page.waitForTimeout(500);
   assert.strictEqual(await page.evaluate(() => document.getElementById('nextBtn').dataset.mode), 'skip');
-  assert.deepStrictEqual(alerts, ['No starred questions.']);
+  assert.deepStrictEqual(alerts, [], 'no browser alert');
   assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });
 
-test('with nothing to play Next stays on, and it and n say why in an alert', async () => {
+test('with nothing to play Next stays on, and it and n say why in a message on the page', async () => {
   const ctx = await newContext(browser);
-  const page = await openPage(ctx, server.url + 'solo?mode=starred');
+  const page = await openPage(ctx, server.url + 'play?mode=starred');
   const alerts = [];
   page.on('dialog', (d) => alerts.push(d.message()));
   const next = page.locator('#nextBtn');
@@ -349,9 +356,9 @@ test('with nothing to play Next stays on, and it and n say why in an alert', asy
   assert.ok(await next.isEnabled());
   assert.deepStrictEqual(alerts, [], 'none by itself');
   await next.click();
+  await says(page, 'No starred questions.');
   await page.keyboard.press('n');
-  await page.waitForTimeout(200);
-  assert.deepStrictEqual(alerts.splice(0), ['No starred questions.', 'No starred questions.']);
+  await says(page, 'No starred questions.');
   assert.strictEqual(await page.locator('#qDisplay').innerText(), '');
   await page.locator('#setMode').selectOption('random');
   assert.ok(await next.isEnabled());
@@ -368,15 +375,15 @@ test('with nothing to play Next stays on, and it and n say why in an alert', asy
   assert.match(await page.locator('#matchCount').innerText(), /^0 questions match/);
   assert.ok(await next.isEnabled());
   await next.click();
+  await says(page, 'No questions found');
   await page.keyboard.press('n');
-  await page.waitForTimeout(200);
-  assert.deepStrictEqual(alerts.splice(0), ['No questions found', 'No questions found']);
+  await says(page, 'No questions found');
   await page.locator('#setMode').selectOption('starred');
   assert.ok(await next.isEnabled());
   await page.evaluate(() => SBData.bookmarks.add(SBData.questions[0].id));
   await next.click();
   await page.waitForFunction(() => document.getElementById('nextBtn').dataset.mode === 'skip');
-  assert.deepStrictEqual(alerts, [], 'a new star is read');
+  assert.deepStrictEqual(alerts, [], 'no browser alert');
   assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });
@@ -384,7 +391,7 @@ test('with nothing to play Next stays on, and it and n say why in an alert', asy
 // The tournaments' list (UI audit of December 24, 2026): it keeps its width
 // and place while it's searched, and stays inside the window, in front of the
 // button bar (it stopped above the bar until December 27, 2026); its label and caret are both outlined while it's open.
-for (const [name, width, height] of [['solo', 320, 568], ['solo', 992, 700], ['solo', 1300, 520], ['database', 320, 568], ['database', 390, 844], ['database', 1300, 800]]) {
+for (const [name, width, height] of [['play', 320, 568], ['play', 992, 700], ['play', 1300, 520], ['database', 320, 568], ['database', 390, 844], ['database', 1300, 800]]) {
   test(`the tournaments' list on ${name} at ${width} x ${height} stays in the window, in front of the buttons, and doesn't move while it's searched`, async () => {
     const ctx = await newContext(browser, { viewport: { width, height } });
     const page = await openPage(ctx, server.url + name);
@@ -523,7 +530,7 @@ test('with rebuzzes on, every wrong interrupt costs 4 (as in Multiplayer); a wro
 
 test('on a phone, Play opens with its settings showing and the first question folds them to the timer', async () => {
   const ctx = await newContext(browser, { viewport: { width: 390, height: 844 } });
-  const page = await openPage(ctx, server.url + 'solo');
+  const page = await openPage(ctx, server.url + 'play');
   await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
   assert.ok(await page.locator('#matchCount').isVisible(), 'the settings show before the first question');
   await page.locator('#nextBtn').click();
@@ -722,7 +729,7 @@ test('opening a dialog doesn\'t move the Buzz button', async () => {
   const shown = await chromium.launch({ ignoreDefaultArgs: ['--hide-scrollbars'] });
   try {
     const ctx = await newContext(shown);
-    const page = await openPage(ctx, server.url + 'solo');
+    const page = await openPage(ctx, server.url + 'play');
     await page.evaluate(() => { const d = document.createElement('div'); d.style.height = '3000px'; document.body.appendChild(d); });
     const x = () => page.evaluate(() => document.getElementById('buzzBtn').getBoundingClientRect().x);
     const bar = () => page.evaluate(() => window.innerWidth - document.documentElement.clientWidth);
@@ -765,7 +772,7 @@ test('a question with three choices shows no empty Z, and the next one shows its
     served = true;
     return route.fulfill({ json: q.length ? [{ ...bank[0], q }] : [] });
   });
-  const page = await openPage(ctx, server.url + 'solo');
+  const page = await openPage(ctx, server.url + 'play');
   await page.waitForFunction(() => /match your settings(?! so far)/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
   await page.locator('#nextBtn').click();
   const seen = {};
@@ -778,5 +785,39 @@ test('a question with three choices shows no empty Z, and the next one shows its
     if (k === 0) await page.keyboard.press('n');
   }
   assert.deepStrictEqual(seen, { three: 3, four: 4 });
+  await ctx.close();
+});
+
+// Play moved from /solo to /play on January 2, 2027; the old address goes on to it.
+test('/solo goes on to /play, keeping what follows the address', async () => {
+  const ctx = await newContext(browser);
+  const page = await openPage(ctx, server.url + 'solo?mode=starred');
+  await page.waitForURL(/\/play\?mode=starred$/);
+  await page.waitForSelector('#starredInfo:visible');
+  assert.strictEqual(await page.locator('a.nav-link.active').innerText(), 'Play');
+  await ctx.close();
+});
+
+test('on a phone, a long packet name fills the line before going on to the next, and "Bonus 13" stays together', async () => {
+  const ctx = await newContext(browser);
+  const page = await openPage(ctx, server.url + 'play');
+  await page.setViewportSize({ width: 390, height: 700 });
+  await page.waitForFunction(() => window.SBData && SBData.questions && window.SBPlay, null, { timeout: 60000 });
+  const lines = await page.evaluate(() => {
+    const el = document.getElementById('questionInfo');
+    SBPlay.linkQuestionInfo(el, { tournament: 'Dasoni Standard1', roundLabel: 'Standard Finals 2', round: null, qtype: 'bonus', num: 13 }, null);
+    const words = [];
+    const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    for (let t = walk.nextNode(); t; t = walk.nextNode()) {
+      for (const m of t.data.matchAll(/\S+/g)) {
+        const r = document.createRange(); r.setStart(t, m.index); r.setEnd(t, m.index + m[0].length);
+        words.push([m[0], Math.round(r.getBoundingClientRect().top)]);
+      }
+    }
+    const out = {};
+    for (const [w, y] of words) (out[y] = out[y] || []).push(w);
+    return Object.values(out).map((l) => l.join(' '));
+  });
+  assert.deepStrictEqual(lines, ['Dasoni Standard1 - Standard Finals 2 -', 'Bonus 13']);
   await ctx.close();
 });

@@ -526,7 +526,7 @@
       case 'logUpdate': return { type, log: list(msg.log, CLIENT_LIMITS.log, cleanLogEntry) };
       case 'tick': return { type, ...cleanTick(msg) };
       case 'pauseState': return { type, paused: msg.paused === true };
-      case 'endOfQuestions': return { type, mode: msg.mode === 'set' ? 'set' : 'random' };
+      case 'endOfQuestions': return { type, mode: msg.mode === 'set' || msg.mode === 'none' ? msg.mode : 'random' };
       case 'settingsState': {
         const out = cleanSettings(msg, meta);
         if (!out) return null;

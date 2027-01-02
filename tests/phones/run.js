@@ -27,7 +27,7 @@ fs.mkdirSync(shots, { recursive: true });
 const onlyAt = process.argv.indexOf('--only');
 const only = onlyAt > 0 ? process.argv[onlyAt + 1].split(',') : null;
 
-const PAGES = ['', 'solo', 'multiplayer', 'database', 'set-list', 'sets/sbst/', 'sets/sbst/1', 'frequency-list/', 'frequency-list/biology', 'stars', 'stats', 'graphs',
+const PAGES = ['', 'play', 'multiplayer', 'database', 'set-list', 'sets/sbst/', 'sets/sbst/1', 'frequency-list/', 'frequency-list/biology', 'stars', 'stats', 'graphs',
   'about', 'tips', 'login', 'signup', 'account', 'edit-profile', 'edit-password', 'forgot-password', 'offline', 'no-such-page'];
 let bad = 0, n = 0;
 const say = (ok, what, more) => { if (!ok) bad++; console.log(`${ok ? 'ok  ' : 'FAIL'} ${what}${more ? ': ' + more : ''}`); return ok; };
@@ -72,7 +72,7 @@ const note = (what) => console.log(`note ${what}`);
     await part(`page /${p}`, async () => {
       await b.goto(url(p));
       await until('the page', () => document.readyState === 'complete', 60000);
-      await wait(p === '' || /database|sets|solo|multi/.test(p) ? 1500 : 600);
+      await wait(p === '' || /database|sets|play|multi/.test(p) ? 1500 : 600);
       // (a library jsDelivr didn't deliver, and nothing else wrong: opened once more)
       const lost = await b.eval(() => (window.__errors || []).slice());
       if (lost.length && lost.every((e) => /^could not load https:\/\/cdn\.jsdelivr\.net\//.test(e))) {
@@ -139,7 +139,7 @@ const note = (what) => console.log(`note ${what}`);
     await fits(`${where} with its answer`);
   };
   await part('Play', async () => {
-    await b.goto(url('solo'));
+    await b.goto(url('play'));
     await until('the bank', () => /\d/.test(document.getElementById('matchCount').textContent), 60000);
     await beatClock(2, () => question('Play', 'zinc'), () => b.eval(() => { const t = document.getElementById('toggleTimer'); if (t.checked) t.click(); }));
     await shot('play-answered');
@@ -151,7 +151,7 @@ const note = (what) => console.log(`note ${what}`);
     await errors('Play');
     if (b.twice) {
       // (from a fresh page: the keyboard has just been up on this one)
-      await b.goto(url('solo'));
+      await b.goto(url('play'));
       await until('the bank', () => /\d/.test(document.getElementById('matchCount').textContent), 60000);
       const hit = await b.twice('#nextBtn');
       say(hit.length > 0 && hit.every((h) => /#nextBtn/.test(h)), 'Play: the double tap is on Next', hit.join(', '));
@@ -297,7 +297,7 @@ const note = (what) => console.log(`note ${what}`);
 
   if (b.rotate) {
     await part('sideways', async () => {
-      await b.goto(url('solo'));
+      await b.goto(url('play'));
       await b.rotate(true);
       await fits('Play sideways');
       await shot('play-sideways');

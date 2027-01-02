@@ -468,13 +468,13 @@ body { overflow-wrap: break-word; }
 /* Above the question: the statline keeps its one line, and the question's
    source sits at the right, bold and the size of the question as in
    Multiplayer (Play's was a little smaller until December 9, 2026), its
-   parts set apart with hyphens, wrapping into even lines when the set's name
-   is long; underlined only once it's the link to the packet (until December
+   parts set apart with hyphens, filling each line before the next when the
+   set's name is long (even lines until January 2, 2027, which on a phone
+   looked cut off halfway); underlined only once it's the link to the packet (until December
    1, 2026 it was underlined throughout, squeezing the statline). */
 .statline-row { gap: 0 2rem; }
 .statline-row #statline { flex: 0 0 auto; white-space: nowrap; }
 .statline-row #questionMetadata { flex: 1 1 0; min-width: 0; padding-left: 0 !important; }
-#questionMetadata, #mpQuestionMetadata { text-wrap: balance; }
 #questionInfo, #mpQuestionInfo { font-weight: 700; color: var(--bs-body-color); }
 /* Once the question is done its source becomes the link to the packet:
    bold and underlined, in the body colour, as before December 1, 2026. */
@@ -680,7 +680,7 @@ select:disabled { cursor: default; }
 .history-card .q-text { margin-bottom: .25rem; }
 .history-card .choices { white-space: pre-wrap; }
 .history-card .q-figure { max-height: 300px; }
-/* The footer: where the question is from on the left, "Source packet |
+/* The footer: where the question is from on the left, "Source |
    Report" on the right. On a narrow screen the links go to a line of their
    own, still on the right and still inside the footer (as a float they
    dropped out of its bottom edge). */

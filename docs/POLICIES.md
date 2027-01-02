@@ -25,7 +25,7 @@ Left-out questions stay on the Set List pages with the packet's own text. A ques
 
 1. **It can't be used**: no answer, text that can't be read even from the page image, a wrong key that can't be corrected, or a fix that would be a big rewrite. **A lost picture** counts, unless the question can be answered without it.
 2. **It is dated**: the answer depends on when it was written ("the largest as of 2013", "how many states mined coal in 2013"). It stays when the answer is the same today and isn't likely to change, or when only the background is dated and the science is what's asked.
-3. **Nobody could type its answer**: an explanation, a reason or a definition that takes a sentence. A long key is fine when a player can say the answer in a few words.
+3. **Nobody could type its answer** (practice sets only, since January 2, 2027): an explanation, a reason, a description or a definition that takes a sentence, such as "Explain longshore current". A long key is fine when a player can say the answer in a few words, and so is a long matching or multi-part answer. **Tournament questions are never left out for a long answer**, and neither are visual bonuses, which often have one in finals rounds. The National Ocean Sciences Bowl's are treated like a practice set's until the owner decides.
 4. **Its whole packet is a copy** of another packet.
 5. *A single repeated question is not left out.* It is played in both places. So are questions that are only similar.
 6. *Geography and minor history are kept*, under Energy.

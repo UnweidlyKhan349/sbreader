@@ -46,7 +46,7 @@ test('logged out, every page fits every screen size', async () => {
   const ctx = await newContext(browser);
   const found = [];
   const pages = ['', 'about', 'tips', 'set-list', 'frequency-list/', 'frequency-list/chemistry', 'offline', 'no-such-page', 'login', 'signup', 'forgot-password', 'stats', 'graphs', 'stars',
-    'solo', 'multiplayer', 'database', 'sets/nsb-regs/', 'sets/mira-loma-question-database/', 'sets/lost-2/13'];
+    'play', 'multiplayer', 'database', 'sets/nsb-regs/', 'sets/mira-loma-question-database/', 'sets/lost-2/13'];
   const next = async () => {
     for (let p = pages.shift(); p !== undefined; p = pages.shift()) {
       const page = await openPage(ctx, server.url + p);
@@ -100,7 +100,7 @@ test('logged in, the account, stats, graphs and starred pages fit every screen s
 
 test('Play: a game fits a phone, however long the answer typed, and a window made narrow closes the settings', async () => {
   const ctx = await newContext(browser, { viewport: { width: 1100, height: 800 } });
-  const page = await openPage(ctx, server.url + 'solo');
+  const page = await openPage(ctx, server.url + 'play');
   await page.waitForFunction(() => /match/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
   const settings = () => page.locator('#generalSettings').isVisible();
   // Before the first question they stay open, above it.
@@ -119,7 +119,7 @@ test('Play: a game fits a phone, however long the answer typed, and a window mad
   await page.keyboard.type('w'.repeat(150));
   await page.keyboard.press('Enter');
   await page.waitForTimeout(400);
-  assert.deepStrictEqual(await checkSizes(page, 'solo'), []);
+  assert.deepStrictEqual(await checkSizes(page, 'play'), []);
   assert.deepStrictEqual(page.errors, []);
   await ctx.close();
 });
@@ -198,7 +198,7 @@ test('a visual bonus on a phone, in Play and Multiplayer: the figure fits, and a
   // The same two questions in both: a few figures' files are too small to
   // open any larger.
   // (A link to the starred questions starts the first one by itself.)
-  await check(await openPage(ctx, server.url + 'solo?mode=starred'), '#questionPanel', '#answerInput', '#buzzBtn', 'Play');
+  await check(await openPage(ctx, server.url + 'play?mode=starred'), '#questionPanel', '#answerInput', '#buzzBtn', 'Play');
   const room = await joinRoom(ctx, server.url, 'visual' + Math.random().toString(36).slice(2, 8));
   await room.evaluate(() => { const all = SBData.filterQuestions; SBData.filterQuestions = (o) => all(o).filter((q) => [71143, 123045].includes(q.id)); });
   await room.waitForFunction(() => SBData.filterQuestions({}).length === 2, null, { timeout: 60000 });

@@ -30,7 +30,7 @@ const sim = (...a) => execFileSync('xcrun', ['simctl', ...a], { timeout: 180000,
   let page = null;
   if (process.env.SB_LOOK_WITH) page = await (await require('playwright')[process.env.SB_LOOK_WITH].launch()).newPage();
   let bad = 0;
-  for (const p of ['about', 'solo', 'database', 'multiplayer', 'set-list', 'sets/sbst/1']) {
+  for (const p of ['about', 'play', 'database', 'multiplayer', 'set-list', 'sets/sbst/1']) {
     // (the first page waits for the phone's first Safari; a lost one is asked
     // for again, but not too soon: that drops the page still loading, and a
     // page's report can itself take 40 seconds after it has loaded)
@@ -40,7 +40,7 @@ const sim = (...a) => execFileSync('xcrun', ['simctl', ...a], { timeout: 180000,
     }
     const r = got.get('/' + p);
     if (r && p === 'about') console.log('#', r.agent);
-    const why = !r ? 'no report' : [...r.errors, r.wide > r.width + 1 ? `${r.wide} px wide on ${r.width}` : '', p === 'solo' && !r.question ? 'no question shown' : '', p === 'database' && !r.found ? 'no results' : ''].filter(Boolean).join(' | ');
+    const why = !r ? 'no report' : [...r.errors, r.wide > r.width + 1 ? `${r.wide} px wide on ${r.width}` : '', p === 'play' && !r.question ? 'no question shown' : '', p === 'database' && !r.found ? 'no results' : ''].filter(Boolean).join(' | ');
     if (why) bad++;
     console.log(`${why ? 'FAIL' : 'ok  '} /${p}: ${why || r.question || r.found || `${r.width} px`}`);
     const f = path.join(shots, `look-${p.replace(/\W+/g, '-')}.png`);

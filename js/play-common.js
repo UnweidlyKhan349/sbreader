@@ -1,4 +1,4 @@
-// Pieces Play (solo.html) and Multiplayer share, in QB Reader's style:
+// Pieces Play (play.html) and Multiplayer share, in QB Reader's style:
 // the subject toggles, the question cards in the history and packet-number
 // parsing.
 (function () {
@@ -106,12 +106,12 @@
     const src = a.sourceUrl || q.sourceUrl;
     // "MIT 2020 / RR 3 / Toss-up 6 / Math" (or the packet's own
     // name, "2016 Question Exchange / Aug 11 Albany / ...") on the left,
-    // "Source packet | Report" on the right.
+    // "Source | Report" on the right ("Source packet" until January 2, 2027).
     const round = SBData.roundLabelFor(q);
     const left = [q.tournament, round ? shortRound(round) : '', q.num ? SBData.qtypeLabel(q) + ' ' + q.num : SBData.qtypeLabel(q), SBData.subjectLabel(q.subject)].filter(Boolean).map(escapeHtml).join(' / ');
     footer.innerHTML = `<small class="text-muted">${left}</small><small class="text-muted float-end card-footer-links"></small>`;
     const links = footer.querySelector('.float-end');
-    if (/^https?:\/\//.test(src || '')) links.innerHTML = `<a href="${escapeHtml(src)}" target="_blank" rel="noopener">Source packet</a>`;
+    if (/^https?:\/\//.test(src || '')) links.innerHTML = `<a href="${escapeHtml(src)}" target="_blank" rel="noopener">Source</a>`;
     if (window.SBReports) {
       if (links.childNodes.length) links.append(' | ');
       links.append(SBReports.link(q));
@@ -188,12 +188,19 @@
   // dots until December 9, 2026).
   const INFO_SEP = ' - ';
   function questionInfoLabel(q, opts) { return SBData.sourceLabelFor(q, INFO_SEP, opts); }
+  // As HTML it fills each line before starting the next: only "Bonus 13"
+  // stays in one piece, and a line never starts with a hyphen.
+  function questionInfoHTML(q, opts) {
+    const parts = questionInfoLabel(q, opts).split(INFO_SEP).map(escapeHtml);
+    if (q.num) parts.push(`<span class="text-nowrap">${parts.pop()}</span>`);
+    return parts.join('&nbsp;- ');
+  }
   function linkQuestionInfo(el, q, url, opts) {
-    const label = questionInfoLabel(q, opts);
+    const label = questionInfoHTML(q, opts);
     if (/^https?:\/\//i.test(url || '')) {
-      el.innerHTML = `<a class="question-info-link" href="${escapeHtml(url)}" target="_blank" rel="noopener" title="Open the packet">${escapeHtml(label)}</a>`;
+      el.innerHTML = `<a class="question-info-link" href="${escapeHtml(url)}" target="_blank" rel="noopener" title="Open the packet">${label}</a>`;
     } else {
-      el.textContent = label;
+      el.innerHTML = label;
     }
   }
 

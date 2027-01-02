@@ -333,7 +333,7 @@
 {"i":86394,"m":14,"set":{"a.ac":["6*x*y^4"]}},
 {"i":86395,"m":15},
 {"i":86396,"m":16},
-{"i":86397,"m":17,"set":{"q":"In the hit video \"We are Calculus\" with over 350k views, with link https://tinyurl.com/wearecalculus, Ken, Victor, and Nathaniel are inhaling oxygen. What is the name of oxygen in the quantum state where two electrons occupy different pi 2p star orbitals with parallel spins?","a.ax":["triplet dioxygen","triplet O2"]}},
+{"i":86397,"m":17,"set":{"q":"In the hit video \"We are Calculus\" with over 350k views, Ken, Victor, and Nathaniel are inhaling oxygen. What is the name of oxygen in the quantum state where two electrons occupy different pi 2p star orbitals with parallel spins?","a.ax":["triplet dioxygen","triplet O2"]}},
 {"i":86398,"m":18,"set":{"a.ax":["metasomatic metamorphism"]}},
 {"i":86399,"m":19,"set":{"q":"Charles is studying the effects of the angle of incidence of light on the albedo of water. As the angle between the incident light ray and the plane of the water surface changes from sunrise to sunset, how does the albedo of the surface change?","c":true,"c.W":"Increases","c.X":"Decreases","c.Y":"Increases then decreases","c.Z":"Decreases then increases","a.t":"Decreases then increases","a.l":"Z"}},
 {"i":86400,"m":20,"set":{"s":"ess","f":"MC","q":"Air has a very low thermal conductivity. Which of the following best describes typical atmospheric processes?","c":true,"c.W":"Adiabatic","c.X":"Isothermal","c.Y":"Isobaric","c.Z":"Isochoric","a.t":"Adiabatic","a.l":"W"}},
