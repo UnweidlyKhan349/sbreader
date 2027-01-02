@@ -698,7 +698,7 @@
 [
 {"i":95343,"m":0,"set":{"n":8,"a.ax":["SiO2"]}}],
 [
-{"i":95344,"m":0,"set":{"n":9},"sub":{"a":["t","l"]}}],
+{"i":95344,"m":0,"set":{"n":9,"q":"Recently, clouds of ash from factories have darkened the color of trees in London, the habitats of peppered moths. What type of natural selection will these moths be subject to?"},"sub":{"a":["t","l"]}}],
 [
 {"i":95345,"m":0,"set":{"n":10,"a.ax":["genetic bottleneck effect"]}}],
 [
@@ -1450,7 +1450,7 @@
 [
 {"i":95676,"m":0,"set":{"n":38},"sub":{"a":["t","l"]}}],
 [
-{"i":96187,"m":0,"set":{"n":39,"c.Z":"Electrolysis reactions always produce a gas at at least one electrode","a.t":"Electrolysis reactions always produce a gas at at least one electrode"},"sub":{"a":["t","l"]}}],
+{"i":96187,"m":0,"set":{"n":39,"c.Z":"Electrolysis reactions always produce a gas at least one electrode","a.t":"Electrolysis reactions always produce a gas at least one electrode"},"sub":{"a":["t","l"]}}],
 [
 {"i":95677,"m":0,"set":{"n":40},"sub":{"a":["t","l"]}}],
 [
@@ -1702,7 +1702,7 @@
 [
 {"i":95766,"m":0,"set":{"n":8},"sub":{"a":["t","l"]}}],
 [
-{"i":95767,"m":0,"set":{"n":9,"q":"During which two geologic period did the largest number of species of marine and terrestrial organisms die off?","a.t":"PERMIAN AND TRIASSIC"}}],
+{"i":95767,"m":0,"set":{"n":9,"q":"During which two geologic periods did the largest number of species of marine and terrestrial organisms die off?","a.t":"PERMIAN AND TRIASSIC"}}],
 [
 {"i":95768,"m":0,"set":{"n":10},"sub":{"a":["t","l"]}}],
 [

@@ -258,7 +258,7 @@
 {"i":42663,"m":20,"set":{"q":"In receptor-mediated endocytosis, vesicle budding is mediated by the formation of a cage composed of a triskelion protein that induces membrane curvature. What is the name of this protein?"}},
 {"i":42664,"m":21,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":42665,"m":22,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":42666,"m":23},
+{"i":42666,"m":23,"set":{"q":"Identify all of the following which may create a knickpoint on a river channel: 1) A meander on the river is cut off and forms an oxbow lake; 2) A canyon is formed by the river through uniform rock layers; 3) Sea levels fall around the river mouth"}},
 {"i":42667,"m":24,"set":{"q":"Oxaphosphetane is a key intermediate in what reaction that converts a carbonyl compound into an alkene via a [2+2] cycloaddition?","a.ax":["wittig olefination"]}},
 {"i":42668,"m":25,"set":{"a.ax":["refluxing","heating under reflux"]}},
 {"i":42669,"m":26,"set":{"q":"Under which of the following conditions would hemoglobin’s binding curve have the highest resemblance to the myoglobin binding curve?"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

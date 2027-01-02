@@ -112,7 +112,7 @@
 "8726":{"al":"Z) Inflow of ocean water at surface and outflow of lagoon water at depth [RoA]"},
 "8727":{"al":"ALL [RoA]"},
 "8731":{"al":"2 only [TS]"},
-"8732":{"al":"Z) The enone is selectively reduced at the carbonyl at the carbonyl to form an allylic alcohol [AA]"},
+"8732":{"c":{"W":"Only the isolated ketone is reduced to an alcohol","X":"Both the isolated ketone and the enone are reduced to alcohols","Y":"The enone is selectively reduced to a saturated alcohol","Z":"The enone is selectively reduced at the carbonyl at the carbonyl to form an allylic alcohol"},"al":"Z) The enone is selectively reduced at the carbonyl at the carbonyl to form an allylic alcohol [AA]"},
 "8733":{"al":"2, 3 [RoA]"},
 "8734":{"al":"Z) Stays constant, decreases [RoA]"},
 "8735":{"al":"Increase, decrease [IK]"},

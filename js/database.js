@@ -549,76 +549,8 @@
     if (window.scrollY > top) window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
   }
 
-  // Bootstrap pagination: Prev, the first and last pages, a few pages
-  // around the current one, Next, and a box to jump to any page.
   function renderPagination(totalPages) {
-    const el = document.getElementById('pagination');
-    el.innerHTML = '';
-    if (totalPages <= 1) return;
-    const wrap = document.createElement('div');
-    wrap.className = 'd-flex flex-wrap justify-content-center align-items-center gap-2';
-    const ul = document.createElement('ul');
-    ul.className = 'pagination mb-0 flex-wrap';
-
-    function item(label, page, { active = false, disabled = false, aria } = {}) {
-      const li = document.createElement('li');
-      li.className = 'page-item' + (active ? ' active' : '') + (disabled ? ' disabled' : '');
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'page-link';
-      btn.textContent = label;
-      if (aria) btn.setAttribute('aria-label', aria);
-      if (active) btn.setAttribute('aria-current', 'page');
-      if (disabled || active) btn.disabled = true;
-      else btn.addEventListener('click', () => goToPage(page));
-      li.appendChild(btn);
-      ul.appendChild(li);
-    }
-
-    item('«', state.page - 1, { disabled: state.page <= 1, aria: 'Previous page' });
-    const pages = new Set([1, totalPages]);
-    for (let n = state.page - 2; n <= state.page + 2; n++) if (n >= 1 && n <= totalPages) pages.add(n);
-    let last = 0;
-    [...pages].sort((x, y) => x - y).forEach((n) => {
-      if (n - last > 1) item('…', 0, { disabled: true });
-      item(String(n), n, { active: n === state.page });
-      last = n;
-    });
-    item('»', state.page + 1, { disabled: state.page >= totalPages, aria: 'Next page' });
-    wrap.appendChild(ul);
-
-    const jump = document.createElement('div');
-    jump.className = 'input-group input-group-sm page-jump';
-    const label = document.createElement('span');
-    label.className = 'input-group-text';
-    label.textContent = 'Page';
-    const pageInput = document.createElement('input');
-    pageInput.type = 'number';
-    pageInput.className = 'form-control page-jump-input';
-    pageInput.min = '1';
-    pageInput.max = String(totalPages);
-    pageInput.value = String(state.page);
-    pageInput.setAttribute('aria-label', `Page number, 1 to ${totalPages}`);
-    const of = document.createElement('span');
-    of.className = 'input-group-text';
-    of.textContent = `of ${totalPages}`;
-    function jumpToInput() {
-      let n = parseInt(pageInput.value, 10);
-      if (!Number.isFinite(n)) n = state.page;
-      n = Math.min(totalPages, Math.max(1, n));
-      if (n !== state.page) {
-        goToPage(n);
-      } else {
-        pageInput.value = String(state.page);
-      }
-    }
-    pageInput.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter') { e.preventDefault(); jumpToInput(); pageInput.blur(); }
-    });
-    pageInput.addEventListener('blur', jumpToInput);
-    jump.append(label, pageInput, of);
-    wrap.appendChild(jump);
-    el.appendChild(wrap);
+    SBData.renderPager(document.getElementById('pagination'), state.page, totalPages, goToPage);
   }
 
   function renderCard(q) {

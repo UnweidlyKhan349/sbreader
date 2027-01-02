@@ -407,7 +407,7 @@
 {"i":16046,"m":39},
 {"i":16047,"m":40,"set":{"a.t":"10^14"}},
 {"i":16048,"m":41},
-{"i":16049,"m":42},
+{"i":16049,"m":42,"set":{"q":"An airplane is traveling through air at twice the speed of sound. What is the angle, in degrees, that the pressure wave of the airplane makes with the airplane’s path?"}},
 {"i":16050,"m":43},
 {"i":16051,"m":44,"set":{"a.t":"3,2,1"}},
 {"i":16052,"m":45,"set":{"a.ax":["anti-umbra","antumbral shadow"]}}],

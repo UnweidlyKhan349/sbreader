@@ -1861,6 +1861,46 @@
     if (!each.length) return '';
     return `<p class="set-source">Source packets: ${each.map(([n, u]) => link(u, String(n))).join(' ')}</p>`;
   };
+  // The page numbers under a list (the Database, Starred Questions), with QB
+  // Reader's arrows since January 2, 2027: « and » go to the first and last
+  // page, ‹ and › one page back and on. Between them the first and last pages
+  // and a few around this one; on a phone only those around it, so they stay
+  // on one line. (The Database's box to type a page number in went then.)
+  SBData.renderPager = function (el, page, totalPages, go) {
+    el.innerHTML = '';
+    if (totalPages <= 1) return;
+    const ul = document.createElement('ul');
+    ul.className = 'pagination justify-content-center flex-wrap mb-0';
+    const item = (label, to, { active = false, disabled = false, aria, wide = false } = {}) => {
+      const li = document.createElement('li');
+      li.className = 'page-item' + (active ? ' active' : '') + (disabled ? ' disabled' : '') + (wide ? ' d-none d-sm-block' : '');
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'page-link';
+      btn.textContent = label;
+      if (aria) btn.setAttribute('aria-label', aria);
+      if (active) btn.setAttribute('aria-current', 'page');
+      if (disabled || active) btn.disabled = true;
+      else btn.addEventListener('click', () => go(to));
+      li.appendChild(btn);
+      ul.appendChild(li);
+    };
+    item('«', 1, { disabled: page <= 1, aria: 'First page' });
+    item('‹', page - 1, { disabled: page <= 1, aria: 'Previous page' });
+    const near = (n) => Math.abs(n - page) <= 2;
+    const pages = new Set([1, totalPages]);
+    for (let n = page - 2; n <= page + 2; n++) if (n >= 1 && n <= totalPages) pages.add(n);
+    let last = 0;
+    [...pages].sort((x, y) => x - y).forEach((n) => {
+      if (n - last > 1) item('…', 0, { disabled: true, wide: true });
+      item(String(n), n, { active: n === page, wide: !near(n) || (page >= 1000 && Math.abs(n - page) > 1) });
+      last = n;
+    });
+    item('›', page + 1, { disabled: page >= totalPages, aria: 'Next page' });
+    item('»', totalPages, { disabled: page >= totalPages, aria: 'Last page' });
+    el.appendChild(ul);
+  };
+
   // The source line under a revealed answer in solo and multiplayer: the
   // label, plus a link to the original packet when there is one. `url`
   // defaults to the question's own (multiplayer clients pass the reveal's,

@@ -22,7 +22,7 @@
 {"i":40309,"m":19,"set":{"a.t":"14/3"}},
 {"i":40310,"m":20,"set":{"q":"During an ENSO warm phase, which of the following best describes atmospheric and oceanic conditions in the equatorial Pacific?","c":true,"c.W":"Strengthened trade winds, cold eastern Pacific","c.X":"Strengthened trade winds, warm eastern Pacific","c.Y":"Weakened trade winds, cold eastern Pacific","c.Z":"Weakened trade winds, warm eastern Pacific","a.t":"Weakened trade winds, warm eastern Pacific","a.l":"Z"},"order":["s","f","qt","n","q","a","c"]},
 {"i":40311,"m":21,"set":{"a.ax":["synodic rotation period"]}},
-{"i":40312,"m":22,"set":{"s":"phys"}},
+{"i":40312,"m":22,"set":{"s":"phys","q":"Zian uses hooke's law to model springs. Instead of displaying a straight line on the force and displacement graph, the real life spring took two different paths during loading and unloading. This is an example of what phenomenon?"}},
 {"i":40313,"m":23,"set":{"s":"ess"}},
 {"i":40314,"m":24,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":40315,"m":25,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

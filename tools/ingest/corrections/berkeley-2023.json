@@ -493,7 +493,7 @@
 {"i":50899,"m":20,"set":{"s":"chem"}},
 {"i":50900,"m":21,"set":{"s":"phys"}},
 {"i":50901,"m":22,"set":{"q":"In the integers mod 13, what is 5 × 5 + 9?"}},
-{"i":50902,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":50902,"m":23,"set":{"q":"Assume 70% of teenagers who took a math test studied while the rest did not. Those who did study had a pass rate of 77%, and those who did not had a pass rate of 60%. The probability that a teenager who passed the math test did NOT study for the test is closest to which of the following?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50903,"m":24,"set":{"a.ax":["p4","white P"]}},
 {"i":50904,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":50905,"m":26,"set":{"s":"phys","a.ax":["ferrimagnetic"]}},

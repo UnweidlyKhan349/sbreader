@@ -50,7 +50,7 @@
 {"i":87814,"m":21},
 {"i":87815,"m":22},
 {"i":87816,"m":23},
-{"i":87817,"m":24}],
+{"i":87817,"m":24,"set":{"q":"By name or number, order the following three conformations of butane by increasing stability: 1) Gauche; 2) Staggered; 3) Eclipsed"}}],
 [
 {"i":87818,"m":0,"set":{"q":"How many distinct bonds angles are present in the compound sulfur tetrafluoride, which has chemical formula SF4?"}},
 {"i":87819,"m":1,"set":{"c.X":"HClO2","c.Y":"HClO3","c.Z":"HClO4"}},

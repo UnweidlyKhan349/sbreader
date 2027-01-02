@@ -431,7 +431,7 @@
 {"i":70715,"s":"bio","f":"SA","qt":"bonus","n":4,"q":"Research at Lawrence Livermore National Laboratory are studying the applications of HeLa cells. What new species was proposed to encompass HeLa cells due to their “immortality” and hypertriploid chromosome number?","a":{"t":"HELACYTON GARTLERI"},"pg":2},
 {"i":70716,"s":"chem","f":"SA","qt":"tossup","n":10,"q":"Researchers at the University of Chicago are researching the creation of carbon-carbon bonds. Reacting a grignard reagent with acetaldehyde will yield what kind of alcohol?","a":{"t":"SECONDARY"},"pg":5},
 {"i":70717,"s":"bio","f":"SA","qt":"tossup","n":11,"q":"What two proteins from a class of transcription-translation negative-feedback loop blue-light receptors regulate circadian rhythms in mammals independent of light?","a":{"t":"CRY1, CRY2"},"pg":6},
-{"i":70718,"s":"chem","f":"SA","qt":"bonus","n":12,"q":"Para-aminoazobenzene has a π-π* transition of 4.8 electronvolts and a n-π* transition of 2.7 electronvolts. What color is it?","a":{"t":"YELLOW"},"pg":6},
+{"i":70718,"s":"chem","f":"SA","qt":"bonus","n":12,"q":"Para-aminoazobenzene has a π-π* transition of 4.8 electronvolts and an n-π* transition of 2.7 electronvolts. What color is it?","a":{"t":"YELLOW"},"pg":6},
 {"i":70719,"s":"math","f":"SA","qt":"bonus","n":14,"q":"Evaluate the curl of the vector field F = x^2 î + (2y − 3y^2) ĵ + z k̂","a":{"t":"(0,0,0)","ac":["ZERO","ZERO VECTOR","NULL","NULL VECTOR","0i+0j+0k"]},"pg":7},
 {"i":70720,"s":"bio","f":"SA","qt":"bonus","n":23,"q":"Answer the following two questions regarding this histology: 1. Identify what organ this is 2. What is the disease depicted?","a":{"t":"PANCREAS, CHRONIC PANCREATITIS"},"im":[{"f":"cast/70720.webp","w":806,"h":807}],"pg":12}]}
 ]

@@ -593,7 +593,7 @@
 "45112":{"al":"W) LEAKY POTASSIUM CHANNELS ALLOW POTASSIUM TO MORE EASILY DIFFUSE ACROSS THE MEMBRANE [W: OW, E: EB; LDE Bio-AP]"},
 "71118":{"al":"ZEROTH LAW OF THERMODYNAMICS [W: AS, E: HJ; Finals Chem-T]"},
 "71119":{"al":"X) BENT [W: EB, E: HJ; RR Chem-AM]"},
-"71120":{"al":"Y) SICKLE-CELL ANEMIA IS INHERITED IN A X-LINKED RECESSIVE PATTERN [W: OW,"},
+"71120":{"c":{"W":"People possessing one sickle cell allele are less likely to die from malaria","X":"The sickle-cell mutation causes hemoglobin proteins to aggregate and form long chains","Y":"Sickle-cell anemia is inherited in a x-linked recessive pattern","Z":"Sickle cell disease is caused by a point mutation in the beta globin subunit of hemoglobin"},"al":"Y) SICKLE-CELL ANEMIA IS INHERITED IN A X-LINKED RECESSIVE PATTERN [W: OW,"},
 "71121":{"al":"Y) DURING ANAPHASE 1 HOMOLOGOUS PAIRS SEPARATE AND DURING ANAPHASE 2 SISTER CHROMATIDS SEPARATE [W: OW, E: EB; EDE Bio-CB]"},
 "71122":{"al":"X) 0.5 MOLAL SODIUM PHOSPHATE [W: EB, E: HJ; EDE Chem-Other]"},
 "71123":{"al":"Z) GLACIAL TILL [W: HJ, E: SC; EDE ESS-G]"},

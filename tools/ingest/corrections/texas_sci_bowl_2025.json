@@ -641,7 +641,7 @@
 {"i":69927,"m":18,"set":{"q":"A key step of the urea cycle involves the arginase-catalyzed breakdown of one molecule of arginine into one molecule of ornithine, which is structurally similar to lysine, and how many molecules of urea per molecule of arginine?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35503,"m":19,"set":{"q":"To diagnose tapeworm infections in pets, veterinarians can look for the presence of certain broken-off tapeworm segments in feces. What is the name for these segments, which are posterior to the scolex and reproductive in nature?"}},
 {"i":35504,"m":20,"set":{"a.t":"2,1,3"}},
-{"i":35505,"m":21},
+{"i":35505,"m":21,"set":{"q":"Identify all of the following statements that are true, comparing an O-type star and an A-type star: 1) The O-type star would have more neutral hydrogen lines 2) The O-type star would have more ionized spectral lines 3) The O-type star would have a higher peak wavelength in its continuous emission"}},
 {"i":35506,"m":22,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35507,"m":23,"set":{"a.t":"The dielectric is sucked into the capacitor","a.l":"W"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":35508,"m":-1,"set":{"s":"math","f":"SA","qt":"tossup","n":13,"q":"What is tan(arccos(3/7))?","a":true,"a.t":"2√10/3","pg":8},"order":["s","f","qt","n","q","a","pg"]},

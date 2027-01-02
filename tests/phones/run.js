@@ -198,13 +198,8 @@ const note = (what) => console.log(`note ${what}`);
     await fits('the Database with results');
     await errors('Database');
     await shot('database-results');
-    // the two small boxes of this page: the page number, and the search in
-    // the tournament list
-    await b.eval(() => document.querySelector('.page-jump-input').scrollIntoView({ block: 'center' }));
-    await b.tap('.page-jump-input');
-    await wait(1000);
-    say(await scale() < 1.02, 'Database: no zoom in the page number box', `zoom ${await scale()}`);
-    await b.eval(() => { document.activeElement.blur(); scrollTo(0, 0); });
+    // the small box of this page: the search in the tournament list
+    await b.eval(() => { scrollTo(0, 0); });
     await wait(500);
     await b.tap('#tournamentFilterCell button');
     await wait(500);

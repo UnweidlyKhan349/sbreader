@@ -472,7 +472,7 @@
 {"i":28836,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28837,"m":1},
 {"i":28838,"m":2,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":28839,"m":3},
+{"i":28839,"m":3,"set":{"q":"Identify all of the following three results which may occur after conjugation between a Hfr cell and an F minus cell. I. Two Hfr cells II. One Hfr cell, one F plus cell III. One Hfr cell, one F minus cell"}},
 {"i":28842,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":28843,"m":7},
 {"i":28844,"m":8},

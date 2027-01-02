@@ -698,7 +698,7 @@
 {"rl":"Jun 16 · WWP North","r":null,"u":"https://scibowldb.com/bonus/4770","q":[
 {"i":95343,"s":"ess","f":"SA","qt":"bonus","n":8,"q":"What is the final mineral formed in the Bowen’s reaction series?","a":{"t":"Quartz","ax":["SiO2"]}}]},
 {"rl":"Jun 16 · WWP North","r":null,"u":"https://scibowldb.com/tossup/4771","q":[
-{"i":95344,"s":"bio","f":"MC","qt":"tossup","n":9,"q":"Recently, clouds of ash from factories have darkened the color of trees in London, the habitats of peppered moths. What type of natural selection will these moths be submit to?","c":{"W":"stabilizing selection","X":"one-sided selection","Y":"directional selection","Z":"diversifying selection"},"a":{"t":"directional selection","l":"Y"}}]},
+{"i":95344,"s":"bio","f":"MC","qt":"tossup","n":9,"q":"Recently, clouds of ash from factories have darkened the color of trees in London, the habitats of peppered moths. What type of natural selection will these moths be subject to?","c":{"W":"stabilizing selection","X":"one-sided selection","Y":"directional selection","Z":"diversifying selection"},"a":{"t":"directional selection","l":"Y"}}]},
 {"rl":"Jun 16 · WWP North","r":null,"u":"https://scibowldb.com/bonus/4771","q":[
 {"i":95345,"s":"bio","f":"SA","qt":"bonus","n":10,"q":"Due to a freak storm on the island of Java, the Javan Rhinoceros population decreased severely. The number of Javan rhinos rebounded quickly due to conservation efforts, but the new population had decreased genetic variation. What is the name of the phenomenon these rhinos experienced?","a":{"t":"Genetic Bottleneck","ac":["Population Bottleneck","Bottleneck Effect"],"ax":["genetic bottleneck effect"]}}]},
 {"rl":"Jun 16 · WWP South","r":null,"u":"https://scibowldb.com/tossup/4772","q":[
@@ -1450,7 +1450,7 @@
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/4981","q":[
 {"i":95676,"s":"chem","f":"MC","qt":"tossup","n":38,"q":"Which of the following pairs of constants are NOT mathematically related to each other?","c":{"W":"Equilibrium constant and Gibbs free energy","X":"Rate constant and activation energy","Y":"Standard cell voltage and equilibrium constant","Z":"Standard cell voltage and rate constant"},"a":{"t":"Standard cell voltage and rate constant","l":"Z"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/bonus/4981","q":[
-{"i":96187,"s":"chem","f":"MC","qt":"bonus","n":39,"q":"Which of the following is FALSE?","c":{"W":"Reduction involves a gain of electrons","X":"Batteries are galvanic cells","Y":"A thermodynamically favored reaction always has a positive E","Z":"Electrolysis reactions always produce a gas at at least one electrode"},"a":{"t":"Electrolysis reactions always produce a gas at at least one electrode","l":"Z"}}]},
+{"i":96187,"s":"chem","f":"MC","qt":"bonus","n":39,"q":"Which of the following is FALSE?","c":{"W":"Reduction involves a gain of electrons","X":"Batteries are galvanic cells","Y":"A thermodynamically favored reaction always has a positive E","Z":"Electrolysis reactions always produce a gas at least one electrode"},"a":{"t":"Electrolysis reactions always produce a gas at least one electrode","l":"Z"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/4982","q":[
 {"i":95677,"s":"chem","f":"MC","qt":"tossup","n":40,"q":"For compounds with the same number of carbon atoms, the compound with the lowest boiling point is expected to be","c":{"W":"a ketone","X":"an amine","Y":"an ether","Z":"an alcohol"},"a":{"t":"an ether","l":"Y"}}]},
 {"rl":"Stuy Chemistry","r":null,"u":"https://scibowldb.com/tossup/4983","q":[
@@ -1702,7 +1702,7 @@
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5052","q":[
 {"i":95766,"s":"ess","f":"MC","qt":"tossup","n":8,"q":"You find a rock that contains sediments with large grain sizes and angular edges. This rock would most likely be:","c":{"W":"Shale","X":"Conglomerate","Y":"Hornfels","Z":"Breccia"},"a":{"t":"Breccia","l":"Z"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5052","q":[
-{"i":95767,"s":"ess","f":"SA","qt":"bonus","n":9,"q":"During which two geologic period did the largest number of species of marine and terrestrial organisms die off?","a":{"t":"PERMIAN AND TRIASSIC"}}]},
+{"i":95767,"s":"ess","f":"SA","qt":"bonus","n":9,"q":"During which two geologic periods did the largest number of species of marine and terrestrial organisms die off?","a":{"t":"PERMIAN AND TRIASSIC"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/tossup/5053","q":[
 {"i":95768,"s":"ess","f":"MC","qt":"tossup","n":10,"q":"In the Bowen Reaction Series, which of the following minerals would solidify last in a mass of cooling magma?","c":{"W":"Biotite Mica","X":"Pyroxene","Y":"Olivine","Z":"Amphibole"},"a":{"t":"Biotite Mica","l":"W"}}]},
 {"rl":"Stuy EarthSpace","r":null,"u":"https://scibowldb.com/bonus/5053","q":[

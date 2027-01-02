@@ -155,7 +155,7 @@
 {"i":21362,"m":18,"set":{"a.t":"BETA-MINUS"}},
 {"i":21363,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":11,"q":"In the second order reaction E yields F, the initial rate of reaction is 10 molar per second and the initial concentration of E is 2 molar. What is the first half-life of the reaction in seconds?","a":true,"a.t":"0.2","pg":7},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":21365,"m":1,"set":{"a.t":"14/5","a.ax":["2.8","1.4/0.5","(2.4-1)/(1.5-1)"]}},
+{"i":21365,"m":1,"set":{"q":"A thin lens consists of diamond, with an index of refraction equal to 2.4. If the diamond is replaced by glass, with an index of refraction equal to 1.5, and the thin lens has the exact same shape and size, then what is the ratio of the new focal length to the old focal length of the lens?","a.t":"14/5","a.ax":["2.8","1.4/0.5","(2.4-1)/(1.5-1)"]}},
 {"i":21364,"m":0,"set":{"q":"An object experiences a force given by F(x, y, z) = <2x + 2y, 3x^2, 5z>. The object would experience zero net work after traveling along which of the following trajectories?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":21366,"m":-1,"set":{"s":"bio","f":"SA","qt":"tossup","n":2,"q":"Identify all of the following 4 amino acids that are degraded exclusively outside the liver: 1) Valine; 2) Threonine; 3) Phenylalanine; 4) Lysine.","a":true,"a.t":"1 ONLY","pg":1},"order":["s","f","qt","n","q","a","pg"]},
 {"i":21367,"m":3,"set":{"a.t":"NONE","a.ax":["no statements"]}},

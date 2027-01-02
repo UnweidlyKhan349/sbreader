@@ -464,7 +464,7 @@
 {"i":3482,"m":16,"set":{"s":"chem"}},
 {"i":3483,"m":17,"set":{"s":"phys","a.ax":["brownian movement","Pedesis"]}},
 {"i":3484,"m":18},
-{"i":3485,"m":19,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":3485,"m":19,"set":{"q":"Adrian the Field Explorer strikes again! He just found a new type of species, and he’s observed that the female is generally showier and outgoing than the male counterpart. Which of the following adjectives best describes this type of species?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3486,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":3487,"m":21,"set":{"a.ax":["NaCl, XeF6, CaCl2"]}},
 {"i":3488,"m":-1,"set":{"s":"phys","f":"SA","qt":"tossup","n":15,"q":"What angle is the angle of incidence where a 90 degree angle is created between the reflected and refracted ray?","a":true,"a.t":"BREWSTER’S ANGLE","a.ac":["polarizing angle"],"pg":9},"order":["s","f","qt","n","q","a","pg"]},

@@ -50,7 +50,7 @@
 {"i":87814,"s":"chem","f":"MC","qt":"tossup","n":22,"q":"Which of the following methods would be best for separating methanol and water?","c":{"W":"Filtration","X":"Decantation","Y":"Chromatography","Z":"Distillation"},"a":{"t":"Distillation","l":"Z"}},
 {"i":87815,"s":"chem","f":"SA","qt":"tossup","n":23,"q":"Given that A yields 2B has an equilibrium constant of 32 and B yields C + D has an equilibrium constant of 1/4, what is the equilibrium constant for 2C+2D yields A?","a":{"t":"1/2","ac":["0.5"]}},
 {"i":87816,"s":"chem","f":"MC","qt":"tossup","n":24,"q":"The energy of a photon is directly proportional to which of the following?","c":{"W":"Intensity","X":"Frequency","Y":"Wavelength","Z":"Amplitude"},"a":{"t":"Frequency","l":"X"}},
-{"i":87817,"s":"chem","f":"SA","qt":"tossup","n":25,"q":"By name or number, order the following three conformation of butane by increasing stability: 1) Gauche; 2) Staggered; 3) Eclipsed","a":{"t":"3, 1, 2"}}]},
+{"i":87817,"s":"chem","f":"SA","qt":"tossup","n":25,"q":"By name or number, order the following three conformations of butane by increasing stability: 1) Gauche; 2) Staggered; 3) Eclipsed","a":{"t":"3, 1, 2"}}]},
 {"rl":"RR3","r":3,"u":"https://isobowl.com/premier/tournaments/national-chemistry-bowl/packets/3/print","q":[
 {"i":87818,"s":"chem","f":"SA","qt":"tossup","n":1,"q":"How many distinct bonds angles are present in the compound sulfur tetrafluoride, which has chemical formula SF4?","a":{"t":"3"}},
 {"i":87819,"s":"chem","f":"MC","qt":"tossup","n":2,"q":"Which of the following acids is the weakest?","c":{"W":"HClO","X":"HClO2","Y":"HClO3","Z":"HClO4"},"a":{"t":"HClO","l":"W"}},

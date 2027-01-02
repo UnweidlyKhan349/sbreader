@@ -175,7 +175,7 @@
 "30625":{"q":"When oxygen binds to one hemoglobin subunit, the shape of the other three subunits also changes, leading to an increase in the affinity of the hemoglobin molecule for oxygen. What is the name of this phenomenon? [CJ]"},
 "30626":{"q":"Protists in which of the following genera are responsible for sleeping sickness? [CJ]","al":"X) TRYPANOSOMA"},
 "30627":{"q":"What type of glacial landform is an elongated hill formed by the action of glacial ice on underlying sediment? [JI]","al":"W) DRUMLIN"},
-"30628":{"q":"Which of the following best explains why the distribution of elevations on Earth is bimodal? [JI]","al":"Y) THERE ARE TWO RELATIVE MAXIMA FOR THE AVERAGE CONTINENTAL AND SEA floors ELEVATIONS"},
+"30628":{"c":{"W":"Earth has both mountains and oceanic trenches","X":"Continents vary between higher and lower elevations in different areas","Y":"There are two relative maxima for the average continental and sea floors elevations","Z":"The differing densities of continental and oceanic crust creates two distinct elevations on the curve"},"q":"Which of the following best explains why the distribution of elevations on Earth is bimodal? [JI]","al":"Y) THERE ARE TWO RELATIVE MAXIMA FOR THE AVERAGE CONTINENTAL AND SEA floors ELEVATIONS"},
 "30629":{"q":"If log base x of b is equal to 20 and log base x of a is 10, then what is the value of log base b of a? [SA]"},
 "30630":{"q":"Given that the first and third elements of a harmonic sequence are 5 and 9, what is the fourth element in the harmonic sequence? [SA]"},
 "30631":{"q":"Which of the following graphs for a first order chemical reaction will be linear? [JI]","al":"X) NATURAL LOGARITHM OF CONCENTRATION VERSUS TIME"},

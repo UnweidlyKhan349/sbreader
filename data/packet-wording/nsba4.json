@@ -223,7 +223,7 @@
 "74671":{"al":"2, 3"},
 "74672":{"al":"Y) Rust"},
 "74673":{"al":"2, 3"},
-"74674":{"al":"X) log(log(n))"},
+"74674":{"q":"Grace generates a integer x uniformly at random from 1 to n, inclusive. Then, she computes z, the number of leading zeroes of x. The number of bits used to represent z is described asymptotically by which of the following functions of n?","al":"X) log(log(n))"},
 "74676":{"al":"Y) Running two tasks on one CPU"},
 "74677":{"al":"3"},
 "74678":{"al":"Y) (2π)^(-3/2)"},

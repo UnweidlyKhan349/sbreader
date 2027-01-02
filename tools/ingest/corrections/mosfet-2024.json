@@ -618,7 +618,7 @@
 {"i":45112,"m":37,"set":{"a.t":"Leaky potassium channels allow potassium to more easily diffuse across the membrane"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":71119,"m":7,"set":{"n":null,"a.t":"Bent"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":71120,"m":21,"set":{"s":"bio","n":null,"a.t":"Sickle-cell anemia is inherited in a x-linked recessive pattern"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
+{"i":71120,"m":21,"set":{"s":"bio","n":null,"c.Y":"Sickle-cell anemia is inherited in an x-linked recessive pattern","a.t":"Sickle-cell anemia is inherited in an x-linked recessive pattern"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}}],
 [
 {"i":71121,"m":3,"set":{"n":null,"a.t":"During anaphase 1 homologous pairs separate and during anaphase 2 sister chromatids separate"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":71122,"m":7,"set":{"n":null,"a.t":"0.4 molal sulfuric acid","a.l":"W"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

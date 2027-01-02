@@ -434,7 +434,7 @@
 {"i":72376,"m":42,"set":{"a.t":"3 only"}},
 {"i":72377,"m":43,"set":{"c.Y":"Tidal mixing within a binary planetary system"},"order":["s","f","qt","n","q","a","c"]},
 {"i":72378,"m":45},
-{"i":74674,"m":10,"set":{"c.W":"log(log(log n)))","c.X":"log(log(n))","c.Y":"log(n)","a.t":"log(log(n))"},"order":["s","f","qt","n","q","a","c"]},
+{"i":74674,"m":10,"set":{"q":"Grace generates an integer x uniformly at random from 1 to n, inclusive. Then, she computes z, the number of leading zeroes of x. The number of bits used to represent z is described asymptotically by which of the following functions of n?","c.W":"log(log(log n)))","c.X":"log(log(n))","c.Y":"log(n)","a.t":"log(log(n))"},"order":["s","f","qt","n","q","a","c"]},
 {"i":74675,"m":11,"set":{"a.ax":["amortized analysis","amortised","amortized complexity"]}},
 {"i":74676,"m":22,"order":["s","f","qt","n","q","a","c"]},
 {"i":74677,"m":23,"set":{"a.t":"3 only"}},

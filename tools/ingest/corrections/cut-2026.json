@@ -309,7 +309,7 @@
 {"i":37966,"m":11},
 {"i":37967,"m":12,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
 {"i":37968,"m":13,"set":{"q":"During an experiment on T-cell activation, researchers isolate CD8+ T cells from a mouse and expose them to viral peptides presented on MHC class I molecules from a genetically unrelated mouse strain. Despite the peptides being identical, the CD8+ T cells fail to activate. Which of the following best explains this failure?","c.W":"CD8+ T cells can recognize viral peptides without any MHC molecules present","c.X":"CD8+ T cells recognize an antigen only when it is presented on self MHC class I molecules, regardless of peptide identity","c.Y":"CD8+ T cells cannot recognize viral peptides unless they are first processed by helper T cells","c.Z":"CD8+ T cells require MHC class II presentation to initiate clonal expansion","a.t":"CD8+ T cells recognize an antigen only when it is presented on self MHC class I molecules, regardless of peptide identity"},"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},
-{"i":37969,"m":14,"set":{"q":"Identify all the following 3 industrial processes that produces a diamagnetic substance: 1) Frasch process 2) Mond process 3) Hall-Heroult process"}},
+{"i":37969,"m":14,"set":{"q":"Identify all the following 3 industrial processes that produce a diamagnetic substance: 1) Frasch process 2) Mond process 3) Hall-Heroult process"}},
 {"i":37970,"m":15},
 {"i":37971,"m":16},
 {"i":37972,"m":17,"order":["s","f","qt","n","q","a","c"],"sub":{"a":["t","l"]}},

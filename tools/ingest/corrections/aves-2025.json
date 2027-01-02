@@ -77,7 +77,7 @@
 [
 {"i":81,"m":1},
 {"i":82,"m":2,"set":{"a.t":"2,1,3"}},
-{"i":83,"m":3,"set":{"a.ax":["A and B"]}},
+{"i":83,"m":3,"set":{"q":"Aarav the botanist is experimenting with the lemon plants in his garden. According to the ABC hypothesis, identify all of the following three genes that he could knock out individually to produce more lemons per flower: 1) A gene; 2) B gene; 3) C gene.","a.ax":["A and B"]}},
 {"i":84,"m":4},
 {"i":85,"m":5,"set":{"q":"In a certain medium, light travels at a speed of 1.73 × 10^8 meters per second and in a second medium, light travels at a speed of 1 × 10^8 meters per second. At what angle in degrees, to the nearest integer, must light of a particular polarization be incident for it to be perfectly transmitted with no reflection to go from the first medium to the second medium?"}},
 {"i":86,"m":6,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -447,7 +447,7 @@
 {"i":456,"m":21},
 {"i":457,"m":22},
 {"i":458,"m":23},
-{"i":459,"m":24,"set":{"q":"Rohan has an Atwood machine, with the first block having a greater mass than the second block. He increases the mass of the first block without bound. Which of the following describes how the magnitude of the acceleration of the two blocks changes as he do es this?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":459,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":460,"m":25},
 {"i":461,"m":26,"set":{"a.t":"2,3,1"}},
 {"i":462,"m":27,"set":{"q":"The Hayashi track describes the movement of stars along an H-R diagram at which of the following points in their evolution?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

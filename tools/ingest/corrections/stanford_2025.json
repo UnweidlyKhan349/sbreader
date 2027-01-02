@@ -332,7 +332,7 @@
 {"i":29746,"m":45,"set":{"q":"Malonate inhibits the conversion of succinate to fumarate by mimicking succinate’s structure. According to the Michaelis-Menten equation, the introduction of malonate would most directly alter which of the following parameters?","c.W":"K m","c.X":"V max","a.t":"K m"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":29747,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":29748,"m":1},
+{"i":29748,"m":1,"set":{"q":"Identify all of the following four chromosome counts that a hybrid, which is the result of a species with chromosome count 6 crossed with a species with chromosome count 10, can have if it's an allopolyploid: 1) 8; 2) 16; 3) 24; 4) 32."}},
 {"i":29749,"m":2,"set":{"q":"When the frequency of a wave in an enclosed basin is equal to its resonant frequency, a standing wave can form with an amplitude as large as a few meters. What term is given to these standing waves?"}},
 {"i":29750,"m":3,"set":{"q":"The distance between the 500 and 1000 millibar pressure surfaces is an important value in meteorology. This is because larger distances between these surfaces correspond to which of the following atmospheric conditions?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29751,"m":4},

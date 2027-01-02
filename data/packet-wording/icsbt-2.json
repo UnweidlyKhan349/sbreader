@@ -20,7 +20,7 @@
 "40308":{"al":"Planck’s constant [EW]"},
 "40309":{"al":"22 [MS]"},
 "40311":{"al":"Synodic rotation (ACCEPT: Synodic period) [AB]"},
-"40312":{"al":"Hysteresis [EW]"},
+"40312":{"q":"Zian uses hooke's law to model springs. Instead of displaying a straight line on the force and displacement graph, the real life spring took two different paths during loading and unloading. This an example of what phenomenon?","al":"Hysteresis [EW]"},
 "40313":{"al":"All [EW]"},
 "40314":{"al":"W) Manganese [AY]"},
 "40315":{"al":"X) Ventricular depolarization [AY]"},

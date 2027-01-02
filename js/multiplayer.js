@@ -2676,7 +2676,7 @@
     stopClientTickLoop();
     Object.assign(game, { phase: 'lobby', question: null, index: -1, buzzedPlayerId: null, lockedOut: new Set(), lastGrade: null, attempts: [], overrideLocked: false, lastRevealData: null, paused: false, lastTick: null, asked: [] });
     fullRenderFromState();
-    const text = mode === 'none' ? 'No questions found' : mode === 'set' ? 'You have reached the end of the set' : 'You have reached the end of the questions that match the room\'s settings';
+    const text = mode === 'none' ? 'No questions found' : 'No more questions';
     // On the page, not window.alert: a browser alert freezes the tab, and
     // when that tab runs the game every timer and message in the room stops
     // with it until OK is clicked.

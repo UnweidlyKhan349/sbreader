@@ -19,6 +19,7 @@
 "87812":{"al":"X) METHYL BROMIDE"},
 "87814":{"al":"Z) DISTILLATION"},
 "87816":{"al":"X) FREQUENCY"},
+"87817":{"q":"By name or number, order the following three conformation of butane by increasing stability: 1) Gauche; 2) Staggered; 3) Eclipsed"},
 "87818":{"q":"How many distinct bonds angles are present in the compound sulfur tetrafluoride, which has chemical formula SF_4?"},
 "87819":{"c":{"W":"HClO","X":"HClO_2","Y":"HClO_3","Z":"HClO_4"},"al":"W) HClO"},
 "87820":{"c":{"W":"F_2","X":"Cl_2","Y":"Br_2","Z":"I_2"},"al":"X) Cl_2"},

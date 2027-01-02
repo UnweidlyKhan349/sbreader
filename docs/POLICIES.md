@@ -12,7 +12,7 @@ Every rule has exceptions. An exception needs a strong case, and the owner is to
 - **Be certain.** Before changing words, choices or a key, work the question out in full, read it beside its packet and look up the deciding fact. Invitational tournaments get the highest bar, practice sets a lower one.
 - **Ambiguous cases** keep the packet's version, unless there is a strong case that the change is better.
 - **No big rewrites** (January 2, 2027). If a question can only be saved by writing what amounts to a new one, it is left out.
-- **No made-up choices.** A question whose packet prints three choices is played with three. One wrong choice may be swapped when the packet's makes a second right answer and nothing else is wrong.
+- **No made-up choices.** A question whose packet prints three choices is played with three. One wrong choice may be swapped when the packet's makes a second right answer and nothing else is wrong (about 110 have; the owner kept them on January 2, 2027).
 - **Similar cases are treated alike.** A ruling about one question is applied to every question like it.
 
 ## 2. Questions that are never added
@@ -25,7 +25,7 @@ Left-out questions stay on the Set List pages with the packet's own text. A ques
 
 1. **It can't be used**: no answer, text that can't be read even from the page image, a wrong key that can't be corrected, or a fix that would be a big rewrite. **A lost picture** counts, unless the question can be answered without it.
 2. **It is dated**: the answer depends on when it was written ("the largest as of 2013", "how many states mined coal in 2013"). It stays when the answer is the same today and isn't likely to change, or when only the background is dated and the science is what's asked.
-3. **Nobody could type its answer** (practice sets only, since January 2, 2027): an explanation, a reason, a description or a definition that takes a sentence, such as "Explain longshore current". A long key is fine when a player can say the answer in a few words, and so is a long matching or multi-part answer. **Tournament questions are never left out for a long answer**, and neither are visual bonuses, which often have one in finals rounds. The National Ocean Sciences Bowl's are treated like a practice set's until the owner decides.
+3. **Nobody could type its answer** (every set): an explanation, a reason, a description or a definition that takes a sentence, such as "Explain longshore current" or "What is an isthmus?" (National Ocean Sciences Bowl's team questions included). A long key is fine when a player can say the answer in a few words, and so is a long matching or multi-part answer. **A visual bonus is never left out for a long answer**, since the ones in finals rounds often have one. (The owner, January 2, 2027.)
 4. **Its whole packet is a copy** of another packet.
 5. *A single repeated question is not left out.* It is played in both places. So are questions that are only similar.
 6. *Geography and minor history are kept*, under Energy.

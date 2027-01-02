@@ -235,7 +235,7 @@
 {"i":30625,"m":38,"set":{"a.ax":["cooperative binding","positive cooperativity"]}},
 {"i":30626,"m":39,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30627,"m":40,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":30628,"m":41,"set":{"a.t":"There are two relative maxima for the average continental and sea floors elevations"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":30628,"m":41,"set":{"c.Z":"The differing densities of continental and oceanic crust create two distinct elevations on the curve","a.t":"There are two relative maxima for the average continental and sea floors elevations"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":30629,"m":42,"set":{"q":"If log_x b = 20 and log_x a = 10, then what is the value of log_b a?"}},
 {"i":30630,"m":43},
 {"i":30631,"m":44,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

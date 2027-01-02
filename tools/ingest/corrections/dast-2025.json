@@ -21,7 +21,7 @@
 {"i":32625,"m":20,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32626,"m":21},
 {"i":32627,"m":22},
-{"i":32628,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":32628,"m":23,"set":{"c.Y":"They mechanically break down wood, but not chemically"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32629,"m":24,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32630,"m":25,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":32631,"m":26,"set":{"a.t":"6","a.l":"Z"},"order":["s","f","qt","n","q","a","c","pg"]},
@@ -491,7 +491,7 @@
 {"i":70432,"m":29},
 {"i":70433,"m":-1,"set":{"s":"chem","f":"SA","qt":"bonus","n":17,"q":"From which shell does d orbital in sulfur tetrafluoride originate?","a":true,"a.t":"3","pg":9},"order":["s","f","qt","n","q","a","pg"]}],
 [
-{"i":70435,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":4,"q":"A 4-kilogram mass is attached to a 12-kilogram mass via a massless, ideal rod of length 3 meters. Given that the system is allowed to rotate about its center of mass, what is its moment of inertia in kilograms meters squared?","a":true,"a.t":"27","pg":3},"order":["s","f","qt","n","q","a","pg"]},
+{"i":70435,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":4,"q":"A 4-kilogram mass is attached to a 12-kilogram mass via a massless, ideal rod of length 3 meters. Given that the system is allowed to rotate about its center of mass, what is its moment of inertia in kilogram meters squared?","a":true,"a.t":"27","pg":3},"order":["s","f","qt","n","q","a","pg"]},
 {"i":70436,"m":-1,"set":{"s":"chem","f":"MC","qt":"bonus","n":5,"q":"What is not a possible magnetic quantum number for an electron in ground state Fe^(3+)?","c":true,"c.W":"-3","c.X":"-2","c.Y":"1","c.Z":"-1","a":true,"a.t":"-3","a.l":"W","pg":3},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":70437,"m":-1,"set":{"s":"chem","f":"MC","qt":"tossup","n":9,"q":"Which of the following compounds act as electrophiles?","c":true,"c.W":"NaOH","c.X":"NH3","c.Y":"BF3","c.Z":"OH^-","a":true,"a.t":"BF3","a.l":"Y","pg":5},"order":["s","f","qt","n","q","a","c","pg"]},
 {"i":70438,"m":21,"set":{"a.ax":["cepheid instability strip"]}}],

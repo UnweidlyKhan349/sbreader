@@ -81,10 +81,10 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | NCB 2026 | 288 |  | hs |
 | NESB | 993 |  | hs |
 | NNHS Rounds 2020-21 | 782 |  | hs |
-| NSB MS Regs | 11,517 |  | ms |
+| NSB MS Regs | 11,515 |  | ms |
 | NSB Nationals 2005 | 786 |  | hs |
 | NSB Regionals 2002 Set B | 841 |  | hs |
-| NSB Regs | 12,015 |  | hs |
+| NSB Regs | 12,014 |  | hs |
 | NSBA1 | 724 | 31 | hs |
 | NSBA2 | 314 |  | hs |
 | NSBA4 | 480 |  | hs |
@@ -104,7 +104,7 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | SCB 2025 | 480 | 1 | hs |
 | scibowl.com Submissions | 5,779 |  | hs |
 | ScibowlDB HW | 2,073 |  | hs |
-| Science Bowl Subject Sets 1991–93 | 3,293 |  | hs |
+| Science Bowl Subject Sets 1991–93 | 3,289 |  | hs |
 | SMH 2025 | 513 | 11 | hs |
 | SMH 2026 | 619 | 17 | hs |
 | SSBT 2023 | 553 | 10 | hs |
@@ -122,4 +122,4 @@ Question counts per tournament, from `data/meta.json`. "Visual" is how many of t
 | WISC 2021 | 368 | 5 | hs |
 | WSBT | 459 | 23 | hs |
 | Yale 2026 | 92 |  | hs |
-| **Total (118)** | **113,043** | **633** | |
+| **Total (118)** | **113,036** | **633** | |

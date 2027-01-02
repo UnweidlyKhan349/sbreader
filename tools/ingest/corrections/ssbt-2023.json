@@ -268,7 +268,7 @@
 {"i":29168,"m":16},
 {"i":29169,"m":17},
 {"i":29170,"m":-1,"set":{"s":"phys","f":"SA","qt":"bonus","n":10,"q":"A car rides along a banked curve of radius 10 m making an angle of 45 degrees to the ground. Assuming g is 10 m/s^2, what velocity in m/s must the car move in order to not slide up or down?","a":true,"a.t":"10","a.ac":["10 m/s"],"pg":5},"order":["s","f","qt","n","q","a","pg"]},
-{"i":29171,"m":18,"set":{"s":"bio","q":"Researchers from around the world are studying Saccorhytus, a group of organisms with a large mouth surrounded by spines but with no developed anus. They recently concluded that Saccorhytus do not belong to what group of animals, known to develop their an us before their mouths during embryonic development?","a.ax":["deuterostomia"]}},
+{"i":29171,"m":18,"set":{"s":"bio","a.ax":["deuterostomia"]}},
 {"i":29172,"m":19,"set":{"s":"bio"}},
 {"i":29173,"m":20,"set":{"c.Y":"Fe^(2+)","c.Z":"Fe^(3+)","a.t":"Fe^(2+)"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":29174,"m":21},

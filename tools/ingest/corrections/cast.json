@@ -431,7 +431,7 @@
 {"i":70715,"m":7,"set":{"s":"bio","f":"SA"}},
 {"i":70716,"m":18,"set":{"s":"chem","f":"SA"}},
 {"i":70717,"m":20},
-{"i":70718,"m":23,"set":{"q":"Para-aminoazobenzene has a π-π* transition of 4.8 electronvolts and a n-π* transition of 2.7 electronvolts. What color is it?"}},
+{"i":70718,"m":23,"set":{"q":"Para-aminoazobenzene has a π-π* transition of 4.8 electronvolts and an n-π* transition of 2.7 electronvolts. What color is it?"}},
 {"i":70719,"m":27,"set":{"q":"Evaluate the curl of the vector field F = x^2 î + (2y − 3y^2) ĵ + z k̂","a.ac":["ZERO","ZERO VECTOR","NULL","NULL VECTOR","0i+0j+0k"]}},
 {"i":70720,"m":-1,"set":{"s":"bio","f":"SA","qt":"bonus","n":23,"q":"Answer the following two questions regarding this histology: 1. Identify what organ this is 2. What is the disease depicted?","a":true,"a.t":"PANCREAS, CHRONIC PANCREATITIS","pg":12,"im":[{"f":"cast/70720.webp","w":806,"h":807}]},"order":["s","f","qt","n","q","a","im","pg"]}]
 ]

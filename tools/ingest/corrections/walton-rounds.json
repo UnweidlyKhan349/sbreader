@@ -452,7 +452,7 @@
 {"i":31645,"m":23,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31646,"m":24},
 {"i":31647,"m":25,"set":{"q":"Sonic the Hedgehog is up to bat. He smashes the baseball pitched at him and dashes to first base, which is 20 meters away, at 10√2 m/s. He slams the brakes with his feet about 5 meters away, decelerating at -20 m/s^2 (Negative twenty meters per second squared). If Sonic’s mass is 35 kg, how much work did it take for him to stop?","a.ax":["3500 J"]},"del":["a.ac"]},
-{"i":31648,"m":26,"set":{"q":"A object’s velocity can be described by the vector (3t^2 + 2t, t^3). Calculate the speed of the object at t = 2.","a.t":"8√5"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":31648,"m":26,"set":{"q":"An object’s velocity can be described by the vector (3t^2 + 2t, t^3). Calculate the speed of the object at t = 2.","a.t":"8√5"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":31649,"m":27},
 {"i":31650,"m":28},
 {"i":31651,"m":29,"set":{"s":"phys"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},

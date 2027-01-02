@@ -141,7 +141,7 @@
 "21362":{"al":"BETA-MINUS [BZ, nuclear]"},
 "21363":{"al":"0.2 [BZ, kinetics]"},
 "21364":{"al":"X) ONE FULL CIRCLE IN THE YZ PLANE CENTERED AT THE ORIGIN","q":"An object experiences a force given by F(x, y, z) = <2x + 2y, 3x^2, 4y + 5z>. The object would experience zero net work after traveling along which of the following trajectories?"},
-"21365":{"al":"5/14 (Note: 1/fn = 1/(1.5-1) = 1/0.5, 1/fo = 1/(2.4-1) = 1/1.4, fn/fo = 0.5/1.4 = 5/14) [GW, Optics]"},
+"21365":{"q":"A thin lens consists of diamond, with a index of refraction equal to 2.4. If the diamond is replaced by glass, with a index of refraction equal to 1.5, and the thin lens has the exact same shape and size, then what is the ratio of the new focal length to the old focal length of the lens?","al":"5/14 (Note: 1/fn = 1/(1.5-1) = 1/0.5, 1/fo = 1/(2.4-1) = 1/1.4, fn/fo = 0.5/1.4 = 5/14) [GW, Optics]"},
 "21366":{"al":"1 ONLY [GW, AMINO ACIDS]"},
 "21367":{"al":"NONE [LY, sex]"},
 "21368":{"al":"3 AND 4 [JH, GAS]"},

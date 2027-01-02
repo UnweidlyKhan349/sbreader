@@ -112,8 +112,8 @@ test('Play starts on the newest tournaments while the rest of the bank downloads
   page.on('pageerror', (e) => errors.push(e.message));
   page.on('dialog', (d) => d.dismiss());
   await page.goto(server.url + 'play');
-  await page.waitForFunction(() => /match your settings so far/.test(document.getElementById('matchCount').textContent), null, { timeout: 60000 });
-  assert.strictEqual(await page.locator('#nextBtn').isDisabled(), false, 'Start works before the whole bank is in');
+  // (the count shows with the first file, Start after the first few)
+  await page.waitForFunction(() => /match your settings so far/.test(document.getElementById('matchCount').textContent) && !document.getElementById('nextBtn').disabled, null, { timeout: 60000 });
   assert.ok(held.length > 0, 'the older tournaments are still on their way');
   await page.locator('#nextBtn').click();
   await page.waitForTimeout(600);

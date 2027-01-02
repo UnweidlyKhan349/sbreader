@@ -41,7 +41,7 @@
 "22857":{"q":"If x^(x^2) = 216, (read as: x to the x to the second) what is x^4?"},
 "22859":{"al":"W) LEFT"},
 "22863":{"al":"X) HELIUM"},
-"22864":{"al":"Z) SUTURING; THE EDGES OF THE OCEANIC PLATE BEGINS TO SUBDUCT UNDER CONTINENTAL PLATE"},
+"22864":{"c":{"W":"embryonic; uplifting and formation of valleys and rifts","X":"juvenile; extension and widening due to divergent forces, typically characterized by narrow seas with matching coasts","Y":"mature; a proper ocean with continental margins","Z":"suturing; the edges of the oceanic plate begins to subduct under continental plate"},"al":"Z) SUTURING; THE EDGES OF THE OCEANIC PLATE BEGINS TO SUBDUCT UNDER CONTINENTAL PLATE"},
 "22868":{"al":"Z) TRYPTOPHAN"},
 "22873":{"al":"X) IN THE Z-W SYSTEM, THE OVUM DETERMINES THE SEX OF THE OFFSPRING, WHILE IN THE X-Y SYSTEM, THE SPERM DETERMINES THE SEX OF THE OFFSPRING"},
 "22874":{"al":"X) ELECTRONS TRANSFER FROM THE GLASS TO THE CAT’S FUR"},

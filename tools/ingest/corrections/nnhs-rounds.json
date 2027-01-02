@@ -280,7 +280,7 @@
 {"i":20679,"m":42},
 {"i":20680,"m":43},
 {"i":20681,"m":44,"set":{"c.X":"Square planar complexes have D_4h point group symmetry","a.t":"Square planar complexes have D_4h point group symmetry"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":20682,"m":45,"set":{"q":"Identify all of the following three statements that are true about the Haber-Bosch process: 1) It is the principle method of generating ammonia; 2) At high temperatures, the reaction equilibrium is shifted towards the products; 3) The catalyst typically requires a sulfur-based promotor."}}],
+{"i":20682,"m":45,"set":{"q":"Identify all of the following three statements that are true about the Haber-Bosch process: 1) It is the principal method of generating ammonia; 2) At high temperatures, the reaction equilibrium is shifted towards the products; 3) The catalyst typically requires a sulfur-based promotor."}}],
 [
 {"i":20683,"m":0,"set":{"a.ax":["magnetostrictive effect"]}},
 {"i":20684,"m":1,"set":{"q":"A circuit consists of a 9 volt battery connected in series to a 2 ohm resistor, a variable resistor, and a 3 ohm resistor. What is the maximum power that the variable resistor can dissipate, to the nearest watt?"}},

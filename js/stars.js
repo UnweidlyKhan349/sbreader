@@ -12,36 +12,7 @@
   let page = 1;
 
   function renderPagination(totalPages) {
-    const el = $('question-pagination');
-    el.innerHTML = '';
-    if (totalPages <= 1) return;
-    const ul = document.createElement('ul');
-    ul.className = 'pagination justify-content-center flex-wrap mb-0';
-    const item = (label, to, { active = false, disabled = false, aria } = {}) => {
-      const li = document.createElement('li');
-      li.className = 'page-item' + (active ? ' active' : '') + (disabled ? ' disabled' : '');
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'page-link';
-      btn.textContent = label;
-      if (aria) btn.setAttribute('aria-label', aria);
-      if (active) btn.setAttribute('aria-current', 'page');
-      if (disabled || active) btn.disabled = true;
-      else btn.addEventListener('click', () => { render(to); $('question-list').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
-      li.appendChild(btn);
-      ul.appendChild(li);
-    };
-    item('«', page - 1, { disabled: page <= 1, aria: 'Previous page' });
-    const pages = new Set([1, totalPages]);
-    for (let n = page - 2; n <= page + 2; n++) if (n >= 1 && n <= totalPages) pages.add(n);
-    let last = 0;
-    [...pages].sort((x, y) => x - y).forEach((n) => {
-      if (n - last > 1) item('…', 0, { disabled: true });
-      item(String(n), n, { active: n === page });
-      last = n;
-    });
-    item('»', page + 1, { disabled: page >= totalPages, aria: 'Next page' });
-    el.appendChild(ul);
+    SBData.renderPager($('question-pagination'), page, totalPages, (to) => { render(to); $('question-list').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
   }
 
   function render(to) {

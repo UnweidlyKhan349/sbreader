@@ -225,7 +225,7 @@ test('reaching the end of the questions says so in a dialog on the page, not a b
     await a.keyboard.press('s'); await a.waitForTimeout(120);
     await a.keyboard.press('n'); await a.waitForTimeout(220);
   }
-  assert.match(await a.locator('#alert-modal-text').innerText(), /reached the end of the questions/);
+  assert.match(await a.locator('#alert-modal-text').innerText(), /^No more questions$/);
   assert.deepStrictEqual(native, []);
   assert.deepStrictEqual(a.errors, []);
   await ctx.close();

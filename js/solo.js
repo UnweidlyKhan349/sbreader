@@ -358,7 +358,7 @@
       // Every question that has arrived has been asked, and more are coming.
       if (!bankComplete() && !bankFailed) { waitForMore(); return; }
       // As on QB Reader: a message, and the last question stays where it is.
-      SBSite.alert('You have reached the end of the questions that match your settings');
+      SBSite.alert('No more questions');
       return;
     }
     clearRuntimeTimer();

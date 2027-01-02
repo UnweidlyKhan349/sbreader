@@ -421,7 +421,7 @@
 "55106":{"al":"775 [SG]"},
 "55107":{"q":"Alan has a list of every integer power of 4. He adds the reciprocal of each number on his list. What sum does he get?","al":"X) 4/3 [MD]"},
 "55108":{"al":"Z) POINTING DIRECTLY TOWARDS THE CENTER OF THE DISK [AC]"},
-"55109":{"al":"X) CHANGING MAGNETIC FIELDS CAN CHANGE THE CURRENT THROUGH A WIRE [AC]"},
+"55109":{"c":{"W":"Unlike electric fields, magnetic fields only attract other magnetic fields, not repel","X":"Changing magnetic fields can change the current through a wire","Y":"Magnetic field line always point away from magnets","Z":"Magnetic fields drop with the cube of distance"},"al":"X) CHANGING MAGNETIC FIELDS CAN CHANGE THE CURRENT THROUGH A WIRE [AC]"},
 "55110":{"c":{"W":"Photon","X":"Muon [MEW-on]","Y":"Gluon","Z":"Higgs"},"al":"X) MUON [GKD]"},
 "55111":{"al":"30 DEGREES (ACCEPT: 30 DEGREES NORTH AND SOUTH) [EB]"},
 "55112":{"al":"W) PERICYCLE [GKD]"},

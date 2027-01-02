@@ -112,6 +112,40 @@ test('Database: a year slider, before the rounds, narrows the results', async ()
   await ctx.close();
 });
 
+test('the Database\'s page numbers: « and » go to the ends, ‹ and › one page', async () => {
+  const ctx = await newContext(browser);
+  const loaded = (p) => p.waitForFunction(() => /seconds\)/.test(document.getElementById('resultCount').textContent), null, { timeout: 60000 });
+  const page = await openPage(ctx, server.url + 'database');
+  await loaded(page);
+  await page.fill('#searchBox', 'acid');
+  await page.keyboard.press('Enter');
+  await page.waitForFunction(() => /query=acid/.test(location.search));
+  await page.waitForTimeout(300);
+  const arrow = (name) => page.locator(`#pagination [aria-label="${name}"]`);
+  const at = async () => +(await page.locator('#pagination .active .page-link').innerText());
+  const go = async (name) => { await arrow(name).click(); await page.waitForTimeout(200); return at(); };
+  assert.strictEqual(await page.locator('#pagination input').count(), 0, 'no box to type a page number in');
+  const words = (await page.locator('#pagination .page-link').allInnerTexts());
+  assert.deepStrictEqual([...words.slice(0, 2), ...words.slice(-2)], ['«', '‹', '›', '»']);
+  assert.ok(await arrow('First page').isDisabled() && await arrow('Previous page').isDisabled(), 'nothing before page 1');
+  assert.strictEqual(await go('Next page'), 2);
+  assert.strictEqual(await go('Next page'), 3);
+  assert.strictEqual(await go('Previous page'), 2);
+  const last = await go('Last page');
+  assert.ok(last > 5);
+  assert.ok(await arrow('Next page').isDisabled() && await arrow('Last page').isDisabled(), 'nothing after the last');
+  assert.strictEqual(await go('Previous page'), last - 1);
+  // on a phone they stay on one line, in the middle of the list too
+  await page.goto(server.url + 'database?page=1234');
+  await loaded(page);
+  for (const width of [320, 390, 767]) {
+    await page.setViewportSize({ width, height: 800 });
+    const tops = await page.locator('#pagination .page-item').evaluateAll((l) => [...new Set(l.filter((x) => x.offsetParent).map((x) => Math.round(x.getBoundingClientRect().top)))]);
+    assert.strictEqual(tops.length, 1, `one line at ${width}px`);
+  }
+  await ctx.close();
+});
+
 test('Database: the search is in the address, which brings it back; Back goes to the search before', async () => {
   const ctx = await newContext(browser);
   const page = await openPage(ctx, server.url + 'database');

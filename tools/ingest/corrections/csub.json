@@ -49,7 +49,7 @@
 {"i":48823,"m":46,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48824,"m":47,"set":{"a.ax":["C AND N"]}},
 {"i":48825,"m":48,"set":{"a.ax":["relative density","SG"]}},
-{"i":48826,"m":49,"set":{"a.t":"scattering intensity is inversely related to the forth power of the incident wavelength"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
+{"i":48826,"m":49,"set":{"c.W":"scattering intensity is inversely related to the fourth power of the incident wavelength","a.t":"scattering intensity is inversely related to the fourth power of the incident wavelength"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],
 [
 {"i":48827,"m":0,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48828,"m":1},
@@ -160,7 +160,7 @@
 {"i":48930,"m":4,"set":{"a.ax":["drosophila melanogaster","fruit flies"]}},
 {"i":48931,"m":5,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48932,"m":6},
-{"i":48933,"m":7},
+{"i":48933,"m":7,"set":{"q":"What planet is 17.2 times the mass of the Earth, has a year 164 times as long as the Earth, and has a diameter of 49,528 kilometers?"}},
 {"i":48934,"m":8,"set":{"pg":2}},
 {"i":48935,"m":9,"set":{"c.W":"4√2","c.X":"8√2","c.Y":"9√3","c.Z":"4√3","a.t":"8√2"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":48936,"m":10,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
@@ -653,7 +653,7 @@
 {"i":49419,"m":48},
 {"i":49420,"m":49}],
 [
-{"i":49421,"m":0},
+{"i":49421,"m":0,"set":{"q":"Recent evidence contradicts Wolfgang Pauli’s belief that neutrinos have none of what?"}},
 {"i":49422,"m":1},
 {"i":49423,"m":2,"set":{"a.ax":["charged tRNA"]}},
 {"i":49424,"m":3,"set":{"a.ax":["glutamate"]}},

@@ -153,7 +153,7 @@
 {"i":40921,"m":7,"set":{"a.t":"Cones and Rods","a.ax":["in any order"]}},
 {"i":40922,"m":8,"set":{"a.ax":["calcaneal tendon","tendo calcaneus"]}},
 {"i":40923,"m":9,"set":{"q":"Which of the following diseases is dominantly inherited?","c":true,"c.W":"Cystic Fibrosis","c.X":"Huntington’s Disease","c.Y":"Phenylketonuria","c.Z":"Tay Sachs disease","a.t":"Huntington’s Disease","a.l":"X"},"order":["s","f","qt","n","q","a","c","pg"]},
-{"i":40924,"m":10},
+{"i":40924,"m":10,"set":{"q":"Red Green Colorblindness is an x-linked recessive disorder. If a colorblind male mates with a carrier female, what percent of their offspring are expected to be male and color blind?"}},
 {"i":40925,"m":11},
 {"i":40926,"m":12,"set":{"a.ax":["sr"]}},
 {"i":40927,"m":13,"set":{"q":"Which of the following hormones would be responsible for reducing the Ca^(2+) levels in the bloodstream?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}}],

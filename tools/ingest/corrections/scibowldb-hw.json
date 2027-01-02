@@ -793,7 +793,7 @@
 [
 {"i":93438,"m":0,"set":{"n":160},"sub":{"a":["t","l"]}}],
 [
-{"i":93439,"m":0,"set":{"n":161}}],
+{"i":93439,"m":0,"set":{"n":161,"q":"What is the name of the law that says that the tangent of the polarization angle is equal to the ratio of the indices of refraction of the two materials?"}}],
 [
 {"i":93440,"m":0,"set":{"n":162,"a.t":"is perpendicular to the plane and constant to an infinite distance"},"sub":{"a":["t","l"]}}],
 [
@@ -1921,9 +1921,9 @@
 [
 {"i":93980,"m":0,"set":{"n":728},"sub":{"a":["t","l"]}}],
 [
-{"i":93981,"m":0,"set":{"n":729},"sub":{"a":["t","l"]}}],
+{"i":93981,"m":0,"set":{"n":729,"q":"Which of the following is true of the charge distribution in an n-type semiconductor?"},"sub":{"a":["t","l"]}}],
 [
-{"i":93982,"m":0,"set":{"n":730},"sub":{"a":["t","l"]}}],
+{"i":93982,"m":0,"set":{"n":730,"q":"To create an n-type semiconductor, another substance will be added to the original semimetal in a process called doping. In an n-type semiconductor, what is the relationship between an atom of the semimetal and an atom of the dopant?"},"sub":{"a":["t","l"]}}],
 [
 {"i":93983,"m":0,"set":{"n":731,"q":"Bremsstrahlung is common in this phase of matter, due to the presence of free electrons that constantly collide with ions. What phase is it?"}}],
 [

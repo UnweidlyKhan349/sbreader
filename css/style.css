@@ -97,6 +97,8 @@
    than grey (December 13, 2026). */
 [data-bs-theme=dark] .list-group { --bs-list-group-bg: rgba(34, 34, 34, .05); --bs-list-group-border-color: rgba(255, 255, 255, .125); --bs-list-group-active-bg: #375a7f; --bs-list-group-active-border-color: #375a7f; }
 [data-bs-theme=dark] .pagination { --bs-pagination-active-bg: #375a7f; --bs-pagination-active-border-color: #375a7f; }
+/* the page numbers stay on one line on the narrowest phones */
+@media (max-width: 374.98px) { .pagination { --bs-pagination-padding-x: .5rem; } }
 [data-bs-theme=dark] .form-check-input:checked { background-color: #375a7f; border-color: #375a7f; }
 /* A switch that's off has QB Reader's grey knob; one that's on keeps the
    white knob on blue. Menus have QB Reader's border. */
@@ -411,15 +413,10 @@ body { overflow-wrap: break-word; }
 .q-card .q-card-links { padding-top: .1rem; }
 .q-card .q-num { font-weight: 400; }
 
-/* Pagination's "Page [n] of N" jump box. */
-.page-jump { width: auto; }
-.page-jump-input { width: 4.5rem; text-align: center; }
 /* An iPhone zooms the page in on a text box whose letters are under 16 px,
-   and doesn't zoom out again: on touch screens the small boxes (page number,
-   the search in a checkbox menu) have full-size letters. */
-@media (pointer: coarse) { .page-jump .page-jump-input, .form-control-sm { font-size: 1rem; } }
-.page-jump-input::-webkit-outer-spin-button, .page-jump-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
-.page-jump-input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
+   and doesn't zoom out again: on touch screens the small boxes (the
+   search in a checkbox menu) have full-size letters. */
+@media (pointer: coarse) { .form-control-sm { font-size: 1rem; } }
 
 /* ---------------- Play / Multiplayer layout (qbreader's play page) ---------------- */
 /* The timer at the top of the settings sidebar. */

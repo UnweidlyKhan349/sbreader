@@ -112,7 +112,7 @@
 {"i":86998,"m":27,"set":{"q":"Rank the following 3 ions by increasing degree of deflection in a mass spectrometer: 1) Carbon-12 1+; 2) Carbon-12 2+; 3) Carbon-13 1+.","a.t":"3, 1, 2"}},
 {"i":22862,"m":28,"set":{"s":"chem"}},
 {"i":22863,"m":29,"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
-{"i":22864,"m":30,"set":{"a.t":"suturing; the edges of the oceanic plate begins to subduct under continental plate"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":22864,"m":30,"set":{"c.Z":"suturing; the edges of the oceanic plate begin to subduct under continental plate","a.t":"suturing; the edges of the oceanic plate begin to subduct under continental plate"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":22865,"m":31,"set":{"a.t":"3,4,2,1","a.ax":["red sea atlantic pacific mediterranean"]}},
 {"i":22866,"m":32},
 {"i":22867,"m":33},

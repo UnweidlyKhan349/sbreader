@@ -160,7 +160,7 @@
 "31014":{"al":"Y) Formation of cationic ring during Electrophilic Aromatic Substitution Written by APLegends1#3363/Org (Clayden)"},
 "31015":{"al":"ALL Written by APLegends1#3363/Org (Clayden)"},
 "31018":{"al":"NONE Written by: APLegends1#3363"},
-"31019":{"al":"W) Molluscs contain a closed circulatory system Written by: APLegends1#3363"},
+"31019":{"c":{"W":"Molluscs have a closed circulatory system","X":"Molluscs use the radula, a straplike organ, used to collect food","Y":"Molluscs contain a water-filled cavity holding the anus and gills","Z":"Molluscs contain a nerve ring around the esophagus, from where the nerves extends"},"al":"W) Molluscs contain a closed circulatory system Written by: APLegends1#3363"},
 "31020":{"al":"DOBSON UNIT (ACCEPT: DOBSON) [2, METEO] Eric"},
 "31021":{"al":"FLOOD BASALT (ACCEPT: PLATEAU BASALT) [3, GEO] Tony"},
 "31022":{"al":"X [Geometry] <spencerd>","q":"In hyperbolic geometry, for a line L, a point P not on L, and a plane containing both L and P, which of the following is always true?"},

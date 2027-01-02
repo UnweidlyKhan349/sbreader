@@ -135,7 +135,7 @@
 [
 {"i":5513,"m":0,"set":{"a.ax":["none","there are none"]}},
 {"i":5514,"m":1,"set":{"q":"Viraj is walking up a downward-moving escalator at a vertical speed of 10 meters per second relative to the lab frame. However, the escalator is moving vertically down at 4 meters per second. If Viraj weighs 60 kilograms, how much power does Viraj use to climb for 10 seconds, given that g = 10 meters per second squared?"}},
-{"i":5515,"m":2,"set":{"q":"f(x) is a function that is continuous and differentiable over the reals, f(0) = 7, and f(5) = -3. f'(x) must have what value at at least one point on the interval between x = 0 and x = 5?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
+{"i":5515,"m":2,"set":{"q":"f(x) is a function that is continuous and differentiable over the reals, f(0) = 7, and f(5) = -3. f'(x) must have what value at least one point on the interval between x = 0 and x = 5?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5516,"m":3,"set":{"q":"Let P(x) = x^2 - 90x + 2021. What is the greatest common divisor of P(50) and P(54)?"}},
 {"i":5517,"m":4,"set":{"q":"What type of speciation occurs within the original population and niche without relying on geographical isolation?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5518,"m":5,"set":{"a.t":"3,2,1,4"}},
@@ -379,7 +379,7 @@
 {"i":5756,"m":14,"set":{"c.W":"Telomeres are more likely to be composed of euchromatin than heterochromatin","a.t":"Telomeres are more likely to be composed of euchromatin than heterochromatin"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5757,"m":15,"set":{"q":"Identify all of the following four statements regarding piwi-associated RNAs that are true: 1) They induce the conversion of euchromatin to heterochromatin via acetylation of lysine residues on histone tails; 2) They inhibit transposon expression; 3) They can be found in both animals and plants; 4) They are a type of noncoding RNA."}},
 {"i":5759,"m":17,"set":{"q":"Let f be a function that removes the leftmost and rightmost digits of a positive integer and outputs the new, shortened number. For example, f(1234) = 23, and f(12) = 0. X is a positive integer with all nonzero digits such that X is divisible by 12, f(X) is divisible by 45, and f(f(X)) = 0. How many possible values of X are there?"}},
-{"i":5760,"m":18,"set":{"a.ax":["homoclinal"]}},
+{"i":5760,"m":18,"set":{"q":"What is the term for a geologic structure where the strata have a uniform dip in the same direction and approximately the same angle?","a.ax":["homoclinal"]}},
 {"i":5761,"m":19},
 {"i":5762,"m":20,"set":{"q":"A strip is made of two metals, zinc and copper, which have linear expansion coefficients of 2.6 × 10^-5 and 1.7 × 10^-5, respectively. Which of the following best describes what happens when the strip is heated?"},"order":["s","f","qt","n","q","a","c","pg"],"sub":{"a":["t","l"]}},
 {"i":5763,"m":21,"set":{"a.ax":["21 C"]}},

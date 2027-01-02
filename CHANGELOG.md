@@ -650,8 +650,11 @@ Site and UI changes, newest last. Data changes are in [docs/data-history.md](doc
 - Play has moved from sbreader.org/solo to sbreader.org/play. Old links still work.
 - Messages in Play and on the log-in pages are shown in a pop-up on the page, as in Multiplayer, instead of a browser alert.
 - Multiplayer says "No questions found" when no question matches the room's settings, as Play does.
-- Eight tournament questions with long answers are played again.
+- ICSBT 3's visual bonus on a Feynman diagram is played again: a visual bonus isn't left out for a long answer.
 - In the history under the question, the link to the packet says "Source" instead of "Source packet".
 - On a phone, a long packet name above the question fills the line before going on to the next, instead of breaking halfway.
 - Phones and small tablets: row numbers in tables no longer split onto two lines, the packet name isn't squeezed beside the score, the Set List's rows are shorter, and the Database's Rounds slider uses the whole line.
 - The Database's introduction is shorter.
+- The Database and Starred Questions have QB Reader's page arrows: « and » go to the first and last page, ‹ and › one page back and on. The box to type a page number in is gone.
+- When the questions run out, Play and Multiplayer say "No more questions".
+- 263 questions no longer have typing slips such as "given hat the" or "forth power".

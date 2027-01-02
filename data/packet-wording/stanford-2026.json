@@ -47,6 +47,7 @@
 "42639":{"q":"AIBN is a commonly used initiator in free radical polymerization. Which of the following polymers would not use AIBN as an initiator during synthesis?"},
 "42649":{"q":"Kamy constructs a ”gravity train” by drilling a frictionless tunnel through the center of the Earth. Any object inside will behave as a simple harmonic oscillator with force F = −kr. In terms of the gravitational constant G and the density of the Earth ρ [rho], what is k?","c":{"W":"(1/3)πGρ [one third pi g rho]","X":"(2/3)πGρ [two thirds pi g rho]","Y":"(4/3)πGρ [four thirds pi g rho]","Z":"(8/3)πGρ [eight thirds pi g rho]"},"al":"Y) (4/3)πGρ"},
 "42652":{"c":{"W":"2^n","X":"n!","Y":"2^(C(n, 2)) [two to the power of n choose 2]","Z":"C(n, 2) [n choose 2]"}},
+"42666":{"q":"Identify all of the following which may create a knickpoints on a river channel: 1) A meander on the river is cut off and forms an oxbow lake; 2) A canyon is formed by the river through uniform rock layers; 3) Sea levels fall around the river mouth"},
 "42676":{"c":{"W":"ln(E)","X":"1/E","Y":"1/E^2","Z":"exp(−E) [exponential of negative E]"},"al":"Z) exp(−E)"},
 "42679":{"al":"1, 2, 3"},
 "42717":{"q":"What is the value of the product of log base 32 of 36 and log base 6 of 2?"},
